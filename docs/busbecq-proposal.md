@@ -6,6 +6,12 @@ what else was considered: `candidates.md` beside this file.*
 
 The repo is **`latin-reading-editions`** (chosen by Nathan 2026-12-19).
 
+> **2026-12-20: the first work is open again.** Nathan's second ranking rule (never translated ranks above
+> translated) moved Busbecq, which has Forster's English, down; `candidates.md` now leads with Maffei's *Historiae
+> Indicae* and Bidermann's *Utopia*. The series design here (§2, §4, §6, prompts A, C and I) holds for any work.
+> Prompts B and D–H name Busbecq; once the first work is chosen, put its name, printings and citation form in their
+> place.
+
 ## 1. The project in brief
 
 **The series.** Reader's editions of Latin texts that exist today only as page scans. Each work gets the Castellio
