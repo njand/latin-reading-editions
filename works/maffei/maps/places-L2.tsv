@@ -1,0 +1,33 @@
+label	modern	lat	lon	first	kind	inferred	dx	dy
+Olisīpō	Lisbon	38.7253	-9.15	L2.1	town	0	8	-4
+Septa	Ceuta	35.8883	-5.3156	L2.2	town	0	8	10
+Hesperidēs	Cape Verde Islands	15.8	-23.9	L2.3	isles	0	-18	2
+Bonæ speī prōmunturium	Cape of Good Hope	-34.3581	18.4756	L2.3	cape	0	8	-20
+Sēcūrus portus	Porto Seguro	-16.4333	-39.0833	L2.3	bay	0	-8	4
+Argenteus	Río de la Plata (mouth)	-35.1	-55.7	L2.4	river	1	8	4
+Sofāla	Sofala	-20.15	34.7167	L2.14	town	0	-8	4
+Prīmæ īnsulæ	Primeiras Islands	-17.0896	39.1209	L2.14	isles	0	-8	4
+Mosambīcum	Ilha de Moçambique	-15.0367	40.7328	L2.14	town	0	-8	4
+Quiloa	Kilwa Kisiwani	-8.96	39.5128	L2.14	town	0	-8	4
+Melinde	Malindi	-3.2236	40.13	L2.14	town	0	-8	4
+Anchedīva	Anjediva Island	14.7609	74.1113	L2.14	isles	0	8	-2
+Cālecūtum	Kozhikode (Calicut)	11.2489	75.7839	L2.15	town	0	8	4
+Cocīnum	Kochi (Cochin)	9.9312	76.2673	L2.16	town	0	8	4
+Colānum	Kollam (Quilon)	8.8851	76.5914	L2.18	town	0	8	4
+Cananor	Kannur (Cannanore)	11.8745	75.3704	L2.18	town	0	8	4
+Mombāza	Mombasa	-4.05	39.6667	L2.19	town	0	-8	8
+Conceptiōnis īnsula	Ascension	-7.9333	-14.3667	L2.20	isles	0	-8	4
+Sānctæ Helenæ īnsula	Saint Helena	-15.965	-5.715	L2.20	isles	0	8	4
+Meca	Mecca	21.4225	39.8233	L2.21	town	0	8	4
+Cranganor	Kodungallur	10.2338	76.1946	L2.21	town	0	8	2
+Socotora	Socotra	12.51	53.92	L2.22	isles	0	8	8
+Meliāpōr	Mylapore (Chennai)	13.0368	80.2676	L2.23	town	0	8	4
+Edessa	Şanlıurfa	37.15	38.7825	L2.26	town	0	8	4
+Panāne	Ponnani	10.7677	75.9254	L2.32	town	0	8	4
+Cūria mūria īnsula	Khuriya Muriya	17.5	56.0	L2.34	isles	0	8	-4
+Arōmata prōmunturium	Cape Guardafui	11.8167	51.2833	L2.34	cape	0	-8	12
+Zanzibar	Zanzibar	-5.9	39.3	L2.41	town	0	-8	4
+Brāva	Barawa	1.1133	44.0303	L2.41	town	0	-8	0
+Pandarāna	Koyilandy	11.439	75.695	L2.51	town	0	8	2
+Tanor	Tanur	10.97	75.87	L2.51	town	0	8	4
+Visēnsis urbs	Viseu	40.6667	-7.9167	L2.52	town	0	8	0

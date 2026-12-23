@@ -184,7 +184,7 @@ def neatline(st):
             fill = ink if (lat // 2) % 2 else st["paper"]
             for xx in (x0 - 7, x1):
                 out.append(f'<rect x="{xx:.1f}" y="{y:.1f}" width="7" height="{2 * S}" fill="{fill}" stroke="{ink}" stroke-width="0.4"/>')
-    for lon in range(-30, 95, 10):
+    for lon in GRAT_LONS:
         x = xy(0, lon)[0]
         out.append(f'<text x="{x:.1f}" y="{y0 - 18}" text-anchor="middle" font-size="10" fill="{ink}" font-family="{st["font"]}">{lon + 0 if lon >= 0 else lon}</text>')
     for lat in range(-40, 46, 10):
@@ -195,7 +195,7 @@ def neatline(st):
 
 def graticule(st):
     out = []
-    for lon in range(-30, 95, 10):
+    for lon in GRAT_LONS:
         out.append(f'<path d="{poly([(LAT0, lon), (LAT1, lon)])}" stroke="{st["grat"]}" stroke-width="0.5" fill="none"/>')
     for lat in range(-40, 46, 10):
         out.append(f'<path d="{poly([(lat, LON0), (lat, LON1)])}" stroke="{st["grat"]}" stroke-width="0.5" fill="none"/>')
@@ -428,7 +428,7 @@ INSETS = [
     dict(num="I", lon0=-10.7, lon1=-4.2, lat0=35.25, lat1=39.85, s=40.0, at=(33.5, -4.0),
          places=["Olisīpō", "Ebora", "Hispalis", "Sacrum\nprōmunturium", "Septa", "Tingis"]),
     dict(num="II", lon0=29.0, lon1=37.0, lat0=27.0, lat1=32.8, s=25.0, at=(44.2, 39.0),
-         places=["Alexandrīa", "Memphis", "Suezium", "Elāna (Tōrum)", "Hierosolyma"]),
+         places=["Alexandrīa", "Memphis", "Suēzium", "Elāna (Tōrum)", "Hierosolyma"]),
     dict(num="III", lon0=70.6, lon1=78.6, lat0=7.4, lat1=16.2, s=33.0, at=(-14.5, 61.0),
          places=["Gōa", "Anchedīva", "Cananor", "Cālecūtum", "Panāne", "Cocīnum", "Comorīnī caput"]),
 ]
@@ -482,7 +482,7 @@ def shear(P, back=False):
 BIG_POS = {"Ceilānum": (-5.0, 27.0)}  # big labels moved off their centre: (dx, dy)
 A4_POS_INSET = {"I": {"Olisīpō": (5.0, -5.0, "start"), "Ebora": (8.0, 5.0, "start"), "Hispalis": (7.0, 5.0, "start"),
                       "Sacrum\nprōmunturium": (7.0, -23.0, "start"), "Septa": (6.0, 17.0, "middle")},
-                "II": {"Alexandrīa": (7.0, 10.0, "start"), "Suezium": (10.0, -2.0, "start")}, "III": {"Panāne": (7.0, 7.0, "start")}}
+                "II": {"Alexandrīa": (7.0, 10.0, "start"), "Suēzium": (10.0, -2.0, "start")}, "III": {"Panāne": (7.0, 7.0, "start")}}
 # Inset III: the routes that share the Malabar coast run in lanes: route -> (offset px, coast clearance px); thinner
 INSET_LANES = {"III": {2: (0.0, 4.5), 3: (0.0, 7.5), 5: (0.0, {"*": 9.0, 2: 3.0})}}  # A10: Cananor-Cālecūtum inshore
 INSET_ROUTE_W = {"III": 1.6}  # inset -> label -> (dx, dy, anchor)  # region label -> (lat, lon)
@@ -1362,6 +1362,17 @@ def label_layers(st, lid, labels, font, size_bold):
                       group("INK", "INK", st["label_stroke"])])
 
 
+# What belongs to this map alone; map_L2.py sets its own.
+GRAT_LONS = range(-30, 95, 10)
+SEA_LABELS = (("ŌCEANUS", -12.0, -14.5), ("ATLANTICUS", -15.0, -14.5), ("ŌCEANUS ", 20.4, 64.6), ("ARABICUS", 17.9, 64.6))
+CART_TEXT = ("Liber Prīmus", "Lūsītānōrum nāvigātiōnēs", "ā Septā captā ad Gammæ reditum")
+INLAND = ("Zaires", "Ambasse", 6)   # a short overland stretch between two marks, and its route
+CLOSE = {6: 6.4}   # routes kept further off the coast than COAST_C
+CHEV_INSETS = {"III"}   # insets with direction chevrons
+INSET_NUMS = "I–III"
+LUS_END = (40.55, -7.9)   # where the leader from Lūsītānia ends
+INDEX_Y, INDEX_COLS = 354.0, (0, 288, 620, 842)   # the index of places on the facing page
+OVERLAND = 4   # the route whose overland legs have their own line in the key
 CALLS = {0: ["Zaires"], 6: ["Zaires"], 2: ["Aquātiō\nSānctī Blasiī", "Bona signa", "Mosambīcum", "Mombāza", "Melinde"],
          3: ["Melinde", "Zanzibar", "Mosambīcum", "Aquātiō\nSānctī Blasiī"], 5: ["Sofāla"]}
 
@@ -1411,7 +1422,7 @@ def build_a4(rings, pls, texture=False, route_names="path", grey=False, report=N
     cidx = CoastIndex(rings, MAIN, LON0 - 2, LON1 + 2, LAT0 - 2, LAT1 + 2)
     for i in lines:
         ports = ports_of(ROUTES[i][4], MAIN, cidx)
-        lines[i] = clear_coast(lines[i], cidx, 6.4 if i == 6 else COAST_C, ports, LAND_LEGS.get(i, frozenset()))
+        lines[i] = clear_coast(lines[i], cidx, CLOSE.get(i, COAST_C), ports, LAND_LEGS.get(i, frozenset()))
     D_ = {p["label"]: MAIN.xy(float(p["lat"]), float(p["lon"])) for p in pls}
     for i, stops in CALLS.items():   # A11: the lines touch the dots of the places where Maffei has them stop
         lines[i] = touch(lines[i], [D_[n] for n in stops], 18.0)
@@ -1422,7 +1433,7 @@ def build_a4(rings, pls, texture=False, route_names="path", grey=False, report=N
 
     o.append(f'<rect x="0" y="0" width="{W + 2 * M + 40}" height="{H + 2 * M + 40}" fill="{paper}"/>')
     o.append('<g clip-path="url(#frame)">')
-    for lon in range(-30, 95, 10):
+    for lon in GRAT_LONS:
         o.append(f'<path d="{poly([(LAT0, lon), (LAT1, lon)])}" stroke="{st["grat"]}" stroke-width="0.5" fill="none"/>')
     for lat in range(-40, 46, 10):
         o.append(f'<path d="{poly([(lat, LON0), (lat, LON1)])}" stroke="{st["grat"]}" stroke-width="0.5" fill="none"/>')
@@ -1498,10 +1509,10 @@ def build_a4(rings, pls, texture=False, route_names="path", grey=False, report=N
         space.add("region", lab, [box])
         reg_labels.append((lab, x, y, size_, sp_, 0))
         rep.setdefault("fitted", []).append(f"{lab}: {lat_:.2f} N, {lon_:.2f} E, size {size_}, spacing {sp_}")
-    for lab, lat, lon in (("ŌCEANUS", -12.0, -14.5), ("ATLANTICUS", -15.0, -14.5), ("ŌCEANUS ", 20.4, 64.6), ("ARABICUS", 17.9, 64.6)):   # A11: two lines between Gama's two routes
+    for lab, lat, lon in SEA_LABELS:   # A11: two lines between Gama's two routes
         x, y = MAIN.xy(lat, lon); box = text_box(x, y, "middle", 17, est_w(lab, 17, caps=True, spacing=6)) if lon < 0 else text_box(x, y, "middle", 13.5, est_w(lab, 13.5, caps=True, spacing=3))
         space.add("region", lab, [box]); reg_labels.append((lab, x, y, 17, 6, 0) if lon < 0 else (lab, x, y, 13.5, 3, 0))
-        rep["fitted"].append(f"{lab}: fixed at {lat} N, {lon} E; a route within 3 px: {box_near_lines(box, list(lines.values()), 3.0)}")
+        rep.setdefault("fitted", []).append(f"{lab}: fixed at {lat} N, {lon} E; a route within 3 px: {box_near_lines(box, list(lines.values()), 3.0)}")
     # route names or roundels
     rn_out = []
     if route_names == "path":
@@ -1572,13 +1583,14 @@ def build_a4(rings, pls, texture=False, route_names="path", grey=False, report=N
         o.append(f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="middle" font-size="{rs}" letter-spacing="{sp}" fill="{st["region_col"]}" font-family="{font}" font-style="{"italic" if sea else "normal"}" opacity="0.85"{tr}>{lab}</text>')
     for lab, x, y, rs, sp, rot in reg_labels:
         if lab == "LŪSĪTĀNIA":   # A11: a leader onto Portuguese soil, so the name does not read as the sea's
-            ex, ey = MAIN.xy(40.55, -7.9); hw = est_w(lab, rs, caps=True, spacing=sp) / 2
+            ex, ey = MAIN.xy(*LUS_END); hw = est_w(lab, rs, caps=True, spacing=sp) / 2
             o.append(f'<path class="lusleader" d="M{x + hw - 12:.1f},{y - 4.8:.1f}L{ex:.1f},{ey:.1f}" stroke="{ink}" stroke-width="0.8" fill="none"/>')
     o.append(draw_routes(lines, "#000" if grey else None))
-    (ax, ay), (bx, by) = D_["Zaires"], D_["Ambasse"]   # Cānus, second voyage: overland to the king (L1.21; the city named L1.26)
-    nd = 3   # dots between the two marks, clear of both
-    o.append("".join(f'<circle cx="{ax + (bx - ax) * f:.1f}" cy="{ay + (by - ay) * f:.1f}" r="{(ROUTE_W + 0.9) / 2:.2f}" fill="{col_of(6)}"/>'
-                     for f in ((6.8 + k * (math.hypot(bx - ax, by - ay) - 13) / (nd - 1)) / math.hypot(bx - ax, by - ay) for k in range(nd))))
+    if INLAND:
+        (ax, ay), (bx, by) = D_[INLAND[0]], D_[INLAND[1]]   # Cānus, second voyage: overland to the king (L1.21; the city named L1.26)
+        nd = 3   # dots between the two marks, clear of both
+        o.append("".join(f'<circle cx="{ax + (bx - ax) * f:.1f}" cy="{ay + (by - ay) * f:.1f}" r="{(ROUTE_W + 0.9) / 2:.2f}" fill="{col_of(INLAND[2])}"/>'
+                         for f in ((6.8 + k * (math.hypot(bx - ax, by - ay) - 13) / (nd - 1)) / math.hypot(bx - ax, by - ay) for k in range(nd))))
     avoid = [ins["area"] for ins in INSETS]
     avoid += [(p[0] - 16, p[1] - 16, p[0] + 16, p[1] + 16) for _, p, _ in rn_out] if route_names != "path" else []
     lab_boxes = [(min(q[0] for q in b_), min(q[1] for q in b_), max(q[0] for q in b_), max(q[1] for q in b_)) for k_, _, bs_ in space.items if k_ in ("place", "region", "tropic", "numeral", "cartouche") for b_ in bs_]
@@ -1634,9 +1646,9 @@ def build_a4(rings, pls, texture=False, route_names="path", grey=False, report=N
     o.append(f'<rect x="{cx0 + 4:.1f}" y="{cy0 + 4:.1f}" width="{cw - 8:.1f}" height="{ch - 8:.1f}" fill="none" stroke="{ink}" stroke-width="0.4"/>')
     mx = cx0 + cw / 2
     b1, b2, b3 = CART["base"]
-    o.append(f'<text x="{mx:.1f}" y="{cy0 + b1:.1f}" font-size="23" letter-spacing="0.5">Liber Prīmus</text>')
-    o.append(f'<text x="{mx:.1f}" y="{cy0 + b2:.1f}" font-size="15.5" font-style="italic">Lūsītānōrum nāvigātiōnēs</text>')
-    o.append(f'<text x="{mx:.1f}" y="{cy0 + b3:.1f}" font-size="14.5" font-style="italic">ā Septā captā ad Gammæ reditum</text>')
+    o.append(f'<text x="{mx:.1f}" y="{cy0 + b1:.1f}" font-size="23" letter-spacing="0.5">{CART_TEXT[0]}</text>')
+    o.append(f'<text x="{mx:.1f}" y="{cy0 + b2:.1f}" font-size="15.5" font-style="italic">{CART_TEXT[1]}</text>')
+    o.append(f'<text x="{mx:.1f}" y="{cy0 + b3:.1f}" font-size="14.5" font-style="italic">{CART_TEXT[2]}</text>')
     o.append('</g>')
 
     x0, y0 = 8, 8; TW, TH = M + W + 18 - x0, M + H + 18 - y0
@@ -1667,7 +1679,7 @@ def draw_inset(ins, rings, pls, st, texture, grey, o_defs, rep):
         lines[i] = clear_coast(lines[i], cidx, lanes.get(i, (0, COAST_C_INSET))[1], ports_of(ROUTES[i][4], v, cidx), LAND_LEGS.get(i, frozenset()))
     rep[f"inset {num}: route samples too near a coast"] = [f"{ROUTES[i][0]}: {coast_report(lines[i], cidx, COAST_C_INSET, ports_of(ROUTES[i][4], v, cidx), LAND_LEGS.get(i, frozenset()), (x0, y0, x1, y1))}" for i in lines]
     o.append(draw_routes(lines, "#000" if grey else None, INSET_ROUTE_W.get(num)))
-    if num == "III":   # A10: direction chevrons, only here, where Covillānius doubles back
+    if num in CHEV_INSETS:   # A10: direction chevrons, only here, where Covillānius doubles back
         for i, P in lines.items():
             col = "#000" if grey else A4_ROUTES[i][0]; acc = 0.0; nxt = 24.0
             for j in range(1, len(P) - 1):
@@ -1741,7 +1753,7 @@ def build_facing(rings, pls, grey=False, report=None):
         w = (ins["lon1"] - ins["lon0"]) * ins["s"]; h = (ins["lat1"] - ins["lat0"]) * ins["s"]
         ins["box"] = (x, top, x + w, top + h); x += w + 20
         o.append(draw_inset(ins, rings, pls, st, False, grey, o_defs, rep))
-    key, end = key_a4(st, pls, "roundels", grey, x + 4, 22.0, 354.0)
+    key, end = key_a4(st, pls, "roundels", grey, x + 4, 22.0, INDEX_Y)
     print("facing page, units:", TW, TH, "key ends at", round(end, 1), "routes column from", round(x + 4, 1))
     head = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {TW:.1f} {TH:.1f}" width="{TW * PT:.1f}pt" height="{TH * PT:.1f}pt">',
             "<defs>" + "\n".join(o_defs) + "</defs>", f'<rect width="100%" height="100%" fill="{paper}"/>']
@@ -1763,7 +1775,7 @@ def neatline_a4(st):
         y = xy(lat + 2, 0)[1]; fill = ink if (lat // 2) % 2 else paper
         for xx in (x0 - 7, x1):
             out.append(f'<rect x="{xx:.1f}" y="{y:.1f}" width="7" height="{2 * S}" fill="{fill}" stroke="{ink}" stroke-width="0.4"/>')
-    for lon in range(-30, 95, 10):
+    for lon in GRAT_LONS:
         x = xy(0, lon)[0]
         out.append(f'<text x="{x:.1f}" y="{y0 - 19}" text-anchor="middle" font-size="12" fill="{ink}" font-family="{font}">{lon}</text>')
     for lat in range(-40, 46, 10):
@@ -1792,13 +1804,13 @@ def key_a4(st, pls, route_names, grey, rx, ry, iy):
     o.append(f'<circle cx="{lx + 130}" cy="{ky - 5}" r="2.9" fill="{st["paper"]}" stroke="{ink}"/>'
              f'<text x="{lx + 140}" y="{ky}" font-size="14.5">locus incertus</text>')
     o.append(f'<rect x="{lx + 270}" y="{ky - 12}" width="16" height="12" fill="none" stroke="{ink}" stroke-width="0.8"/>'
-             f'<text x="{lx + 292}" y="{ky}" font-size="14.5">I–III partēs amplius dēpictæ</text>')
+             f'<text x="{lx + 292}" y="{ky}" font-size="14.5">{INSET_NUMS} partēs amplius dēpictæ</text>')
     my = ky
     ordered = sorted(pls, key=lambda p: (int(p["first"].split(".")[1]), p["label"]))
     cols = 4; per = rows = math.ceil(len(ordered) / cols); cw = W / cols; rh = 25
     for i, p in enumerate(ordered):
         c, r = divmod(i, per)
-        x = M + (0, 288, 620, 842)[c]; y = my + 30 + r * rh
+        x = M + INDEX_COLS[c]; y = my + 30 + r * rh
         q = "?" if p["inferred"] == "1" else ""
         o.append(f'<text x="{x + 40:.1f}" y="{y:.1f}" font-size="13.5" text-anchor="end" fill="{soft}">{p["first"].removeprefix("L")}</text>'
                  f'<text x="{x + 50:.1f}" y="{y:.1f}" font-size="14.5"><tspan font-style="italic">{escape(p["label"].replace(chr(10), " "))}</tspan>'
@@ -1810,7 +1822,7 @@ def key_a4(st, pls, route_names, grey, rx, ry, iy):
             continue
         i, nm, rest = ent
         x = rx; y = ry + 36 + k * 31
-        ii = i if i >= 0 else 4
+        ii = i if i >= 0 else OVERLAND
         col = "#000" if grey else A4_ROUTES[ii][0]
         n = ROUTE_NO[ii]
         o.append(f'<circle cx="{x + 9:.1f}" cy="{y - 5}" r="9" fill="{st["paper"]}" stroke="{col}" stroke-width="1.6"/>'
@@ -1894,7 +1906,7 @@ if __name__ == "__main__":
     GULFS["SINUS PERSICUS"] = [(48.6, 33.4), (51.4, 31.6), (54.2, 29.9), (58.1, 29.1), (64.1, 28.4)]   # the name: along the western third
     nm_, yrs_, sec_, sty_, pts_ = ROUTES[4]
     # Olisīpō by sea round the Sacrum prōmunturium and through the middle of the Strait to Alexandrīa
-    # (no stop at Septa: L1.47 has only "Alexandrīam dēlātī"); overland by the Nile to Memphis, to Suezium, round
+    # (no stop at Septa: L1.47 has only "Alexandrīam dēlātī"); overland by the Nile to Memphis, to Suēzium, round
     # the head of the gulf and down the Sinai shore to Tōrum (the caravan road); then by sea down the eastern third
     # of the Red Sea in one arc, west of the Hanish islands, through the strait to Adenum.
     first = [(38.7, -9.4), (37.8, -9.75), (36.85, -9.3), (36.35, -7.4), (35.95, -5.65), (36.02, -5.3), (36.15, -3.2)]
@@ -1904,14 +1916,14 @@ if __name__ == "__main__":
     red = [(27.75, 34.0)] + arc + [(14.6, 42.15), (14.0, 42.25), (13.5, 42.55), (13.0, 43.05), (12.62, 43.38), (12.7, 45.0)]
     ROUTES[4] = (nm_, yrs_, sec_, sty_, first + med + egypt + red)
     a = len(first) + len(med)
-    LAND_LEGS[4] = set(range(a, a + len(egypt) - 1))   # Alexandrīa → Memphis → Suezium → Tōrum, overland
+    LAND_LEGS[4] = set(range(a, a + len(egypt) - 1))   # Alexandrīa → Memphis → Suēzium → Tōrum, overland
     print("Red Sea arc:", [(round(la, 1), round(lo, 2)) for la, lo in arc], "name line:", GULFS["SINUS ARABICUS"])
     CURVED = []   # A10: no bows; every sea leg is the Catmull-Rom curve through its ports
     pls = [dict(p, label=LABEL_FORMS.get(p["label"], p["label"])) for p in pls]
     with open(f"{out}/L1-map.tsv", "w", encoding="utf-8", newline="\n") as f:      # the key as text, for the EPUB
         f.write("kind\tkey\tname\tnote\n")
         for i, nm, yrs in VOYAGES:
-            ii = i if i >= 0 else 4
+            ii = i if i >= 0 else OVERLAND
             f.write(f"voyage\t{ROUTE_NO[ii]} {A4_ROUTES[ii][0]}\t{nm}\t{yrs}\n")
         for p in sorted(pls, key=lambda p: (int(p["first"].split(".")[1]), p["label"])):
             f.write(f"place\t{p['first']}\t{p['label'].replace(chr(10), ' ')}\t{p['modern']}{'?' if p['inferred'] == '1' else ''}\n")

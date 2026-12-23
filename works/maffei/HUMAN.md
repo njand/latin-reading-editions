@@ -8,9 +8,10 @@ series-wide ones are in the root `HUMAN.md`; the first work since 2026-12-20 (ro
 - **Book 1 is settled** (2026-12-22, gate 2, decided 14): the reading text is `text/L1.xml`; the ledger is
   `data/status.tsv`.
 - **Book 2 is settled** (2026-12-23, gate 2, decided 35): the reading text is `text/L2.xml`, 52 sections, 17 notes. No map yet.
+- **Book 3 is settled** (2026-12-23, gate 2, decided 38): the reading text is `text/L3.xml`, 56 sections, 12 notes. No map yet.
 - **Books 3–11's printed texts are approved** (2026-12-22/23, gate 1, decided 21–23, 25, 27–31): `text/orig/L3.xml`, 56 sections;
   `text/orig/L4.xml`, 63; `text/orig/L5.xml`, 63; `text/orig/L6.xml`, 48; `text/orig/L7.xml`, 73; `text/orig/L8.xml`, 102; `text/orig/L9.xml`, 59;
-  `text/orig/L10.xml`, 71; `text/orig/L11.xml`, 82. Next: phase 2 for books 3–11, book 12's reading.
+  `text/orig/L10.xml`, 71; `text/orig/L11.xml`, 82. Next: phase 2 for books 4–11, book 12's reading.
 - **The survey is done** (2026-12-20, prompt B): `editions.md` and `data/calibration/scans.md`. In short:
   - **Size:** the sixteen books are about 166,000 Latin words on about 331 pages of the Florence edition (books of
     7,000–14,000 words each): about 2.4 times Busbecq's letters.
@@ -186,3 +187,6 @@ be filled before the prompts that need them.
 | 33 | 2026-12-23 | **Book 1's map goes in the EPUB and PDF** (Nathan: "Add the map"). `works/maffei/maps/`: in the PDF two facing pages turned sideways, before the book; in the EPUB images, with the voyages and the index of places as text. Lettered in EB Garamond, as the book, and its index cites sections as *1.6*. |
 | 34 | 2026-12-23 | **Book 2's identifying notes and places** (Nathan: "Accept as recommended", `data/review/L2-notes.md`, 6 items). 17 footnotes: 14 people, *Petrō Dīā* corrected as *Rēctē Jācōbō*, and two islands Maffei misnames or misplaces (*Conceptiōne*, *Cūriam mūriam*). No note on six names Maffei explains (*Trimumpāra* among them) nor on the tomb at Mecca. 29 new rows in `places.tsv`. |
 | 35 | 2026-12-23 | **Book 2 settled, approved for now** (gate 2; Nathan: "Accept as recommended", `data/review/L2-proofread.md`, 13 items, and `L2-edition.md`). 29 corrections from the proofread. New series rules: *quisnam*, *nōnnūll-*, *nōnnihil*, *necnōn* joined, *procul dubiō* apart, *mixt-*, *exstīnct-* and *exsting-*, *pænīnsula*, *adluī*; the stem *vāst-* for this work. Four words of settled book 1 changed to match (*nōnnūllī*, *admixtīs*, *exstīnctō*, *pænīnsulæ*), and the header of both files says where the trial releases are. |
+| 36 | 2026-12-23 | **Book 3's words, names and layout accepted for the draft** (Nathan: "Accept as recommended", `data/review/L3-words.md`, `L3-names-quantities.md`, `L3-layout.md`). 15 spelling rules added to `rules/orthography.tsv`, 15 name stems to `data/rules/macrons.tsv`; *Sultānō* corrected in settled book 1. Left: the notes and places, then the proofread. |
+| 37 | 2026-12-23 | **Book 3's notes and places** (Nathan: "Accept as recommended", `data/review/L3-notes.md`, 5 items). 12 footnotes: ten people, the Jacobites, and *lōcusta* as a sea creature. 29 rows in `places.tsv`. *Suezium* → *Suēzium* in settled book 1, the place list and book 1's map. |
+| 38 | 2026-12-23 | **Book 3 settled, approved for now** (gate 2; Nathan: "Accept as recommended", `data/review/L3-proofread.md`, 7 items, and `L3-edition.md`). 27 corrections from the proofread; new series rules *arcess-*, *sapphīr-*, *sæps-*, *artior*, *būcin-*, *holeribus*; *jūrisjūrandī* fixed in `pipeline/macrons.py`; *in præsentiā* throughout the work, one word of settled book 2 changed to match. |

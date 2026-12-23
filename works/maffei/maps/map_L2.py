@@ -1,0 +1,88 @@
+"""Book 2's map: map_L1.py's drawing with book 2's voyages, places and insets.
+
+python -I map_L2.py LAND.geojson places-L2.tsv OUTDIR FONTS
+
+Only voyages whose course the text gives are drawn: Cabral out and home (2.3, 2.14-19), João da Nova (2.20), Gama's second (2.21,
+2.30-31) and Sodré's last (2.34). The line between two places Maffei names is a likely course, not his."""
+
+import importlib.util
+import pathlib
+import sys
+
+spec = importlib.util.spec_from_file_location("map_L1", pathlib.Path(__file__).resolve().parent / "map_L1.py")
+m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+
+# the frame: Brazil in, the same width on paper
+WIDTH = m.W
+m.LON0, m.LON1, m.LAT0, m.LAT1 = -60.0, 92.0, -46.0, 50.0
+m.S = WIDTH / (m.LON1 - m.LON0); m.H = (m.LAT1 - m.LAT0) * m.S
+m.MAIN = m.View(m.LON0, m.LAT1, m.S, m.M, m.M, m.W, m.H)
+m.GRAT_LONS = range(-50, 95, 10)
+
+COCHIN, CANANOR = (9.9312, 76.24), (11.8745, 75.34)
+LISBON = (38.7, -9.4)
+# Lanes: outward from Lisbon 3, 1, 4 (east to west), homeward 2, 4, 3 beyond them; round the Cape from the land out 1, 2, 4 home, 3 home,
+# 3 out, 4 out.
+m.ROUTES = [
+    ("Caprālis, iter", "1500", "L2.3", "a", [LISBON, (28.5, -17.6), (16.5, -23.6), (8, -25.5), (0, -29), (-8, -32.8), (-14.5, -37.2), (-16.4333, -38.9),
+        (-19.5, -36.2), (-26, -28), (-32.5, -14), (-36.2, 2), (-36.6, 14), (-36.2, 21), (-34.6, 27.4), (-30, 32.4), (-22, 37.0), (-17.4, 39.4), (-15.0, 41.0),
+        (-11, 41.3), (-8.96, 39.8), (-6, 40.5), (-3.2, 40.3), (0, 44.7), (7, 56), (13.2, 68), (14.75, 74.0), (13, 74.1), (11.25, 75.6), COCHIN]),
+    ("Caprālis, reditus", "1501", "L2.18", "a", [COCHIN, (10.9, 75.5), CANANOR, (11.4, 72), (4, 55), (-3.0, 41.6), (-8, 42.0), (-15, 42.0), (-22, 38.3), (-30, 33.4), (-35.3, 28),
+        (-37.0, 21), (-34.2, 14), (-25, 8), (-5, -8), (3, -18.5), (14, -29.5), (27, -27), (35.5, -17.5), LISBON]),
+    ("Jōannēs Nova", "1501–1502", "L2.20", "b", [LISBON, (28.6, -16.0), (16, -20.2), (5, -17), (-7.9333, -14.3667), (-20, -13.5), (-31, -4), (-38.0, 9), (-39.4, 21),
+        (-37.6, 30), (-30, 36.4), (-22, 41.2), (-15, 43.0), (-8, 43.2), (-3.2, 40.3), (-0.5, 46), (5, 58), (9.4, 70), CANANOR, COCHIN, (8, 73), (1, 62), (-7, 50.5), (-13, 45.0), (-22, 40.2),
+        (-30, 35.4), (-36.9, 29.2), (-38.6, 21), (-36.4, 12.6), (-27, 3.5), (-15.965, -5.715), (-5, -14.5), (3, -24.5), (14, -34.5), (27.5, -31.6), (37, -19), LISBON]),
+    ("Gamma iterum", "1502–1503", "L2.21", "c", [LISBON, (28.5, -19.3), (16, -27), (8, -29.5), (0, -31.5), (-12, -31), (-25, -22), (-35, -5), (-39.6, 11), (-40.3, 21), (-38.3, 31.4), (-30, 37.6),
+        (-22, 42.2), (-16, 43.9), (-11, 42.3), (-8.96, 39.8), (-6, 42.5), (2, 51), (10.4, 66), CANANOR, COCHIN, (10.9, 75.3), (11.86, 75.1), (8, 64), (-2, 52), (-12, 44), (-15.0342, 41.0),
+        (-22, 39.2), (-30, 34.4), (-36.1, 28.6), (-37.8, 21), (-35.3, 13.3), (-26, 5.8), (-15, -3), (-5, -11.3), (3, -21.5), (14, -32), (27.2, -29.3), (36.3, -18.2), LISBON]),
+    ("Sodrēus", "1503", "L2.34", "d", [COCHIN, (11.5, 72), (14, 62), (13.6, 54), (12.4, 47), (12.3, 44.3), (13.2, 47), (14.4, 51), (15.8, 54.4), (17.35, 55.9)]),
+]
+m.A4_ROUTES = {0: ("#8a5606", "15 5", 0.0), 1: ("#c07f14", "9 3 1.8 3", 0.0), 2: ("#3a6b34", "5.5 3.5", 0.0), 3: ("#9a2a1c", None, 0.0),
+               4: ("#2b5878", "13 3.5 3 3.5 3 3.5", 0.0)}
+m.ROUTE_NO = {0: 1, 1: 2, 2: 3, 3: 4, 4: 5}
+m.VOYAGES = [(0, "Caprālis, iter", "1500"), (1, "Caprālis, reditus", "1501"), (2, "Jōannēs Nova", "1501–1502"), (3, "Gamma iterum", "1502–1503"),
+             (4, "Sodrēus", "1503")]
+m.ROUNDELS = [(0, (-30, -20)), (1, (-10, -4)), (2, (-26, -10)), (3, (-20, -26)), (4, (14, 62))]
+m.LAND_LEGS = {}; m.INLAND = None; m.CLOSE = {}; m.END_BAR = {0, 1, 2, 3, 4}
+m.CALLS = {0: ["Prīmæ\nīnsulæ", "Mosambīcum", "Quiloa", "Melinde"], 2: ["Conceptiōnis\nīnsula", "Melinde", "Sānctæ Helenæ\nīnsula"], 3: ["Quiloa", "Mosambīcum"]}
+m.LABEL_FORMS = {"Bonæ speī prōmunturium": "Bonæ speī\nprōmunturium", "Conceptiōnis īnsula": "Conceptiōnis\nīnsula", "Sānctæ Helenæ īnsula": "Sānctæ Helenæ\nīnsula",
+                 "Cūria mūria īnsula": "Cūria mūria\nīnsula", "Arōmata prōmunturium": "Arōmata\nprōmunturium", "Prīmæ īnsulæ": "Prīmæ\nīnsulæ"}
+m.INSETS = [
+    dict(num="I", lon0=72.0, lon1=78.6, lat0=7.8, lat1=15.6, s=52.0, at=(0, 0),
+         places=["Anchedīva", "Cananor", "Pandarāna", "Cālecūtum", "Tanor", "Panāne", "Cranganor", "Cocīnum", "Colānum"]),
+    dict(num="II", lon0=33.0, lon1=48.0, lat0=-21.0, lat1=2.0, s=17.6, at=(0, 0),
+         places=["Sofāla", "Prīmæ\nīnsulæ", "Mosambīcum", "Quiloa", "Zanzibar", "Mombāza", "Melinde", "Brāva"]),
+]
+m.INDEX_Y, m.INDEX_COLS = 484.0, (0, 306, 556, 800)
+m.INSET_NUMS = "I–II"; m.CHEV_INSETS = {"I"}
+m.INSET_LANES = {"I": {0: (0.0, 4.5), 1: (0.0, 7.5), 2: (0.0, 10.5), 3: (0.0, 13.5), 4: (0.0, 4.5)}}
+m.INSET_ROUTE_W = {"I": 1.6, "II": 1.6}
+m.A4_POS_INSET = {"I": {}, "II": {}}
+m.A4_POS = {"Sānctæ Helenæ\nīnsula": (-7.0, 13.0, "end")}; m.A4_LEADER = {}; m.NO_DOT = {"Hesperidēs"}; m.BIG_POS = {}
+m.REGIONS = [("ĀFRICA", 8, 23.5, 28, 12), ("ÆTHIOPIA", -12.9, 23.0, 15, 5), ("GUINĒA", 9.6, -4.0, 13, 3), ("BRASILIA", -9, -49, 17, 5), ("ARABIA", 25.2, 45.3, 13, 3),
+             ("INDIA", 22.2, 80.2, 15, 5), ("ÆGYPTUS", 26.6, 21.5, 12, 2), ("LŪSĪTĀNIA", 42.6, -20.0, 13, 3), ("PERSIS", 32.2, 57.5, 13, 4),
+             ("SINUS ARABICUS", 19, 39.5, 9, 2), ("SINUS PERSICUS", 26.5, 52, 9, 2)]
+m.A4_REGION_MOVE = {}; m.REGION_ROT_A4 = {}; m.REGION_SIZE = {}
+m.SEA_LABELS = (("ŌCEANUS", 30.4, -45.0), ("ATLANTICUS", 26.8, -45.0))
+m.SEA_FIT = {"ŌCEANUS INDICUS": ((-30.0, 68.0), (-40.0, -26.0, 55.0, 84.0), (16,), (5,))}
+m.GULFS["SINUS ARABICUS"] = [(31.6, 26.4), (33.2, 22.6), (34.9, 19.0), (36.6, 15.6), (38.4, 12.0)]
+m.GULFS["SINUS PERSICUS"] = [(48.6, 33.4), (51.4, 31.6), (54.2, 29.9), (58.1, 29.1), (64.1, 28.4)]
+m.LUS_END = (41.7, -8.2)
+m.CART_TEXT = ("Liber Secundus", "Lūsītānōrum nāvigātiōnēs", "ā Caprāle ad Sodrēum")
+
+
+if __name__ == "__main__":
+    rings = m.raw_rings(sys.argv[1]); out = sys.argv[3]; m.FONT_DIR = sys.argv[4]
+    pls = [dict(p, label=m.LABEL_FORMS.get(p["label"], p["label"])) for p in m.places(sys.argv[2])]
+    with open(f"{out}/L2-map.tsv", "w", encoding="utf-8", newline="\n") as f:      # the key as text, for the EPUB
+        f.write("kind\tkey\tname\tnote\n")
+        for i, nm, yrs in m.VOYAGES:
+            f.write(f"voyage\t{m.ROUTE_NO[i]} {m.A4_ROUTES[i][0]}\t{nm}\t{yrs}\n")
+        for p in sorted(pls, key=lambda p: (int(p["first"].split(".")[1]), p["label"])):
+            f.write(f"place\t{p['first']}\t{p['label'].replace(chr(10), ' ')}\t{p['modern']}{'?' if p['inferred'] == '1' else ''}\n")
+    r = {}
+    open(f"{out}/L2-map-print.svg", "w", encoding="utf-8").write(m.book_type(m.build_a4(rings, pls, report=r, route_names="roundels")))
+    open(f"{out}/L2-map-print-key.svg", "w", encoding="utf-8").write(m.book_type(m.build_facing(rings, pls, report=r)))
+    with open(f"{out}/L2-report.txt", "w", encoding="utf-8") as f:
+        for k, v in r.items():
+            f.write(f"== {k} ==\n" + "\n".join(map(str, v)) + "\n")

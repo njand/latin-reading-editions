@@ -273,7 +273,7 @@ def jv(letters):
             out[i] = "j"
         elif letters[:i] in JICIO_PREFIXES and re.match(r"ic[ie]", letters[i:]) and letters not in OBEX:
             out[i] = "ji"                                 # ab|iciō → abjiciō: the j is pronounced (C17)
-    return "".join(out)
+    return "".join(out).replace("jurisiur", "jurisjur")   # jūris|jūrandum
 
 
 def ligatures(word):

@@ -37,7 +37,7 @@ guardafu	Guardafu	Arōmata Guardafu	L1.45	Cape Guardafui	Somalia	11.8167	51.2833
 adenum	Adenum	Adenum	L1.48	Aden	Yemen	12.8	45.0333	town	stated	https://en.wikipedia.org/wiki/Aden	Map only (no note).
 alexandria	Alexandrīa	Alexandrīam	L1.47	Alexandria	Egypt	31.1975	29.8925	town	stated	https://en.wikipedia.org/wiki/Alexandria	Map only (no note).
 memphis	Memphis	Memphīticum Memphim Memphī	L1.47	Cairo	Egypt	30.0444	31.2358	town	inferred	https://en.wikipedia.org/wiki/Pero_da_Covilh%C3%A3	Inferred: the page has Covilhã and Paiva meet in Cairo, where Maffei (L1.48, L1.50) has Memphis. Maffei's Memphis for Cairo is the usage of his time; a footnote is not proposed. Coordinates: page Cairo. First mention Memphīticum L1.47 (the map mockup has L1.48, Memphim).
-suezium	Suezium	Suezium	L1.47	Suez	Egypt	29.9667	32.55	town	stated	https://en.wikipedia.org/wiki/Suez	Map only (no note: Maffei gives the later name).
+suezium	Suēzium	Suēzium	L1.47	Suez	Egypt	29.9667	32.55	town	stated	https://en.wikipedia.org/wiki/Suez	Map only (no note: Maffei gives the later name).
 torum	Tōrum	Tōrum	L1.48	El Tor	Egypt	28.2417	33.6222	town	stated	https://en.wikipedia.org/wiki/El_Tor,_Egypt	Nominative doubtful (Torum or Torus).
 elana	Elāna	Elānam	L1.48	El Tor	Egypt	28.2417	33.6222	town	stated	https://en.wikipedia.org/wiki/El_Tor,_Egypt	Maffei: Elanam, hodiē Torum, so one place with row torum (Nathan, 2026-12-22; the row had Aqaba, the ancient Aelana). One map label, Elana (Torum).
 hierosolyma	Hierosolyma	Hierosolymīs	L1.48	Jerusalem	Israel/Palestine	31.7789	35.2256	town	stated	https://en.wikipedia.org/wiki/Jerusalem	Map only (no note). Nominative doubtful (Hierosolyma, -ōrum).
@@ -92,3 +92,32 @@ brava	Brāva	Brāvæ	L2.41	Barawa (Brava)	Somalia	1.1133	44.0303	town	stated	htt
 tanor	Tanor	Tanōris	L2.51	Tanur (the kingdom of Tanur)	India (Kerala)	10.97	75.87	region	stated	https://en.wikipedia.org/wiki/Kingdom_of_Tanur	
 pandarana	Pandarāna	Pandarānæ	L2.51	Koyilandy (Panthalayani Kollam)	India (Kerala)	11.439	75.695	town	stated	https://en.wikipedia.org/wiki/Koyilandy ; https://en.wikipedia.org/wiki/6th_Portuguese_India_Armada_(Albergaria,_1504)	Portuguese Pandarani. Nominative doubtful (Pandarāna or Pandarānē).
 visensis	Visēnsis urbs	Visēnsis	L2.52	Viseu	Portugal	40.6667	-7.9167	town	stated	https://en.wikipedia.org/wiki/Viseu ; https://en.wikipedia.org/wiki/Diogo_Ortiz_de_Vilhegas	Named only in the title of its bishop, Ortizius. Index only.
+armuzia	Armūzia	Armūziam Armūziæ Armūziā Geru	L3.1	Hormuz Island	Iran	27.0675	56.46	isles	stated	https://en.wikipedia.org/wiki/Hormuz_Island	Maffei's city Armūzia on the island Geru.
+malaca	Malāca	Malācam	L3.1	Malacca (Melaka)	Malaysia	2.2	102.25	town	stated	https://en.wikipedia.org/wiki/Malacca	
+sincapura	Sincapurānum fretum	Sincapurānō	L3.1	Singapore Strait	Singapore	1.22	103.92	strait	stated	https://en.wikipedia.org/wiki/Singapore_Strait	
+cairum	Cairum seu Babylōn	Cairō Babylōne	L3.3	Old Cairo (Babylon Fortress)	Egypt	30.0061	31.2297	town	inferred	https://en.wikipedia.org/wiki/Babylon_Fortress	Maffei gives the two names as one town, across the Nile from the ruins of Memphis.
+sina	Sīna mōns	Sīna	L3.4	Mount Sinai	Egypt	28.5394	33.9754	mountains	stated	https://en.wikipedia.org/wiki/Mount_Sinai	
+monomotapa	Monomotāpæ rēgnum	Monomotāpæ	L3.11	Mutapa kingdom	Zimbabwe and Mozambique			region	stated	https://en.wikipedia.org/wiki/Mutapa_Empire	Named by its king.
+genua	Genua	Genuā	L3.19	Genoa	Italy	44.4072	8.9339	town	stated	https://en.wikipedia.org/wiki/Genoa	
+molucae	Molūcæ	Molūcīs	L3.20	Moluccas (Maluku Islands)	Indonesia	-3	129	isles	stated	https://en.wikipedia.org/wiki/Maluku_Islands	
+maldivae	Māldīvæ	Māldīvās Māldīvānā	L3.20	Maldives	Maldives	4.18	73.51	isles	stated	https://en.wikipedia.org/wiki/Maldives	
+piscaria	Piscāria ōra	Piscāriæ	L3.20	Pearl Fishery Coast	India			coast	stated	https://en.wikipedia.org/wiki/Pearl_Fishery_Coast	The coast of India facing Ceylon.
+deli	Dēlī rēgnum	Dēlī	L3.21	Delhi, or Mount Deli (Ezhimala)?	India			region	inferred	https://en.wikipedia.org/wiki/Delhi_Sultanate ; https://en.wikipedia.org/wiki/Ezhimala_(hill,_Kannur)	Which is meant is not settled.
+tyrus	Tyrus	Tyrī	L3.21	Tyre	Lebanon	33.2708	35.1961	town	stated	https://en.wikipedia.org/wiki/Tyre,_Lebanon	Named only in the title of its bishop.
+calles	Calles	Calles	L3.21	Galle	Sri Lanka	6.0328	80.2156	town	inferred	https://en.wikipedia.org/wiki/Galle	
+oja	Oja	Ojā Ojēnsis	L3.23	Oja (Hoja), between Malindi and Lamu; site not settled	Kenya			town	inferred	https://en.wikipedia.org/wiki/Battle_of_Barawa	
+lamus	Lamēnsis urbs	Lamēnsis	L3.23	Lamu	Kenya	-2.2694	40.9022	town	stated	https://en.wikipedia.org/wiki/Lamu	Named only by its ruler.
+fartacum	Fartacum rēgnum	Fartacum Fartacas Fartacēs	L3.25	Mahra (Cape Fartak)	Yemen	15.8	51.7333	region	inferred	https://en.wikipedia.org/wiki/Mahra_Sultanate	Named by its king and people.
+beninum	Beninum	Beninum	L3.25	port and fort on Socotra (Suq)	Yemen			town	inferred	https://en.wikipedia.org/wiki/Socotra	The article has the Portuguese landing at Suq in 1507; that Maffei's Beninum is Suq is an inference.
+siagrum	Siagrum prōmunturium	Siagrum Rosalgatum	L3.39	Ras al-Hadd	Oman	22.517	59.767	cape	stated	https://en.wikipedia.org/wiki/Ras_al_Hadd	Also Rosalgatum.
+calajatum	Calajātum	Calajātum	L3.39	Qalhat	Oman	22.7	59.3667	town	stated	https://en.wikipedia.org/wiki/Qalhat	
+curiatum	Curiātum	Curiātum	L3.40	Quriyat (Qurayyat)	Oman	23.32	58.908	town	stated	https://en.wikipedia.org/wiki/Qurayyat,_Oman	
+mascatum	Mascatum	Mascatum	L3.41	Muscat	Oman	23.5889	58.4083	town	stated	https://en.wikipedia.org/wiki/Muscat	
+xoar	Xoar	Xoārem	L3.43	Sohar	Oman			town	stated	https://en.wikipedia.org/wiki/Sohar	The article read gives no coordinates.
+orfazanum	Orfazānum	Orfazānum	L3.43	Khor Fakkan	United Arab Emirates	25.3333	56.35	town	stated	https://en.wikipedia.org/wiki/Khor_Fakkan	
+carmania	Carmānia	Carmānicum Carmāniæ	L3.47	Kerman coast	Iran			region	stated	https://en.wikipedia.org/wiki/Kerman_province	
+turumbacum	Turumbācum	Turumbācum	L3.54	wells on Hormuz Island; site not settled	Iran			town	inferred		Four miles from the city.
+quexome	Quexomen īnsula	Quexomen	L3.56	Qeshm	Iran	26.7675	55.7725	isles	stated	https://en.wikipedia.org/wiki/Qeshm_Island	
+larecius	Larecium rēgnum	Lareciī	L3.56	Larak Island, or Lar?	Iran			region	inferred	https://en.wikipedia.org/wiki/Larak_Island	
+lara	Lara	Larā	L3.56	Lar	Iran	27.6619	54.3231	town	stated	https://en.wikipedia.org/wiki/Lar,_Iran	
+baharenum	Baharēnum īnsula	Baharēnō	L3.56	Bahrain	Bahrain	26.0764	50.5535	isles	stated	https://en.wikipedia.org/wiki/Bahrain	
