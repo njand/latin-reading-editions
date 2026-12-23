@@ -3353,7 +3353,7 @@ L2.3#1	praealta	præalta	ctx
 L2.3#1	crucis	Crucis	ctx
 L2.3#1	consecrata	cōnsecrāta	ctx
 L2.3#2	a	ā	ctx: prep.
-L2.3#1	regio	rēgiō	ctx
+L2.3#1	regio	regiō	nom., subject of dicta (L2-proofread.md 1)
 L2.3#2	crucis	Crucis	ctx
 L2.3#1	dicta	dicta	ctx
 L2.3#1	sed	sed	ctx
@@ -3386,7 +3386,7 @@ L2.4#1	uolatus	volātūs	ctx
 L2.4#1	dicantur	dicantur	ctx
 L2.4#1	sit	sit	ctx
 L2.4#1	eoque	eōque	ctx
-L2.4#1	regio	Rēgiō	ctx
+L2.4#1	regio	Regiō	nom., subject of est (L2-proofread.md 1)
 L2.4#1	tota	tōta	ctx
 L2.4#1	primis	prīmīs	ctx
 L2.4#1	amoena	amœna	ctx
@@ -3396,7 +3396,7 @@ L2.4#1	salubrisque	salūbrisque	ctx
 L2.4#3	a	ā	ctx: prep.
 L2.4#1	flatus	flātūs	ctx
 L2.4#1	tempestiue	tempestīvē	ctx: adv.
-L2.4#1	solesque	solēsque	ctx
+L2.4#1	solesque	sōlēsque	acc. pl. of sōl (L2-proofread.md 2)
 L2.4#1	ea	ea	ctx
 L2.4#2	tota	tōta	ctx
 L2.4#1	plaga	plaga	ctx
@@ -3644,7 +3644,7 @@ L2.9#1	de	dē	ctx: prep.
 L2.9#1	gentis	gentis	ctx
 L2.9#1	more	mōre	ctx
 L2.9#1	delicata	dēlicāta	ctx
-L2.10#1	nulla	nūlla	ctx
+L2.10#1	nonnulla	nōnnūlla	acc. pl. n. (L2-proofread.md 8)
 L2.10#1	de	dē	ctx: prep.
 L2.10#1	deque	dēque	ctx
 L2.10#1	a	ā	ctx: prep.
@@ -3839,7 +3839,7 @@ L2.15#1	ita	ita	ctx
 L2.15#1	compulsa	compulsa	ctx
 L2.15#1	est	est	ctx
 L2.15#1	praesentis	præsentis	ctx
-L2.15#1	inlecta	inlēcta	ctx
+L2.15#1	inlecta	inlecta	participle of inliciō; as inlectī in book 1 (L2-proofread.md 7)
 L2.15#1	certe	certē	ctx: adv.
 L2.15#1	subito	subitō	ctx
 L2.15#1	arreptis	arreptīs	ctx
@@ -3986,7 +3986,7 @@ L2.18#1	tutoque	tūtōque	ctx
 L2.18#1	oryza	orȳzā	ctx: abl.
 L2.18#1	importata	importātā	ctx: abl.
 L2.18#1	pipere	pipere	ctx
-L2.18#1	digerendasmerces	digerendās mercēs	ending and suffix marked; the stem as macrons.tsv or unmarked
+L2.18#1	digerendasmerces	dīgerendās mercēs	Gaffiot dīgerō (L2-proofread.md 7)
 L2.18#1	concisa	concīsa	ctx
 L2.18#1	usquequaque	usquequāque	brief.md: usque with a short u
 L2.18#1	stagna	stagna	ctx
@@ -4029,7 +4029,7 @@ L2.19#1	retulit	retulit	ctx
 L2.19#1	quando	quandō	ctx
 L2.19#1	carorum	cārōrum	ctx
 L2.19#1	uirorum	virōrum	ctx
-L2.19#1	interitus	interitūs	ctx
+L2.19#1	interitus	interitus	nom. sg., subject of vidērētur (L2-proofread.md 3)
 L2.19#1	quantauis	quantāvīs	ctx
 L2.19#1	pecunia	pecūniā	ctx: abl.
 L2.19#1	minime	minimē	ctx
@@ -4151,7 +4151,7 @@ L2.22#1	collecta	collēctā	ctx: abl.
 L2.22#1	aedificatis	ædificātis	ctx
 L2.22#1	fide	fidē	ctx
 L2.23#1	regia	rēgia	ctx
-L2.23#1	bellisque	bellisque	ctx
+L2.23#1	bellisque	bellīsque	abl. pl. of bellum (L2-proofread.md 4)
 L2.23#1	deducta	dēductā	ctx: abl.
 L2.23#1	eo	eō	ctx
 L2.23#1	colonia	colōniā	ctx: abl.
@@ -4216,7 +4216,6 @@ L2.24#1	praedico	prædicō	ctx
 L2.24#1	palam	palam	ctx
 L2.24#1	sine	sine	ctx
 L2.24#1	prome	prōme	ctx
-L2.24#1	quis	quis	ctx
 L2.24#1	sceleris	sceleris	ctx
 L2.24#1	nomen	nōmen	ctx
 L2.24#1	uitales	vītālēs	ctx
@@ -5171,7 +5170,7 @@ L2.47#1	cuncta	cūncta	ctx
 L2.47#2	aestus	æstus	ctx
 L2.47#1	eo	eō	ctx
 L2.47#1	inde	inde	ctx
-L2.47#1	fulgetris	fulgetrīs	ctx
+L2.47#1	fulgetris	fulgētrīs	Gaffiot fulgētra (L2-proofread.md 7)
 L2.47#1	usquequaque	usquequāque	brief.md: usque with a short u
 L2.47#1	tela	tēla	ctx
 L2.47#1	e	ē	ctx: prep.
@@ -5183,7 +5182,7 @@ L2.47#1	auulsa	āvulsa	ctx
 L2.47#2	e	ē	ctx: prep.
 L2.47#1	suis	suīs	ctx
 L2.47#1	tabulata	tabulāta	ctx
-L2.47#1	decidere	dēcidere	ctx
+L2.47#1	decidere	dēcidēre	3rd pl. perf., as intulēre (L2-proofread.md 5)
 L2.47#1	intulere	intulēre	ctx
 L2.47#1	eum	eum	ctx
 L2.47#2	a	ā	ctx: prep.
@@ -5309,7 +5308,7 @@ L2.51#1	ea	ea	ctx
 L2.51#1	quoque	quoque	ctx
 L2.51#1	malabarica	Malabārica	ctx
 L2.51#1	est	est	ctx
-L2.51#1	regio	rēgiō	ctx
+L2.51#1	regio	regiō	nom., predicate of est (L2-proofread.md 1)
 L2.51#1	bellis	bellīs	ctx
 L2.51#1	a	ā	ctx: prep.
 L2.51#1	aspernarentur	aspernārentur	ctx
@@ -5370,3 +5369,8 @@ L2.17#1	Michael	Michaēl	Gaffiot Michăēl: the a short
 L2.14#1	Dia	Dīā	ctx: abl.; names rule (L2-names-quantities.md 30)
 L2.34#1	Curiam	Cūriam	names rule (L2-names-quantities.md 9)
 L2.34#1	muriam	mūriam	names rule (L2-names-quantities.md 9)
+L2.3#1	concelebrantibus	concelebrantibus	Gaffiot celebrō, e unmarked (L2-proofread.md 7)
+L2.8#1	tantillum	tantillum	the noun; Gaffiot tantillum (L2-proofread.md 7)
+L2.11#1	quinimmo	quīnimmō	Gaffiot quīnimmō; as book 1 (L2-proofread.md 7)
+L2.18#1	miluii	mīlviī	Gaffiot mīlvus (L2-proofread.md 7)
+L2.9#1	expilant	expilant	'pluck of hair', from pilus; Gaffiot pilō, dēpilō (L2-proofread.md 13)

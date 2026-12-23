@@ -7,11 +7,10 @@ series-wide ones are in the root `HUMAN.md`; the first work since 2026-12-20 (ro
 
 - **Book 1 is settled** (2026-12-22, gate 2, decided 14): the reading text is `text/L1.xml`; the ledger is
   `data/status.tsv`.
-- **Book 2's printed text is approved** (2026-12-22, gate 1, decided 20): `text/orig/L2.xml`, 52 sections.
-  Phase 2 is under way: words, layout and punctuation accepted for the draft (decided 24, `text/draft/L2.xml`); names marked (decided 26); notes and the proofread to come.
+- **Book 2 is settled** (2026-12-23, gate 2, decided 35): the reading text is `text/L2.xml`, 52 sections, 17 notes. No map yet.
 - **Books 3–11's printed texts are approved** (2026-12-22/23, gate 1, decided 21–23, 25, 27–31): `text/orig/L3.xml`, 56 sections;
   `text/orig/L4.xml`, 63; `text/orig/L5.xml`, 63; `text/orig/L6.xml`, 48; `text/orig/L7.xml`, 73; `text/orig/L8.xml`, 102; `text/orig/L9.xml`, 59;
-  `text/orig/L10.xml`, 71; `text/orig/L11.xml`, 82. Next: phase 2 for books 2–11, book 12's reading.
+  `text/orig/L10.xml`, 71; `text/orig/L11.xml`, 82. Next: phase 2 for books 3–11, book 12's reading.
 - **The survey is done** (2026-12-20, prompt B): `editions.md` and `data/calibration/scans.md`. In short:
   - **Size:** the sixteen books are about 166,000 Latin words on about 331 pages of the Florence edition (books of
     7,000–14,000 words each): about 2.4 times Busbecq's letters.
@@ -185,3 +184,5 @@ be filled before the prompts that need them.
 | 31 | 2026-12-23 | **Book 11's printed text approved for now** (gate 1; Nathan: "Accept both", `data/review/L11-transcription.md`). Ten corrections to the read lines: *posuit:* 210.10, *subiit:* 210.17, *solicitus,* 213.9, *vocaret* 214.19 (the least certain: Rome has a stray stroke above), *Zebitum* 216.54, *Solimano,* 218.15, *Patiecus* 219.17, *matitimæ* 221.37 (a misprint, kept as printed), *Castrius* 222.22, *bella,* 225.8. 82 sections. `text/orig/L11.xml`. |
 | 32 | 2026-12-23 | **The EPUB and PDF show only the section number (*1.12*) beside a section**, not the Florence page and letter (Nathan: "Let's only display the upper number in this edition"). Amends decided 3 for these two formats; the pages stay recorded in `text/orig/`. The title page has the author in the genitive with the title, all in capitals, as Florence 1588 does, with the whole name on one line (`byline` in `work.tsv`). |
 | 33 | 2026-12-23 | **Book 1's map goes in the EPUB and PDF** (Nathan: "Add the map"). `works/maffei/maps/`: in the PDF two facing pages turned sideways, before the book; in the EPUB images, with the voyages and the index of places as text. Lettered in EB Garamond, as the book, and its index cites sections as *1.6*. |
+| 34 | 2026-12-23 | **Book 2's identifying notes and places** (Nathan: "Accept as recommended", `data/review/L2-notes.md`, 6 items). 17 footnotes: 14 people, *Petrō Dīā* corrected as *Rēctē Jācōbō*, and two islands Maffei misnames or misplaces (*Conceptiōne*, *Cūriam mūriam*). No note on six names Maffei explains (*Trimumpāra* among them) nor on the tomb at Mecca. 29 new rows in `places.tsv`. |
+| 35 | 2026-12-23 | **Book 2 settled, approved for now** (gate 2; Nathan: "Accept as recommended", `data/review/L2-proofread.md`, 13 items, and `L2-edition.md`). 29 corrections from the proofread. New series rules: *quisnam*, *nōnnūll-*, *nōnnihil*, *necnōn* joined, *procul dubiō* apart, *mixt-*, *exstīnct-* and *exsting-*, *pænīnsula*, *adluī*; the stem *vāst-* for this work. Four words of settled book 1 changed to match (*nōnnūllī*, *admixtīs*, *exstīnctō*, *pænīnsulæ*), and the header of both files says where the trial releases are. |

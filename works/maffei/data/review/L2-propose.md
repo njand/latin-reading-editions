@@ -1,25 +1,25 @@
 # Hist. Ind. L2: what propose made
 
-`python -m pipeline propose maffei L2`, 2026-12-22. The draft is `text/draft/L2.xml`; the items are `L2-NN.md`.
+`python -m pipeline propose maffei L2`, 2026-12-23. The draft is `text/draft/L2.xml`; the items are `L2-NN.md`.
 
-Draft checksum: `5aee88472df40cf145a56fa0d9e33ec759d35e536ecb4dc3617b13cfc7d4c29f` (propose refuses to overwrite a draft changed since; --force)
+Draft checksum: `8c242a2a7e40554d743175c2def28d75710f50c5d429fe237623fa6230243694` (propose refuses to overwrite a draft changed since; --force)
 
 | | Words |
 |---|---:|
-| words | 9504 |
-| marked as the dictionaries' one form | 7091 |
-| stem marked from Gaffiot against Wiktionary/Macronizer | 4 |
+| words | 9500 |
+| marked as the dictionaries' one form | 7084 |
+| stem marked from Gaffiot against Wiktionary/Macronizer | 3 |
 | fixed forms (brief.md: final -i, usque, quandoquidem) | 73 |
 | homographs (a call each) | 0 |
-| decided (forms.tsv) | 2125 |
+| decided (forms.tsv) | 2129 |
 | no source marks | 211 |
 | roman numerals as printed | 0 |
-| respelled by an approved rule | 173 |
+| respelled by an approved rule | 183 |
 | respelled to Gaffiot's headword (check) | 44 |
 | respelled to the only known form one alternation away (check) | 21 |
 | taken as names (printed spelling kept but u/v, i/j, æ/œ) | 811 |
 | accents dropped | 353 |
-| stem marked by a work rule (data/rules/macrons.tsv) | 305 |
+| stem marked by a work rule (data/rules/macrons.tsv) | 307 |
 | small capitals lowered | 9 |
 
 ## Homographs by form (0 words)

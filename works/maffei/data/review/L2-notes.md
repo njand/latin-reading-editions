@@ -1,6 +1,6 @@
 # Maffei book 2: the identifying notes and places (proposals)
 
-*Prepared 2026-12-23. Nothing here is applied.*
+*Prepared 2026-12-23. All six items decided as recommended and applied the same day.*
 
 **Six decisions.** If you take every recommendation, book 2 gets **17 footnotes** (15 on people, 2 on places) and
 `places.tsv` gets **29 rows**.
@@ -72,7 +72,7 @@ L2.50#1	Alvarengam	Lūsītānus nauarchus, circā 1460–1520.
 L2.52#1	Ortizius	Hispānus theologus, circā 1457–1519.
 ```
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept as recommended". Applied.
 
 ## 2. L2.14 *Petrō Dīā*: the wrong first name
 
@@ -98,7 +98,7 @@ L2.14#1	Dīā	Rēctē Jācōbō: Barptolemæī Diaziī frāter.
 L2.14#1	Dīā	Rēctē Diogo Dias: Lūsītānus nauarchus.
 ```
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept as recommended". A, applied.
 
 ## 3. Six names better left without a note
 
@@ -126,7 +126,7 @@ L2.34#1	Blasiō	Lūsītānus nauarchus, obiit 1503.
 L2.52#1	Vasconcelliō	Lūsītānus, arcī Cocīnī præfectus annō 1505.
 ```
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept as recommended". No note on any.
 
 ## 4. Two islands Maffei misnames or misplaces
 
@@ -147,7 +147,7 @@ L2.20#1	Conceptiōne	Hodiē Ascension Island, in Ōceanō Atlanticō.
 L2.34#1	mūriam	Hodiē Khuriya Muriya, ad ōram Arabiæ.
 ```
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept as recommended". Both applied.
 
 ## 5. L2.21 *Mecam ad pseudoprophētæ sepulcrum*: the tomb is at Medina
 
@@ -165,7 +165,7 @@ Maffei's pilgrims are going "to Mecca, to the false prophet's tomb". The tomb is
 L2.21#1	sepulcrum	Rēctē Medīnæ, in Arabiā.
 ```
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept as recommended". A, no note.
 
 ## 6. The places: 29 new rows
 
@@ -218,7 +218,7 @@ pandarana	Pandarāna	Pandarānæ	L2.51	Koyilandy (Panthalayani Kollam)	India (Ke
 visensis	Visēnsis urbs	Visēnsis	L2.52	Viseu	Portugal	40.6667	-7.9167	town	stated	https://en.wikipedia.org/wiki/Viseu ; https://en.wikipedia.org/wiki/Diogo_Ortiz_de_Vilhegas	Named only in the title of its bishop, Ortizius. Index only.
 ```
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept as recommended". Applied.
 
 ## Settled without you
 
