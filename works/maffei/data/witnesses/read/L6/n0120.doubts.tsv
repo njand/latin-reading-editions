@@ -1,0 +1,33 @@
+leaf	line	kind	note
+120	1	other	page number 110 printed at the top left, as due (image 120 - 10)
+120	3	other	49 text lines on the page (the draft has 50 text rows, the last, /i hilcc, the catchword hisce, which gets no row); no line of the page is indented and none is short, so no paragraph starts here
+120	3	other	the draft's line breaks wrong in two places: sca- / tent (the draft has scatent on the second line) and despe / ctant (the draft's dcfpc / dant)
+120	3	abbrev	& written out as et throughout; -q. as -que (odorumq.); Neq. as Neque
+120	3	other	ę printed, the draft's æ: quę, prębeant (1), ęstuarijs (8), incolę (11), quędam (22), pręcipuæ (25), turritę prędiuitum (29), aquę (32), pręcipue (34), pręferratas, pręclaro (49); the rest printed with æ
+120	3	other	squeezes written apart (no or hardly any gap): naues, piscosa (6), Quin, et (7), bombycisque, et (13), ingens: odoramentis (15), cultumque; sed (18), locus; ni (22), auro; et (23), ducentas: inferioris (26), ordinis, longe (26), sylua; ex (29), eleganti; vel (31)
+120	7	wording	perennant. flumina: a clear point with a small f after it (the draft's comma); kept as printed
+120	8	wording	amęna: printed with ę where œ is due (amœna; the voters amena, amana)
+120	14	wording	quæ vulgo porcellana dicuntur: porcellana (a vernacular word, no language named) reads as a Latin neuter plural agreeing with vasa (again porcellana vasa, line 37 of the text), so left as plain text; to be confirmed
+120	15	other	gossipij printed with ij, minii (next line) with ii
+120	16	fs	cafuræ: f with its crossbar (camphor), as read; the draft's casure
+120	17	other	prouentus ingens: the draft's pronent ingens lost the ending and the colon
+120	18	unclear	præcipue: the p is only faintly inked; read from its descender and the sense
+120	19	other	è: grave accent printed (the draft's e); likewise tum è re- (23) and vel è montium (32)
+120	20	other	margin letter E stands at the right between nem inuenio ... enectis, and dein putrefactis, nearer the second; placed before dein putrefactis
+120	22	wording	requirunt. ac: a clear point with a small a after it (the draft's comma); kept as printed
+120	23	wording	consistant: as printed (Venice consistant; Cologne's OCR consistat)
+120	24	other	tectorii printed with ii (the draft's tectorij)
+120	27	other	ædificiis printed with ii (the draft's ædificijs); priuatisque ac stands on this line, publicis begins the next
+120	28	fs	infinitum sit: ſ, as read (the draft's fit)
+120	29	wording	longe plurimas: longe is printed, set tight after the comma; the draft lost it
+120	31	other	se se: a clear space (Venice and Antwerp sese); the first s blurred at its top
+120	31	fs	situ: ſ, as read
+120	36	other	despe / ctant: no hyphen printed after despe at the line's end (checked at 4x)
+120	37	other	margin letter F stands at the right beside ctant. Sed ipsarum
+120	38	other	impositæ (the draft's impoliti)
+120	39	other	mœnibusque with œ (the draft's mænibusque), as mœnium, mœnianis, pomœrium, mœnibus below
+120	43	wording	possint is printed (the draft lost it: labefactari / vix. crasfitudo); its ss is damaged, looking like il at 4x
+120	44	wording	mœnianis: printed with œ (for mæniana, balconies; the voters moenianis); kept as printed
+120	44	other	a dot under the b of ambulationibus (above libero in the next line) is a speck, left out
+120	45	fs	præfecti: f with its crossbar (the draft's præsecti)
+120	48	other	Ex ijs: printed with ij; podiis with ii

@@ -1,0 +1,29 @@
+leaf	line	kind	note
+219	1	other	page number 210 printed at the top left, as due (image 219 - 9)
+219	2	other	margin letter D stands at the right beside the first line
+219	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here; the catchword me gets no row (it is printed me, though the draft's last line has dift- for maxi-); reversed marks at the foot are p. 209's
+219	3	other	squeezes written apart: euripo, Tocanis, vestigia subsequuntur, peruenerat) donisque, tis, in, posuit; inde, ruptum; oppletæ, fossæ; prorutum, vallum; et, suppeterent, à, Rege, desertam, complura, nauesque, Sub hæc, subiit; ac, appositis; partim, descendit; ac, rant, cæteri, commouit; præ-, instaret; orato-, mulier; à, solita. itemque, irruperat. Inde, pendere; coactisque
+219	3	abbrev	-q. written out as -que: traiectoq., oppidũq., donisq., igniq., perq., nauesq., atq., pugnamq.
+219	3	other	eijciunt and ijdem (ij- / dem) with ij; ii in iis, repetiit, subiit, onerariis, latrociniis, tumultuariis, aliis, filii, as printed
+219	4	abbrev	tildes written out: hũc, oppidũq., secundã, nõ, vestigiũ, Diũ, cæterũ
+219	5	abbrev	& written out as et throughout
+219	5	wording	venit. è, and quinquaginta. è below: clear points before a small letter; kept as printed
+219	8	unclear	nam: the a is printed only as two specks; read by the space and the sense
+219	10	unclear	posuit; inde: the tail of the lower dot is short, so it could be a colon; read as a semicolon. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept both"; data/review/L11-transcription.md): posuit; inde → posuit: inde
+219	12	wording	excisa. &: a clear point before &; kept as printed
+219	19	unclear	reduxit.: the mark leans a little; read as a point (Sub follows with a capital; the draft has a comma)
+219	20	other	margin letter E stands at the right between the lines ending reduxit. and præfe-, a little nearer the lower; placed before Sub hæc
+219	21	fs	Sosa with ſ (three times on the leaf), no crossbar
+219	21	unclear	Sosa, præfe-: a small mark with a short tail; read as a comma
+219	25	wording	męnibus with ę where œ is due (mœnia lower on the leaf); kept as printed
+219	26	other	Resbutis: a people's name with a Latin ending; plain text; a speck under its last s is left out; the æ of quæ is blotted
+219	27	wording	tuebantur. ij- / dem: a point before a small letter; kept as printed
+219	32	wording	appositis; partim: a clear semicolon; kept as printed
+219	35	wording	occisi. è: a clear point before a small letter; kept as printed
+219	36	other	ę for æ in ęquata, Sangę, ętate, militię; æ elsewhere
+219	36	other	margin letter F stands at the right beside this line; blotted
+219	40	unclear	imminerent. in: a mark that leans a little, with no tail seen at 5x; kept as a point before a small letter
+219	48	wording	solita. itemque: a clear point before a small letter; kept as printed
+219	49	wording	assueta. horum: a clear point before a small letter; kept as printed
+219	50	other	Mandoo: a native name not inflected; a name, plain text, not coded (so too Citor, two lines from the page's end)
+219	17	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept both"; data/review/L11-transcription.md): subiit; ac → subiit: ac

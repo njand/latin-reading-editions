@@ -1,0 +1,146 @@
+# Hist. Ind. L1: what propose made
+
+`python -m pipeline propose maffei L1`, 2026-12-22. The draft is `text/draft/L1.xml`; the items are `L1-NN.md`.
+
+Draft checksum: `ba278837044f143c97a784318cec78794f80e1fdc1bd002ffb6f15add2da733d` (propose refuses to overwrite a draft changed since; --force)
+
+| | Words |
+|---|---:|
+| words | 14754 |
+| marked as the dictionaries' one form | 11195 |
+| stem marked from Gaffiot against Wiktionary/Macronizer | 3 |
+| fixed forms (brief.md: final -i, usque, quandoquidem) | 116 |
+| homographs (a call each) | 0 |
+| decided (forms.tsv) | 3246 |
+| no source marks | 190 |
+| roman numerals as printed | 4 |
+| respelled by an approved rule | 280 |
+| respelled to Gaffiot's headword (check) | 58 |
+| respelled to the only known form one alternation away (check) | 52 |
+| taken as names (printed spelling kept but u/v, i/j, æ/œ) | 1167 |
+| accents dropped | 284 |
+| stem marked by a work rule (data/rules/macrons.tsv) | 58 |
+| small capitals lowered | 10 |
+
+## Homographs by form (0 words)
+
+
+## Words no source marks (115 forms)
+
+Each listed once, in the item of the section where it is first met; the stem is left unmarked (endings -ōrum/-ārum marked). Names among them go to the names list.
+
+- Chaunariæ → Chaunariæ (L1.8)
+- Septon → Septon (L1.9)
+- percuperet → percuperet (L1.9)
+- Terzanabale → Terzanabale (L1.10)
+- Ganariam → Ganariam (L1.11, 2×)
+- Consaluus → Consalvus (L1.12, 2×)
+- Tristanus → Tristanus (L1.12)
+- Arsinarium → Arsinarium (L1.14, 2×)
+- Catharinę → Catharinæ (L1.14)
+- Genne → Genne (L1.14)
+- Zanagæ → Zanagæ (L1.14, 2×)
+- Zaires → Zaires (L1.19, 2×)
+- Congum → Congum (L1.20, 5×)
+- Eleonora → Eleonora (L1.22)
+- Zacutam → Zacutam (L1.22)
+- Zacutę → Zacutæ (L1.22)
+- Sosa → Sosa (L1.23, 4×)
+- Rhotericus → Rhotericus (L1.23)
+- Emmanuelem → Emmanuelem (L1.24, 3×)
+- Emmanuel → Emmanuel (L1.25, 8×)
+- cacodęmonis → cacodæmonis (L1.25)
+- Ambasse → Ambasse (L1.26)
+- præfulgidum → præfulgidum (L1.27)
+- Cuama → Cuama (L1.28)
+- Eleonoræ → Eleonoræ (L1.28)
+- Pansus → Pansus (L1.28, 4×)
+- Aquitimus → Aquitimus (L1.28, 2×)
+- Pansum → Pansum (L1.32, 3×)
+- Ambassem → Ambassem (L1.34)
+- Gambea → Gambea (L1.38)
+- Zanaga → Zanaga (L1.38)
+- Stachirim → Stachirim (L1.38)
+- Daratumque → Daratumque (L1.38)
+- Bemoinus → Bemoinus (L1.38)
+- Zanagam → Zanagam (L1.40)
+- Ialophum → Jalophum (L1.40)
+- Tungubutu → Tungubutu (L1.41)
+- Mandingæ → Mandingæ (L1.41)
+- Pretejannes → Pretejannes (L1.41)
+- Fernandum → Fernandum (L1.42)
+- Fernandus → Fernandus (L1.43, 3×)
+- Barptolemæus → Barptolemæus (L1.44)
+- Diazius → Diazius (L1.44, 2×)
+- Autololas → Autololas (L1.45)
+- Agesymbam → Agesymbam (L1.45)
+- Madagascarem → Madagascarem (L1.45)
+- Prasum → Prasum (L1.45, 2×)
+- Mosambicum → Mosambicum (L1.45, 7×)
+- Guardafu → Guardafu (L1.45)
+- Calecutum → Calecutum (L1.46, 4×)
+- Cocinum → Cocinum (L1.46, 2×)
+- Cananorem → Cananorem (L1.46)
+- Goam → Goam (L1.46, 2×)
+- Pegusia → Pegusia (L1.46)
+- Ophir → Ophir (L1.46)
+- Tharsis → Tharsis (L1.46)
+- Ceilanum → Ceilanum (L1.46)
+- Barrius → Barrius (L1.46)
+- Somatram → Somatram (L1.46)
+- Borneum → Borneum (L1.46)
+- Bandam → Bandam (L1.46)
+- Camboiæ → Cambojæ (L1.46)
+- Ciampæ → Ciampæ (L1.46)
+- Caucincinæ → Caucincinæ (L1.46)
+- Suezium → Suezium (L1.47)
+- Couillanium → Covillanium (L1.48, 3×)
+- Paiuam → Paivam (L1.48, 3×)
+- Elanam → Elanam (L1.48)
+- Adenum → Adenum (L1.48)
+- Maddena → Maddena (L1.48)
+- Abassinum → Abassinum (L1.48)
+- Paiua → Paiva (L1.49)
+- Couillanius → Covillanius (L1.49, 3×)
+- Sengi → Sengi (L1.49)
+- Melindem → Melindem (L1.49, 3×)
+- Quiloam → Quiloam (L1.49, 5×)
+- Sofalam → Sofalam (L1.49, 3×)
+- Paiuæ → Paivæ (L1.49)
+- Sersadeneghil → Sersadeneghil (L1.50)
+- Nahu → Nahu (L1.50)
+- Eleonoram → Eleonoram (L1.51)
+- Lauranus → Lauranus (L1.52)
+- antipodas → antipodas (L1.55)
+- Alanquerius → Alanquerius (L1.55)
+- Berrium → Berrium (L1.55)
+- Emmanuele → Emmanuele (L1.55)
+- Gammam → Gammam (L1.56, 11×)
+- vij → vii (L1.56)
+- Zanguebaris → Zanguebaris (L1.57)
+- Sofalæ → Sofalæ (L1.59)
+- Quiloæ → Quiloæ (L1.59, 2×)
+- xequem → xequem (L1.59)
+- xeque → xeque (L1.59)
+- intermicantia → intermicantia (L1.60)
+- Mahometicæ → Mahomēticæ (L1.61)
+- Mombazam → Mombazam (L1.62, 2×)
+- Melindis → Melindis (L1.63)
+- Melinde → Melinde (L1.64)
+- Malabaris → Malabaris (L1.64, 2×)
+- Gatem → Gatem (L1.64)
+- Zamorinum → Zamorinum (L1.65, 2×)
+- Ioguibus → Joguibus (L1.66)
+- Parabrammam → Parabrammam (L1.67)
+- Nairum → Nairum (L1.68)
+- Nairem → Nairem (L1.69)
+- Zamorinus → Zamorinus (L1.71, 4×)
+- Pananem → Pananem (L1.71, 2×)
+- Capocate → Capocate (L1.71)
+- Catuales → Catuales (L1.71)
+- Caimalibus → Caimalibus (L1.72)
+- Emmanuelis → Emmanuelis (L1.72, 2×)
+- Monzaidem → Monzaidem (L1.74)
+- Anchediuam → Anchedivam (L1.75)
+- Zanzibarem → Zanzibarem (L1.75)
+- Hesperidas → Hesperidas (L1.75)

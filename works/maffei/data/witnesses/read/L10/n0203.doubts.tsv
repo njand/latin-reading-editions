@@ -1,0 +1,37 @@
+leaf	line	kind	note
+203	1	other	page number 194 printed at the top left, as due (image 203 - 9)
+203	2	other	margin letter D stands at the right beside the first line
+203	3	other	51 text lines; no line is indented and none is short, so no paragraph starts here; the catchword lidam gets no row
+203	3	other	words broken with no hyphen printed at the line's end (written =): pa / lam, Mene / sius, abla / tas, cu / rauit, gen / tium, cu / stodia, ver / tisse, do / lore, ma / le
+203	3	other	squeezes written apart: deerant) absoluere, è priuatorum, è faucibus, è custodia (è cu-), è medio, vna cum, Ni talia, quam ma-, mercatura militem, natu filium (fi-), contra naturę, tam præcipti
+203	3	abbrev	& written out as et throughout
+203	3	abbrev	tildes written out, one or two in most lines: arcẽ, rẽ, cũ, filiũ, incolumẽ, redditurũ, prohibendũ, militẽ, solũ, etiã, circũmisso, mẽsuras, priuatorũ, partẽ, iã, conuehendũ, acerbissimũ, dudũ, tanquã, tũ, exemplũ, interdictã, ereptũ, nefariũ, quidẽ, Verũ, eadẽ, incolarũ, edictũ, pręfectũq., periculũ, statuũt, exitiũ, plebẽ, pręfectũ, nouũ, amicũ, dominũ, tyrannũ, dũ, gradũq., imperiũ, omniũ, gentiũ, totũ, commerciũ, certũ, Regẽ, Reginã, vna cũ, repẽte, cõ- / prehensam, eundẽ, carcerẽ, tantũ, alimẽta, posterũ, machinantẽ, fortunarũ, occasionẽ, gentẽ, insociabilẽ, conciliũ, scelerũ
+203	5	wording	adiuuarent; cum: a clear semicolon against the sense; kept as printed
+203	6	other	se se (twice on the leaf): printed as two words, with a clear space
+203	8	abbrev	-q. written out as -que: Neq., atq., quisq., coemptisq., pleriq., pręfectũq., sibiq., gradũq., Simulatq., delendiq., dextrasq.
+203	9	other	ę for æ in pręter, quęstum, Pręfectus, cę- / teros, ęque, pręfectum, naturę, Hęc, pręclaram, ęgre; kept as printed
+203	10	unclear	è priuatorum, è faucibus, è cu- / stodia, è medio, è manibus: the accent is a short stroke or dot over the e; read as è
+203	11	unclear	sibi: the first i is printed only as a trace; read by the space and the sense
+203	13	wording	perosi; vetito: a clear semicolon against the sense; kept as printed
+203	17	wording	esse; interdictam: a clear semicolon against the sense; kept as printed
+203	19	unclear	Pręfectus, arrepta: a small mark with a trace of a tail; read as a comma
+203	20	other	margin letter E stands at the right between the lines ac turbulentus and gilias; as near to one as to the other, but its foot reaches toward the lower; placed before gilias
+203	24	unclear	milites, primò: a small mark with a trace of a tail; read as a comma
+203	26	wording	tarunt. dein: a clear point before a small letter; kept as printed
+203	26	wording	animos; periculum: a semicolon against the sense; kept as printed
+203	27	wording	præcipti: so on the page at 6x, with no letter between p and t (for præcipiti; the draft has only a tam consilio); kept as printed
+203	27	wording	daretur; / tutius: a clear semicolon against the sense; kept as printed
+203	29	wording	mora. mutuis: a clear point before a small letter; kept as printed
+203	29	wording	inflammati; non: a clear semicolon against the sense; kept as printed
+203	31	unclear	tyrannum: qui, and negligat: et below: the lower dot has a trace of a tail, but the upper dot stands as high as the letters; read as colons
+203	33	unclear	edictis, contra; iunctas, et; gratia, reputare: small marks set tight against the next word, with a trace of a tail; read as commas by the sense
+203	37	other	margin letter F stands at the right beside prehensam
+203	41	wording	damna; sed: a clear semicolon against the sense; kept as printed
+203	43	wording	suggerebat; secundis: a clear semicolon against the sense; kept as printed
+203	43	unclear	a populo: no accent seen on a at 6x (à Regina in the same line); written without
+203	43	wording	accepta. ac: a clear point before a small letter; kept as printed
+203	45	wording	Lusitanos; tam: a clear semicolon against the sense; kept as printed
+203	49	fs	Boleife: the f has its crossbar; read Boleife, not Boleise
+203	54	unclear	inceperit, veneno: a round mark with a trace of a tail at 6x; read as a comma by the sense
+203	55	wording	sublatum. hunc: a clear point before a small letter; kept as printed
+203	3	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept both"; data/review/L10-transcription.md): asi- → ali-

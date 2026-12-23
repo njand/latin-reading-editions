@@ -1,0 +1,34 @@
+leaf	line	kind	note
+234	1	other	page number 225 printed at the top right, as due (image 234 - 9)
+234	2	other	margin letter A stands at the left beside the first line
+234	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here; the last line ends partim finitimis, then the catchword pagis, no row
+234	3	other	words broken with no hyphen printed at the line's end (written =): hu / meros, vm / bella
+234	5	abbrev	ę for æ in mulę, Reginę, and in conopęum; kept as printed
+234	6	other	ij in obsequij, exuuijs, sagittarij; ii in aliis, compendiis, gladiis, prælii, manubiis, sauciis, vestigiis, as printed
+234	10	abbrev	& written out as et throughout; -q. written out as -que: filiumq., cæterosq., eidemq. and others
+234	13	wording	adiuuandos. proximo: a clear point before a small letter; kept as printed
+234	14	wording	affuturas. interea: a clear point before a small letter; kept as printed
+234	17	wording	ageret. sperare: a clear point before a small letter; kept as printed
+234	20	other	margin letter B stands at the left beside the line ptus; eidemque
+234	21	wording	cæptus (cæ-/ptus), and below cæpta (twice) and frænis: æ where œ or e is usual; kept as printed
+234	26	wording	cepit. complures: a clear point before a small letter; kept as printed
+234	27	other	sese printed as one word here, se se (sitani à vestigiis) as two
+234	30	wording	par. ducentos: a clear point before a small letter; kept as printed
+234	31	wording	habebat. cæteri: a clear point before a small letter; kept as printed
+234	33	wording	educit. ac: a clear point before a small letter; kept as printed
+234	34	wording	esse. dein: a clear point before a small letter; kept as printed
+234	37	unclear	femur, vna: a small blunt mark that may be a comma or a point; read as a comma by the sense
+234	38	other	margin letter C stands at the left between the lines mis ordinibus and tur. inde, nearer the lower; placed before tur. inde
+234	39	wording	transfigitur. inde: a clear point before a small letter; kept as printed
+234	41	wording	cæpta. instant: a clear point before a small letter; kept as printed
+234	42	abbrev	tildes written out: reuertũ-/tur, suorũ, dũ
+234	44	wording	sunt. deleri: a clear point before a small letter; kept as printed
+234	45	wording	fuissent. grauis: a clear point before a small letter; kept as printed
+234	46	wording	exierat. non: a clear point before a small letter; kept as printed
+234	48	wording	rediere. ibi: a clear point before a small letter; kept as printed
+234	50	wording	Mangadafum: the third letter from the end has a crossbar on the right at 6x, so f, not ſ; a name, declined, plain text
+234	51	wording	concessit. nec: a clear point before a small letter; kept as printed
+234	52	wording	abstitere. cumque: a clear point before a small letter; kept as printed
+234	53	wording	Ofalam: the second letter has a crossbar on the right at 6x, so f, not ſ; a name, declined, plain text
+234	54	wording	elegit. ibi: a clear point before a small letter; kept as printed
+234	8	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept both"; data/review/L11-transcription.md): bella; pellucidum → bella, pellucidum

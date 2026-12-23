@@ -1,0 +1,5 @@
+key	library	volume	images	ocr	url	note
+florence-1588	archive	bub_gb_zOibVyJgfdoC	628	ABBYY FineReader 11.0	https://archive.org/details/bub_gb_zOibVyJgfdoC	Florence: Philippus Iuncta, 1588; the first edition; Google OCR
+cologne-1589	mdz	bsb10143392	590	MDZ hOCR	https://www.digitale-sammlungen.de/view/bsb10143392	Cologne: Birckmann (Mylius), 1589, \"ab Auctore recognita\"; MDZ hOCR
+venice-1589	mdz	bsb11211890	628	MDZ hOCR	https://www.digitale-sammlungen.de/view/bsb11211890	Venice: Zenarius, 1589; MDZ hOCR
+antwerp-1605	mdz	bsb11098704	960	MDZ hOCR	https://www.digitale-sammlungen.de/view/bsb11098704	Antwerp: Martinus Nutius, 1605; MDZ hOCR

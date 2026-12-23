@@ -1,0 +1,40 @@
+leaf	line	kind	note
+225	1	other	page number 216, as due (image 225 - 9)
+225	2	other	margin letter D stands at the right beside the first line
+225	3	other	50 text lines; no line is indented, so no paragraph starts here; the catchword traiecit gets no row (p. 217 goes on with it); reversed marks at the foot are show-through
+225	3	other	squeezes written apart: recepit. Rumęo, consedit: neque, callentes; qui, tu relictam
+225	3	abbrev	& written out as et throughout; -q. written out as -que: itemq. (cisternæ)
+225	4	wording	Madabam is clear on the page (the draft has Madaba); contendit. iamque: a clear point before a small letter; kept as printed
+225	4	unclear	facili: the last letter is worn, without its dot; read as i
+225	11	other	no hyphen printed at the line's end in occu / pato (written =)
+225	12	wording	subit; altera: a semicolon where the sense wants a comma; kept as printed
+225	13	unclear	datum: the a is nearly gone; so also in manipu-; the words are plain
+225	14	unclear	è vicino: the accent is a short upright stroke; read as è
+225	15	wording	implendæ. ac: a clear point before a small letter; kept as printed
+225	15	other	ij in Antonij, alijs (alias partes), copijs; ii in iis, copiis, regiis, communiit, aliis aliisque, Badurii, nuntiis, as printed
+225	19	wording	didicerat; eorum: a semicolon where the sense wants a comma; kept as printed
+225	20	other	margin letter E stands at the right between the lines ending ali- and in, nearer the second
+225	22	abbrev	tildes written out: cũ, infestũ, vrbẽ (admissi), quã, vrbẽ (ab incolis)
+225	23	wording	faceret; nec: a semicolon where the sense wants a comma; kept as printed
+225	25	wording	amissis; Antonius: a semicolon where the sense wants a comma; kept as printed
+225	26	other	ę for æ in Rumęo and pugnę; æ elsewhere (Rumæpoli)
+225	28	wording	præposuit. in: a clear point before a small letter; kept as printed
+225	29	wording	locauit. itemque: a clear point before a small letter; kept as printed
+225	29	wording	itemque in arce: in is clear on the page; the draft leaves it out
+225	34	wording	cæpta with æ where œ is due (mœnia in the line above); kept as printed
+225	34	unclear	cæpta, quibus: a small mark with a short tail; read as a comma
+225	36	other	margin letter F stands at the right between the lines ending duobus and in-, nearer the second
+225	38	wording	geruntur; Ottomanus: a clear semicolon where the sense wants a comma; kept as printed
+225	39	wording	aliis aliisque: both words are printed, both with ii (the dots of the first are faint)
+225	40	wording	edoctus; non: a semicolon where the sense wants a comma; kept as printed
+225	46	unclear	Peloponnesium, præsidem: a small mark with a short tail; read as a comma; præsidem is clear on the page, the draft leaves it out
+225	47	wording	notissimum. huic: a clear point before a small letter; kept as printed
+225	47	unclear	millia, bellatorum: dots of show-through stand over the comma; read as a comma, not a semicolon
+225	48	other	Ianizari: a word with a Latin ending, explained by seu prætoriani; not coded
+225	51	wording	detrectaret; ducentos: a semicolon where the sense wants a comma; kept as printed
+225	51	unclear	occidi.: a point with show-through over it (it can look like a colon); read as a point before the small letter of eo
+225	52	unclear	vrbem ab: vrbẽ, with the tilde, stands inside an ink or pencil box drawn on this copy, not print; no stop between appulit and vrbẽ
+225	53	wording	relictam. dynasta: a clear point before a small letter; kept as printed
+225	53	unclear	ignota, cum: a mark with a short tail; read as a comma
+225	54	other	Giddam, Gidda, Camaranum, Zebirum, Suezium: place names; left plain
+225	54	unclear	Zebirum: the r is squat and blurred and could be taken for a t (seen at 6x); read as Zebirum, with the draft. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept both"; data/review/L11-transcription.md): Zebirum → Zebitum

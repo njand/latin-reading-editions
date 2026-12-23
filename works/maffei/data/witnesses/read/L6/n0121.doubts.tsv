@@ -1,0 +1,36 @@
+leaf	line	kind	note
+121	1	other	page number 111 printed at the top right, as due (image 121 - 10)
+121	2	other	margin letter A stands at the left beside the first text line (the draft's .«A at the row's start)
+121	3	other	49 text lines on the page; no line is indented and none is short, so no paragraph starts here; the signature K 2 and the catchword ab læua get no row
+121	3	other	line ends where the draft breaks otherwise: tempestatum / iniuria vindicent (3-4), ce- / leberrimo (6-7), pi- / scinis (7-8), prę- / fectorum (10-11), au- / ri (16-17), spissatum / atque (17-18), qua- / si (20-21), contabu- / latis (27-28), frequentissi- / mis (36-37), cu / pedia (38-39)
+121	3	other	a word broken with no hyphen printed at the line's end (written =): commean / tem (2), cu / pedia (38), candi / do (40), accu / rate (41), rugo / sis (48)
+121	3	other	heavy show-through on the right half: faint strokes at the line ends (after monumen-, ce-, pi-, primo, viridi, Italia) and between words are letters of the other side, left out
+121	3	abbrev	& written out as et throughout; -que is printed in full on this page (vtrinque, arcusque, quæque, culminibusque, crudique, where the draft has q)
+121	3	other	ę printed, the draft's æ: alię, alięque, ędificia (1), quę (5, 23, 26), pręfecti (6), prętoria (7), syluę, singulę prę- (10), lęuigata (16), directę (20), pleręque (22), gratuitę (29), terrę (30), vię (32), pręter (37); the rest printed with æ
+121	3	wording	no punctuation after alię or alięque (the draft's semicolons are OCR scraps); transuersæ (the draft's transuerse)
+121	3	other	squeezes written apart: publica ędificia (1), hæc præ- (44), corpora. nam (47), plurimi. quę (26), Septentrionem, vel (40), vergunt; magis (40), do: simis (41)
+121	4	other	a dot under the a of commean- (above tempestatum) is a speck, not an ę
+121	5	wording	à tempestatum / iniuria vindicent: printed so; the draft garbled it (a, tcmp iniuria uni / imum vero . wm)
+121	6	unclear	è lapide trifores: a thin upright stroke after lapide, running below the line, looks like show-through and not a comma (the draft's lapide,); read without a comma
+121	7	wording	visuntur. quę monumenta: a clear point and quę are printed (the draft lost quę)
+121	10	other	aquarum deriuationibus: no word between (the draft's stray dei); variis printed with ii
+121	12	wording	lucique densissimi: densissimi is printed (the draft lost it)
+121	13	wording	instar obtineant: instar is printed (the draft lost it and doubled Priuatorum ædes)
+121	16	other	dispositis: a colon (the draft's ;,)
+121	19	wording	læuore with æ (as lęuigata above): kept as printed; tegulum, as printed
+121	20	other	margin letter B stands at the left between ri colorem and atque commissum, nearer the second; placed before atque commissum
+121	24	unclear	vrbes: the r is damaged and looks like an i (vibes); read vrbes
+121	27	other	Italia / cernimus: no mark after Italia (the draft's semicolon stands after cernimus)
+121	34	wording	occurritur. quin etiam: a clear point (the draft's comma); kept as printed
+121	37	other	margin letter C stands at the left a little above ribus, culminibusque, nearest that line
+121	39	other	pomœrium printed with œ
+121	39	fs	præsertim: ſ, as read (the draft's præfertim)
+121	42	wording	cocti, crudique: a comma after cocti (the draft has none); kept as printed
+121	43	abbrev	quemadmodũ: tilde written out, quemadmodum
+121	43	other	the parenthesis closes after alii: (quemadmodum eiusdem plagæ alii) prout (the draft has alij, and no closing sign)
+121	44	abbrev	Meridiẽ: tilde written out, Meridiem
+121	44	other	æneo colore (the draft's xnco)
+121	47	wording	ratio. quippe: a clear point (the draft's comma); kept as printed
+121	48	other	a fronte: no accent printed on a
+121	50	other	versicolore serico: printed once, with a colon after serico (the draft doubles it); plebeii with ii
+121	53	unclear	sagum: the g and u only partly inked; read from the traces and the sense

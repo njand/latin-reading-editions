@@ -1,0 +1,25 @@
+leaf	line	kind	note
+230	1	other	page number 221 printed at the top right, as due (image 230 - 9)
+230	2	other	margin letter A stands at the left beside the first line
+230	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here; the last line ends Christianam religionem, then the signature T 3 and the catchword amplexus., no rows
+230	5	abbrev	& written out as et throughout
+230	7	abbrev	tildes written out: frontẽ, magistratũ, Regẽ, tormentorũ, Dũ, cultũ
+230	7	unclear	renauigans, graui: a mark set tight against the next word, with a slight tail; read as a comma
+230	8	unclear	exsequiis: the last letters are blotted; read as ii and s
+230	9	other	ij in inijt, Badurij, præsidiarijs, ij, consiliarijs; ii in exsequiis, portorii, iis, præliis, socii, Cacizii, Aerii, Geilolii, as printed
+230	12	wording	impetrata. nam: a clear point before a small letter; kept as printed
+230	17	abbrev	-q. written out as -que: arcemq., vtriq., vicinasq., pleręq., pacemq.
+230	20	other	margin letter B stands at the left beside the line cto præsidiarijs
+230	21	wording	loco. ij: a clear point before a small letter; kept as printed
+230	21	other	words broken with no hyphen printed at the line's end (written =): So / sa, pri / uata; a speck runs below the o of So
+230	23	unclear	expediret, in multos: a heavy dot set tight against the next word, no clear tail; read by the sense as a comma
+230	24	abbrev	ę for æ in pręsertim, pręfectos, cęde, pleręq.; kept as printed
+230	29	wording	concessa. per: a clear point before a small letter; kept as printed
+230	33	other	Patemarcar: a proper name, not inflected; plain text, not coded
+230	35	wording	Regi. ob: a clear point before a small letter; kept as printed
+230	37	unclear	maritimæ: the third letter looks at first like t, but at 10x it has the flag and level foot of an r; read as maritimæ, fairly sure. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept both"; data/review/L11-transcription.md): maritimæ → matitimæ
+230	38	other	margin letter C stands at the left between the lines de, Zamorini and ditionibus, about midway, a hair nearer the lower; placed before ditionibus
+230	39	unclear	impetrauit: the u is filled in; read as u
+230	43	other	Cacizii: a native word with a Latin ending; plain text, not coded
+230	47	other	siquis and quamprimum (two lines above) printed as one word
+230	50	other	Colanus Sabia: Sabia is not inflected or not clearly so; a proper name, plain text, not coded

@@ -1,0 +1,30 @@
+leaf	line	kind	note
+82	1	other	page number 72 printed at the top left, as due (image 82 - 10); the 2 is a damaged sort (its tail curled up), read 72
+82	2	other	margin letter D stands at the right beside the first text line (... varijsq. cla-); placed before it
+82	3	abbrev	& written out as et throughout; -q. as -que (varijsq., laudisq., telisq., seq., deq.); a tilde over u written out as m (cũ 22, clauũ 36)
+82	3	other	50 text lines on the page (the draft has 50 text rows and a foot row; its rows 15-31 and 45-47 break some lines otherwise and drop or double words: the page's breaks kept). The catchword nauibus, at the foot gets no row
+82	3	other	line ends with a printed hyphen: cla- (3), Bar- (4), ip- (5), perti- (7), su- (8), cupidi- (10), sau- (11), sagit- (12), præ- (15), præ- (18), Lusita- (23), ne- (29), re- (31), abeun- (33), ac- (36), pisca- (38), animad- (41), lem- (43), ser- (45), ta- (46), pa- (47), dere- (48), vir- (50); no line ends without a hyphen inside a word
+82	3	other	squeezes written apart: atque armamenta (3), sum copia (6), Maimames, dum (13), apertas, libratiora (8), Almeida, vt (27), loris, quamquam (40), nauarchi, animad- (41), tectæ picatis (7), Marte in (16)
+82	3	other	nauium latera: specks under the n, the i, the m of nauium and the e of latera (the i looks like j, the e like ę); a row of dirt or offset, not letters: read nauium latera
+82	3	other	varijsque: printed with j (varijsq.), kept
+82	6	other	sum copia: a dot over the m of sum is a speck
+82	7	other	quòd erant tectæ: grave accent on quòd; tectæ (the draft's tedae, OCR)
+82	14	other	Mahometem adorat, misso: the draft's discerptus , / obitæ* (an OCR star) is obitæ
+82	16	other	æquo Marte in / vesperam extracta,: the page breaks after in (the draft has Marte / in vesperam, extracta)
+82	18	other	index lætitiæ clamor ab hoste sublatus: the draft's Iztitix (OCR) is lætitiæ
+82	19	other	margin letter E stands at the right between the lines ending Lusitanam and dein, its centre a little nearer the upper (lium, lassitudo ... Lusitanam); placed before that line
+82	22	other	quàm longissime: grave accent on quàm; the first ſ of longissime is damaged (prints like ı), read longissime
+82	25	unclear	nunc: a tilde-like mark over the n of nunc, where none belongs; left out as a stray mark
+82	27	other	Almeida, vt erat: the draft dropped vt erat from this line and set it on the next
+82	28	other	nocturnæ fugæ: as printed (the draft's nodum* fugz)
+82	31	other	accersitas iam a Ciaulo: a printed without an accent here; intermistas: ſt printed (the draft's intermittas)
+82	32	other	ipse, quod: quod without an accent here
+82	36	other	ipsum clauũ: tilde written out (clauum)
+82	38	other	degrauabat: ac: a colon printed tight against ac
+82	42	other	(et est ibi ad instar euripi rapidissimus): both parentheses printed (the draft has & est ... )
+82	45	other	illuc è naui desiliat, seque: grave accent on è; seq. written seque
+82	46	other	the printer's „ marks stand in the left margin beside the four lines of Almeida's words (uet incolumem ... Deus, inquit, through linquam, lines 46-49), each set a little below its line; marked quote on those four lines. A short stroke above the first „ is a speck
+82	48	other	rente meo. ac de communi: the mark after meo is a point (a dot a little above the baseline, like the page's other periods at 5x), kept as printed though a comma would suit the sense. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): rente meo. ac → rente meo, ac
+82	49	other	linquam: the draft has dere- ” / derelinqua (doubled and cut); the page prints dere- / linquam
+82	50	other	eò celeriter aduolat: grave accent on eò; the draft doubled celeriter aduolat
+82	52	other	in tantis angustiis. mentio: the mark after angustiis is a point (as on line 48), kept as printed though a comma would suit the sense. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): angustiis. mentio → angustiis, mentio

@@ -1,0 +1,24 @@
+leaf	line	kind	note
+25	2	other	margin letter D stands beside text line 1 (uiuia ... arte,)
+25	3	unclear	uiuia: the first letter is heavily inked and looks like n (niuia); read u, for con-/uiuia (p. 13 ends con-, its catchword uiuia)
+25	3	abbrev	& written out as et (here and throughout)
+25	3	other	spaces squeezed by justification written as spaces: ita se admirabiles (text line 2), tanta erant (4), quare idoneo (13), Rex ipse ad sacras (18), non sine causa (23), sine metu, prætoria naui (26), deinde negotiatoribus (36), cum muneribus (37), destinauit cum (38), Nam ad (42), ex ea parte adspirare non potuit (45), breui tota (46), Carthaginensibus anteferri (48), ex astronomica (50)
+25	5	abbrev	motuq. written out as motuque; also consensuq. (text line 4), corpusq., dispositosq. (6), rentq. (8), idemq. (9), Iamq. (11), diuitiasq. (14), ædemq. (21), imponendasq. (22), bellicusq. (33), fidesq. (36), Itemq. (38)
+25	5	other	iudi- / cio: the page breaks the word after iudi (the draft had iud- / icio)
+25	10	other	rentq. sub ea Rex: lower-case sub after the q. abbreviation; no separate full stop printed (the draft read rentque.)
+25	11	wording	iurę: the e of iure carries a hook (ę), as printed; the sense wants iure (ablative of ius), as the voters read; kept as printed
+25	12	other	interio= / res: no hyphen printed; also Ioan= (13), na= (29), no= (34)
+25	15	wording	quare idoneo subsidio adiuuandum hospitem ratus: the page prints subsidio and hospitem; the draft dropped them
+25	18	unclear	quoque: faint marks above and below the final e (speck or show-through), left out; likewise a hook-like speck under the c of merces (21), under the e of Moses (40), and a dot under the e of reciperet (10)
+25	19	other	margin letter E stands between text lines 17 (præcones ... sapientiæ) and 18 (viro ... non), as near the one as the other; placed before line 17, the upper
+25	20	abbrev	sapiẽtiæ (e with tilde) written out as sapientiæ; also laborandũ (19), nomẽ (46), monumẽ- (50)
+25	27	unclear	(cuius: the third letter could be a j (cujus); it does not clearly descend below the line, read i
+25	27	other	etiam num: printed with a clear space, kept as two words
+25	30	other	soli que: printed with a clear space before que, kept as printed (like cùm que)
+25	32	other	na= / ues: no hyphen; the a carries a mark like a tilde (nã), which makes no sense in naues; left out
+25	34	other	Christo: the C is heavily inked and the OCR read G (Ghristo); read C
+25	41	other	caussa: printed with double ss (cauſſa)
+25	46	unclear	Regem. qui: the mark after Regem sits on the line like a full stop (a comma would suit the sense); read as a full stop
+25	47	other	Pretejannes: printed with j
+25	50	other	pęne: printed with ę (e with a hook), kept
+25	54	other	catchword tis, below the last line left out; a faint mirrored mark (show-through) in the lower left margin left out

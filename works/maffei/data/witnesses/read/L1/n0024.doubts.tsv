@@ -1,0 +1,33 @@
+leaf	line	kind	note
+24	2	other	margin letter A stands beside text line 1 (seruare ... du-)
+24	4	other	spaces squeezed by justification written as spaces: tani adorarent, circunfusos luce (text line 9), aduenas in primis, commercijs ac (39), Regis nomine (47)
+24	4	abbrev	& written out as et (here and throughout)
+24	4	unclear	ritie, et: a faint comma-like mark after ritie (show-through is heavy on this page); read as a comma
+24	5	other	fu= / ga: no hyphen visible at the line's end (a faint mark only)
+24	5	other	exercitum. siquidem: a stroke like | before the full stop, show-through, left out
+24	7	wording	non deprecari: the page prints non; the draft dropped it
+24	7	other	præcla= / re: no hyphen printed; also cir= (7), acer= (9), le= (14), conuehe= (16), cul= (21), sa= (22), su= (25), Sta= (32), Chri= (36), so= (39), vl= (41)
+24	8	unclear	absque: a mark like a grave accent over the u of abſque, where none belongs; left out
+24	9	unclear	initio, cir= / ca: a small mark between initio and cir, read as a comma (the OCR read a full stop); a mark between ca and Alphonsum on the next line is show-through, left out
+24	10	unclear	ipsius, quam Lusi-: the vowel between qu and m is lost (qu m); read quam with the voters (quem would also make sense)
+24	10	other	viros: the r is damaged and looks like t (vitos); read as viros
+24	12	unclear	præliantes: eo: the mark after præliantes is faint, read as a colon (could be a semicolon)
+24	13	wording	non esse iam dubium: the page prints esse; the draft dropped it
+24	14	abbrev	adorandusq. written out as adorandusque; also verrendoq. (text line 15), imperiumq. (25), multumq. (28), Daratumq. (33), vſq. (34), nuntijſq. (36), idemq., liberaliterq. (38-39), miserijſq. (42), eoq. (45), exhibitiq. (50)
+24	15	fs	sit: the first letter is heavily inked and looks like f with a crossbar (fit); read sit, which the sense requires
+24	17	abbrev	cũ (u with tilde) written out as cum
+24	19	wording	Ea victoria magnum ... attulit. regni possessione: the page prints attulit. regni; the draft had a stray ia and read pof for regni
+24	20	other	margin letter B stands between text lines 17 (ret. Ea victoria ...) and 18 (adita ...), nearer line 18; placed before line 18
+24	24	other	egregium: printed with a gap (eg regium), written as one word
+24	25	unclear	extremum: the r is not inked (ext emum); read extremum; the draft doubled it as extremum emum and dropped vsque, which the page prints
+24	28	other	quàm quo: printed with a grave accent, kept
+24	31	wording	reuocare conari: the page prints conari (historic infinitive); Venice and Antwerp read conati
+24	31	wording	perditum hominem diu multumque: the draft dropped hominem diu
+24	32	unclear	demum: blotted (looks like demaum); read demum
+24	36	wording	Sta= / chirim: the page prints chirim (Stachirim); the draft read chinm
+24	37	other	margin letter C stands beside text line 34 (go procursu ... quos)
+24	38	fs	Arsinarium: read with long s (Arſinarium); the voters print Arfinarium
+24	39	other	Ialophos: printed with capital I
+24	43	other	amicè: printed with a grave accent over the final e, kept
+24	54	other	publicè: printed with a grave accent, kept; ludi, con-: a dot below the i of ludi and a stray dot after it, left out
+24	54	other	signature B and catchword uiuia (for con-/uiuia) below the last line left out; a pale mark like ,311. in the lower left margin below the text (stamp or show-through) left out

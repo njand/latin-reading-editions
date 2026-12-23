@@ -1,0 +1,31 @@
+leaf	line	kind	note
+20	2	other	margin letter A stands beside text line 1 (benignitatem ... sub-)
+20	3	abbrev	benignitatē (e with tilde) written out as benignitatem; also cō- (text line 11) as con-, ipsū (20) as ipsum, fiűt (35) as fiunt; & as et throughout; -q. as -que (itemq., motusq., magnaq.)
+20	3	wording	tribuit; itemque ad onera: the page prints itemq., which the vote dropped (Venice and Antwerp also lack it)
+20	5	other	ven= / tum: no hyphen printed; also car= / mine (text line 6), ma= / ximus (23), li= / gni (34), no= / bilissimi (38)
+20	5	other	spaces squeezed by justification written as spaces: Vbiad, fermeiter (3), veroappropinquantibus (5), prodieredemore, gentisarmati (6), Eoexplicando (24), Abeo (28), exquotres (38), eolacu (41), Sedpræcipua, quiper (43), abCongi (44), tremafaciebant (45), sibiinterim (46)
+20	9	wording	ita structis ordinibus, et eiusmodi gradu: the draft garbled this (irallrudisordiuibus, K.eiulmodi); read on the page
+20	14	unclear	vix atque: a faint low mark after vix, like a small comma or a speck; no punctuation is wanted there, left out
+20	16	fs	infula (headband, read with the f crossbar); insula would also be a word
+20	16	other	è palmę: a mark above the e, read as a grave accent (è)
+20	17	other	vestis bombycina contegebat: the draft gave it twice; the page prints it once
+20	19	wording	quàm honorificentissime: the draft garbled it (quiinhononficcntil1ime); the page prints quàm with a grave accent
+20	20	other	margin letter B stands beside text line 18 (cipitur ... sacerdo-)
+20	23	wording	instrumentum in conspectu populi: the draft read instrumentum in (tru mentum cum conipcdu; the page prints instrumentum once and no cum
+20	25	other	quid ue: printed with a clear space between quid and ue at 3x; kept as printed
+20	25	wording	quem quęque in / vsum, quid ue significent, curiosius quęrere: the draft garbled these words (qutquc m / vlum.quiducligmficcnt); In ijs, not iis
+20	27	wording	ex vrbe Roma: the page prints ex and a lowercase vrbe; the vote dropped ex; Eo explicando printed once (the draft doubled eo)
+20	29	other	motusque sacerdotum: the draft added a stray que and capitalized Sacerdotum; the page prints motusq. sacerdotum
+20	33	other	ædificari: a hook under the c (looks like ç), left out as a mark that makes no letter
+20	36	unclear	res cępta: a small acute-like mark over the e of res, seen at 3x; not an accent this printing uses on res, taken as a stray mark; written res
+20	36	other	Cruci dicanda erat æ- / des: the draft doubled Cruci; the page prints it once
+20	37	other	margin letter C stands beside text line 34 (des: quare ... li)
+20	39	unclear	maxime: a small curl above the i (like a tilde), seen at 3x; a tilde would make no word, taken as a stray mark; written maxime
+20	42	wording	dicatur: ex quo tres: the page prints ex quo, which the vote dropped
+20	45	wording	in eo lacu: the page prints eo, which the vote dropped
+20	47	wording	qui per eos forte dies ad ar- / ma consternati ab Congi rege defecerant: the page prints ad arma consternati ab Congi rege, which the vote dropped (its line breaks here were also off)
+20	50	other	nequid: no space visible between ne and quid even at 3x; kept joined as printed
+20	50	wording	nequid sibi interim: the page prints sibi, which the vote dropped
+20	50	other	baptismi: the a is damaged (looks like b:ptiimi); read baptismi
+20	51	other	distulit: the st is damaged and blurred (looks like ditiulit); read distulit
+20	54	other	catchword adhor- below the last line left out

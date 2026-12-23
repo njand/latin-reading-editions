@@ -1,0 +1,27 @@
+leaf	line	kind	note
+176	1	other	page number 166 printed at the top left, as due (image 176 - 10)
+176	2	other	margin letter D stands at the right beside the first line
+176	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here; the catchword ipse gets no row
+176	3	other	the first word goes on from the last line of the page before (eo- / rum)
+176	4	wording	admonebat. & ex: a clear point before &; kept as printed
+176	5	abbrev	& written out as et throughout
+176	9	other	words broken with no hyphen printed at the line's end (written =): di / rigitur, pa / ri, Li / ma
+176	10	wording	Lusitana. sed: a clear point before a small letter, seen at 5x; kept as printed
+176	11	fs	(vt fit) read with f
+176	13	other	se se printed as two words, here and in the line me pernicie repulsi
+176	14	wording	eijcere. ibi: a clear point before a small letter; kept as printed
+176	14	other	eijcere (and obijceret) with ij; ii elsewhere, as printed
+176	16	abbrev	tildes written out: cũ, nũ- / tio, conantẽ, eorũ, eandẽ
+176	18	other	ui- / cissim with u at the word's beginning, as printed
+176	19	other	cęde (and sagittę below) with ę, as printed; æ elsewhere
+176	20	other	margin letter E stands between the line ending propius and the line factum est, nearer the lower; put before the lower
+176	22	wording	fortitudo. is, cum: a clear point before a small letter, seen at 5x; kept as printed
+176	31	abbrev	-q. written out as -que (eminusq., suosq., infestosq.) and quoq. as quoque
+176	32	wording	bolides. quod: a clear point before a small letter; kept as printed
+176	34	wording	obturant. tum: a clear point before a small letter; kept as printed
+176	35	wording	alligantur. vbi: a clear point before a small letter; kept as printed
+176	37	other	margin letter F stands beside the line fomite adalligato, a little below it
+176	39	wording	ineuitabiles. quod: a clear point before a small letter; kept as printed
+176	46	other	the message (Nequaquam ... submitteret) is reported speech; no quote marks in the margin
+176	52	wording	reuertit. & Prætor: a clear point before &; kept as printed
+176	26	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept both"; data/review/L8-transcription.md): è vulneribus → ẽ vulneribus

@@ -1,0 +1,31 @@
+field	value	note
+title	Historiārum Indicārum librī XVI	
+author	Jōannēs Petrus Maffejus	Giovanni Pietro Maffei SJ, 1533–1603
+byline	Jōannis Petrī Maffejī	the title page's author, in the genitive with the title, as Florence 1588 sets it (IOANNIS PETRI | MAFFEII BERGOMATIS | E SOCIETATE IESV; Granada copy, PDF page 1)
+byline	Bergomātis ē Societāte Jēsū	
+short	Hist. Ind.	citation form, works/maffei/HUMAN.md decided 3
+witness	florence-1588 archive bub_gb_zOibVyJgfdoC	Florence: Philippus Iuncta, 1588; the first edition; archive.org's ABBYY FineReader 11.0 OCR
+witness	cologne-1589 mdz bsb10143392	Cologne: Birckmann (Mylius), 1589, "ab Auctore recognita"; MDZ hOCR
+witness	venice-1589 mdz bsb11211890	Venice: Zenarius, 1589; MDZ hOCR
+witness	antwerp-1605 mdz bsb11098704	Antwerp: Martinus Nutius, 1605; MDZ hOCR
+base	florence-1588	decided 1
+voter	cologne-1589	decided 1
+voter	venice-1589	
+voter	antwerp-1605	
+division	Ded	the dedication to Philip II (decided 2, 3)
+division	L1	Liber Prīmus
+division	L2	Liber Secundus
+division	L3	Liber Tertius
+division	L4	Liber Quārtus
+division	L5	Liber Quīntus
+division	L6	Liber Sextus
+division	L7	Liber Septimus
+division	L8	Liber Octāvus
+division	L9	Liber Nōnus
+division	L10	Liber Decimus
+division	L11	Liber Ūndecimus
+division	L12	Liber Duodecimus
+division	L13	Liber Tertius Decimus
+division	L14	Liber Quārtus Decimus
+division	L15	Liber Quīntus Decimus
+division	L16	Liber Sextus Decimus

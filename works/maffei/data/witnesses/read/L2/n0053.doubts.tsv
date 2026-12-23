@@ -1,0 +1,22 @@
+leaf	line	kind	note
+53	3	unclear	iras: printed as ims-like (the r and a crowded, the a faintly inked); read iras by its space and the sense
+53	3	other	cęlestes: printed with ę (cælestes), kept; also diuinę (text line 9), summę (19), spectatę (21), cęptæ (26), aduersę (35), pręsidiis (16), prę= (33)
+53	4	abbrev	& written out as et (here and throughout)
+53	5	other	Ataidio: a thin stroke rises over the d, likely a hand mark or a stray; not printed text, left out
+53	6	unclear	insulam: printed insul.m, the a broken (only a dot inked); read insulam
+53	8	other	atque: a hook-like curl under the q, the q's tail or a speck; read atque
+53	10	abbrev	aduentū (u with tilde) written out as aduentum; also animũ (text line 14), vallũq. (16), muinũ (19), eũ (20), adiungũt (21), Zamorinũ (38)
+53	11	unclear	respondit, bono: the mark after respondit is set tight against bono, period or comma; read as a comma by the sense
+53	13	abbrev	neq. written out as neque; also vallũq. (text line 16), flammarumq (24, no point visible), terroremq. (25), iterumq. (27), promissisq. (32), mistasq. (47)
+53	14	other	ij,: printed i + j (the draft had ii)
+53	15	fs	supplices: the first letter is heavy and may carry a crossbar (fupplices); read s, as the sense needs; check on a better image
+53	17	unclear	regno: the r faintly inked (looks like iegno); contractis: the a not inked (contr. ctis); also vrbem in text lines 16 and 36, the r looking like i (vibem)
+53	19	unclear	verò, quoniam: triage at 7x (scratchpad L2triage/leaf53/l19b.jpg) sees a thin grave over the o, so verò (the reader had vero); the mark after it is a round dot with no tail even at 7x, kept as a comma by the sense (Venice vero ,): for Nathan
+53	20	other	margin letter E stands between text lines 17 (perducit) and 18 (non amplius), slightly nearer 18; placed before 18
+53	23	other	quinquemillibus: no space visible at 3.5x between quinque and millibus, the line's other gaps normal; kept joined
+53	25	unclear	Zamorinus per: a raised dot after Zamorinus where no punctuation belongs (the subject begins the sentence); left out as a stray mark. A short dash also stands in the margin beyond si- (stray, left out). CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept as recommended"; the Granada copy, data/review/L2-transcription.md): Zamorinus per vates → Zamorinus, per vates
+53	30	other	line ends with no hyphen printed: inna= (text line 27), Brachma= (29), prę= (33), feren= (35), insi= (48)
+53	36	wording	ę Naramuini: an e with a hook beneath, where the preposition è belongs (as è tanta, text line 48); kept as printed. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept as recommended"; the Granada copy, data/review/L2-transcription.md): ę Naramuini → è Naramuini
+53	44	unclear	Naramuino, exercitum: a dot set tight against exercitum, read as a comma by the sense; likewise Naramuinus, multis (text line 43)
+53	54	other	catchword tudine, left out; faint show-through below the last line is not print. The page has 50 text lines; the draft has 51 rows, broken otherwise and garbled (it dropped venissent, leuare consuesset: de, Brach-, and others, and its row 51 is junk); all read from the page. No paragraph starts on this page
+53	23	unclear	ad eũ Lau-: the letter before the tilded u is c-like at 2x and 5x, but on this blurred page the e's eye fills in or opens (hæredem in the line above looks like hæredcm); the sense needs eum (ad eum … se adiungunt), Florence's OCR reads e (efr) and the voters eum; corrected from cum to eum in the sense reading 2026-12-22; confirmed on the Granada copy (same setting), PDF p. 25 rendered at 600 dpi: ad eũ Lau-, the e's eye clear

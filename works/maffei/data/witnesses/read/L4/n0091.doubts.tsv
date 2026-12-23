@@ -1,0 +1,22 @@
+leaf	line	kind	note
+91	1	wording	page number printed 81, the one due (image 91 − 10); the OCR read none
+91	2	other	margin letter A stands at the left beside the first text line (Infandi ... simulatio-); B beside ginqua regione ... de- (row 21); C beside Lusitanos, quique ... littus (row 38)
+91	3	other	50 text lines on the page, as the draft's text rows 3-52 (its row 53 '..i s tegere:' is the catchword tegere: at the foot, left out without a row; its row 0 is the running head); the draft breaks rows 29-30 otherwise (suburbanu-/m) and drops whole words in row 47 (filius cum aliquot ... superuenit), all restored from the page
+91	3	other	page continues p. 80's paragraph; no printed paragraph starts on this page (no indent seen)
+91	4	abbrev	& written out as et throughout; -q. as -que (comitesq., eodemq., mariq.)
+91	6	abbrev	morẽ: tilde written out, regium in morem (the draft has more); likewise cũ → cum (rows 16, 49)
+91	6	other	squeezes written apart: regium in (6), Quin tu (50), ab isto (52), Inter hæc (29)
+91	8	other	comitesq. pro-: the point after comitesq is the abbreviation's, written comitesque (the draft has comitesque.); likewise eodemq. (9), mariq. (44)
+91	9	other	line ends with a printed hyphen: simulatio- (3), pro- (8), quam- (9, a blurred hyphen), ven- (11), de- (21), negotia- (22), pro- (26), ali- (29), subur- (30), prin- (32), nego- (35), nauium- (40), ali- (46), oble- (47); without a printed hyphen (written =): Emma= (18), lon= (19), Emmanue= (28), ni= (41)
+91	11	other	hospitii printed with ii (the voters have hospitij); likewise sagittariis (30), exitii (41), insidiis (43); but ijsdem (15), ijs (28), negotij (27), emporij (33), conuiuij (13) printed with j
+91	22	wording	de-/cresse: printed decresse (de- at the end of row 21, cresse: at the start of row 22), kept as printed; Venice also reads decreſſe; Cologne and Antwerp decreuisse (the sense: decreuisse)
+91	22	other	veruntamen| ,: a vertical stroke after veruntamen (a space or lead that took ink), not a letter or punctuation; left out (the draft has veruntamen}»)
+91	28	other	Emmanue=: a dot-like speck above the final e; left out
+91	33	unclear	emporij. Huius: the mark after emporij is blurred (comma or period); read as a period by the sense (a new sentence, capital H)
+91	48	other	Vtimutis: the V is broken (only its right stroke and a faint left stroke inked); read V
+91	48	fs	vt fit: read fit (f with crossbar; sit would also be a word)
+91	49	wording	per caussam salutandi: printed caussam (double long s, as far as the scan shows); the draft's row 47 lost filius cum aliquot armatis per caussam salutandi superuenit (voters' readings garbled: Cologne omiſſo, Venice omiſſo ludo). CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): per caussam → per causam
+91	49	other	Aduenienti, cum: a comma after Aduenienti, and cũ with tilde, written cum
+91	50	wording	cæpta (for cœpta): printed with æ, kept as printed; Venice cœpta, Antwerp capta
+91	52	unclear	potissimùm: a blurred mark over the second u, read as a grave accent (Cologne potiſſimü); the draft has potissimum. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): potissimùm → potissimum
+91	54	other	the line after animum holds only the catchword tegere: at the right; left out without a row

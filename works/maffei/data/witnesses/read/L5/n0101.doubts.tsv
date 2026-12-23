@@ -1,0 +1,42 @@
+leaf	line	kind	note
+101	1	other	page number 91 printed at the top right, as due (image 101 - 10); the OCR read none; the running head LIBER QVINTVS. gets no row
+101	2	other	margin letter A stands at the left beside the first text line (emporio ...); this recto's letters stand in the left margin
+101	3	other	50 text lines on the page (the draft has 50 text rows, a head row 0 and a foot row; the catchword (& erat at the foot gets no row); the draft's line breaks match the page except rows 44/45 (in diem tertium ... erat sacer, oppugna= / tionem suis edixit: the draft moved sacer oppugnatione to the next row)
+101	3	abbrev	& written out as et throughout; -q. as -que (cumq., maloq., metuq., multumq., idemq.); a tilde as m (tantũ, 3)
+101	3	unclear	cuperet: a tilde-like mark over the u of cuperet (cũperet), where no m or n is lost; left out as a stray mark (the draft's emporio: cuperet puts the colon after emporio; the page prints emporio cuperet: enixe)
+101	3	other	Mamudium, vt: the draft's Mamudiu (tilde lost) and no comma
+101	3	other	line ends with a printed hyphen: procura- (1), Albuquer- (2), quę- (3), ac- (5), va- (6), suspi- (7), transferen- (8), agita- (10), barba- (12), con- (18), asser- (23), con- (25), Al- (31), Ma- (32), ma- (35), Ma- (36), societa- (38), adolescen- (40); without a printed hyphen (written =): ma= (4), expostu= (14), mo= (15), compa= (28), oppugna= (44)
+101	3	other	squeezes written apart: ab se (2), receperit; tum (5), dolore, barba- (12), innoxios, carissima (13), proficeretur, malitiam (15), oppidi, et (17), attineret, ita (25), otio: et (35), contra, et (36), dignitate, et (36), gener, et (41), a barbaris (43), sacer, oppugna= (44), muri, aut (50), laude, vt (50), gentes, insignis (50)
+101	5	other	quę-: printed with ę (the draft's quæ-)
+101	6	other	à Malacensi reposcere: grave accent on à; reposcere (the draft's a Malacensi tepofeere)
+101	7	other	Hoc ac-: capital H as printed (the draft's hoc)
+101	9	other	rijs: ij as printed (the draft's riis); à fronte: grave accent; suspi- / cantes (the draft's suspic- / antes)
+101	11	other	do; captiuos è custodia: a semicolon after transferendo and grave accent on è (the draft has neither)
+101	12	other	Albuquercium: written out from the page's full m (the draft's Albuquerciu)
+101	15	other	desæuiret (the draft's defxuirct)
+101	19	other	ventus, et materia ... tecta oppidi, et: commas as printed (the draft has none after ventus and a period after oppidi)
+101	18	other	margin letter B stands at the left beside apothecæ ... con-; placed before that line
+101	21	other	apothecæ: the draft's ® apothecae (a stray mark); porrò: grave accent (the draft's porro)
+101	22	other	sternati ciues, Mamudii opem ... implorant. ille: the draft's consternati, ciues Mamudij ope ... implorant, ille
+101	23	other	tarditatem purgans; oransque: the draft dropped the semicolon and moved oransque to the next row
+101	25	other	lætitia suos recepit, ex: the draft's lætitia, suos recepit ex
+101	26	other	pristinam: written out (the draft's pristina)
+101	28	other	attineret, ita respondit: Locum: the draft's attineret: ita respondit Locum
+101	31	other	res (ni eæ compa= / rerent): the draft dropped (ni eæ (res compa / rerent))
+101	32	other	æqua æstimatione rependeret. æquum: as printed (the draft's xqua xllimationc rependeret, aequum)
+101	33	other	eo præstari, classem: the draft's eo prae classem (præstari lost); à Lusitanis: grave accent
+101	34	other	Hæ pacis leges: the draft inserted ac (Hæ ac pacis)
+101	36	other	cogit. ibi, simul: the draft doubled ibi
+101	34	other	margin letter C stands at the left beside sententias variante ...; placed before that line
+101	38	other	variante, diu: a faint speck between the comma and diu, left out
+101	40	other	Alii: ii as printed (the draft's Alij)
+101	43	other	commercij: ij as printed (the draft's commercii)
+101	46	other	pæne: printed with æ (the draft's pene)
+101	47	wording	cæpta: printed with æ where œ is due (cœpta), checked at 3x; kept as printed (the draft's expta)
+101	47	other	a barbaris: no accent on a; Albuquercius, cognita re,: a comma after Albuquercius (the draft's period)
+101	48	other	Iacobo: capital I (the draft's lacobo)
+101	51	other	Lunæ (the draft's Lune)
+101	52	other	idemque ponte: lower-case i after the period, as printed; no paragraph indent
+101	53	other	Indico more. lignea, foliis: a baseline dot after more (a period by its shape, against the sense: Tecta, Indico more, lignea) and a comma after lignea; kept as printed (the draft's ' Indico more lignea folijs). A small tick in the margin before Indico is a speck, not the printer's „
+101	53	other	foliis: ii as printed (the draft's folijs)
+101	54	other	the catchword (& erat at the foot gets no row

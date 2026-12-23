@@ -1,0 +1,22 @@
+leaf	line	kind	note
+60070	1	other	PLACEHOLDER leaf id 60070: p. 60 is not in the archive.org base scan (between images 70 and 71); read from the University of Granada copy (digibug 10481/3979, A-006-165.pdf, PDF p. 34, left half), the same setting as the base copy (p60-note.md). How p. 60 enters the repo is for Nathan. Page number 60 printed; running head HISTORIARVM INDICARVM left out.
+60070	3	other	First line "ducerent." continues p. 59's last line "ad-" (image 70; Granada p. 59 the same, catchword "ducerent."); Cologne 1589 "adducerent".
+60070	3	other	"ęque" printed with ę and no accent visible at 600 ppi; Cologne "æquè". Kept as printed.
+60070	3	abbrev	& written out as et (lines of the page passim).
+60070	5	other	Accents and spellings where Cologne differs (Granada read at 400-600 ppi, Cologne from its OCR only): Florence verum/verùm (l.4), opportune/opportunè (5), tumultuosissime/tumultuosissimè (10), longe/longè (13, 22), primo/primò (15), videre/vidêre (16), plane/planè (25, 37), maxime/maximè (31), tulere/tulêre (32), adeo/adeò (33), cum/cùm (48), præclare/præclarè (45), posuere/posuêre (50); regiis, copiis, consiliis, reiicere, custodiis / Cologne regijs, copijs, consilijs, reijcere, custodijs; voluntate / volūtate (2). No word of Florence's p. 60 is missing in Cologne or added there.
+60070	8	abbrev	-q. written out as -que: "terrestresq.", "custodiasq.", "valloq.", "suisq.", "iunctæq.", "vtroq.", "augendisq." (Cologne prints -que in full in most of these).
+60070	9	other	Line ends with no hyphen printed (=): "instru= / xit", "aggre= / ditur", "co= / pia". Hyphens blurred at the right edge but present: "tuen- / dos", "mu- / nitionibus", "in- / gressi".
+60070	13	other	"fore vt": no comma printed; Cologne "fore, vt".
+60070	14	unclear	"accessu expositis": a small low dot after "accessu" (600 ppi), smaller than the page's periods; no stop belongs here and Cologne has none; read as a speck, left out.
+60070	15	other	"venturam. Sed": period clear in Granada; Cologne's OCR "venturam Sed" (no stop) — OCR, not checked on Cologne's image.
+60070	17	other	"classiarii" (ii; Cologne "classiarij"); "primo" with no accent at 600 ppi (Cologne "primò").
+60070	22	abbrev	Tilde written out: "ac tũ deniq." → "ac tum denique"; also "nequicquã", "cæsorũ", "cæptũ", "subsidiũ", "Christianorũ".
+60070	26	other	"cæsorum" (printed cæsorũ); Cologne's OCR "casorum" (OCR).
+60070	38	other	"prę- / ter" printed with ę; Cologne "præter" on one line.
+60070	39	wording	"exspectationem" printed in full; Cologne's OCR "præter exſpectatione" (no m, perhaps a tilde lost by the OCR; not checked on Cologne's image).
+60070	42	other	"iunctæq." here; Cologne's OCR "indictaziunctaq ;" (OCR noise).
+60070	51	wording	"in co præsidio": the letter looks like c at 600 ppi (no eye of an e, though the page's other e's show it); sense needs "eo". Cologne's OCR also reads "co" (possibly the misprint carried over; Cologne's image not checked). Kept as printed.
+60070	51	other	"excitatis. cohortes": a raised stray mark (like a small comma or colon) stands before the period; read as a speck, period kept.
+60070	54	other	Last text line ends "in-"; catchword "gressi," (no row) matches p. 61's first word "gressi," (image 71). No signature on the page. 50 text lines, no paragraph indent on the page (no par mark).
+60070	5	fs	confideret: printed with the fi ligature, its crossbar running across the stem to the i (600 ppi; compare the barless ſi of occaſione in the same line); consideret would also be a word, but the sense needs confideret (quòd … crescere se posse confideret). Corrected from consideret in the sense reading, 2026-12-22
+60070	22	other	ac tum denique: printed "ac tũ deniq." with a clear space between ac and tũ (600 ppi); the first reading had actum. Corrected in the sense reading, 2026-12-22 (cf. Ac tum denique, image 71)

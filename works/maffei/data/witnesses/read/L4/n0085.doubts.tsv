@@ -1,0 +1,19 @@
+leaf	line	kind	note
+85	1	other	Page 75 as due (image 85 − 10). Running head "LIBER QVARTVS." and the signature "G 2" with the catchword "tulissent," at the foot left out per brief (the draft's foot row); 50 text lines as the draft's 50 rows; no paragraph starts on the page (row 33 "maiore cum aſſenſu" follows the speech's last line, which runs full: no indent)
+85	2	other	Margin letter A beside text line 1 (row 3); B beside "ſtentis ad Cananorem" (row 21); C beside "aſſiduo concurſu" (row 38). The letters run A, B, C again on p. 75 after p. 74's D, E, E
+85	3	other	The printer's „ stands in the left margin of text lines 1–29 (rows 3–33: Albuquerque's speech, continued from p. 74, to "non deero. Magno ſilentio,"), marked quote; row 3's mark is printed ";," (a turned or variant „)
+85	3	abbrev	A tilde written out: "quodã" → quodam, "ſũ" → sum (row 3); also "ſpẽ" → spem (row 34), "eodẽ" → eodem (row 36), "tũ" → tum (row 37)
+85	3	other	"veritus ;": a semicolon at the line's end (2x), kept as printed though the sense runs on (veritus, ne si …). CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): veritus; → veritus,
+85	5	abbrev	& written out as et (row 4 "& recenti"); first on the leaf
+85	5	other	ij as printed (descender visible at 2x): "auxilijs" (row 5), "obijcere" (row 8), "Laurentij" (row 13), "Aegyptijs" (row 26), "diuitijs" (row 38), "varij" (row 41), "mercenarij" (row 42), "ſocijs" (row 47), "copijs" (row 52); the draft had ii in several
+85	10	abbrev	"reipub." (abbreviation with a point) written out as reipublicæ, the genitive the sense needs (amans reipublicæ), as on L3 leaf 67
+85	15	unclear	"mur . delenda": a dot at mid-height between "perſequi-/mur" and "delenda", period or comma? Read by the sense as a comma
+85	18	abbrev	-q. written out as -que: "fraudemq." (row 18), "oculiſq." (row 35), "præſidioq." (row 41); "atq;" → atque (row 34)
+85	17	other	"cęteris" printed with ę (row 17), kept; also "victorię" (row 34) and "prębuiſſet" (row 39)
+85	23	other	A short dash in the right margin beside "(vt audio) &" (row 23): not a letter or a printed mark of the text; left out
+85	27	wording	"vrbis Dij ceperimus": the page prints Dij (clear at 2x), the city Diu by the sense (elsewhere Dium); the OCR read "Du", the voters give nothing for the word. Kept as printed
+85	34	other	"Imperator.atq;": a clear period before atque, kept (the draft dropped it)
+85	36	other	Line ends with no hyphen printed: "Ciau= / lum" (rows 36–37), checked at 2x
+85	11	other	The draft's lines 6–29 carried doubled words and stray marks from the „ column ("ita , ita", "K claf- , ,", "nequil- , , nequissimo", "ipfius, ipsius", "differemus’ , differemus", "cer- ' j certo", "quoque ’, quoque", "cum cumaflcnlu") and dropped "in conſpectu vrbis Dij ceperimus" (row 27): all read from the page
+85	4	other	Squeezes written apart: "Lusitani. humano" (row 3), "ſine mora" (row 15), "regni præfectis" (row 18), "magnifico impoſitum" (row 37)
+85	10	other	malui, / Nunc: the mark after malui is a clear comma (2x), before a capital N that starts a new sentence; kept as printed

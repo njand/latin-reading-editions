@@ -1,0 +1,56 @@
+kind	key	name	note
+voyage	1 #8a5606	Cānus, iter prīmum	1482–1484
+voyage	2 #c07f14	Cānus, iter alterum	1484–1486
+voyage	3 #3a6b34	Diazius	1487–1488
+voyage	4 #9a2a1c	Gamma, iter	1497–1498
+voyage	5 #c8553a	Gamma, reditus	1498–1499
+voyage	6 #2b5878	Covillānius et Paiva, marī	1487–1491
+voyage	6 #2b5878	Covillānius et Paiva, terrā	1487
+place	L1.6	Olisīpō	Lisbon
+place	L1.8	Caput Nōn	Cape Chaunar
+place	L1.9	Septa	Ceuta
+place	L1.10	Sacrum prōmunturium	Cape St Vincent
+place	L1.10	Tingis	Tangier
+place	L1.11	Ganaria prōmunturium	Cape Bojador?
+place	L1.12	Leæna	Sierra Leone (Freetown)
+place	L1.14	Genne	Djenné
+place	L1.14	Viride caput	Cap-Vert (Dakar)
+place	L1.14	Zanāga	Senegal River (mouth)
+place	L1.19	Zaires	Congo River (mouth)
+place	L1.26	Ambasse	M’banza-Kongo
+place	L1.38	Gambea	Gambia River (mouth)
+place	L1.41	Tungubutu	Timbuktu
+place	L1.42	Canāriæ	Canary Islands
+place	L1.42	Hispalis	Seville
+place	L1.43	Hesperidēs	Cape Verde Islands
+place	L1.44	Bonæ speī prōmunturium	Cape of Good Hope
+place	L1.44	Īnsula sānctæ Crucis	St Croix Island (Algoa Bay)
+place	L1.45	Guardafu	Cape Guardafui
+place	L1.45	Madagascar	Madagascar
+place	L1.45	Mosambīcum	Ilha de Moçambique
+place	L1.46	Cananor	Kannur
+place	L1.46	Ceilānum	Sri Lanka
+place	L1.46	Cocīnum	Kochi
+place	L1.46	Comorīnī caput	Kanyakumari
+place	L1.46	Cālecūtum	Kozhikode
+place	L1.46	Gōa	Goa
+place	L1.47	Alexandrīa	Alexandria
+place	L1.47	Suezium	Suez
+place	L1.48	Adenum	Aden
+place	L1.48	Elāna (Tōrum)	El Tor
+place	L1.48	Hierosolyma	Jerusalem
+place	L1.48	Memphis	Cairo
+place	L1.49	Melinde	Malindi
+place	L1.49	Quiloa	Kilwa Kisiwani
+place	L1.49	Sofāla	Nova Sofala
+place	L1.52	Ebora	Évora
+place	L1.57	Aquātiō Sānctī Blasiī	Mossel Bay
+place	L1.57	Nātāle	KwaZulu-Natal coast
+place	L1.58	Bona signa	Quelimane
+place	L1.58	Fluenta	Cape Correntes
+place	L1.62	Mombāza	Mombasa
+place	L1.71	Panāne	Ponnani
+place	L1.75	Anchedīva	Anjediva Island
+place	L1.75	Magadaxum	Mogadishu
+place	L1.75	Tertiæ	Terceira (Azores)
+place	L1.75	Zanzibar	Zanzibar

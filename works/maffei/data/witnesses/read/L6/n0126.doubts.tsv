@@ -1,0 +1,40 @@
+leaf	line	kind	note
+126	1	other	page number 116 printed at the top left, as due (image 126 - 10); its middle 1 is misshapen
+126	2	other	margin letter D stands at the right beside the first text line
+126	3	other	50 text lines (the draft's last row, •iua bncaio, is the catchword bricato: no row); no line is indented and none is short, so no paragraph starts here
+126	3	other	heavy show-through over the whole page, worst at the right edge in the lower half: strokes over and between letters, and at the line starts, are the other side's and left out; doubtful stops read at 4x and 8x
+126	3	other	a word broken with no hyphen printed at the line's end (written =): pro (2), referun (9), edo (10), mo (14), lectis (22), distin (25), lo (26), ho (32), suppel (39), cœ (40), cir (46), senten (49)
+126	3	other	squeezes written apart: Magistratuum minorum (3), numerus. maiores (4), imperii locum (7), nere, vniuersæ (8), est; ac (8), recognoscit; annua (13), Anchasius, qui (14), exercet: atq. (15), classes; ac (17), peritus; qui (19), nomina, & (21), præfectis, aliisue (30), aliquot; nihil (32), pompa; & (37), procedunt: ea (37), re, de (49)
+126	3	abbrev	& written out as et throughout
+126	3	wording	mos est. neque: a clear point (the draft none); kept as printed
+126	4	wording	raptim ad summa transiliunt: read plainly (the draft's garbled raptirua<iiumma craufiliunt)
+126	9	wording	Tutan: a Chinese title, not inflected; coded zh as Li, Pù and ychan on leaf 123, the language not named beside it; to be decided together with them
+126	10	wording	mune- ends line 7 with its hyphen and line 8 begins nere: the syllable ne is printed twice (muneNEre for munere); read at 8x, kept as printed
+126	14	unclear	ærarium;: a fainter comma stands before the semicolon; taken as show-through
+126	17	abbrev	atq.: written out, atque
+126	17	unclear	exercet: read as a colon (the draft's semicolon); show-through beside it
+126	17	other	controuersijs with ij; so ij (5), regij (12, 38-39), consilij (49); ii in imperii, consiliariis, consiliarii, aliisue, regii (33), iis, hospitiis, cibariis, propriis
+126	18	wording	Aitan: a Chinese title, here in the nominative without ending, but inflected Aitani, Aitanis in lines 18-19; left as plain text with Ponchasius, Anchasius, Luitisius; decide together with Tutan
+126	18	other	Porrò printed with a grave accent
+126	20	other	margin letter E stands at the right, a little nearer excubat ... Aitani subest po- than the line above
+126	22	abbrev	arbitriũ: tilde written out, arbitrium
+126	22	unclear	peritus, qui: a comma; a show-through dot above it could make a semicolon
+126	25	wording	maiestas. ac singulis: a clear point; kept as printed
+126	25	other	lectis: the first e is broken and le looks like k (k ctis); read lectis- / simi
+126	26	unclear	sedent, quod: a comma; the brownish dot above it is taken as show-through
+126	27	wording	colos: printed with s, the old form of color (the draft's color); kept
+126	29	wording	mori contigerit; antiquissimus è consiliariis: read plainly (the draft lost it)
+126	30	wording	cum defuncti succedit; ac lustrandam Regis: read plainly (the draft's detundi contigerit, and lustrandam lost)
+126	33	unclear	excepto, quemquam: the stop is small and blurred by show-through; a comma by the sense, it could be a point
+126	34	unclear	hisce nisi: no stop read (the draft's semicolon); a thin stroke before nisi is show-through
+126	35	unclear	omnino vel: no stop read; a faint mark between the two is show-through
+126	37	other	margin letter F stands at the right beside chi. ab iis ... priuatis ami-
+126	38	unclear	præbentur. quod: a point, with show-through round it
+126	40	unclear	magistratum, obuiam: a small stop read as a comma; it could be a point (the draft's)
+126	40	unclear	turmæ; tum: the stop is covered by show-through; semicolon or colon
+126	46	wording	ministerium omne alitur: omne blurred by show-through, read by its shape and the draft
+126	47	other	quotidianę printed with ę
+126	49	unclear	præcelso: the æ is smudged and looks like a (pra celſo); read æ
+126	50	wording	prætor. cingunt: a small c after the point (the draft's capital)
+126	53	wording	Prætor; agitata re, de consilij: a semicolon is printed after Prætor against the sense; the stop after re is a comma or a point. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept book 6"; data/review/L6-transcription.md): consilij → consilii
+126	54	wording	respondet; ipsumque responsum litteris consignatum à scriba, ipse dein ru-: read plainly (the draft's garbled ipsumq consignatu a scriba, iplcdeimsl»-)

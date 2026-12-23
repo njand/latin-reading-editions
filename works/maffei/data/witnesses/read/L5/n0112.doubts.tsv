@@ -1,0 +1,19 @@
+leaf	line	kind	note
+112	1	other	page number 102 printed at the top left, as due (image 112 - 10); the running head HISTORIARVM INDICARVM gets no row
+112	2	other	margin letter D stands at the right beside text line 1 (aliquo interdicti …)
+112	3	abbrev	& written out as et throughout; -q. as -que (locusq., deniq., quoq.); a tilde as m (Calecutũ, rũ, quicũ)
+112	3	other	line ends with a printed hyphen: formu- (4), preca- (5), commodis- (8), Præcel- (9), Ade- (14), sal- (18), inge- (21), institu- (24), ex- (25), adhibi- (26), Cocinen- (28), vtrum- (30), Di- (32), maio- (35), Pon- (39), San- (40), sa- (42), iam- (45), princi- (47), pro- (48); without a printed hyphen (written =): rur= (12), procu= (15), Nizamalu= (16), pa= (19), of= (22), prę= (38)
+112	3	other	50 text lines on the page (the draft has 51 text rows: it doubles words, e.g. mysterio mysterio, vaga ossa offa, tran transiret, huic huic, and garbles others, e.g. Naubeadarinus inge- ® / qui suopte ingenio … omni os, Princeps legationis, fuit, Tristanus, Acunia$ ? for … Acunia, qui, vt supra demonstratum est, res prę-); the catchword plebem at the foot gets no row, nor a faint mark under the text (( I), not a signature; no paragraph indent on the page
+112	6	other	ab eo: the e of eo prints like c (co) in the soft image; read eo
+112	8	fs	sita est: long s, as the sense (with f: fita)
+112	12	unclear	loco: the c did not ink well (lo˘o); read loco from its space and the sense
+112	15	other	commercij, socij (28): printed with j
+112	20	other	margin letter E stands at the right beside text line 18 (cem, emoritur … inge-)
+112	23	unclear	firmauit: the u is blurred, with a stroke above it (firmabit-like); read firmauit
+112	26	other	fabri. et opus: a clear point after fabri where the sense wants a comma; kept as printed
+112	27	wording	breni: the page prints breni (n for u, a turned sort or misprint) where breui is due; kept as printed (the draft has brcuifurrexit). CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept all"; data/review/L5-transcription.md): breni surrexit → breui surrexit
+112	33	unclear	Iulio II.: the mark after II is small and set low (point or comma); read as a point, the numeral's point (II. Pontifici Max.)
+112	38	other	margin letter F stands at the right beside text line 34 (Princeps legationis … prę=)
+112	44	unclear	pernicitatis: a mark over the second a (pernicitàtis) in the stained band; left out as a stray mark
+112	11	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept all"; data/review/L5-transcription.md): possent; et → possent: et
+112	36	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept all"; data/review/L5-transcription.md): existimauit: → existimauit.

@@ -1,0 +1,16 @@
+leaf	line	kind	note
+58	3	abbrev	& written out as et (here and throughout)
+58	3	abbrev	illucq. written out as illucque; also mendaciisq. (text line 10), comiterq. (27), salutemq. (28), mariq., Iamq. (35), naualesq. (36), ditionemq. (47); the abbreviation's point is not punctuation
+58	23	abbrev	euentũ (u with tilde) written out as euentum
+58	6	unclear	citer: the c prints like an e at 7x (eiter), the eye filled with ink; read citer by the sense (the voters read citer); also diceretur (text line 5, prints like dieeretur), and com (text line 9, prints like ccm)
+58	10	unclear	calamitas: a stroke over the second a (calamitàs); stray mark, left out
+58	18	other	enituit. Is: a period after enituit and a faint comma-like speck before Is; the speck is not punctuation, left out
+58	24	other	prę- / liis (text line 21) and exceptę (24): printed with ę (hook joined to the e), kept
+58	50	other	receperat. le- / gibus: a point at the baseline after receperat, clearly a dot, kept although the sense wants a comma (certis, vti receperat, legibus). CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept as recommended"; the Granada copy, data/review/L2-transcription.md): receperat. le- → receperat, le-
+58	54	other	In ijs: printed with j (ijs), kept; elsewhere on the page ii (variis, mendaciisq., obuiis, liis)
+58	46	other	MARIAE: printed in spaced capitals (M A R I AE), written as one word
+58	26	other	no hyphen printed at: com= (text line 9), salu= (24), Lu= (32), expu= (38), fa= (39), immi= (48)
+58	2	other	the letters D, E, F and type at the image's left edge belong to the facing page (p. 46), not this page; this page's margin letters are A (text line 1), B (18), C (34), at the left
+58	3	other	spaces squeezed by justification written as spaces: ad tredecim (text line 1), præterea certaminibus (2), Lusitanus tot (21), versaretur; Lupum (30), regna migra- (49)
+58	54	other	catchword rent; below the last line left out
+58	3	other	the draft's line breaks differ from the page's 50 lines at text lines 9–11 (its extern / po^to reiecere carried words of line 10 into 11), 22–23, 26–28 (Redeuntem … arcte moved), 39–41 and 45–47; its stray readings corrected from the image: iuli → classis, adede → adesse, triliidimus → tristissimus, per, eundi extern → persoluta, cuncti ex com=, moerore → mœrore, lolii (not printed) dropped, ® 86 omnu militaru → et omnia militaria, excudat rotaru → excussæ rotatu, iam reuocatus → reuocatus (no iam printed), dammxj → flammæ, Patiecum (Paticcum), est missi → fore professus est. missi

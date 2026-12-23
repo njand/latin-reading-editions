@@ -1,0 +1,18 @@
+leaf	line	kind	note
+64	3	abbrev	& written out as et (here and throughout the leaf)
+64	3	abbrev	tilde written out as m or n: confectũ, captũ (row 3), virũ (11), afficerẽt (15), lacerabãt (46), patriã (50)
+64	8	abbrev	-q. written out as -que: opibusq. (8), paucisq. (21), monituq. (39), completisq. (41), pauentesq. (44), incautosq. (46)
+64	4	other	line ends without a printed hyphen (=): com= (4), præser= (23), timen= (42); every other line-end hyphen is printed
+64	5	other	a small ink speck in the right margin beside rows 4-5 (cu-), far from the text: not a margin letter, no row
+64	9	other	Lusitanorum: the u is a blotted/damaged sort (looks like a filled box at 3x); read u from the sense and the leaf's other Lusitan- forms
+64	22	wording	Florence prints Qnam (n for u, a turned sort, checked at 3x); the voters read Quam. Printed text keeps Qnam
+64	24	wording	Florence prints nou (u for n, a turned sort, checked at 5x); the voters read non. Printed text keeps nou. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): nou est → non est
+64	24	other	duntaxat: the a is a small raised sort (dunt a xat), read as the a of the word
+64	32	unclear	festinè: a faint stroke over the final e, most likely a grave accent (Cologne prints festinè); read festinè
+64	35	other	ipsi met printed with a clear space (not a squeeze), kept as printed; the voters read ipsimet
+64	38	other	ac (ignarus, ac numero): a dot under the a, a speck, left out
+64	46	unclear	semiermes, : the mark after semiermes is read as a comma (shape comma-like at 3x); the draft has a period
+64	49	unclear	gens and inanes: the n of each prints like u (geus, inaues) as this fount's n often does; read gens, inanes. A stray mark over the final s of inanes is left out
+64	31	other	squeezes written apart: lucri nec (31), cui tanto (47); a clear join elsewhere none
+64	54	other	count: 50 text lines, A/B/C at left beside rows 3, 21, 38 (terrę, pti:, rant.). The draft also has 50 text rows, but breaks several lines otherwise (R R-/egis, abfumer-/ent, cæpt-/i, au-/sus) and adds voter junk (de designat, £ & fla, euocassent euocaffent.atque, atque, I Izufi, no nostrorum, Izufum.' ips-/um &); its last row (E 3 cos) is the signature and catchword: no row
+64	54	other	Recheck 2026-12-22: doubt line numbers from row 31 on were one short of the rows (the doubts' festinè, ipsi met, semiermes, lucri nec, cui tanto, and lacerabãt, patriã, incautosq. in the abbrev notes); renumbered to the rows after checking each on the page image. ac numero (38) and gens/inanes (49) were already right

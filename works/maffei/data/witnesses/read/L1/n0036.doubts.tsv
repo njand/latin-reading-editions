@@ -1,0 +1,21 @@
+leaf	line	kind	note
+36	3	abbrev	institutisq. written out as institutisque (the abbreviation point taken as part of the abbreviation, though Reges follows with a capital); also paruisq. (row 4), viuuntq. (row 5), ijq. (row 7), vestitusq. (row 8), varijsq. (row 9), æstusq. (row 11), abstinentq. (row 12), vocatosq. (row 16), studioq. (row 31), inq. (row 37), multumq. (row 47)
+36	3	wording	imbuuntur: printed whole (imbuuntur ,omnibus); the draft has imbuun
+36	5	abbrev	frequẽtia written out as frequentia; also emẽ= (emen=, row 7), fraudẽ (fraudem, row 9), etiã (etiam, row 15), perãpla (perampla, row 16), etiã (etiam, row 22), victimarũ (victimarum, row 25), quondã (quondam, row 27), Deorũ (Deorum, row 27), stitionũ (stitionum, row 31), depromũt (depromunt, row 33), aliorũ (aliorum, row 41); the tildes look like acute accents at 2x
+36	6	abbrev	& written out as et (here and throughout)
+36	7	other	Gręci: printed with ę (Gręci), kept; also prędicanda (row 17), Agrippę (row 27). emen=: no hyphen printed after emẽ
+36	9	other	mendacijs, varijsque: the s of mendacijs has a stroke through it ($-like) before the comma; read s, the stroke left out
+36	10	other	vitæ ge=: no hyphen printed; row 11 begins with a dot before nere (.nere), a stray mark, left out
+36	16	other	Ioguibus: printed I oguibus with a gap after the I, inside one word, not a division; also V rbis (row 24) and I am (row 42)
+36	19	other	stray marks in the left margin beside rows 19 and 23 (a comma-like speck and a dot), not margin letters, left out
+36	24	fs	sane fanum: ſane (no crossbar) and fanum (crossbar), read as printed
+36	24	other	exstiterit: the st is broken (exſliterit-like); read exstiterit
+36	26	other	columnarum: a stroke over the first o (cōlumnarum), no tilde belongs, left out; marmore: the first r faint (maımore), read r
+36	27	unclear	columnas, quæ: the mark before quæ is set tight against it and oddly shaped (comma-like with a hook); read as a comma
+36	31	other	Græ=: no hyphen printed; also cæ= (row 42)
+36	34	unclear	concionibus, vel: a small dot set tight against vel, period or comma not settled; read as a comma by the sense (the draft has a period)
+36	40	other	operæpretium: printed as one word, kept (the draft splits it)
+36	41	other	cœ-/citate: printed with œ (cœcitate), kept
+36	45	fs	sit: the s has no crossbar (ſit), read sit (fit would be a word too; the draft has fit)
+36	53	other	absurda: the r is broken (absuıda), read r
+36	53	other	squeezed spaces written as words: vocabulo Iogues, Iogues appellant, longissime peregrinantur, stipem emen=, rei militaris, vt septimum, corpusculi neruis, Brachmane quodam, apprime docto, ad me, me peruenerunt, ex quo, Atque hæc, pellunt; partim and others like them; running head LIBER PRIMVS. left out; the line under the last line, signature C and catchword quod, left out; show-through of the facing page's running head is not print; no paragraph begins on this page

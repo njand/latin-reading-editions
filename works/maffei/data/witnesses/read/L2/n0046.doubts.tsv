@@ -1,0 +1,22 @@
+leaf	line	kind	note
+46	4	other	Abrahemi: the h is broken (reads Abral emi at 3x); read as h, with the voters
+46	4	other	squeezed spaces written as words: tentata superstitione, refecta, ad (1), pane cælesti (7), Lusitana gaza (13), dabant operam (15), terra marique (43), tum alijs (50), inde se (45) and others like them
+46	5	abbrev	& written out as et (here and throughout)
+46	5	unclear	fœdere,: the r is damaged (reads fœde:e); read fœdere with the voters
+46	10	abbrev	nō (o with tilde) written out as non; also mediocrē (text line 10), cū (11), ereptā (15), Regē (16), tamē (23), vtrū (33), perēptis (43), cō- (45), æstuāte (47)
+46	11	abbrev	pleriq. written out as plerique; also iamq. (text line 13), dirutoq. (24), Fuitq. (29), tantaq. (34), neq. (34), mariq. (43), tęctisq. (23)
+46	16	other	line ends without a hyphen printed: mercimo= / nio; also Lusita= / norum (text line 20), im= / prouiso (22), euase= / re (28), labo= / rantibus (29), one= / rarias (35), distri= / butis (37)
+46	19	other	cæpta: printed with æ (the draft cœpra, Cologne cæpta); kept as printed
+46	21	other	multo pòst: grave accent printed on post; kept
+46	23	unclear	armis, Lusita=: the mark after armis has a comma's tail at 3x; read as a comma (the draft had armis.)
+46	26	wording	tęctisque: printed with ę under the e of tectis (no æ belongs); a misprint kept as printed, with tęctisq. written out (Cologne teAiſque, Antwerp rectiſque). CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept as recommended"; the Granada copy, data/review/L2-transcription.md): tamen tęctisque → tamen tectisque
+46	30	unclear	capti, partim: a faint mark after capti, read as a comma by the sense
+46	33	wording	cælo præsidio: CORRECTED 2026-12-22 (triage): at 8x the letter after cæ is an l (straight stem, left top serif, no overhanging hook), unlike the ſ of præſidio and eiuſmodi on this page; the page prints cælo, a misprint against the sense (cæso). All three voters (Cologne, Venice, Antwerp) read posset, præsidio with no word between, as if the later printings dropped the nonsense word. Kept as printed, for Nathan. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept as recommended"; the Granada copy, data/review/L2-transcription.md): posset, cælo præsidio → posset, cæso præsidio
+46	34	other	commotus; : semicolon printed at the right edge, apart from the word
+46	36	unclear	eiusmodi: the first letter is e or c at 4x (Cologne and Antwerp ciusmodi, Venice eiusmodi); read eiusmodi by the sense
+46	39	unclear	interpretatus. one=: the mark after interpretatus is a round dot on the baseline with no tail at 8x (unlike the comma after armis, row 23); corrected to a period (triage 2026-12-22; Cologne, Venice, Antwerp have a comma; this printing often sets a period before a lowercase word). CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept as recommended"; the Granada copy, data/review/L2-transcription.md): interpretatus. one= → interpretatus, one=
+46	41	unclear	captis, et: a faint mark after captis, read as a comma by the sense
+46	51	unclear	fluminis, mari: the mark after fluminis is a low dot with a slight tail; read as a comma with the voters and the sense
+46	53	other	pręsertim: printed with ę (præsertim), kept
+46	53	unclear	ager: the a did not ink (only ger visible); read ager from its space and the sense, with the voters
+46	54	other	the page has 50 text lines, as the draft (its row 51, monop-, is the catchword monu-, left out). The draft's breaks differ at lines 5-6 (obiectam-), 18 (multo post doubled), 28-29 (euase-/re), 35, 45-46 (contulit): the page breaks at ob- / iectam, euase= / re, one= / rarias, cō- / tulit

@@ -1,0 +1,25 @@
+leaf	line	kind	note
+61	2	other	margin letter D stands at the right beside the first text line (per summam ... ipsa); placed before it
+61	3	other	page continues p. 49's paragraph; no printed paragraph starts on this page (Cæterùm, line 21, starts flush after a full line)
+61	3	other	summam: a small raised apostrophe-like mark between the two m's (sum'mam), and a speck over the u of interuertere; stray marks, left out
+61	3	fs	visum sit (3) and ad Mecam sit (45): read sit (long s, no crossbar made out at the scan's resolution; fit would also be a word)
+61	3	abbrev	& written out as et throughout; -q. as -que (instruendæq., vtrumq.)
+61	3	other	49 text lines on the page, as the draft's 49 text rows (its row 50 is the catchword ergo, left out without a row; its row 0 is the running head)
+61	5	other	line ends with a printed hyphen: au- (5), ni- (6), pruden- (7), Lusi- (8), Cam- (12), aduen- (15), pel- (17), retarda- (22), ædifi- (24), Aegy- (25), membra- (26), transue- (28), Quo- (29), pro- (31), om- (32), Mau- (33), er- (36), tre- (38), sex- (39), Re- (40), alte- (41), an- (43), iniu- (46), ex- (48), Sy- (50), v- (52); without a printed hyphen (written =): cul= (14), mor= (45); the hyphens of alte- and v- are blurred at the right edge
+61	6	other	fl ammam: a gap (faint a) inside the word; written flammam. The draft's line 4 had flammam minam and nonnisi- (not on the page)
+61	8	other	quàmprimum: printed as one word with a grave over the a (also line 53); kept as printed
+61	11	unclear	orator: the final r is damaged (looks like ı); Adeni regulo, vir: show-through of the facing page's running head lies over Adeni and the comma after regulo; read through it
+61	12	unclear	disseruit, Haud: the mark after disseruit is comma-shaped (a period would fit the sense, as the capital H suggests); kept as a comma. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): disseruit, Haud → disseruit. Haud
+61	14	other	squeezes written apart: talia moliantur (5), tam longinquis (4), affatim præbiturum (11), vt imminutum (14), Indiam aduen- (15)
+61	20	other	margin letter E stands at the right beside Cæterùm ... deliberanti, (the line after dimisit.); placed before it
+61	21	unclear	Cæterùm: a faint grave-like mark over the u (the period's Cæterùm); kept; the voters have Cæterum
+61	25	other	quòd, cùm (25), primùm (23), Primùm (32), à (27, 40), è (12), quàm (18): accents as printed
+61	27	other	antiquę: printed with e caudata (ę for æ); kept as printed
+61	35	other	Diuę: printed with e caudata (ę for æ); kept as printed
+61	37	other	margin letter F stands at the right beside go, simplicitatis ... tre-; placed before it
+61	41	other	iniuriis (41), like iniuriis on p. 49, printed with ii (the voters have iniurijs)
+61	42	other	Bæticæ: the B is a damaged sort (looks like ß); read B
+61	49	wording	ex- / silii: the page prints silii (s or f not settled at the scan's resolution; silii by the sense), not the voters' exilij (Cologne) / exfilij (Venice); kept as printed: exsilii broken over the line
+61	38	wording	artes. pauentem: a clear period (spaced) after artes, checked at 2x, where the sense runs on (Hunc ergo … virum, qui regum ignoraret artes, pauentem ac trementem, Campson … mittit); kept as printed (sense reading, 2026-12-22). CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): artes. pauentem → artes, pauentem
+61	45	wording	ad Mecam sit. plurimos: a clear period after sit, checked at 2x, where the sense runs on (aditu … ædis, quæ ad Mecam sit, plurimos … arcere); kept as printed (sense reading, 2026-12-22). CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): sit. plurimos → sit, plurimos
+61	49	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): compulsurum; ac → compulsurum: ac

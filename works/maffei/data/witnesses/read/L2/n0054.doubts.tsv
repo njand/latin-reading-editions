@@ -1,0 +1,28 @@
+leaf	line	kind	note
+54	3	other	rursus: printed rursu s, a gap inside the word; written as one word
+54	4	other	antiquius ue: a clear space printed before ue (antiquiusue); kept as printed
+54	5	abbrev	& written out as et (here and throughout)
+54	5	abbrev	eorumq. written out as eorumque; also armisq. (text line 7), amicumq. (9), machinasq. (19), vrendoq. (26), multisq. (27), liberaliterq. (34), Indisq. (40), aliosq. (43)
+54	8	unclear	curat: printed with a grave-like mark over the u (cùrat), where no accent belongs; left out as a stray mark. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept as recommended"; the Granada copy, data/review/L2-transcription.md): curat. dein → cùrat. dein
+54	9	other	line ends with no hyphen printed: Om= (text line 7), Lu= (37)
+54	16	unclear	repeteret: a mark over the second e, where none belongs; left out as a stray mark
+54	16	unclear	excitauit, et: the mark is a dot set tight, read as a comma by the sense; likewise tumidus, Maho- (text line 15), diximus, fidei (17), is, Petro (21), prælatum, pompa (47)
+54	22	other	cùm è Lusita-: the grave on è faint but visible at 4x
+54	25	unclear	recta: the r and a faintly inked; no accent visible (rectà not excluded)
+54	25	abbrev	Trimũ- (u with tilde) written out as Trimum-; also perduelliũ (text line 26), gratiarũ (31), arciũ (42), arcẽ (48)
+54	31	unclear	Chiriuaipinum: the second a did not ink (Chiriu ipinum); likewise Zamorinum (text line 29, Z morinum); read from their space and the sense
+54	35	wording	petiit: no j descender visible at 4x (the draft had petijt)
+54	41	unclear	opere: a mark over the o where none belongs; left out as a stray mark
+54	42	other	iuuentutis: a speck under the second t, left out
+54	43	unclear	cognomen: a mark above the o; left out as a stray mark
+54	45	wording	Barptolemæo: as printed (Bartholomæo), as in book 1; kept
+54	46	other	Sacrarum: a speck under the S, left out
+54	49	other	Eo munimento perfecto: munimento is printed (the draft dropped it: Eo perfecto)
+54	50	unclear	vmbella pretiosa: faint marks above the e of vmbella and the o of pretiosa, likely show-through; left out
+54	51	unclear	cum religioso: a grave-like mark over the u of the preposition, where none belongs; left out as a stray mark
+54	53	unclear	die Romana: a faint colon-like speck after die where no punctuation belongs; left out
+54	54	unclear	possessionem: badly printed (reads like possessiorcm, the n and e blurred); read possessionem
+54	54	wording	adirę: a hook joined to the final e, shaped like the page's ę; kept as printed (adire). CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept as recommended"; the Granada copy, data/review/L2-transcription.md): adirę → adire
+54	54	other	catchword quodam- left out; the faint ab at the bottom left is show-through, and the letters D, E, E at the image's left edge belong to the facing page. The page has 50 text lines, no paragraph start; the draft has 52 rows (a head, a margin row, 50 lines broken otherwise in places, and the catchword as its last row), with dropped and garbled words; all read from the page
+54	31	wording	cæcidit: printed with æ at 2x (sense reading 2026-12-22), for cecidit (caedo, he slew); kept as printed
+54	51	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept as recommended"; the Granada copy, data/review/L2-transcription.md): prælatum, pompa → prælatum. pompa

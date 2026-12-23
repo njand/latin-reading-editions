@@ -1,0 +1,18 @@
+leaf	line	kind	note
+71	1	wording	page number printed 67; the page is p. 61 (image 70 is p. 59, image 72 p. 62): a misprint, kept as printed
+71	3	other	p. 60 is not in this copy's scan: this page begins mid-word with "gressi," (the end of a word broken on p. 60; Cologne 1589 has "Mahometis fanum in-gressi"). The words of p. 60 are not supplied here; how p. 60 is supplied is for Nathan (works/maffei/HUMAN.md)
+71	3	other	the draft's row 0 is not on this page: the vote turned the running head (LIBEP. TERTIVS. 67) into a text line of p. 60's words from the voters ("adducerent ; Sed e. regijs propinquis … voluntate"); no row. Its row 1 began "prælium," where the page prints "gressi,"
+71	4	other	count: 50 text lines, margin letters A, B, C at the left (beside rows 3, 21, 38); the running head LIBEP. TERTIVS. (LIBEP a misprint for LIBER) and, at the foot, the signature F and catchword Alphonsus, left out without a row. The draft has 51 text rows (its row 0 above, and voter junk: "faxint ■ ' taxint", "deno deuouent", "vtrumque r vtrumque", "cotisque, contisque", "% classibus" doubled onto a row, and line breaks moved: Mal/abaribus, eg-/regie, vid-/ere, occ-/isi, diu-/itijs, perq/uam, contin/uit, de-/fiderati, Eius/cladis)
+71	4	unclear	faxint: the first letter is faint and looks like t at 2x (the draft's "taxint"); read f (faxint) by the sense
+71	4	abbrev	-q. written out as -que (caputq., vterq., seq. → seque, tamq., vtrinq.)
+71	6	abbrev	& written out as et
+71	49	abbrev	tilde written out: sauciorũ → sauciorum
+71	49	other	pręlio printed with ę (kept as printed)
+71	28	other	reductis (, vt: a comma-like speck after the parenthesis, left out: (vt
+71	31	other	ciens,,: a second comma-like speck after the comma, left out
+71	40	unclear	certatum est,; at the line's end: a comma with a speck above it (semicolon?); read a comma by the sense. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): certatum est, → certatum est;
+71	43	unclear	euersa. at the right edge: the stop is blurred; read a period
+71	50	unclear	quingentos: the u is blurred and looks like n (qningentos) at 3x; read quingentos
+71	51	unclear	Zamorinus: printed "Za·norinus", the m's first stroke not inked (a gap with a dot); read Zamorinus
+71	4	other	line ends without a hyphen (=): commu= (4), iuue= (8), ali= (32), cla= (50); blurred or comma-like hyphens kept as hyphens: con- (14), v- (17), Ma- (34), oc- (42), conti- (47), si- (52), vn- (53)
+71	17	fs	sum (v-/sum, i.e. vsum) read with ſ

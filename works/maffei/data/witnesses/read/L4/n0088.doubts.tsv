@@ -1,0 +1,30 @@
+leaf	line	kind	note
+88	2	other	the letter D stands beside the first text line, at the right margin
+88	3	unclear	præclare: a small mark like an apostrophe over the r (præclaŕe); a stray mark, left out
+88	3	abbrev	demptū (u with tilde) written out as demptum; also cū (row 10), Calecutū (row 54)
+88	3	other	the draft's first line runs on (præclare demptum cladis proximæ …) and its following breaks differ; read as the page breaks them; the draft has videbantur where the page prints visebantur (vifebantur at 3x)
+88	4	other	proximę printed with ę (the draft proximæ)
+88	4	abbrev	& written out as et (here and throughout)
+88	5	other	quòd printed with a grave accent (the draft quod); the draft's cedes is the page's cædes
+88	7	other	testatamque: the draft's rcltaumque; read testatamque (teſtatamque) on the page
+88	8	unclear	Paulo: a small mark over the final o (like Paulò); a stray mark, left out
+88	10	other	luctu et squalore: printed (Almeida, luctu & ſqualore depoſito); the draft dropped the words
+88	11	unclear	Iazio: the first letter read as a capital I (as on p. 77); the draft lazio; also Iazii (row 18), printed with ii
+88	12	abbrev	Regesq. written out as Regesque; also ipsamq. (row 32), Asiamq. (row 51, its point printed as a slanted stroke)
+88	12	other	enixè printed with a grave accent; omnes printed with a speck under the s (omneş), left out; specks like it under other letters on this page (raptis, idem, rędijt, supremis, casus) are left out too
+88	12	other	line ends without a hyphen printed: Emmanue= / lem; also quadrien= / nium (row 39), vesti= / gio (row 48), lu= / dibrium (row 51)
+88	15	unclear	restitueret: the letters after reſt are damaged (reſtiueret at 3x: the second t blurred into the i and u); read restitueret
+88	26	unclear	circiter, et: the mark after circiter is small and low, read as a comma (the sense allows either)
+88	28	other	pręmonitus printed with ę
+88	33	other	ret, deleretque: printed (inuade- / ret, deleretque. Cocini tum); the draft dropped deleretque and joined Cocinitum
+88	34	wording	fæde printed with æ (for fœde; the voters' reading not in the draft, which has fxdc); kept as printed
+88	36	other	obseruantia, et: a comma printed after obseruantia (the ablative; the draft's oblcruant)
+88	38	other	redijt printed with j; a hook under the e (rędijt) is a speck, left out
+88	38	other	the letter F stands beside the line pudiatisque … Ducis, at the right margin
+88	50	unclear	periere. Ita: the mark after periere is faint and tailed, comma or period; read as a period by the sense (Ita begins a sentence with a capital)
+88	50	other	a short dash-like mark in the right margin beside this line is not a letter or print of the text; left out
+88	53	unclear	modo: a small mark over the final o (like modò); a stray mark, left out (as Paulo, row 8)
+88	53	other	spoliatus, non: a comma printed (the draft fpoliatus.non); sepulturę printed with ę
+88	54	other	squeezed spaces written as words: Laurentij cædes est. neque (row 5), late nationibus (6), Indici maris (6), Lusitano firmatum (7), illico restitueret (15), in Iazii (18), in primis (19), quinque circiter (26), in Rhodio mari (27), sedata est (35), oculosque in (47), leti genere periere (50), Ad eum (43) and others like them
+88	54	other	the page has 50 text lines; the draft has 50 text rows and a 51st, it Lusitanos, the catchword Lusitanos, left out; at the foot no signature on this page; no paragraph starts on the page; page number 78 as due (image 88 − 10)
+88	32	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): iungeret; ipsamque → iungeret, ipsamque

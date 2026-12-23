@@ -1,0 +1,396 @@
+leaf	line	kind	note
+60	2	other	margin letter A stands at the left beside the headpiece (top of the page), placed before the first title row, as on books 1-2's first pages
+60	5	other	the three title lines (HISTORIARVM / INDICARVM / LIBER TERTIVS.) are in the draft as head rows; taken from the page as title rows; headpiece and the ornament under the title left out without a row
+60	6	other	margin letter B stands at the left beside the ornament under the title, between LIBER TERTIVS. and the first text line, a little nearer the text line; placed before HOC
+60	7	other	HOC: the H is a large pictorial woodcut initial (beside text lines 1-8), O C in spaced capitals; written whole as HOC (the draft has OC Oc)
+60	7	unclear	secúndo: an acute-like mark stands over the u of secundo, where no accent belongs (the n is printed, so not a tilde); left out as a stray mark: secundo
+60	7	abbrev	& written out as et throughout; -q. as -que (imperiumq., itemq., cogitationemq., Syriaq., explorandisq., amicosq., vectigalibusq.)
+60	7	other	28 text lines on the page (the draft has 28 text rows plus E per r“, the signature E and catchword per at the foot, which get no row)
+60	8	other	line ends with a printed hyphen: con- (10), præsi- (11), expeditissi- (20), Ara- (22), exploran- (23), per- (24), Sy- (26), ho- (27), Maima- (28), ve- (32); without a printed hyphen (written =): om= (18), preci= (29), Lu= (31)
+60	10	other	depictę: printed with e caudata after the ct ligature (ę for æ); kept as printed
+60	11	other	I ndicæ: a gap after the I inside the word; written Indicæ
+60	12	other	squeezes written apart: tria: Adenum (12), sibi adiungenda (18), in eam (28), auxilia accersat (28), sumpsisse spiritus (35); conijciunt)prænobiles (14) set tight, written conijciunt) prænobiles
+60	18	other	occupanda;studium om= / ne: the draft dropped studium and had no break; the page prints occupanda;studium om / ne cogitationemq. (no hyphen); a faint pair of dots in the left margin by vel fœdere is a speck, not a mark
+60	19	other	margin letter C stands at the left beside ne cogitationemq., placed before that line
+60	21	other	Syriaq. written out as Syriaque (the draft's Syriaque. kept the abbreviation point as a period)
+60	27	other	R ege: a gap inside the word; written Rege
+60	29	abbrev	consiliũ: a tilde over u written out as m (consilium)
+60	32	unclear	sitanorum iniuriis ac latrociniis: the t of sitanorum is damaged (looks like r); iniuriis and latrociniis read with ii (no descender seen on the second i at the scan's resolution; the voters have iniurijs); commercij (34) shows the j's descender clearly
+61	2	other	margin letter D stands at the right beside the first text line (per summam ... ipsa); placed before it
+61	3	other	page continues p. 49's paragraph; no printed paragraph starts on this page (Cæterùm, line 21, starts flush after a full line)
+61	3	other	summam: a small raised apostrophe-like mark between the two m's (sum'mam), and a speck over the u of interuertere; stray marks, left out
+61	3	fs	visum sit (3) and ad Mecam sit (45): read sit (long s, no crossbar made out at the scan's resolution; fit would also be a word)
+61	3	abbrev	& written out as et throughout; -q. as -que (instruendæq., vtrumq.)
+61	3	other	49 text lines on the page, as the draft's 49 text rows (its row 50 is the catchword ergo, left out without a row; its row 0 is the running head)
+61	5	other	line ends with a printed hyphen: au- (5), ni- (6), pruden- (7), Lusi- (8), Cam- (12), aduen- (15), pel- (17), retarda- (22), ædifi- (24), Aegy- (25), membra- (26), transue- (28), Quo- (29), pro- (31), om- (32), Mau- (33), er- (36), tre- (38), sex- (39), Re- (40), alte- (41), an- (43), iniu- (46), ex- (48), Sy- (50), v- (52); without a printed hyphen (written =): cul= (14), mor= (45); the hyphens of alte- and v- are blurred at the right edge
+61	6	other	fl ammam: a gap (faint a) inside the word; written flammam. The draft's line 4 had flammam minam and nonnisi- (not on the page)
+61	8	other	quàmprimum: printed as one word with a grave over the a (also line 53); kept as printed
+61	11	unclear	orator: the final r is damaged (looks like ı); Adeni regulo, vir: show-through of the facing page's running head lies over Adeni and the comma after regulo; read through it
+61	12	unclear	disseruit, Haud: the mark after disseruit is comma-shaped (a period would fit the sense, as the capital H suggests); kept as a comma. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): disseruit, Haud → disseruit. Haud
+61	14	other	squeezes written apart: talia moliantur (5), tam longinquis (4), affatim præbiturum (11), vt imminutum (14), Indiam aduen- (15)
+61	20	other	margin letter E stands at the right beside Cæterùm ... deliberanti, (the line after dimisit.); placed before it
+61	21	unclear	Cæterùm: a faint grave-like mark over the u (the period's Cæterùm); kept; the voters have Cæterum
+61	25	other	quòd, cùm (25), primùm (23), Primùm (32), à (27, 40), è (12), quàm (18): accents as printed
+61	27	other	antiquę: printed with e caudata (ę for æ); kept as printed
+61	35	other	Diuę: printed with e caudata (ę for æ); kept as printed
+61	37	other	margin letter F stands at the right beside go, simplicitatis ... tre-; placed before it
+61	41	other	iniuriis (41), like iniuriis on p. 49, printed with ii (the voters have iniurijs)
+61	42	other	Bæticæ: the B is a damaged sort (looks like ß); read B
+61	49	wording	ex- / silii: the page prints silii (s or f not settled at the scan's resolution; silii by the sense), not the voters' exilij (Cologne) / exfilij (Venice); kept as printed: exsilii broken over the line
+61	38	wording	artes. pauentem: a clear period (spaced) after artes, checked at 2x, where the sense runs on (Hunc ergo … virum, qui regum ignoraret artes, pauentem ac trementem, Campson … mittit); kept as printed (sense reading, 2026-12-22). CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): artes. pauentem → artes, pauentem
+61	45	wording	ad Mecam sit. plurimos: a clear period after sit, checked at 2x, where the sense runs on (aditu … ædis, quæ ad Mecam sit, plurimos … arcere); kept as printed (sense reading, 2026-12-22). CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): sit. plurimos → sit, plurimos
+61	49	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): compulsurum; ac → compulsurum: ac
+62	2	other	the letter D at the image's left edge is the facing page's (p. 50), not this page's; left out
+62	3	unclear	dubius ; : a mark at the line's end shaped like a semicolon (a dot over a comma, with a speck above); kept as ; though the sense needs no stop (haud dubius eas … fore). CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): haud dubius; → haud dubius,
+62	3	abbrev	minasq. written out as minasque; also Asiæq. (row 38), vsq. (row 45), eiusq. (row 50)
+62	8	other	ab lacessendo: printed with a clear space (ab laceſſendo); kept as two words
+62	11	other	Mahometiçæ: a hook-like speck under the c (no ę belongs there); left out
+62	14	abbrev	& written out as et (here and throughout)
+62	17	other	faciat. : a speck under the t before the period (faciat,.); read as a period
+62	22	other	prætendi? printed with a question mark (the draft has ;); kept
+62	22	other	line ends without a hyphen printed: Chri= / sti; also Hespe= / ridas (row 43), pau= / cis (row 47), appa= / ratu (row 51)
+62	23	other	iras ue: printed as two words with a clear space (draft irasve); the draft's tanto tantopere is the vote's doubling: the page prints tantopere once
+62	24	unclear	pecuniisque: printed pecuniıſque, the second i short with no descender at 2x (not j); the voters pecunijsque
+62	27	other	magnitudine; : semicolon printed (the draft had none)
+62	27	other	the draft breaks Sultani comminatio- / ne; the page breaks com- / minatione
+62	31	other	cæpta printed with æ (the draft and voters cœpta); also row 53
+62	39	other	excursum; : semicolon printed (the draft had none)
+62	40	other	VIII printed letterspaced (V I I I.); written VIII.; Kalen. as printed (the draft Kalend.); the draft breaks Virginem- / nuntio, the page Virginem nun- / tio
+62	40	unclear	Virginem: a small acute-like mark over the first i (Virgínem); a stray mark, left out
+62	42	abbrev	quingẽtesimo (e with tilde) written out as quingentesimo; also Frãciscanis (row 42), peregrinationẽ (row 43), cũ, superãdũ, promontoriũ, meridiẽ (row 44), nũ, acceptũ, cũ (row 51)
+62	43	other	Christianę printed with ę; also Bonę (row 44)
+62	47	fs	secunda: read with ſ (no crossbar); with f it would be fecunda
+62	50	abbrev	vrbe p vim: a p with a stroke through its descender, written out as per
+62	53	other	squeezed spaces written as words: minasque Campson, uis, religionis (row 15), quæstus et (16), Præfectus, cum (40), cælesti ad (40), quinto, Franciscanis, fratribus, et (42), extendissent; vehementi (45), sunt; vt (46), flexere, et (47), exegit: eiusque (50), num, acceptum, virum, et, Regem, solenni (51), æque ac (53) and others like them
+62	53	other	the page has 49 text lines, as the draft; at the foot the signature E with a mark and the catchword nauticorum, left out (the draft has no row for them)
+63	3	abbrev	ipseq. written out as ipseque; also ipsiusq. (row 40), regesq. (row 43), Itaq. (row 46), perq. (row 53)
+63	3	abbrev	& written out as et (here and throughout)
+63	5	other	opus , : a comma at 3x (the draft opus .)
+63	6	other	quòd: a grave over the o at 3x (the draft quod)
+63	8	other	Ea: the E's lower bar faint, so it looks like F at 2x; read Ea
+63	13	other	nostrorum: the ſ is broken (looks like i: noitrorum); read nostrorum; ictibus printed (the draft idibus)
+63	14	wording	missis: printed so, clear at 2x (the draft nullis)
+63	16	other	MARIAE printed letterspaced in capitals (M A R I AE); written MARIAE (the draft M MARIAE R 1 AH)
+63	20	other	letter E stands at the right between text lines 17 (ea insula) and 18 (quod in littus), nearer 18; placed before 18
+63	21	other	the page breaks ibi quo- / que; the draft quoque- / ex
+63	27	other	line ends without a hyphen printed: tu= / lisset; also vr= / be (row 49), Izu= / fus (row 52)
+63	31	wording	sinę: printed with a hook joined to the final e (ę) where no æ belongs (sine); kept as printed. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): sinę vlla → sine vlla
+63	34	wording	præteriro: printed so at 2x (for præterito, the draft's reading); kept as printed
+63	35	other	in bello: printed nearly joined (inbello), a squeeze; written apart
+63	42	wording	duodecjm: printed with j (the letter descends) for duodecim; kept as printed
+63	46	other	Almeidę printed with ę; also Monomotapę (row 51), Prętor (row 52)
+63	47	unclear	profectionem, : a small mark set tight against vir, comma or period; read as comma by the sense (the draft has a period)
+63	48	unclear	eo: printed like co at 3x (the e's bar not visible); read eo, since this page's e often shows so (the catchword terræ looks like tcrræ); likewise eò (row 52), printed like cò (book 2 recorded a cò as a misprint): check if wanted
+63	50	abbrev	primũ (u with tilde) written out as primum; also cũ (row 50), aurũ, effodiũt (row 51), cõmutabant (row 52), tyrãno, fraudẽ (row 53)
+63	53	abbrev	nup: a p with a stroke through its descender, written out as nuper
+63	53	fs	Izufus (Izu= / fus): the f of fus has its crossbar at 4x; read Izufus (the draft Izu / sus)
+63	53	other	tyrãno: a speck under the y; left out
+63	53	other	squeezed spaces written as words: ipseque Almeida, Quiloanos tumultus, Abrahemo; perque, profecti: et, vestes, et, astutus et, audax, defecerat, natus, Petrus, Gnaia, nauibus, tempestatibus, eodem and others like them
+63	53	other	the page has 49 text lines, as the draft; the catchword terræ at the foot left out (the draft's foot row terrx)
+64	3	abbrev	& written out as et (here and throughout the leaf)
+64	3	abbrev	tilde written out as m or n: confectũ, captũ (row 3), virũ (11), afficerẽt (15), lacerabãt (46), patriã (50)
+64	8	abbrev	-q. written out as -que: opibusq. (8), paucisq. (21), monituq. (39), completisq. (41), pauentesq. (44), incautosq. (46)
+64	4	other	line ends without a printed hyphen (=): com= (4), præser= (23), timen= (42); every other line-end hyphen is printed
+64	5	other	a small ink speck in the right margin beside rows 4-5 (cu-), far from the text: not a margin letter, no row
+64	9	other	Lusitanorum: the u is a blotted/damaged sort (looks like a filled box at 3x); read u from the sense and the leaf's other Lusitan- forms
+64	22	wording	Florence prints Qnam (n for u, a turned sort, checked at 3x); the voters read Quam. Printed text keeps Qnam
+64	24	wording	Florence prints nou (u for n, a turned sort, checked at 5x); the voters read non. Printed text keeps nou. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): nou est → non est
+64	24	other	duntaxat: the a is a small raised sort (dunt a xat), read as the a of the word
+64	32	unclear	festinè: a faint stroke over the final e, most likely a grave accent (Cologne prints festinè); read festinè
+64	35	other	ipsi met printed with a clear space (not a squeeze), kept as printed; the voters read ipsimet
+64	38	other	ac (ignarus, ac numero): a dot under the a, a speck, left out
+64	46	unclear	semiermes, : the mark after semiermes is read as a comma (shape comma-like at 3x); the draft has a period
+64	49	unclear	gens and inanes: the n of each prints like u (geus, inaues) as this fount's n often does; read gens, inanes. A stray mark over the final s of inanes is left out
+64	31	other	squeezes written apart: lucri nec (31), cui tanto (47); a clear join elsewhere none
+64	54	other	count: 50 text lines, A/B/C at left beside rows 3, 21, 38 (terrę, pti:, rant.). The draft also has 50 text rows, but breaks several lines otherwise (R R-/egis, abfumer-/ent, cæpt-/i, au-/sus) and adds voter junk (de designat, £ & fla, euocassent euocaffent.atque, atque, I Izufi, no nostrorum, Izufum.' ips-/um &); its last row (E 3 cos) is the signature and catchword: no row
+64	54	other	Recheck 2026-12-22: doubt line numbers from row 31 on were one short of the rows (the doubts' festinè, ipsi met, semiermes, lucri nec, cui tanto, and lacerabãt, patriã, incautosq. in the abbrev notes); renumbered to the rows after checking each on the page image. ac numero (38) and gens/inanes (49) were already right
+65	4	abbrev	& written out as et (here and throughout the leaf)
+65	4	unclear	Postridie: the st ligature is faintly inked (looks Poitridie at 4x); read Postridie
+65	5	abbrev	-q. written out as -que: odioq. (5), Cumq. (8), Arabasq. (18), biremiumq. (26), tantoq. (45), cumq. (49)
+65	19	abbrev	tilde written out as m: incautũ, imparatũ, Verũ, clã (19), circũ- (32)
+65	14	other	line ends without a printed hyphen (=): nume= (14), In= (21), admo= (39), fer= (43), ma= (48); every other line-end hyphen is printed
+65	21	other	margin letter E stands between rows 19 (Ludo-) and 21 (In); nearer 21, placed before it
+65	18	other	Calecutanę printed with ę (for æ); kept. Also prę- (28) and pę- (44)
+65	26	other	periods against the sense, clear in shape at 4x and kept: genere. et (26), Laurentius. patris (27), Lusitanis. prę- (28); the voters' readings not checked here. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): genere. et → genere, et
+65	31	other	MARIAE printed in spaced capitals (M A R I AE); written as one word
+65	33	other	virium: the r is a damaged sort with a stroke below the line (looks viṛium/vinum); read virium
+65	42	wording	Florence prints tum al-/uei magnitudine (rows 41-42, read at 2x); the voted draft drops aluei (its doubts row 65.38 aligns the voters' magnitudine with Florence's OCR 'al- ucitnagnitudme'), so whether the voters print alvei is not shown there. Printed text keeps aluei
+65	48	unclear	manu, multo: the mark after manu sits low and small (period or comma?); read as a comma by the sense
+65	54	other	count: 50 text lines; D, E, F at right. Catchword tormen- at the foot: no row. The draft also has 50 text rows, with voter junk (cei certari dc, iuccc successione ereptum, Almeidæ vtriqnc repeated, contendit.ea . ea, stituit.atque .atque, transilijt tranfilijt, exp expugnauit, ma-/gnitudine with aluei dropped); it reads ereptum for the printed cæptum (8) and paucos for the printed cos (3, the pau- of the previous page)
+65	27	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): Laurentius. patris → Laurentius, patris
+65	28	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): Lusitanis. prę- → Lusitanis, prę-
+66	1	other	p. 55 printed at the head; the running head LIBER TERTIVS. is left out; the catchword est at the foot is left out (no row)
+66	3	abbrev	tilde written out as m (Calecutũ → Calecutum, dũ → dum, ferrũ → ferrum); & as et throughout; -q. as -que (aquarumq., itemq., habetq., religionemq.)
+66	3	other	50 text lines on the page, as the draft's 50; no printed paragraph starts on this page (no indented line)
+66	3	other	squeezed gaps written apart: tum quòd, ipse longe, imminenti clade, ta præda, ab ipsismet, eos dies, aurea Chersoneso, cæli clementia, Indię regno
+66	10	other	MARIAE printed in spaced capitals (M A R I AE); written MARIAE
+66	10	wording	prælii: the page prints prælii (ii), the draft prælij
+66	11	unclear	patrem: a grave-like mark over the a (pàtrem), where no accent belongs; left out as a stray mark. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): Franciscum patrem → Franciscum pàtrem
+66	15	other	line ends with no hyphen printed (=): An=, ma= (19), Mo= (31), lon= (32), pri= (42), iucun= (47); the other line-end breaks have a printed hyphen
+66	18	unclear	contulisset, eiurata: the mark after contulisset is a dot set low and tight against eiurata (period or comma?); read as a comma by the sense
+66	18	other	stipendii printed with ii; ex ijs (line 16) with ij
+66	23	wording	institit: the page prints institit (perfect of insisto); no voter differs
+66	26	wording	animus. ac: the page prints a period after animus (draft: comma)
+66	38	wording	affirmat. hæc: the page prints a period after affirmat (draft: comma)
+66	45	other	pręcipua: printed with ę for æ
+66	48	unclear	spectaculo: a speck like a grave over the final o (spectaculò), and specks over the s of cuius (line 51) and the v of venisse (line 53); left out as stray marks
+66	52	other	Indię: printed with ę
+66	54	wording	ttaduceret: the page prints ttaduceret (misprint for traduceret, which the voters read)
+66	42	unclear	vbertate, et: the mark after vbertate (printed vbertate.&) is a dot with at most a faint tail, set tight against the &, at 6x; period or comma not settled, read as a comma by the sense (ea cæli clementia, soli vbertate, et copia …). Corrected from vbertate. in the sense reading, 2026-12-22
+67	1	other	p. 56 printed at the head; the running head HISTORIARVM INDICARVM is left out; no catchword or signature at the foot. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"): the page has 50 text lines; the last row read, pellat., was the catchword and is deleted
+67	3	unclear	est: a grave-like mark over the e (èst) at the line's start, where no accent belongs; left out as a stray mark
+67	3	abbrev	& written out as et throughout; -q. as -que (ferreasq., totaq., aduersisq., crudeliterq., annulosq.)
+67	3	other	51 text lines on the page (the draft has 50: it ran the last line pellat. into nothing and broke lines 27-28 at Melindem / est; the page breaks Melin= / dem est); no printed paragraph starts on this page. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"): the page has 50 text lines; the last row read, pellat., was the catchword and is deleted
+67	3	other	line ends with no hyphen printed (=): accommo= (13), Melin= (30), suppli= (48), fun= (53); the other breaks have a printed hyphen
+67	3	other	squeezed gaps written apart: vt à, cum alii, gestis dudum, præciderant. ij, Erythræi transmissum, ipsa locorum, specus: in
+67	4	other	Iogues plain text, as on book 1's p. 25 (Maffei's word for yogis, used as Latin)
+67	4	other	pręter cęteras: both printed with ę
+67	8	other	Candaces: the C has the spur this font's C shows elsewhere (Calecutum, Chersoneso on p. 55); read C, as the sense needs
+67	8	abbrev	tilde written out as m (Eunuchũ → Eunuchum, extremũ → extremum, line 40)
+67	12	unclear	diuiditur: estque: the mark after diuiditur is set tight against estque and its shape (colon or semicolon) is not settled at 2x; read as a colon
+67	20	other	margin letter E stands at the right between inuasit … itaque vel (line 19) and contra sententiam (line 21), a little nearer contra; placed before line 21
+67	26	unclear	the comma-like mark in the left margin before nea, and a dot in the right margin beside in- (line 27), are specks, not print of the text; left out
+67	33	unclear	pulsus: a speck over the p; quidem (line 27) and ferme (line 26) also carry small specks above; left out as stray marks
+67	34	other	Regis est. factus: the page prints a full stop after est at the line's end, against the sense (est factus); kept as printed
+67	42	abbrev	reipub. (abbreviation with a point) written out as reipublicæ, the dative the sense needs
+67	43	unclear	Qua: a speck under the a (Quạ); left out
+67	44	other	prædę and hęc (line 50): printed with ę
+68	3	abbrev	& written out as et (careotis,& → careotis, et); first on the leaf
+68	3	other	Running head "LIBEP. TERTIVS." (misprint LIBEP for LIBER) and page number 57; running head left out per brief
+68	4	abbrev	-q. written out as -que (itemq. → itemque); first on the leaf
+68	11	other	Hebraice: the H is a damaged sort (looks like Ŀ / a broken H), read as H
+68	12	other	Line ends without a printed hyphen (=): Tri= (stanus), mi= (litibus) line 13, Catho= line 15, Lu= lines 18 and 25, Chri= line 41. Hyphens blurred comma-like at the edge but read as hyphens: Chri- line 14, pertinacis- line 28.
+68	13	wording	cò mi=litibus: Florence prints "cò" (c with grave, checked at 3x); the sense and all three voters (Cologne, Venice, Antwerp) read "eo". Kept as printed (cf. book 2's cò for eò).. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): missis cò mi= → missis eò mi=
+68	18	abbrev	tilde written out: cũ → cum (also cũ line 31; cõtẽplatus → contemplatus line 19)
+68	21	other	ę as printed in pręfecto (also cęteri line 25, admotę and scalę line 26, Noronię line 41); the draft had æ/e
+68	21	other	Margin letter B stands at the left beside "naturam Lusitanus Imperator"
+68	26	abbrev	p with a stroke through the descender at the line end ("claustra p-") written out as per- (per-/fringunt); the voters read perfringunt
+68	26	other	transgressique: printed "transgre ssiq." with a gap inside the word, written as one word
+68	34	other	IESVM letterspaced in capitals (I E S V M), written as one word; also MARIAE (M A R I AE) line 40
+68	42	wording	Laurerius: Florence, Cologne and Venice read Laurerius; Antwerp 1605 reads Laurentius
+68	51	unclear	Inter: a small tick over the n, a stray mark, left out
+68	52	unclear	Lusitania adesset: a small mark (dot or comma-like) set tight between "Lusitania" and "adesset"; shape not settled, and the sense wants no stop, so left out
+68	53	unclear	metus: a small tick over the m, a stray mark, left out
+68	54	other	Squeezes written apart: "sol tanta" (soltanta) and "versa prodigia" line 54, "portum per" line 14, "Rege missus" line 16, "verba præit" line 12, "Lusitania adesset" line 52.
+68	54	other	Page ends at text line 50; the catchword "vt circa" at the foot gets no row. The draft had 51 text rows (its last a stray "\t"/circa row) plus a head row (running head LIBEP. TERTIVS.) and a margin row; the page has 50 printed text lines. The draft also joined/cut lines 10–14 at other words (Tri/stanus, mi/litibus, Chri/stianos, Catho/licam).
+69	3	abbrev	& written out as et (apparerent; & ingenti → et ingenti); first on the leaf
+69	3	other	Margin letter D stands at the right beside the first text line ("concussa ter-")
+69	3	other	Running head "58 HISTORIARVM INDICARVM", left out per brief
+69	4	other	Line ends without a printed hyphen (=): tan= (dem), Ca= (nanoris) line 17. Hyphens blurred at the edge but read as hyphens: fir- line 29, pro- line 30.
+69	5	abbrev	-q. written out as -que (solicitabatq. → solicitabatque); first on the leaf
+69	8	abbrev	tilde written out: odiũ → odium (also vrbẽ → vrbem line 30)
+69	17	other	velum: a faint hook under the e, not shaped like the page's ę and no æ belongs; a speck, left out
+69	20	other	Margin letter E stands at the right midway between "comploratio, lu-" (row 20) and "argu-" (row 21), neither nearer; placed before the upper line
+69	21	unclear	tantæ: the æ is blotted with ink; tantæ by the shape and the sense (the draft had "tanta")
+69	35	unclear	Inde: a small stray tick over the I, left out
+69	36	other	spatio: the a is a damaged or raised sort (looks like a small superscript a), read as a
+69	38	other	ę as printed in pręlia (also nouę line 45)
+69	38	other	Margin letter F stands at the right beside "minuta pręlia. prohiben-"
+69	39	wording	cæpta: Florence prints cæpta with æ (checked at 3x); the sense wants cœpta (fieri coepta). Kept as printed
+69	43	unclear	inficere. dein: the stop is a dot with a faint slanted stroke above it (show-through?); read as a period
+69	44	other	iniiciunt printed with ii (the draft had inijciunt)
+69	54	other	Squeezes written apart: "è bombarda" (èbombarda) line 50, "Indici maris" (Indicimaris) line 10, "eorum auctoritate" (eorumauctoritate) line 11, "Rege qui" line 7.
+69	54	other	Page ends at text line 50; the catchword "Malabares" at the foot gets no row. The draft had 50 text rows plus head and foot rows, but its lines were badly garbled: line 8 doubled "Indici maris", line 10 "id idipsum", line 16 "dili disrupto", lines 17–19 cut at other words (compleuit- / ftufque compleuit; "Lusitanos" dropped from line 19), line 34–35 dropped "prohiben-" and cut at other words, line 50 doubled "ipsum, &". All lines read from the image.
+69	38	unclear	pręlia, prohiben-: the mark after pręlia is a dot set tight against prohiben- (printed pręlia.prohiben-), at 6x; read as a comma by the sense (minuta prælia, prohibentibus aquatores hostibus, fieri cæpta), as at 72.41. Corrected from pręlia. in the sense reading, 2026-12-22
+70	1	other	p. 59 is the last page before the scan's gap: Florence's p. 60 is not in this copy (image 71 is p. 61, printed 67). The page ends "obsessos ad-" (row 54), over the catchword "ducerent."; the words of p. 60 are not supplied here (Cologne 1589 has "Sed è regijs propinquis … Mahometis fanum in-gressi"); how p. 60 is supplied is for Nathan (works/maffei/HUMAN.md)
+70	2	other	count: 50 text lines, margin letters A, B, C at the left; running head LIBER TERTIVS. and page number 59; the catchword "ducerent." at the foot gets no row (Claude, 09:37: the reader first read it as a 51st text line; p. 60, read from the Granada copy of the same setting, begins "ducerent. Sed è regiis", so on p. 59 it is the catchword). The draft has 53 text rows, with voter lines and junk (rows 7–10 repeating line 6–7 words: "nostros». vw.", "fit , eo luis amitterent ; quod non terra , op", "noltros innuunt …"; "portis portis", "Virgi Virgine", "Calecutanus Calecutanus", "pela pelagus", "pi primo") and drops "cæptæ." and "obsessos ad-/ducerent"
+70	54	other	"ducerent." stands alone below the last full line, right of centre: it is the catchword (p. 60 in the Granada copy begins "ducerent. Sed è regiis"), so it gets no row; the reader first read it as a text line ending "ad-/ducerent." (corrected by Claude, 09:37)
+70	3	abbrev	& written out as et (first on the leaf, row 6)
+70	4	abbrev	-q. written out as -que (magnaq. → magnaque; also hominumq., fædisq., Iamq., mariq., itemq.)
+70	46	abbrev	tilde written out: anteuertendũ → anteuertendum; militũ → militum (row 49)
+70	5	unclear	auertit . Ex: the mark after auertit is between a comma and a period at 2x; read a period by the sense (capital Ex follows)
+70	8	other	eo maiore: a speck under the o of eo (eọ), left out
+70	11	other	genere: a small mark under the last e, not shaped like the page's ę; read as a speck, left out
+70	12	unclear	Castellanus . is: the stop is blurred (period or comma); read as a period, as the draft
+70	13	unclear	centum &, quinquaginta: a comma-like mark touches the & at 3x; read as part of the & sort or a speck, left out (no comma)
+70	14	other	algore: the r is a broken sort (prints like algoı e); read algore
+70	23	other	combussit: printed combuıſit at 3x, the first long s short and broken like an i; read as ſſ, combussit
+70	33	other	opem: printed like openı, the m's last stroke separate; read opem
+70	47	unclear	Cananorius, omni: the stop is blurred (comma or period); read as a comma by the sense
+70	53	other	Hæc: the H is a damaged sort (a stroke through it); Lusitanos: the t looks broken (Lusitranos at 2x); read Lusitanos
+70	7	fs	fit (vt fit), read f with its crossbar
+70	34	other	line ends without a hyphen (=): angu= (34), As= (40), mor= (44), con= (47); blurred hyphens kept as hyphens: tor- (14), vali- (43, printed like a raised dot), periclitan- (39)
+70	29	other	squeezes written apart: diebus,per (21), ad extremam (28), Virgini Victrici (V ictrici, a wide gap inside the word, joined) (31), non terra (8, printed nonterra)
+70	26	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): conatus est; sed → conatus est: sed
+60070	1	other	PLACEHOLDER leaf id 60070: p. 60 is not in the archive.org base scan (between images 70 and 71); read from the University of Granada copy (digibug 10481/3979, A-006-165.pdf, PDF p. 34, left half), the same setting as the base copy (p60-note.md). How p. 60 enters the repo is for Nathan. Page number 60 printed; running head HISTORIARVM INDICARVM left out.
+60070	3	other	First line "ducerent." continues p. 59's last line "ad-" (image 70; Granada p. 59 the same, catchword "ducerent."); Cologne 1589 "adducerent".
+60070	3	other	"ęque" printed with ę and no accent visible at 600 ppi; Cologne "æquè". Kept as printed.
+60070	3	abbrev	& written out as et (lines of the page passim).
+60070	5	other	Accents and spellings where Cologne differs (Granada read at 400-600 ppi, Cologne from its OCR only): Florence verum/verùm (l.4), opportune/opportunè (5), tumultuosissime/tumultuosissimè (10), longe/longè (13, 22), primo/primò (15), videre/vidêre (16), plane/planè (25, 37), maxime/maximè (31), tulere/tulêre (32), adeo/adeò (33), cum/cùm (48), præclare/præclarè (45), posuere/posuêre (50); regiis, copiis, consiliis, reiicere, custodiis / Cologne regijs, copijs, consilijs, reijcere, custodijs; voluntate / volūtate (2). No word of Florence's p. 60 is missing in Cologne or added there.
+60070	8	abbrev	-q. written out as -que: "terrestresq.", "custodiasq.", "valloq.", "suisq.", "iunctæq.", "vtroq.", "augendisq." (Cologne prints -que in full in most of these).
+60070	9	other	Line ends with no hyphen printed (=): "instru= / xit", "aggre= / ditur", "co= / pia". Hyphens blurred at the right edge but present: "tuen- / dos", "mu- / nitionibus", "in- / gressi".
+60070	13	other	"fore vt": no comma printed; Cologne "fore, vt".
+60070	14	unclear	"accessu expositis": a small low dot after "accessu" (600 ppi), smaller than the page's periods; no stop belongs here and Cologne has none; read as a speck, left out.
+60070	15	other	"venturam. Sed": period clear in Granada; Cologne's OCR "venturam Sed" (no stop) — OCR, not checked on Cologne's image.
+60070	17	other	"classiarii" (ii; Cologne "classiarij"); "primo" with no accent at 600 ppi (Cologne "primò").
+60070	22	abbrev	Tilde written out: "ac tũ deniq." → "ac tum denique"; also "nequicquã", "cæsorũ", "cæptũ", "subsidiũ", "Christianorũ".
+60070	26	other	"cæsorum" (printed cæsorũ); Cologne's OCR "casorum" (OCR).
+60070	38	other	"prę- / ter" printed with ę; Cologne "præter" on one line.
+60070	39	wording	"exspectationem" printed in full; Cologne's OCR "præter exſpectatione" (no m, perhaps a tilde lost by the OCR; not checked on Cologne's image).
+60070	42	other	"iunctæq." here; Cologne's OCR "indictaziunctaq ;" (OCR noise).
+60070	51	wording	"in co præsidio": the letter looks like c at 600 ppi (no eye of an e, though the page's other e's show it); sense needs "eo". Cologne's OCR also reads "co" (possibly the misprint carried over; Cologne's image not checked). Kept as printed.
+60070	51	other	"excitatis. cohortes": a raised stray mark (like a small comma or colon) stands before the period; read as a speck, period kept.
+60070	54	other	Last text line ends "in-"; catchword "gressi," (no row) matches p. 61's first word "gressi," (image 71). No signature on the page. 50 text lines, no paragraph indent on the page (no par mark).
+60070	5	fs	confideret: printed with the fi ligature, its crossbar running across the stem to the i (600 ppi; compare the barless ſi of occaſione in the same line); consideret would also be a word, but the sense needs confideret (quòd … crescere se posse confideret). Corrected from consideret in the sense reading, 2026-12-22
+60070	22	other	ac tum denique: printed "ac tũ deniq." with a clear space between ac and tũ (600 ppi); the first reading had actum. Corrected in the sense reading, 2026-12-22 (cf. Ac tum denique, image 71)
+71	1	wording	page number printed 67; the page is p. 61 (image 70 is p. 59, image 72 p. 62): a misprint, kept as printed
+71	3	other	p. 60 is not in this copy's scan: this page begins mid-word with "gressi," (the end of a word broken on p. 60; Cologne 1589 has "Mahometis fanum in-gressi"). The words of p. 60 are not supplied here; how p. 60 is supplied is for Nathan (works/maffei/HUMAN.md)
+71	3	other	the draft's row 0 is not on this page: the vote turned the running head (LIBEP. TERTIVS. 67) into a text line of p. 60's words from the voters ("adducerent ; Sed e. regijs propinquis … voluntate"); no row. Its row 1 began "prælium," where the page prints "gressi,"
+71	4	other	count: 50 text lines, margin letters A, B, C at the left (beside rows 3, 21, 38); the running head LIBEP. TERTIVS. (LIBEP a misprint for LIBER) and, at the foot, the signature F and catchword Alphonsus, left out without a row. The draft has 51 text rows (its row 0 above, and voter junk: "faxint ■ ' taxint", "deno deuouent", "vtrumque r vtrumque", "cotisque, contisque", "% classibus" doubled onto a row, and line breaks moved: Mal/abaribus, eg-/regie, vid-/ere, occ-/isi, diu-/itijs, perq/uam, contin/uit, de-/fiderati, Eius/cladis)
+71	4	unclear	faxint: the first letter is faint and looks like t at 2x (the draft's "taxint"); read f (faxint) by the sense
+71	4	abbrev	-q. written out as -que (caputq., vterq., seq. → seque, tamq., vtrinq.)
+71	6	abbrev	& written out as et
+71	49	abbrev	tilde written out: sauciorũ → sauciorum
+71	49	other	pręlio printed with ę (kept as printed)
+71	28	other	reductis (, vt: a comma-like speck after the parenthesis, left out: (vt
+71	31	other	ciens,,: a second comma-like speck after the comma, left out
+71	40	unclear	certatum est,; at the line's end: a comma with a speck above it (semicolon?); read a comma by the sense. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): certatum est, → certatum est;
+71	43	unclear	euersa. at the right edge: the stop is blurred; read a period
+71	50	unclear	quingentos: the u is blurred and looks like n (qningentos) at 3x; read quingentos
+71	51	unclear	Zamorinus: printed "Za·norinus", the m's first stroke not inked (a gap with a dot); read Zamorinus
+71	4	other	line ends without a hyphen (=): commu= (4), iuue= (8), ali= (32), cla= (50); blurred or comma-like hyphens kept as hyphens: con- (14), v- (17), Ma- (34), oc- (42), conti- (47), si- (52), vn- (53)
+71	17	fs	sum (v-/sum, i.e. vsum) read with ſ
+72	2	other	Margin letter D stands at the right between text lines 1 and 2 ("Oceanum" / "fauci-"), very slightly nearer the upper; placed before line 1 (row 3)
+72	3	other	A small apostrophe-like mark stands before "Alphonſus" at the line's start: a stray mark, left out. The draft dropped "Alphonsus" (it read "s Albuquercius"); restored from the page
+72	3	abbrev	& written out as et (Arabicum & Perſicum → et); first on the leaf
+72	3	other	Running head "62 HISTORIARVM INDICARVM" and the catchword "dammodo" at the foot left out per brief; 50 text lines, as the draft's 50 rows
+72	4	other	Squeezes written apart: "Isab" → Is ab (row 4), "nomen)ne quid" → nomen) ne quid (row 20), "viris armisq." (row 48), "nemora petiere" (row 46), "Albuquercius ad" (row 46)
+72	17	other	Draft omitted "prospere" and "Siagrum" and read "circumuectus"; the page prints "ac proſpere circunuectus Siagrum" (n, checked at 3x); row 17 also: capes-/sit (the draft's "crpef- fit")
+72	19	other	Line ends without a printed hyphen (=): "com=" (pulsi), checked at 3x; all other line ends carry hyphens
+72	24	unclear	"commeıtu": the a of commeatu is broken or faintly inked (reads like ı); read commeatu by its space and the sense (the draft's "commeitu")
+72	25	other	"rum|": a vertical mark (a risen space or rule) right after "rum" before "habitus"; not a letter, left out
+72	25	other	"incolæ,": the æ carries a hook under it (æ with a ę-like tail); read æ
+72	27	other	"propi▪us": an ink blot between i and u of propius; read propius. Also "cſt fJctum" (broken e and a), read est factum
+72	37	other	Margin letter F stands at the right between text lines 34 ("celeriter") and 35 ("aggreſſi; ali-"), slightly nearer the upper; placed before line 34 (row 37)
+72	41	unclear	"Albuquercius.ne-": a dot set tight against "ne-" (period or comma?); read by the sense as a comma (Albuquercius, nequicquam prohibentibus oppidanis,)
+72	42	unclear	"cōpiarum": a tilde-like mark over the o of copiarum, where no lost m or n belongs; a stray mark, left out
+72	43	abbrev	-q. written out as -que (euulſiſq. → euulsisque; also armiſq. row 48)
+72	49	other	"armisque." ends the line with a period before "erat instructior. itaque" on the next: kept as printed (the sense runs on: tum viris armisque erat instructior)
+72	20	other	Margin letter E, missed by the reader, added by Claude (09:40) on the page image: it stands at the right beside text line 19 ("pulsi (iam enim inclytum …"), so it goes before that line; the rows after it are renumbered by one (the row numbers in the notes above are the reader's, before the shift)
+73	2	other	Margin letter A stands at the left beside text line 1 ("dammodo")
+73	3	other	Running head "LIBER TERTIVS. 63" (with show-through of the facing head) and the foot's signature "F 2" and catchword "insitum" left out per brief; 50 text lines, as the draft's 50 rows (the draft's row 51 "(a insitum" is the catchword)
+73	3	other	"dam'modo": a small speck above, between the two m's; not a letter or accent of the word, left out. The draft doubled the word ("dammodo modo")
+73	4	abbrev	& written out as et (& securi → et securi); first on the leaf
+73	4	other	"Littus" printed with a capital L mid-sentence, and "lusitani" in lower case: both kept as printed
+73	7	abbrev	-q. written out as -que (præſidiiſq. → præsidiisque; also hominesque row 11, vrbique row 12, nostrosque row 13, factisque row 22, turbatamque row 26, fugatisque row 27)
+73	9	other	Squeezes written apart: "infeſtimare" → infesti mare, "petebant;quò" (row 9); "ſe ſe" (row 13) is printed with a clear space and kept as two words; "tectamodo" → tecta modo (row 28)
+73	10	unclear	"reuò": a grave-like mark over the final o, where no accent belongs and no hyphen is printed; read as a stray mark, written reuo= (care follows). Possibly a displaced or damaged hyphen
+73	10	other	Lines ending without a printed hyphen (=): reuo= (row 10), clas= (row 15), mi= (row 50), reboa= (row 52); all checked at 3x
+73	13	unclear	"extēmplo": a tilde- or accent-like mark over the e of extemplo, where no lost m or n belongs (the m is printed); a stray mark, left out
+73	20	other	Margin letter B stands at the left between text lines 17 ("interpoſita") and 18 ("eunt;"), about equally near both; placed before the upper (row 19)
+73	20	abbrev	tilde written out: præliũ → prælium (also Arabũ → Arabum row 26, numerũ → numerum row 45, verũ → verum row 51, cō- → com- row 28, before plures)
+73	21	other	"cę-" (cæ-dem) printed with ę at the line's end, kept as printed; likewise "pręstabat" and "cęteris" (row 51), "bombardę" (row 52)
+73	41	unclear	"incendíis": an accent-like mark over the first i of incendiis; a stray mark, left out
+73	51	unclear	"pręſtabat:cęteris": the mark after pręstabat, set tight against cęteris, reads as a colon; kept as a colon
+74	2	other	Margin letter D stands at the right beside the first text line ("resa-")
+74	3	other	Running head "64 HISTORIARVM INDICARVM" left out per brief; the page prints 64 (leaf 74 = p. 64)
+74	3	fs	fit (vt fit): read as fit, the crossbar seen; sit would also be a word
+74	4	abbrev	-q. written out as -que (tutoribusq. → tutoribusque; also Asiæq. row 8, contrahendiq. row 22, Persæq. row 24, iamq. row 25, turresq. row 28, confixiq. row 47, mutuisq. row 48, mucronibusq., quiq. row 50)
+74	6	abbrev	tilde written out: susceptũ → susceptum (also annuũ row 8, sagittarũ row 45, hostiũ row 46, Tũ row 49)
+74	8	abbrev	& written out as et (first: inducant, & vectigal)
+74	19	other	Margin letter E stands at the right between "Armuzia-" (row 20) and "nos Reges" (row 21), slightly nearer the upper; placed before row 20
+74	20	other	venirent,Dein: a clear comma before the capital D (checked at 4x), kept as printed
+74	21	other	R eges: a gap inside the word (R set apart from eges), read as Reges
+74	31	other	disposuit ,' vt: after the comma a small raised tick, not a letter or mark of punctuation; a speck, left out
+74	33	unclear	immortalem: a small stray tick above the final em, no tilde belongs (m printed); left out
+74	33	other	pro.nominis: a dot at mid-height between pro and nominis; a speck, left out
+74	36	fs	sit (prælium sit): read as ſit, no crossbar; fit would also be a word (the draft had fit)
+74	36	other	sit , vbi: the mark is comma-shaped at 4x (a dot with a tail), kept as a comma; the sense would allow a period. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): prælium sit, vbi → prælium sit. vbi
+74	37	other	Margin letter F stands at the right beside "& dissipatam ... tum"
+74	50	other	pręcipitantur printed with ę (prçcipitantur), kept as printed
+74	54	other	Line ends without a printed hyphen (=): pri= (row 30), glo= (row 33), vi= (row 34). Hyphens blurred at the edge into dot-like shapes but read as hyphens: Re- (row 8), quo- (row 35), mi- (row 25).
+74	54	other	Squeezes written apart: "puero, tutoribusque" (puero,tutoribusq.), "ac rursus" (acrursus) row 46, "Dein precatus" row 33, "luci cæcas" row 43, "Sub hæc" row 39, "proxima nocte" row 14. "verumetiam" (row 28) is printed as one word with no gap and kept so.
+74	54	other	Page ends at text line 50; the catchword "ad" at the foot gets no row. No paragraph starts on the page. The draft had 50 lines; its rows 26–27 garbled ("verum etiam / teta, verum etiam tecta" doubled, "mania" for mœnia), and it dropped or misread accents (quòd, quàmplurimi, verò) and tildes; all lines read from the image.
+74	15	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): accessit; vt → accessit: vt
+75	2	other	Margin letter A stands at the left beside the first text line ("ad prædam")
+75	3	other	Running head "LIBER TERTIVS. 65" left out per brief; the page prints 65 (leaf 75 = p. 65)
+75	4	other	suis, nostris (row 12): a small hook under the final s, not ę; a speck, left out
+75	5	abbrev	& written out as et (first: & fugientibus)
+75	6	other	Inter hæc: a faint stroke across the top of the h; a speck, left out
+75	7	abbrev	-q. written out as -que (iniectisq. → iniectisque; also itemq. row 9, obtinebatq. row 13, deniq. row 14, fugientesq., seq. row 16, ædesq. row 23, veniæq., cædibusq. rows 25–26, suaq. row 29, fidemq. row 41, militibusq. row 50)
+75	11	wording	abundantę: printed with a hook joined to the final e, shaped like the page's ę (checked at 4x); no æ belongs (abundante, ablative): a misprint, kept as printed
+75	15	unclear	numero: a faint dot after the word at the line's end (period? speck?) where the sense wants no stop (numero nauem expugnatam videre); left out. A stray dot over the u also left out
+75	19	other	pręcisis printed with ę, kept as printed
+75	20	other	Margin letter B stands at the left between "statem redegit" (row 19) and "venti coorta vis" (row 21), nearer the lower; placed before row 21
+75	27	unclear	exactas.: the stop at the line's end is a low dot with a faint mark above (colon?); read as a period by the sense (next word quicquid lower-case, new sentence)
+75	29	wording	Zeifaidinus: printed with ai (checked at 2x); elsewhere on the page Zeifadinus (row 53) and Zeifadini (row 39); kept as printed
+75	37	other	Margin letter C stands at the left beside "se, quamuis captam"
+75	42	abbrev	tilde written out: postmodũ → postmodum
+75	45	other	in'stationes: a small raised tick after in; a speck, left out
+75	45	unclear	paucas, præcipue: the mark is small, a dot with a short tail; read as a comma
+75	50	other	duciBus: the b is a broken or wrong-fount sort that looks like a capital B; read as ducibus
+75	52	wording	cæptum: printed with æ (checked at 2x); the sense wants cœptum (agi coeptum); kept as printed
+75	53	other	conuenit ,.vti: a comma followed by a stray dot; the dot left out
+75	54	other	Line ends without a printed hyphen (=): Eunu= (row 17), im= (row 39), Emmanue= (row 53). Hyphens blurred at the edge into dot-like shapes but read as hyphens: pro- (row 6), quis- (row 7), conaba- (row 8), perfo- (row 9), de- (row 13), ter- (row 14), suburba- (row 22), ma- (row 23), ve- (row 25), Zei- (row 38), lon- (row 42), diui- (row 49).
+75	54	other	Gaps inside words read as one word: R egis (row 54), R espirandi (row 30). Squeezes written apart: "tuto loco" (row 4), "transilire, ac" (row 8), "depressa, ingentibus" (row 10), "desiliunt. Hinc" (row 14), "pugnaret; et" (row 34), "reuocasse: insequenti" (row 40), "sexcenti; è" (row 46), "dicturum. Hæc" (row 32), "se se" (row 4, printed with a clear space).
+75	54	other	Page ends at text line 50; the signature "F 3" and the catchword "demq." at the foot get no rows. No paragraph starts on the page. The draft had 51 rows (an empty head row and an empty foot row); its line 1 ran "ad prædam verius..." together, its line 22 doubled "perculsus ancipiti" (perculsus ancipiti . ac metu pcrculliis ancipiti), line 43 garbled "inflationes e pr prælio"; accents (quàm, quò, à, è, verò) and the tilde of postmodũ were dropped; all lines read from the image.
+75	10	wording	Merin: printed with final n, checked at 2x; the same ship is Merim at 73.48 (printed with m, checked at 2x). Both kept as printed
+76	2	other	Running head "66 HISTORIARVM INDICARVM" left out per brief; 50 text lines, no paragraph starts (no indent, no short line); margin letter D at the right beside line 1 (… tributi)
+76	3	abbrev	-q. written out as -que (demq. → demque); also ædificationemq., hastarumq., irarumq., finitimasq., marisq. [Triage 2026-12-22: the -q. point is the abbreviation's, not a stop (L2 convention, as 41/39): written -que with no point wherever the sense runs on; kept only at carpique. Proinde (76/54), where it ends the sentence]
+76	3	unclear	quindecim tributi: a stray mark over the m of quindecim and a circumflex-like mark over the u of tributi (tribûti), where none belongs; left out. The draft doubles the word (tributi' tributi)
+76	4	other	ę- (ędificandam, for æ) printed with ę at the line's end; kept
+76	6	abbrev	& written out as et (cæmentis, & operis → cæmentis, et operis); first on the leaf
+76	7	abbrev	tilde written out: diuersandũ → diuersandum (also denũtient → denuntient line 29, tā → tam line 54, whose tilde looks like an acute)
+76	7	other	Line ends with a printed hyphen: ę-, inte-, Em-, da-, mariti-, videba-, e-, soli-, Albu-, fru-, ap-, ve-, hila-, fer-, tri-, quam-, cresce-, edi-, nego-, sol-, Ara-, Lu-, barba-, sug-, publi-, imposi-, expe-. Without a hyphen: no= (mine) line 46
+76	8	other	The draft's "Hi m" before Zeifadinum is not on the page
+76	19	other	præmiis printed with ii (the draft had præmijs); the draft also ran soli- / citante into "folicitante- _ citante"
+76	20	other	Margin letter E stands at the right between lines 17 and 18, nearer 18 (citante, transfugia … Albu-): placed before line 18
+76	23	unclear	tempus, è: the mark after tempus is a speck shaped between comma and semicolon; read as a comma by the sense; è printed with a grave. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): tempus, è → tempus è
+76	27	other	se se printed as two words with a clear space; after transacturum a faint period. The draft doubles dein
+76	28	other	The draft's line 25 holds an inserted doublet ("haltarumq. eufpidibus ; hastarumque cuspidibus"); the page prints hastarumq. cuspidibus once
+76	32	other	After rediere. a faint stray mark (like a colon) stands before Interea: left out; the line is not indented, no paragraph. The draft's "I Interea" is Interea
+76	37	other	Margin letter F stands at the right beside line 34 (… ludi operam,)
+76	43	unclear	genus: the u is filled and looks like n (genns); read as genus
+76	46	other	Denique, ipsorum: the mark after Denique is read as a comma
+76	50	other	Ismaelem printed with a gap after the I (I smaelem): a gap inside one word, joined; a speck over the u of cui (cũi?) is not a tilde (cui needs none), left out. The draft dropped irritari (eo facto irritari; cui)
+76	51	unclear	impósi-: an acute-like mark over the o, where none belongs; a stray mark, left out
+76	54	other	Catchword oram at the foot left out without a row (the draft's row 51). The page ends mid-sentence (… ad Arabicam / oram on p. 67)
+76	54	other	Squeezes written apart in tightly set lines: deligitur, ex altera; ludi operam; teri tempus; carpique. Proinde (period read; set tight)
+76	3	abbrev	Recheck 2026-12-22 (page at 2x): each -que of the triage is printed -q. with the abbreviation's point and the sense runs on, so -que without a point stands: demq. Emmanueli (3), ædificationemq. adiuuaret (5), hastarumq. cuspidibus (28), irarumq. in Persidem (32), finitimasq. nationes (49), marisq. custodia (53). carpique. Proinde (54) is printed in full, carpique., with its own point before a capital: kept
+77	2	other	Running head "LIBEP. TERTIVS. 67" left out per brief (LIBEP. for LIBER, as on leaf 71); page 67 is printed correctly here. 50 text lines, no paragraph starts (no indent, no short line); margin letter A at the left beside line 1
+77	3	unclear	oram: a grave-like mark over the o (òram) and a speck over the m of Almeidam, where none belong; stray marks, left out
+77	4	abbrev	& written out as et (re,& boni → re, et boni); first on the leaf
+77	4	other	Line ends with a printed hyphen: ad-, factu-, de-, stru-, mi-, ar-, ob-, præcele-, o-, sacramen-, castigatio-, pro-, Albu-, diuer-, ari-, arent-. Without a hyphen (=): plu=, Abrahe=, frau=, appli=, impor=, cele=, fer=, exci=
+77	5	other	The draft regrouped the page's lines 1-9 (its rows 3-9 break at other words: adiuuandum-, fact- / urum, denuntiat- / ione, impe- / rauerit) and dropped words; every line here is the page's
+77	11	other	ipsis met printed with a clear space (ipsismet), kept as printed; a speck over the e of itaque (itaquè) is not an accent that belongs, left out. impetrasse: the first a is damaged and looks like q (impetrqsse)
+77	18	other	pęne printed with ę (pæne, as pæne lines 35 and 49), kept; seditionẽ → seditionem
+77	20	other	Margin letter B stands at the left beside line 18 (quippe, et ab infensis …)
+77	21	abbrev	-q. written out as -que (alendæq. → alendæque); also Regemq., diisq., lateq., minisq., regijsq., frequentiamq., idq. [Triage 2026-12-22: the -q. point is the abbreviation's, not a stop (L2 convention, as 41/39): written -que with no point wherever the sense runs on; kept only at carpique. Proinde (76/54), where it ends the sentence]
+77	21	fs	serendæ: read as ſ (no crossbar at 3x; sense discordiæ serendæ); the draft and OCR have ferendæ
+77	24	other	grauiter semet ipsum accusans: the draft dropped grauiter semet ipsum (constituit accusans)
+77	27	other	conflare: a gap inside the word (confl are), joined
+77	33	unclear	Low dots set tight against the next word, read as commas by the sense: mirus, præfectorum (line 22), subnixum, extremam (line 33), manauerit, perfidis (line 35), britatem, frequentiamque (line 51), Siquidem, paucis (line 51); religionem, (line 34) also
+77	37	other	Margin letter C stands at the left beside line 34 (nibus, minisque …); a speck before it. cũ → cum (tilde written out; also nostrã line 42, passuũ line 53)
+77	42	other	posita: in: a colon, clear at 3x (the draft's "in eam primum inijcit flammisidemde deinde" has voter insertions; the page prints flammas: deinde)
+77	43	other	Albuquercius, nequicquam Rege, regijsque.: the draft dropped nequicquam Rege
+77	48	unclear	difficilis: the l after c is broken, only part of it inked (diffic i'is); read as difficilis
+77	50	other	vna: a speck over the v, left out
+77	54	other	cętera printed with ę (cetera), kept. Catchword qûe. at the foot left out without a row; the page ends in arent- (que on p. 68)
+77	21	abbrev	Recheck 2026-12-22 (page at 2x): each -que of the triage is printed -q. with the abbreviation's point and the sense runs on, so -que without a point stands: alendæq. ar- (21), Regemq. præcele- (25), diisq. subnixum (33), lateq. manauerit (35), minisq. insuper (38), regijsq. / præmonitis (43), frequentiamq. perductæ (51), idq. perrarò (53). No change
+78	2	other	Running head "68 HISTORIARVM INDICARVM" left out per brief; p. 68 is book 3's last page, 49 text lines (the brief's count), no paragraph starts on it (no indent, no short line before a full one)
+78	3	other	Margin letter D stands at the right between text lines 1 and 2, nearer line 2 (que. … remi- / ge ac milite …): placed before line 2; an ink smudge, not a letter, stands beside line 1
+78	4	abbrev	-q. written out as -que (noctesq. → noctesque); also militesq., iamq., legesq., neq., vtriusq., præsidiumq. [Triage 2026-12-22: the -q. point is the abbreviation's, not a stop (L2 convention, as 41/39): written -que with no point wherever the sense runs on; kept only at carpique. Proinde (76/54), where it ends the sentence]
+78	6	abbrev	tilde written out: Turumbacũ → Turumbacum (also eũ, scutũ, reditũ, suũ, cũ, populũ, insontẽ, veniẽtes, nauiũ, Lusitanā, iterũ)
+78	6	wording	Turumbacum: the page prints Turumbacũ; the draft had Turumbacu
+78	8	other	Line ends with a printed hyphen: remi-, Geor-, quar-, cęso-, ape-, manipu-, or-, prę-, respne-, pa-, libe-, vr-, ira-, in-, incur-, pro-, profe-. Without a hyphen (=): opi= (nato), iacu= (lis), tan= (tum), Albuquer= (cius), impone= (ret), Na= (uarchi), transmit= (tunt), Baha= (reno)
+78	9	other	A speck like an apostrophe stands between nato and aduentu; not a letter, left out. The draft's "(aginari)" is the page's sagittarij
+78	10	abbrev	& written out as et (quinque & viginti → quinque et viginti); first on the leaf
+78	10	other	pręfecto and cęso- (cæsorum) printed with ę, kept as printed; the draft's inserted "que … cf" is not on the page
+78	11	unclear	equorumqué: an accent-like mark over the final e, where none belongs; a stray mark, left out (equorumque)
+78	15	other	superfuisset: the f's head sits low and its ascender is short, so it looks like t (supertuisset); read as the damaged f it is, with the voters (superfuisset)
+78	18	other	Draft line 16 doubled words ("ipse hortatores aderant ex iplc hortatores aderantiex"); the page prints them once: ipse hortatores aderant: ex altera
+78	21	wording	respne- (respne / ret): checked at 3x, the letter after p is shaped as n; the sense needs respue- (respueret). Read as printed. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): respne- → respue-
+78	22	other	discrimine: the long s is broken and looks like l (dilcrimine); read as ſ
+78	24	other	xa written {und:xa}: Maffei names no language (the Persian title shah); not inflected as Latin. in ijs printed with j
+78	29	wording	cæpta: the page prints cæpta; the draft had expta (voters capta / cœpta / cæpta)
+78	35	other	potestatem: the ſt is worn and looks like lt (poteltatem); read as ſt
+78	43	wording	cęcidit printed with ę (cecidit, from caedo, needs no æ); Cologne and Antwerp also print cæcidit. Read as printed. sagittariis printed with ii (the draft had sagittarijs)
+78	44	other	Sub: the S is broken at its top. cognitum,ab: the mark after cognitum is read as a comma
+78	39	other	Draft lines 35-38 regrouped otherwise than the page (insontem moved, "tali tempore" and "subita" dropped): the page's lines are insontẽ / Albuquercium … Ab / ijs tali tempore desertus … subita incur- / sione
+78	50	unclear	naues: the u is close in shape to n here (nanes?); read as u, the sense and the voters' reading
+78	51	other	repetijt printed with j (the draft had repetiit)
+78	52	other	Draft line 48 had voter insertions ("Hat", "K Socotoranis", "ltciudcfccilicnt"); the page prints: statim obsidio est; fugati denuo Fartaces; et Socotoranis, quòd iterũ defecissent,
+78	53	wording	nominę: a hook joined to the final e, shaped like the page's other ę (prę-, perducendę, cęcidit); nomine (ablative) needs no æ: a misprint, read as printed
+78	53	other	Below the last text line: LIBRI TERTII FINIS. (printer's mark, left out without a row, as on p. 29) and the catchword HISTO- (left out). The draft's row 50 (LIBRI TERTII FINIS.) gets no row; draft rows 1-49 = page lines 1-49
+78	53	other	Squeezes written apart in tightly set lines: opportuna loca, nouis commeatibus ex hostico, nuntii tristes, ad arma, effl agitantium is one word (a gap inside it)
+78	2	abbrev	Recheck 2026-12-22 (page at 2x): que. (2) is printed in full, que . (the end of arent-/que from p. 67), with a point before Albuquercius: kept. Each other -que is printed -q. with the abbreviation's point and the sense runs on, so -que without a point stands: noctesq. circuire (4), militesq. ad terrorem (5), sitiq. vrgeri (29), iamq. in eo (34), legesq. denuo (35), neq. id modo (39, after tunt.), vtriusq. pro- (43), præsidiumq. in summo (47). No change

@@ -1,0 +1,923 @@
+leaf	line	kind	ocr	voted
+303	0	margin	L.	
+303	1	margin	*	
+303	2	head	HISTORIA R V M	
+303	3	head	INDICARVM	
+303	4	head	LIB. QV INTVSDECIMVS.	
+303	5	text	ALIS viri ncce , ac neophytorum acerba vexatione	ALIS viri nece , ac neophytorum acerba vexatione
+303	6	text	commotis bonorum omnium animis , haud exigua Ipcs	commotis bonorum omnium animis , haud exigua spes
+303	7	text	aliunde rerum vtique lxtiorum affulfit. Maritimum eft	aliunde rerum vtique latiorum affulsit. Maritimum est
+303	8	text	oppidum Tanor /leucas vitra G oamcirc iter odoginta,	oppidum Tanor /leucas vitra Goam Goam circiter octoginta,
+303	9	text	cis Calecutum ad quindecim. eius oppidi Rex c Brach-	cis Calecutum ad quindecim. eius oppidi Rex e Brach-
+303	10	text	manarum ordine ac difciplina, cuiulmodi plcriq. Ma-	manarum ordine ac disciplina, cuiusmodi plerique. Ma-
+303	11	text	labaricx terra: funt Kegcsjin Lufltanum nomen a pue»	labaricx terræ: sunt Reges in Lufitanu nomen a pue-
+303	12	text	ritu valde propenfus, cum Cialenlis arcis praefedo Lu-	ritia valde propensus, cum Cialenlis arcis praesedo Lu-
+303	13	text	douico Xiralupo (quam arcem a Nonnio Pratoreex-	douico Xiralupo (quam arcem a Nonnio Prætore-
+303	14	text	firudam in limite Calccutano docuimus) amicitiam ac familiaritatem inierat .	exstructam in limite Calecutano docuimus) amicitiam ac familiaritatem inierat .
+303	15	text	Idem, Vincentium Francilcanum, GoaniEpifcopi comitem i & loanncm Soa-	Idem, Vincentium Francilcanum, Goani Episcopi comitem & Ioannem Soa-
+303	16	text	rium Cialenfcmantiflitem, ventitantes ad fe, libenter audiebat . horum praecipue	rium Cialenfcmantiflitem, ventitantes ad se, libenter audiebat . horum praecipue
+303	17	text	Rimulis difcudb torpore, baptizatus a boario, fufeeptus a Xiralupo, & Coimo	stimulis discusso torpore, baptizatus a Soario, fufeeptus a Xiralupo, & Cosmo
+303	18	text	Annio Guaeliore(qui tum forte Cocino rcdiens, Tanorc lalutandi cius caufa de*	Annio Quæstore qui tum forte Cocino rediens, Tanore salutandi eius causa de-
+303	19	text	lcenderat) loannis maxime nomen in gratiam Lulitani Regis dcfumpfit . Pau- c	fcenderat) loannis maxime nomen in gratiam Lusitani Regis dcfumpfit . Paulo- c
+303	20	text	lopolt, vxor quoque lacto fonte luftrata, item que e Cialenlis reguli prxfcdia	lopolt, vxor quoque sacro fonte lustrata, itemq que e Cialenlis reguli prxfcdia
+303	21	text	vnus, 8£ c Caimalibus leu dynaliis alter . verum hxc in occulto fiebant , ne quis	vnus, &£ e Caimalibus seu dynastis alter . verum hæc in occulto fiebant , ne quis
+303	22	text	grauior popularium motus exifteret ; atque adeo Rexipfe Tanoris, trina fila t	grauior popularium motus existeret ; atque adeo Rex ipse Tanoris, trina fila
+303	23	text	Brachmanicx fuperflitionis infignu, palam eccruiccgc(labat; cum tamen idem	Brachmanicæ superstitionis insignia, palam e ceruice; gestabat cum tamen idem
+303	24	text	ipfe, V inccntii patris munus, xncam icunculam Chriiti ad Crucem affixi, abdi-	ipse, Vincentij patris munus, æneam icunculam Christi ad Crucem affixi, abdi-
+303	25	text	tam toueret iniinu. fubhxc, neophytum Regem adilringcndx cum Lulitanis	tam foueret in sinu. sub, hæc neophytum Regem adftringendæ cum Lusitanis
+303	26	text	amicit ix caula, iiicclsit cupido regum ipforumvrbcm vitro adeundi Goam; 6C	amicitiæ ix causa, incessit cupido regiam ipsorum vrbem vitro adeundi Goam; &
+303	27	text	familiariter cum Prxtore SC cum Epilcopo colloquendi . id quo tutius faceret ,	familiariter cum Prætore & cum Episcopo colloquendi . id quo tutius faceret ,
+303	28	text	litteras ad yttumq.dat i vctullum fibiholpitium cficcum Lufitano genere : nu-	litteras ad vtrumque dat vetustum sibi hospitium esse cum Lusitano genere : nu-
+303	29	text	per etiam , illorum lacra (ibi SC vxori fufecpta . Valde le optare , fi per cos liceat ,	per etiam , illorum sacra sibi & vxori suscepta . Valde se optare , si per cos liceat ,
+303	30	text	ad maiorem percipiendum cius neceisitudinis frudum , dextraique iungendas,	ad maiorem percipiendum eius necessitudinis fructum , dextrasque iungendas,
+303	31	text	Goam venire . cfle prxterca , qux cum vtroque communicari vehementer ex-	Goam venire . esse præterea , quæ cum vtroque communicari vehementer ex-
+303	32	text	pediat. Eiufmodilirtcrisad vibem allatu, aduentus illius fama extemplo vulga-	pediat. Eiusmodi litteris ad vrbem allatis, aduentus illius fama extemplo vulga-
+303	33	text	ta nouo gaudio eundos arti-cit. prxdarum atque honorificum libi duccbant, lub	ta nouo gaudio cunctos affecit. præclarum atque honorificum sibi ducebant, sub
+303	34	text	nominis Lulitani tutela prxfidioquc latere quainplunmos ; SC Chnllianam rcli-	nominis Lusitani tutela præfidioque latere quamplurimos ; & Christianam reli-
+303	35	text	g 10 nem relidis patriis iiubus induillc haud ignobilem m iis locis Regem : atque,	gione 10 nem relictis patriis ritibus induifle haud ignobilem in iis locis Regem : atque,
+303	36	text	vt	vt
+303	37	margin	v	
+304	0	head	LIB. QVINTVSDECIMVS.	
+304	1	margin	l9j	
+304	2	text	A vt cupidititi cR fcrtne adiunda credulitas , vulgo ita differebant : Malabarici lic-	vt cupiditati est ferme adiunda credulitas , vulgo ita differebant : Malabarici lit-
+304	3	text	toris incolas omnes , viri huius exemplo atque audoritate, in Lulitanicam fidem	toris incolas omnes , viri huius exemplo atque auctoritate, in Lusitanica fidem
+304	4	text	brem effe venturos: fimul, affuturo propediem holpiti, quod genus honoris ha-	breui esse venturos: simul, assuturo propediem hospiti, quod genus honoris ha-
+304	5	text	beatur, exquirunt, fuper eadem re Praetor ipie confilmm aduocat. ciconfilio	beatur, exquirunt, super eadem re Praetor ipse confiliu aduocat. ei consilio
+304	6	text	interfuere deledi e nobilitate viri triginta : QnxAorcs regii tres : cuflos franci-	interfuere delecti e nobilitate viri triginta : Quæstores regii tres : custos franci-
+304	7	text	lcanorum ;S£ Goanus Epifcopus . Ambigebat Prxtor.vtrumaduenicntcm Ta-	lcanorum £ & Goanus Episcopus . Ambigebat aduenientem Ta-
+304	8	text	norium , qui apud 1‘uos nondum pro Chnftiano fe gereret , neque Brachmanicas	norium , qui apud suos nondum pro Chnftiano se gereret , neque Brachmanicas
+304	9	text	e collo deponeret lineas, Go x pro Chriftiano accipi ac tradari oporteret . ea de	e collo deponeret lineas, Goæ x pro Christiano accipi ac tractari oporteret . ea de
+304	10	text	re cu alia alii rogati cenlcrentjnegauit Epifcopus, ncophyto Rcgi, patriii in prx-	re cum alia alii rogati censerent negauit Episcopus, neophyto Regi, patrium in præ-
+304	11	text	ientia geffamen, aut vitio verti, aut fraudi effe debere, loiephii quoq. ab Arama-	fentia gestame, aut vitio verti, aut fraudi esse debere, Iosephum quoq. ab Arima-
+304	12	text	thia, quem iultum Iaera: teRcnturlitterx: itemque Nieodcmum. K Gamalielcm,	thia, quem iustum facræ: testentur littera: itemque Nicodemum. & Gamalielem,
+304	13	text	qua fide, qua probitate viros ; occultos Chnlti difcipulos fuiffe propter metum	qua fide, qua probitate viros ; occultos Christi discipulos fuisse propter metum
+304	14	text	ludxorum . eandem ob caulam, ipfolmct Apoltolos Chrilli, ante acceptam fpi-	ludxorum ob causam . eandem ipsos , ipfolmct Apostolos Christi, ante acceptam spi-
+304	15	text	ritus plenitudinem, ianuis claulisdies aliquot in eadem carnatione latuiffe . lam	ritus plenitudinem, ianuis clausis dies aliquot in eadem carnatione latuisse vero . iam
+304	16	text	vero, Diuum Scbaliianum, bellatorem illum ducemque fortilsimum , fulccpta	vero, Diuum Scbaliianum, bellatorem illum ducemque fortissimum , suscepta
+304	17	text	dudum Chriffiana religione, tamen R omano militari ornatu , vt nulla re prorliis	dudum Christiana religione, tamen R Romano militari ornatu , vt nulla re a cæteris
+304	18	text	acxtcrisdignofcipoffet, cuffodiasdilsimulantcr obire, & martyribus animos	dignosci, posset custodias dissimulanter obire, & martyribus animos
+304	19	text	^ addere iolitum , quoad coram ipfo Diocletiano demum aperiendi quis effet ,	^ addere solitum , quoad coram ipso Diocletiano demum aperiendi quis esset ,
+304	20	text	quem coleret , cui dies nodelque leruiret , prxclara lcle dedit occafio . S imili-	quem coleret , cui dies noctesque seruiret , præclara sese dedit occasio . S Simil-
+304	21	text	tcr, huic etiam Regi tam pio, nondum maturis ad ChriAum publice profitendum	iter, huic etiam Regi tam pio, nondum maturis ad Christum publice profitendum
+304	22	text	rebus, conccdendu aliquid ipatii, dii Naires ac proceres vitandae fcdirionis caufa	rebus, concedendum aliquid spatij, dum Naires ac proceres vitandae seditionis causa
+304	23	text	paularimabinlitafuperRitioncdiiicIlat. fuumeffe cuiufque rei tempus . id ex-	paulatim ab insita paularimabinlitafuperRitioncdiiicIlat. diuellat suum esse cuiusque rei tempus . id ex-
+304	24	text	ipc dandum vtique lapienti . fxpc , qua? patientia ac lenitate fanari negotia pof-	ipc dandum vtique lapienti . fxpc , quæ? patientia ac lenitate sanari negotia pof-
+304	25	text	fint, peruicacia 8C fefiinatione corrumpi . Hxc,8i in hanefententiam alia dixit	sint, peruicacia & festinatione corrumpi . Hæc & in hanc sententiam alia dixit
+304	26	text	Epifcopus , haud dubie beneuolentia in Regem, & quadam natura- bonitate pi o-	Episcopus , haud dubie beneuolentia in Regem, & quadam naturæ- bonitate prouectus :-
+304	27	text	nedus: nec fatis animaduertens, quantum inter habitum nationis , 8i fvmbola re-	nec fatis animaduertens, quantum inter habitum nationis , & symbola re-
+304	28	text	ligionis interiit . Vicit tamen audontas Pont ificis, inquc citis lcntenuam Prxtor	ligionis intersit . Vicit tamen auctoritas Pontificis , inque eius sententiam Prætor
+304	29	text	Si reliqui frequentes iere . ConfeRim loannes Lupus cu odo biremibus , St ido-	& reliqui frequentes iere . Confestim loannes Lupus cum octo biremibus , & ido-
+304	30	text	neo commeatu ,mi(Tus ad Regem aduchendum; in ipfo Tanoris aditu anchoras	neo commeatu missus ad Regem aduehendum; in ipso Tanoris aditu anchoras
+304	31	text	iacit, deque luo appulfu facit eum per nuntios certiorem. i!le, fofpitCm gratula-	iacit, deque suo appulsu facit eum per nuntios certiorem. , sospitem gratula-
+304	32	text	tus accefium, ad profedionem extemplo lc comparat . id vbi cognitum in vibe,	tus accessum, ad profectionem extemplo se comparat . id vbi cognitum in vrbe,
+304	33	text	propinqui, 8 t primores , ac prxeipue B rachman x circuli Aunt Regem ; monent y	propinqui, & primores , ac præcipue B Brachmanæ circuli Aunt Regem ; monent y
+304	34	text	„ orant , obfecrant , nc regnum line caufa dclcrat j ne caput fuii peregrinx Si igno-	„ orant , obsecrant , ne regnum fine causa deserat ne caput suum peregrinæ & igno-
+304	35	text	tx committat genti: ne lefe vetuffilsimis ceremoniis prxditumauguAumque,	tæ committat genti: ne sese vetustissimis ceremoniis augustumque,
+304	36	text	profana 8£ impuracontagionecontaminct. Ea monita prccefque obfirmato ad	profana & impura£ contagione. Ea monita precesque obfirmato ad
+304	37	text	iter animo cum loannes alpcrnaretur; enimucro illi acrioribus remediis opus effe	iter animo cum Ioannes aspernaretur; enimuero illi acrioribus remediis opus esse
+304	38	text	conRituunt : fadaconlpiratione, cultodibufque ad portas adhibitis. Regem m	constituunt : facta conspiratione, custodibusque ad portas adhibitis. Regem in
+304	39	text	arcem includunt triplici circundatam muro . neque tamen idcirco ille de lenten-	arcem includunt triplici circundatam muro . neque tamen idcirco ille de senten-
+304	40	text	tia dcmoucrifc eff paffus .node concubia, folus, rcuinda capillis in ipfo vertice,	tia demoueri se est passus .node concubia, solus, reuincta capillis in ipso vertice,
+304	41	text	quam dicebamus, effigie Chrifti, cuius opem fubinde implorabat ; liibitariam re-	quam dicebamus, effigie Christi, cuius opem subinde implorabat ; subitaria re-
+304	42	text	flem ,prxligaco quod fors obtulerat adunco ceruicomu, retinaculi caufa in pin-	stem præligato quod fors obtulerat adunco cerui, cornu retinaculi causa in pin-
+304	43	text	nas iacit : coque adminiculo inliimmumcuadit. inde tran flato in partem alteram	nas iacit : coque adminiculo in. inde euadit.inde flato in partem alteram
+304	44	text	vinculo , fufpenfus manibus ad ima fele demittit . ita , feptum vnum atque alteru	vinculo , suspensus manibus ad ima sese demittit . ita , septum vnum atque alteru
+304	45	text	felici aufutranfgrcffus ; in tertii delcenfu , quod altitudinem moeniii re Ais haud	felici ausu transgressus ; in tertii delcenfu , quod altitudinem mænium restis restis haud
+304	46	text	xquarct, cx interuallo dclilicns, caput Si alterum Ixfit crus, inde ad ltationem L u	æquaret, ex interuallo dclilicns, caput & alterum læsit crus, inde ad stationem L L
+304	47	text	fitanorum xgre progreffus , in afcenfu fcaphx, tumentibus aquis p xn e fubmer-	ufitanoru ægre progressus , in ascensu scapha, tumentibus aquis p pæne submer-
+304	48	text	gitur . Hifcc defundus periculis, ad naucs denique magna omnium gratulatio-	gitur . Hisce defunctus periculis, ad naues denique magna omnium gratulatio-
+304	49	text	ne perucnit . Vixdum in Prxtoriam erat acceptus , cum cius cognito difceffu	ne peruenit . Vixdum in Prætoriam erat acceptus , cum eius cognito discessu
+304	50	text	oppidani ad littus accurrunt: 1'uppliccs tendunt ad illum manus; cadttn qua: pati	oppidani ad littus accurrunt: supplices tendunt ad illum manus; eadem quæ: pati
+304	51	text	lo ante , cum lacrym isobtcAantur . quos ille partim pr x lenti largitione, partim	lo ante , cum lacrymis isobtcAantur . quos ille partim pr x lenti largitione, partim
+304	52	foot	celeris	
+305	0	head	i9 6 HISTORI ARV M INDICARVM	
+305	1	text	celeris reditus promifsionc folatus, familiaribus paucis adfutnptis Goamirc per- q	celeris reditus promissione solatus, familiaribus paucis adsumptis Goam ire- q
+305	2	text	rexit. Propius ad infulam accedenti, prxfcdus vrbis brancifcus Lima in ipfo	rexit. Propius ad infulam accedenti, præfectus vrbis Franciscus Lima in ipso
+305	3	text	portus ore cum fplendido comitatu , Si fulgentibus vndique lcnco vcrficolorc	portus ore cum splendido comitatu , & fulgentibus vndique serico versicolore
+305	4	text	catunbus ac lembis, obuiam fit . Ad mutuum conlpci9um, vtriiiquc tubae tibix-	caturibus ac lembis, obuiam fit . Ad mutuum conlpci9um, vtrinque tubae tibiæ-
+305	5	text	quc, ac tympana pcrllrcpunt . Confueta dcin lalutationc accepta rrdditaque	que, ac tympana perstrepunt . Consueta dein salutatione accepta redditaq
+305	6	text	Kcxad impolitam littoniuburbanain Antonii Pertonx villam , regio lnltrudam	Rex ad impolitam littori suburbanam Antonii Personæ villam , regio instructam
+305	7	text	apparatu , deducitur . ibi nodem exegit . Pollcra luce , H ilpanicnfi decorus ha-	apparatu , deducitur . ibi noctem exegit . Postera luce , H ilpanicnfi decorus ha-
+305	8	text	bitu 8 i aureo torque , pari frequentia, nec fine horrilono toimcntoruin fragore	bitu as & aureo torque , pari frequentia, nec fine horrisono tormentorum fragore
+305	9	text	ad vrbem clafle prouchitur . lpliim 1’rxtorcm in arcis mole prxftolamcm; para-	ad vrbem classe prouchitur . ipsum Prætorem in arcis mole præstolantem; para-
+305	10	text	tos item ciues populuquc ; llruftam lumma ratione pompam offendit.cius pom-	tos item ciues populumque ; structa summa ratione pompam offendit.eius pom-
+305	11	text	px ordo traditur talis . Ad portam qua intrandum erat. Lima prxfcdus m ar-	pa ordo traditur talis . Ad portam qua intrandum erat. Lima præfectus in ar-
+305	12	text	gentea lance claues vrbis tenebat; hoipiti Regi more maiorum oticrendas, adlla-	gentea lance claues vrbis tenebat; hospiti Regi more maiorum offerendas, -
+305	13	text	b mt decuriones auratis baculis hololer icam o (Irinam attollentes vmbellam , fim-	adstabant decuriones auratis baculis holosericam holosericam o ostrinam attollentes vmbellam , sim-
+305	14	text	briis e cocco retorto pendentibus. Viam que reda vocatur, & przter Saba unas	briis e cocco retorto pendentibus. Viam que recta vocatur, & præter Sabaianas unas
+305	15	text	xdes ad templum fert maximum, probe purgatam , aqua confperliim , vitentiq.	xdes ad templum fert maximum, probe purgatam , aqua confperliim , virentique.
+305	16	text	liratam mneo, parietibus ex vtraque parte prcuolo textili & varia pidura mreu-	stratam iunco, parietibus ex vtraque parte pretioso textili & varia pictura nite-
+305	17	text	tibus; clerici Si iodalitia lacracum infulis Si infignibus tcligionum, longo agmitie	ntibus; clerici & fodalitia sacra cum infulis & insignibus religionum, longo agmine
+305	18	text	inlcderant.poliremus omnium erat Epilcopus, maioris formzbaiulans Crucem.	insederant postremus omnium erat Episcopus, maioris formæ baiulans Crucem.
+305	19	text	Rex vrbem mgrelTus, cum extera lxrus gratulatione, tum in primis honore cla- E	Rex vrbem ingressus, cum cætera lætus gratulatione, tum in primis honore cla- 251
+305	20	text	uium; lub umbella cunctabundus incelsit, adeo conferta occurLntium ac dedu-	uium; sub umbella cunctabundus incessit, adeo conferta occurLntium ac dedu-
+305	21	text	centium multitudine (cum interim e luperionbus locis alu fpcdarcur plurimi)	centium multitudine (cum interim e superioribus locis alij fpcdarcur plurimi)
+305	22	text	vti alidotibus , vmbellam antecedenti honoris caula Prxtori, magno labore iub-	vti a lictoribus , vmbellam antecedenti honoris causa Prætori, magno labore sub-
+305	23	text	moueretur. Vbiad Epilcopum acccfsit Rcx, folemmab eo precatione lultia-	moueretur. Vbi ad Episcopum accessit Rex, solemni ab eo precatione lustra-
+305	24	text	tus. Crucem venerabundus ampleditur, pendentis Chrilti lignum cxolculatiir :	tus. Crucem venerabundus amplectitur, pendentis Chrilti lignum exosculatur :
+305	25	text	dem templum intrat, fufilque rite precibus, ad pridianum holpitium eques eo-	dein templum intrat, fufilque rite precibus, ad pridianum hospitium eques eo-
+305	26	text	dem ltudio Si comitatu reducitur, exceptus dcin a Prxtorc quamapparatilsimis	dem studio & comitatu reducitur, exceptus dein a Prætore quam apparatissimis
+305	27	text	cpulis, arcano colloquio tempus ac locum petit . confcliim vacua pars fada Prae-	epulis, arcano colloquio tempus ac locum petit . confestim vacua pars facta Prae-
+305	28	text	torii, ad colloquium Epilcopus, 8i nonnulli theologi nominatimadfciti, acprz-	torii, ad colloquium Episcopus, & nonnulli theologi nominatim, adsciti ac præte-
+305	29	text	ter holce Lima vrbis Prxfedus,$i Francilcus Aluarus 'a Iceretis, Si regiiquosdi-	r hosce Lima vrbis Præfectus & Franciscus Aluarus 'a secretis, & regij quos dixi-
+305	30	text	xi Quxitorcs,8i Gaipar Nonnius interpres. Coram eo conlcffu Rex omnem lui	Quxitorcs,8i & Gaspar Nonnius interpres. Coram eo consessu Rex omnem fui
+305	31	text	de religione confilii rationem expoliiit . S ibi, poReaquam, lingulari Dei benefi-	de religione consilii rationem expoliiit . Sibi , posteaquam, singulari Dei benefi-
+305	32	text	cio caligine difculTa, de tenebrarum profundo in lucem fapiennx ac ventatis c-	cio caligine discussa, de tenebrarum profundo in lucem sapientiæ ac veritatis e-
+305	33	text	merfent, nihil xque in votis fuilTc, aut cffc; atque vt populares luos non lolum,	merserit, nihil æque in votis fuilTc, aut esse; atque vt populares suos non solum,
+305	34	text	ied vicinos quoq. Reges ac Principes Chnfto conciliet; cundifquedc luo(quod F	sed vicinos quoq. Reges ac Principes Christo conciliet; cunctisque de suo quod
+305	35	text	aiunt) lumine lumen accendat . Verum lenitate opus cITc: qux nifi tempus ac	aiunt) lumine lumen accendat . Verum lenitate opus : quæ nisi tempus ac
+305	36	text	ipatium datum fit, conltarc non posfit; vfqueadeo Malabaricam gentem luas	spatium datum fit, constare non possit; adeo Malabaricam gentem fuas
+305	37	text	ampledi ac fouere, alienas horrere atque auerfari leges ac ceremonias: adeo aui-	amplecti ac fouere, alienas horrere atque auersari leges ac cæremonias: adeo aui-
+305	38	text	tis erroribus ac fuperfiitionibus captam atq. implicatam teneri . interca libi Chri-	tis erroribus ac superstitionibus captam atq. implicatam teneri . interea sibi Chri-
+305	39	text	ltura eiufque prxeepra penitus hxrcrc in mcdullis, eius rei Deu 8 t confcientiam	ltura eiusque præceptam penitus hærere in medullis, eius rei Deum 8 & conscientiam
+305	40	text	teftes inuocat . fimul, ad certamina, vbi res tulerit, pro Chrifti nomine fubcunda	testes inuocat . simul, ad certamina, vbi res tulerit, pro Christi nomine subeunda
+305	41	text	lacrolimdo Chrilinatc confirmari le poltulat . Ad ea Prxtor, 8 £ Epifcopus. col-	lacrolimdo Chrismate confirmari se postulat . Ad ea Prætor, & £ & Episcopus. col-
+305	42	text	laudata viri pietate, cum experiendi gratia dicerent, latius videri fibi, Rcgcm, ad	laudata viri pietate, cum experiendi gratia dicerent, satius videri sibi, Regem, ad
+305	43	text	exteros permouendos , Chriltianum lcle fateri palam ; 8i opediuina prxfidio-	cæteros permouendos , Christianu sese fateri palam ; & ope diuina præfidio-
+305	44	text	que magis quam humana prudentia vel dexteritate confidere; multo plus vni-	que magis quam humana prudentia vel dexteritate confidere; multo plus vni-
+305	45	text	ucrfx genti exemplo fadifq. quam arce ac fimulatione Si occultis hortationibus	uerfæ genti exemplo factisq. quam arte ac simulatione & occultis hortationibus
+305	46	text	profuturum; Rex magna rurlum pericula, magnos rerum motus obtendere, in-	profuturum; Rex magna rursum pericula, magnos rerum motus obtendere, in-
+305	47	text	ter extera incommoda, fratrem libi e fle xmuluin regni , prxpotcntis dvnaltx	ter cætera incommoda, fratrem sibi esse fle æmulum regni , præpotentis dynastæ
+305	48	text	vicinis opibus Si fauore fubmxum. haud fine caula vereri lc, nc fi noua, Si pere-	vicinis opibus Si fauore fubmxum. haud fine causa vereri se , ne si noua, & pere-
+305	49	text	grina obtrudenda religione , populorum atumigrauius offendantur, eorum alie-	grina obtrudenda religione , populorum animi grauius offendantur, eorum alie-
+305	50	text	nationem ille luam occationem putet , Lulitanis paululum modo txipeciarene	nationem ille fuam occasionem putet , Lusitanis paululum modo txipeciarene
+305	51	foot	grauc	
+306	0	text	L1B. QVINTVSDECIMVS. 197	L1B. &. 197
+306	1	text	^ graue fit. Si vitafuppetat; domefticas pariter & publicas res ita fc Deo adiuuan-	^ graue fit. Si vita vitafuppetat; domesticas pariter & publicas res ita se Deo adiuuan-
+306	2	text	te compofiturum , vt quar nunc temporis caula corde tacitus premat, ea polimo	te compositurum , vt quæ nunc temporis causa corde tacitus premat, ea polimo
+306	3	text	dum vultu, ficrmone , rebus denique ipfis tuto poisit expromere . Aducrlc.s l: xc	dum vultu, sermone , rebus denique ipsis tuto possit expromere . Aduersus hæc: xc
+306	4	text	vitra tendere, neque Pntori, neque confiliariisvilum . ita, re iiifedadilccfliim	vitra tendere, neque Prætori, neque consiliarijs visum . ita, re infecta
+306	5	text	ell. 1’eori'um dcin 1'upcr iacramento Confirmationis a Praetore contuitus Epiico-	est. 1’eori'um dein super sacramento Confirmationis a Praetore confultus Episco-
+306	6	text	pus, nequaquam negandum enixe petenti relpoiiditi eodemque approbante Prc-	pus, nequaquam negandum enixe petenti respondit eodemque approbante Prc-
+306	7	text	. tore , poltridie lplemct in priuato lacello, neophytum , paucis adhibitis teitibus	. tore , postridie ipsemet in priuato lacello, neophytum , paucis adhibitis teitibus
+306	8	text	ne rumor manaret, iotemni ritu ad ludam Iphitidem inunxit, ab eo myfterio Rex	ne rumor manaret, iotemni ritu ad luctam spiritalem inunxit, ab eo mysterio Rex
+306	9	text	nouis dem prom&is optuna lpc tum Epticopum , tum ceteros omnes impleuit.	nouis dein promissis optima spe tum Episcopum , tum ceteros omnes impleuit.
+306	10	text	Decem ferme dies Goi inholpitiolubftitit . omnes hi dies Lufitano populo	Decem ferme dies Goe in hospitio substitit . omnes hi dies Lusitano populo
+306	11	text	geniales ac fefti fuere . e eundis xdiumiacrarum turribus campanum aes quam	geniales ac festi fuere . e ædium sacrarum turribus campanum aes quam
+306	12	text	ciutilsimo pullu dies nodclque pcrlonuit . Exhibitiludi, taurorumcjue venatio;	citatissimo pulsu dies noctesque personuit . Exhibitiludi, taurorumque venatio;
+306	13	text	accedere armatae libationes &. Indicat , Si Aegyptiacae ; mimi , ianniones. Si pc-	accessere armatae saltationes &. Indicæ , & Aegyptiaca ; mimi , sanniones. & pe-
+306	14	text	toriftx, quaeque alia effulte laetitia: fignaliint: itemquead Numidarumconfue-	toristæ, quaeque alia effusæ lætitiæ: signa: sunt itemque consuetudinem-
+306	15	text	tudinctn editu equcftris pugnae fimulucraj in quibus expeditos equites, vano di-	edita equestris pugnae simulacra in quibus expeditos equites, vario di-
+306	16	text	(tindos ornatu, arundinum laculis inter le decertare mos eft. Inter qux reuoca-	stinctos ornatu, arundinum iaculis inter le decertare mos est. Inter quæ reuoca-
+306	17	text	tus domcUicorum epidolis prccibuique R ex, proficilccndi veniam petit . Mul-	tus domesticorum epistolis prccibuique Rex , proficiscendi veniam petit . Mul-
+306	18	text	2 tum illi a Praetore bombycina: vellis, multum gofsipim famulis in dilcelTu do-	2 Multum illi a Praetore bombycina: vestis, multum gossipinæ famulis in discessu do-
+306	19	text	natum. omnigenerc honoris 8i officii cultus, multo quam ante Lulitanis annuor	natum. genere honoris & officii cultus, multo quam ante Lusitanis amicior
+306	20	text	& obltridior abiit . Hancnos rei getii leriem cum ex aliis audoribus nnniuie	& obltridior abiit . Hancnos nos rei gestæ seriem cum ex aliis auctoribus minime
+306	21	text	fpernendis ,tum veroexipfiulmct Epilcopi Goani litteris haufimus , adCatha-	spernendis ,tum vero ex ipsiusmet Episcopi Goani litteris hausimus , ad Cathari-
+306	22	text	rinam Lu litam a: R eginam datis . quibus nuntiis mirum io modum litus I oan-	nam Lu Lusitaniæ a: R Reginam datis . quibus nuntiis mirum in modum lætus I Ioa-
+306	23	text	nes Rex, Tanorijconuerfionem vnacum AmoniiCriminalis exitu gloriolo, non	nnes Rex, Tanorij conuersionem vna cum Antonij Criminalis exitu gloriolo, non
+306	24	text	modo Lufitaniatotaprxdicandamcurauitjfcd etiam Romae Pontificatum in-	modo prædicandam curauit sed etiam Romae Pontificatum in-
+306	25	text	eunti lulio ii). per Alphonfum Alcncaftrium oratorem filii diligenter cxpofuit .	eunti lulio ii). per Alphonsum Alcncaftrium oratorem filii diligenter cxpofuit .
+306	26	text	qu® res, ingenti plaulu, per eos ipfos dies refurgente Britannia quoque (pcrlti-	quæ® res, ingenti plausu, per eos ipsos dies resurgente Britannia quoque (pcrlti-
+306	27	text	tidet vtinam)bonorii ac hdcliu vbiq. gaudiacumulauit. Sunt qui totam eam con-	tidet vtinam bonorum ac fidelium vbiq. gaudia cumulauit. Sunt qui totam eam con-
+306	28	text	uerfionem, captandi Lufitanoru gratiae , in tempus ab R ege baibaro fu tam pu-	uersionem, captandæ Lufitanoru gratiae , in tempus ab Re Rege barbaro fu fictam pu-
+306	29	text	tcnt, co maxime argumento, quod domu icuedus, promitti non prxliitit. Mihi,	tent, co maxime argumento, quod domu reuectus, promissa non præftitit. Mihi,
+306	30	text	ehcufpedis rebus omnibus, verilimilius videtur, metu potius quam perfidia neo-	circumspectis rebus omnibus, verisimilius videtur, metu potius quam perfidia neo-
+306	31	text	phytum i liifceptoconfilio dclfitiffciprylcrtim quod alioquiu Si iplc contradam	phytum a i liifceptoconfilio præfertim quod alioquin & ipse contracta
+306	32	text	cum Lufitams amicitiam egregie coluit, SCluccelTor eius hodie lelc praeclare in	cum Lusitanis amicitiam egregie coluit, & successor eius hodie sese praeclare in
+306	33	text	cofdcm animatum offendit. Citca idem tempus, extorres patria dynalli alii	cofdcm animatum ostendit. Circa idem tempus, extorres patria dynastæ alii
+306	34	text	duo, cum ad Lufiunamconfugittentopem , tenera itate vteiquc, ad Chriltum	duo, cum ad Lusitanam confugissent opem , tenera ætate vterque, ad Christum
+306	35	text	C adiundi, atque a Pricore Societati I E i> V in dtfciplinam dati . Trichinama-	adiuncti, atque a Prætore Societati I IE i> V in disciplinam dati . Trichinama-
+306	36	text	lo inliilx alter, qui Ceilano adiacet; alter Maldiuis, quatum de regione ac natu-	lo infulæ alter, quæ Ceilano adiacet; alter Maldiuis, quarum de regione ac natu-
+306	37	text	ra liipra docuimus, imperabat . Ac Trichinamalio quid pollca contigerit, incer-	ra supra docuimus, imperabat . Ac Trichinamalio quid postea contigerit, incer-
+306	38	text	tum . Maldiuanus, duda in matrimonium nobili virgine Lufitana; exfuladhuc,	tum . Maldiuanus, ducta in matrimonium nobili virgine Lusitana; exsul,
+306	39	text	8C regno luperltes. Cocini extremam xtatem degit uiglorius. cius maximus natu	adhuc & regno superstes. Cocini extremam ætate degit inglorius.eius. cius maximus natu
+306	40	text	filius , Erancilcus nomine , prilfanti indole & humanitate adolcfccns, nuper, cu	filius , Franciscus nomine , prilfanti indole & humanitate adolescens, nuper, cum
+306	41	text	in Lufitamam ad Philippum Regem luis ac patriis de rebus veniflet i per nodem	in Lusitaniam ad Philippum Regem suis ac patriis de rebus venisset per noctem
+306	42	text	ignotus Olifipone, a ficariis conrrada ex occurlu rixa, magno bonorum dolo-	ignotus Olisipone, a ficariis contracta ex occursu rixa, magno bonorum dolo-
+306	43	text	re peremptus eft . Citcrum intereas quas dixi conuerfioncs.confeda iam su-	re peremptus est . Cæterum inter eas quas dixi conuersiones confecta iam æt-
+306	44	text	te Garzias Prxtor , annolecuh huius vndequinquagefimo fupremum obierat	ate Garzias Prxtor , anno seculi huius vndequinquagesimo supremum obierat
+306	45	text	diem; pacatam nadus quidem ille prouiociam , veruncamen de Lufitana rc inter	diem; pacatam nactus quidem ille prouinciam , veruntamen de Lusitana re inter
+306	46	text	iptam paccin egregie meritus, quippe imminutam variis cafibus claficm, rofiratis	ipsam pacem egregie meritus, quippe imminutam variis casibus claficm, rostratis
+306	47	text	editoribus ad quatuordccim cum cura iiipplcuerat . iiilphurei pulueris in vibe	celsioribus ad quatuordecim cum cura suppleuerat . sulphurei pulueris in vrbe
+306	48	text	Goa mftuuerat officinas . Lufitanici ditionis oppida & propugnacula cunctis	Goa instituerat officinas . Lufitanicæ ditionis oppida & propugnacula cunctis
+306	49	text	ad tolerandum bellum rebus inllruxcrat. inchoatam a Caltuo Dienfis arcis xdi-	ad tolerandum bellum rebus instruxerat. inchoatam a Caltuo Diensis arcis ædi-
+306	50	text	licaiiqnLtn, ex ctus commentariis ac dellinationc promonens: multas ab eodem	ficationem, ex eius commentariis ac destinatione promouerat: multas ab eodem
+307	0	head	198 HISTORIARVM INDICARVM	
+307	1	text	ob negotia bellica relidas in fufpenfo lites & controucrfias, attenta 8C xquabili g	ob negotia bellica relictas in suspenso lites & controuersias, attenta & æquabili g
+307	2	text	iurilditiione deciderat . In Garzix locum Georgius Capralius e regio codicil-	iurilditiione deciderat . In Garziæ locum Georgius Capralius e regio codicil-
+307	3	text	lo 1'uffeflus. oppido Bazaino tum praeerat : vir & bello drcnuus,& pietatis laude	lo suffectus. oppido Bazaino tum praeerat : vir & bello drcnuus,& & pietatis laude
+307	4	text	prxccllens. Hoc rerum Indicarum datu, Brafilicx quoque lylux ac dumeta	præcellens. Hoc rerum Indicarum datu, Brafilicæ quoque syluæ ac dumeta
+307	5	text	paulatim interlucari ac fubigi expta . Societati I E S V id item onus impolitum»	paulatim interlucari ac subigi capta . Societati I E IESV V id item onus impositum-
+307	6	text	cum id ipfum Francifeani lam ante fratres aliquot , Italici maximegci.eris , forti	cum id ipsum Franciscani iam ante fratres aliquot , Italici maxime generis , forti
+307	7	text	magis animo quam profpero euentu tentaflent. Namque ante pai tam e tus luigu x	magis animo quam prospero euentu tentaflent. Namque ante pai partam e eius linguæ x
+307	8	text	notitiam, vnusex iis intraiedu fluminis ignotifubmerfus, celebre illi ab ic nome	notitiam, vnus ex iis in traiectu fluminis ignoti submersus, celebre illi ab se nome
+307	9	text	dedit . Fratris flumen exinde appellatum. reliqui, fubito coortis inaducnas Bra-	dedit . Fratris flumen exinde appellatum. reliqui, subito coortis in aduenas Bra-
+307	10	text	filiis/mtcrempti. Succe Here igitur e Societate primi omniu lex,- loannes Azpil-	filijs. Succe Successere igitur e Societate primi omniu sex,- loannes Azpil-
+307	11	text	cueta Nauarrus , Antonius Pireus , Lconardus Nonnius, Didacus Iacobzus, 3C	cueta Nauarrus , Antonius Pireus , Leonardus Nonnius, Didacus Iacobzus, 3C
+307	12	text	Vincentius Rhotcrigius Lufltani. R edor iis additus item Lufitanus , Lir, ma-	Vincentius Rhoterigius Lusitani. Rector iis additus item Lusitanus , Emmanuel, Em-
+307	13	text	nne! Nobrega , praedanti virtute ac lapientia vir. Thotnam lequcbantur So-	manuel! Nobrega , praedanti virtute ac sapientia vir. Thoma sequebantur So-
+307	14	text	iitm, qui primus omnium Prxtor ea littora petiit. Brafiliam attigere ineunte A-	iitm, qui primus omnium Prætor ea littora petiit. Brasiliam attigere ineunte A-
+307	15	text	prili menle , anno poli Chrillti natum MDXL IX j cum ante duos circiter men-	prili mese , anno post Christum natum MDXLIX IX cum ante duos circiter mes-
+307	16	text	lcs OlifiponefoluilTent . Nauigationefunt vfi admodum lacta, vcntilqucadeo	es Olisipone soluissent . Nauigatione vsi admodum læta, vcntilqucadeo
+307	17	text	fecundis atque ferentibus, vti exptis illorum adefle Deum, haud obfcure appa-	adeo fecundis atque ferentibus, vti cæptis illorum adesse Deum, haud obscure appa-
+307	18	text	reret . Paucartum Lufitanicigeneris erant in iis regionibus, ac vixdum inchoa- E	reret . Paucæ tu Lusitanici generis erant in iis regionibus, ac vixdum inchoatæ- E
+307	19	text	tx colonix , feu prxfcdurx . antiquifsima omnium , 8 i ab Acquarore in meri-	tx præfecturajan , seu prxfcdurx . & omnium , 8 & ab Aequatore in meri-
+307	20	text	diem prima, Itamaraca dicebatur. alteram Pcrnambucum, tertiam Illcos, quar-	diem prima, Itamaraca dicebatur. alteram Pernambucum, tertiam Illeos, quar-
+307	21	text	tam ( Capralis quondam appulfu prxnobilem) Portum fecuru j extremam a San-	tam ( Capralis quondam appulsu prænobilem) Portum fecuru extremam a San-
+307	22	text	do V incentio nominauerant . iplorum vero incolarum, nulli pagi, nulla oppida	cto V Vincentio nominauerant . iplorum vero incolarum, nulli pagi, nulla oppida
+307	23	text	vrbefuc. difperfis(vtifupradidumcft)mapalibus habitabant, iedem pabulira-	vrbesue. mapalibus habitabant, sedem pabuli-
+307	24	text	tionc mutantes Nomadum in morem :iidcmque ab externis alieni commerciis ,	ratione mutantes Nomadum in morem ijdemque ab externis alieni commerciis ,
+307	25	text	K infandis epulis adfueti , paucos aduenas 81 imperitos regionum, haud fine cau-	& infandis epulis adsueti , paucos aduenas & imperitos regionum, haud fine cau-
+307	26	text	la terrebant. Solacomitclque ad villam quam vocant Veterem deiccnfionc fa-	sa terrebant. Sofa comitesque ad villam quam vocant Veterem deiccnfionc fa-
+307	27	text	da, inllrudo agmine, Chridianx religionis infigniaprxfcrentes, puro 81 aper-	cta, instructo agmine, Christianæ religionis insignia, præferentes puro & aper-
+307	28	text	to loco prxcella Crucis trophxa gratulabundi condituunt . Ibi rn^nfis ferme	to loco præcelsa Crucis trophæa gratulabundi constituunt . Ibi mensis ferme
+307	29	text	vnius fuit mora, dum variis artibus conciliantur animi barbarorum, 8i idoneus	vnius fuit mora, dum variis artibus conciliantur animi barbarorum, & idoneus
+307	30	text	in vicino litus exquiritur nouarvrbi condcndx, cui deinde Saluatoris nomen	in vicino situs exquiritur nouæ vrbi condendæ, cui deinde Saluatoris nomen
+307	31	text	inditum ed . Nec vani fuere conatus . 8 C pax cum accolis inita , Bi fpatium xdi-	inditum est . Nec vani fuere conatus . 8 & pax cum accolis inita , & spatium ædi-
+307	32	text	ficationi defignatum duobus circiter padiium millibus a V ctcrcuilla . inde Lufi-	ficationi designatum duobus circiter padiium millibus a V ctcrcuilla . inde Lusi-
+307	33	text	tanx multitudini (aliquot exceptis , quibus priorem fedem mutare non placuit)	tanæ multitudini (aliquot exceptis , quibus priorem sedem mutare non placuit)
+307	34	text	in cxdi udionem arex diuiduntur . Patres, fada optione , locum domicilio de- p	in cxdi exstructionem areæ diuiduntur . Patres, facta optione , locum domicilio delegere- p
+307	35	text	legere, vbi MARI AE Virginis adiutricis templum hodie cernitur . id tem-	legere, vbi MARIAE Virgi Virginis adiutricis templum hodie cernitur . id tem-
+307	36	text	plum abiifdem conditum ed ingenti labore: fiquidem populo domibus priuatim	plum ab ijsdem conditum est ingenti labore: siquidem populo domibus priuatim
+307	37	text	excitandis , 8 i cingenda raptim vrbe, dies nodefquc occupato , aquari lignar ique	excitandis , 8 & cingenda raptim vrbe, dies noctesq occupato , aquari lignarique ique
+307	38	text	ipfimct, ac proximis e montibus materiam fuis humeris baiularc cogebantur .	ipfimct, ac proximis e montibus materiam suis humeris baiulare cogebantur .
+307	39	text	Accedebat extrema propemodum egefias in ignoto incuftoquc folo ; nulladti in	Accedebat extrema propemodum egestas in ignoto incultoque solo ; nulladum in
+307	40	text	eorum vidum aut cultum ab Rege decreta pecunia . excalceati , ac feminudi, x-	eorum victum aut cultum ab Rege decreta pecunia . excalceati , ac seminudi, æ-
+307	41	text	du 81 Iole torridi, quotidianum obibant opus. nec raro, plane omnibus defedi ali-	stu & sole torridi, quotidianum obibant opus. nec raro, plane omnibus defe & i ali-
+307	42	text	mentis, cibaria olfiatim emendicabant euentu vario, quippe cum alii fibi quoque	mentis, cibaria ostiatim emendicabant euentu vario, quippe cum alii sibi quoque
+307	43	text	angullam ede domi rem dicerent j alii commoti mifencordia, ex eo quod liippc-	angustam esse domi rem dicerent alii commoti misericordia, ex eo quod suppetebat libera-
+307	44	text	tcbatliberaliter impertirent, ciulmodi inopia conflidatis, ad extremum Prxtor	liter impertirent, ciulmodi inopia conflictatis, ad extremum Prætor
+307	45	text	modicum quid, elcemolyn; nomine ad tolerandam expartevitam adfignat, quo-	modicum quid, eleemosynæ; nomine ad tolerandam ex parte vitam adsignat, quo-
+307	46	text	ad reliquis deinde nccclsitatibus ab LuGtano Rege pro extera ipfius munificen-	ad reliquis deinde nccclsitatibus ab Lusitano Rege pro cætera ipsius munificen-
+307	47	text	tia ac pietateiubuentumcd . Inter eas tamen xrumnas ,mifcriaf\"que(fi vitro fu-	tia ac pietate pietateiubuentumcd est . Inter eas tamen ærumnas miseriasque si vitro su-
+307	48	text	fccptapro Chridi nomine incommoda nominibus hifce appellare fas cd)adiu-	scepta pro Christi nomine incommoda nominibus hisce appellare fas est adiuuan-
+307	49	text	uandis quantum liceret, Lufitanorum animis , exemplo, verbo , facramcntis in-	dis quantum liceret, Lusitanorum animis , exemplo, verbo , sacramentis in-
+307	50	text	flabant . Sed non eo confilio tantum traicccrant pelagi, vtt Euiopxis inquilinis,	stabant . Sed non eo consilio tantum traiecerant pelagi, vti Europæis inquilinis,
+307	51	foot	Chridi	
+308	0	text	LTB. QVINTVSDECIMVS. x99	LTB. QVINTVSDECIMVS. x99
+308	1	text	l ChriBi notitia dudum imbutis , atque ab infantia ad numerum fideliii adfcriptis ,	l Christi notitia dudum imbutis , atque ab infantia ad numerum fideliu adscriptis ,
+308	2	text	potifsimu* operam darent. I ndigcnarura illi falutem praecipua contemplatione	potissimu* operam darent. I Indigenaru illi salutem praecipua contemplatione
+308	3	text	fpedabant , in caecis opinionum tenebris , & in lumina veri numinis ignoratione	spectabant , in caecis opinionum tenebris , & in summa veri numinis ignoratione
+308	4	text	verlantium. itaque f fimulac popularis e Lu fit ama Sacerdos aducnit, qui curio-	versantium. itaque simulac popularis e Lu Lusitania ama Sacerdos aduenit, qui curio-
+308	5	text	nis parochiue munere fungi pollet, concclsis illi xdibus tanto fudoreconftrudis;	nis parochiue munere fungi posset, concclsis illi edibus tanto sudore constructis;
+308	6	text	extra oppidum nouam in fedem loco edito commigrarunt , quem montem Cat-	extra oppidum nouam in sede loco edito commigrarunt , quem montem Cal-
+308	7	text	nariumipfi dixere, circumfufis vndique barbarorum tuguriis ; magno fcilicet	uarium dixere, circumfusis vndique barbarorum tuguriis ; magno scilicet
+308	8	text	apertoque diferiminc vitae ; led Iaera Deo 8i deuota iam capita , nihil pro lalutc	apertoque discrimine vitae ; sed sacra Deo & deuota iam capita , nihil pro lalutc
+308	9	text	hominum periculi rccufabant . Atque hac maxime ratione Fractori ac catteris ,	hominum periculi recusabant . Atque hac maxime ratione Fractori ac catteris ,
+308	10	text	(quos tamen haud omnino relinquebant) (atisfaduma patribus. Alia longe e-	(quos tamen haud omnino relinquebant) satisfactum a patribus. Alia longe e-
+308	11	text	rat caufa V incentianae coloniae , quos exfules ferme , in vltimis finibus ab omni	rat causa V Vincentianæ coloniae , quos exsules ferme , in vltimis finibus ab omni
+308	12	text	Chriftiano pallore difiundos, atque ob id ipfum ccelefti carentes cibo , circum-	Christiano pastore difiundos, atque ob id ipsum cœlefti carentes cibo , circum-
+308	13	text	frementibus barbaris , ipla propetnodum efferauerant loca . Ad hofce igitur otn	frementibus barbaris , ipsa propemodum efferauerant loca . Ad hosce igitur otn
+308	14	text	ni Audio recreandos refouendofquc Nobrega ex ipfaiiiorum paucitatcduos in	ni studio recreandos refouendosque Nobrega ex ipsa suorum paucitate duos in
+308	15	text	prxfcntiadcffinauit : Leonardum Nonnium , & D idacum lacobacum . iplc cum	destinauit : Leonardum Nonnium , & D Didacum lacobacum . iplc cum
+308	16	text	reliquis ad Brafilios indidem cicurandos & erudiendos incubuit . erat omnino	reliquis ad Brafilios indidem cicurandos & erudiendos incubuit.erat omnino laboriosa prouincia . erat omnino
+308	17	text	laboriofaprouincia, K multis difficultatibus implicata . obllabat inlcitia Unguar,	prouincia, & multis difficultatibus implicata . obstabat inscitia linguæ,
+308	18	text	® quamquam haud ita copiolae nec varix , tamen ab omni Europarofcrmone pla-	® quamquam haud ita copiofæ nec variæ , tamen ab omni Europro sermone pla-
+308	19	text	ne abhorrentis, obftabant ingenia morcfque incolarum iquodlupcr quotidia-.	ne abhorrentis.obstabant, obstabant ingenia moresque incolarum quod super quotidia-.
+308	20	text	nas cardes , ac finitima bella, SC inexpiabile vlcilcendi certamen, dapefque dirass	nas cædes , ac finitima bella, & inexpiabile vlciscendi certamen, dapesque diras
+308	21	text	in crapulam quoque ac V enerem proiedi, magis in dies obtunderent aciem men	in crapulam quoque ac V Venerem proiecti, magis in dies obtunderent aciem men
+308	22	text	tisi8£ flagitiorum caeno quicquid erat indolis bona:, demergerent . Accedebat	tis£ & flagitiorum caeno quicquid erat indolis bonæ:, demergerent . Accedebat
+308	23	text	indomitum ac late patens malum,, & quo valentius nihil aditum atque iter obfe-	indomitum ac late patens malum,, & quo valentius nihil aditum atque iter obse-
+308	24	text	pferit Euangelio ; veterum Chrillianorum , indigna tali nomine ac profesfione	pserit Euangelio ; veterum Christianorum , indigna tali nomine ac professione
+308	25	text	licentia , procacitafque , cum anxia cupiditate fordibufque coniunda : vt eorum	licentia , procacitasque , cum anxia cupiditate sordibusque coniuncta : vt eorum
+308	26	text	aduentus in barbarorum vicos, vitxque confuetudo, cum grauiter eundos offen	aduentus in barbarorum vicos, vitaque consuetudo, cum grauiter cunctos offen
+308	27	text	deret, tum ingentem nomini Chrilhano inuidiam infamiamque conflaret. Nec	deret, tum ingentem nomini Chri stiano inuidiam infamiamque conflaret. Nec
+308	28	text	leue afferebat incommodum ipla mobilitas gentis , & crebra, vti dicebamus, mu	leue afferebat incommodum ipsa mobilitas gentis , & crebra, vti dicebamus, mu
+308	29	text	tario loci : vt lub ipfam interdum meflem, fcisis agricolis, SI diuturnum laborem	tatio loci : vt sub ipsam interdum messem, fessis agricolis, & diuturnum laborem
+308	30	text	tzdiumquefpe largi prouentus de more folantibus, adultae iam fegetes repente	tædiumque spe largi prouentus de more solantibus, adultae iam segetes repente
+308	31	text	apparere definerent . Poflremo deploranda erat hic etiam , in tam vallis terrarii	apparere desinerent . Postremo deploranda erat hic etiam , in tam vastis terrarum
+308	32	text	fpatiistantulaactam delcna operarum manus. Sed nequaquam idcirco fradi	spatijs tantula ac tam deserta operarum manus. Sed nequaquam idcirco fracti
+308	33	text	animis vel debilitati fune patres ,hsud ignari videlicet , quam exiguo numero A-	animis vel debilitati sunt patres haud ignari videlicet , quam exiguo numero A-
+308	34	text	G polloli quantas olim res Deo duce atque adiutoregcfsilfent. & Chrillusidcm ,	postoli quantas olim res Deo duce atque adiutore. geffiffent & Christus idem,
+308	35	text	■ talium conii! torum parens fautorque , recentibus his quoque famulis ipfo potif-	■ talium consiliorum! torum parens fautorque , recentibus his quoque famulis ipso potis-
+308	36	text	fimumprzfide fretis, acmhilominns pro l'ua parte fatagentibus, aderat. Igitur	simum fretis, ac nihilominus pro sua parte satagentibus, aderat. Igitur
+308	37	text	incommodo lingua; obuiam itum initio nonnullorum ope ex iis qui ante Sofx	incommodo linguæ; obuiam itum initio nonnullorum ope ex iis qui ante Sosæ
+308	38	text	adnentum ad villam V eterem agebant . ii primu adhibiti interpretes , vicem Ter-	aduentum ad villam V Veterem agebant . ii primu adhibiti interpretes , vicem fer-
+308	39	text	monis vtcunqucfupplebant . Dcin, quo facilius procederet tota rcs, ac minus ip-	monis vtcunque supplebant . Dein, quo facilius procederet tota res, ac minus ip-
+308	40	text	fi aliunde penderent patres ad Brafilicam linguam addifccndam eundi pariter a-	fi aliunde penderent patres ad Brafilicam linguam addiscendam cuncti pariter animum a-
+308	41	text	nimumadiiciunt, acriqueftudio ac pia xmulatione perfedum haud ita magno	dijciunt, acriq studio ac pia æmulatione perfectum haud ita magno
+308	42	text	temporis interuallo , vtl c flent ad confefsiones audiendas. & habendas conciones	temporis interuallo , vti c essent ad confessiones audiendas. & habendas conciones
+308	43	text	idonei. Azpilcuetarpraefertim ineo genere enituit laus j vt cognitis iam rebus	idonei. Azpilcuetarpraefertim in eo genere enituit laus vt cognitis iam rebus
+308	44	text	quz i Xauerioapud Indos fierent, vulgo Lufitani affirmarent, peculiare ac pror	quæ a Xauerio apud Indos fierent, vulgo Lusitani affirmarent, peculiare ac prop
+308	45	text	prium munus decufque Nauarrae gentis ac nominis videri conuerfionem ethni-	riu munus decusque Nauarrae gentis ac nominis videri conuersionem ethni-
+308	46	text	corum. Hotinftrudiadiumento patres, doctrinx Chriflianar capita, certafq.	corum. adiumento patres, doctrinæ Chriftianæ capita, certasque.
+308	47	text	precationes, vt afloIet, Brafilice vertunt . dehinc vicos, & tuguria paulatim obire;	precationes, vt assolet, Brafilice vertunt . dehinc vicos, & tuguria paulatim obire;
+308	48	text	modellia, comitate, beneficus obligare fibi homines omnium xtatum : ac fimul	modestia, comitate, beneficijs obligare sibi homines omnium ætatum : ac simul
+308	49	text	de rebus diuinis dicere per fc ad populum incipiunt . Mirificos inlolira prardica-	de rebus diuinis dicere per se ad populum incipiunt . Mirificos insolita prædicat-
+308	50	text	tio motus animorum effecit in rudi tencbrilquc inuoluta barbarici fatifqne appa-	io motus animorum effecit in rudi tenebrisque inuoluta barbarie satisque appa-
+308	51	foot	rebat ,	
+309	0	head	*©© HISTORI AR VM INDICARV M	
+309	1	text	rebat, cum alia, cum praefertim quae de omnipotentia SC infinitate Dei difTcreban- n	rebat, cum alia, tum praesertim quae de omnipotentia & infinitate Dei differebantur-
+309	2	text	tur, ingenti cum admiratione sque a viris ac mulieribus accipi. Noffram etiam D	tur, ingenti cum admiratione æque a viris ac mulieribus accipi. Nostram etiam D
+309	3	text	legendi fcribcndique confuetudincm ac peritiam, fine finefuipicere videbantur;	legendi scribendique consuetudine ac peritiam, fine fine suspicere videbantur;
+309	4	text	Cupcrcquc leic incultu ac religione nolinsellc fimillimos . verum quominus id	cupereque sese in cultu ac religione nostris simillimos . verum quominus id
+309	5	text	re ipla perficerent, inueterata morum peruerfitate ac feritate retardabantur . eo	re ipsa perficerent, inueterata morum peruersitate ac feritate retardabantur . eo
+309	6	text	acrius initare patres, vti cos humaniorem ad viflum ritumque traducerent . Ma«	acrius initare patres, vti cos humaniorem ad viflum ritumque traducerent . Ma«
+309	7	text	ximus fuit labor in cohibenda funelti ac feralis cibi confuetudme, quo Brafiliu*	ximus fuit labor in cohibenda funesti ac feralis cibi consuetudine, quo Brafiliu-
+309	8	text	nullum palato gratius edulium norat . atque ob idipfum grauia non 1'emcl adiere	s nullum palato gratius edulium norat . atque ob idipsum grauia non semel adiere
+309	9	text	diicrimma. lntcr caetera illud memoratur facinus infigne. Captum in praelio	discrimina. Inter caetera illud memoratur facinus insigne. Captum in praelio
+309	10	text	cx hottibus quendam accolae ad Caluarii montis radices attraxerant, ac diu pallii	ex hostibus quendam accolae ad Caluarii montis radices attraxerant, ac diu pastum
+309	11	text	coaAufnque pingueiccrc, in epulas ingenti cum exfultatione madarant. ea re	coactumq pinguescere, in epulas ingenti cum exsultatione mactarant. ea re
+309	12	text	cognita, Ghriltumfuppliciterinuocant patres, hortatique inter ic protinus aduo-	cognita, suppliciter inuocant patres, hortatique inter se protinus aduo-
+309	13	text	lanc ) iii tugurium irrepunt ; protenfum cadauerin ganeam praeparantibus inter-	lant ) in tugurium irrepunt ; protensum cadauer in ganeam praeparantibus inter-
+309	14	text	ueniunt .falam ac fidenter afferunt manus . Ac virorum quidem, quies ac filen-	ueniunt palam ac fidenter afferunt manus . Ac virorum quidem, quies ac filen-
+309	15	text	tium tuir, iniedo pudore, quod cum patribus nonnihil iam familiaritatis e vicini-	tium fuit, iniecto pudore, quod cum patribus nonnihil iam familiaritatis e vicini-
+309	16	text	tate contraxerant . Non eadem fuit patientia focminarum . vetulae adfiabant ali-	tate contraxerant . Non eadem fuit patientia focminarum . vetulae adstabant ali-
+309	17	text	quot praecipua crudelitate , SI hofiis puniendi libidine . hae fibi necopinato ere-	quot praecipua crudelitate , & hostis puniendi libidine . hae sibi nec necopinato ere-
+309	18	text	ptam i faucibus praedam indigne ferentes , cum clamoribus &L quiritationibus E	ptam e faucibus praedam indigne ferentes , cum clamoribus & quiritationibus E
+309	19	text	concurlarc , iuuentutem ad vlcifcendam adeo atrocem iniuriam excire, inde co-	concurlarc , iuuentutem ad vlciscendam adeo atrocem iniuriam excire, inde co-
+309	20	text	moti nonnulli auferentibus aliquantulum reftitere . led mox vel ipla repugnan-	mmoti nonnulli auferentibus aliquantulum restitere . sed mox vel ipsa repugnan-
+309	21	text	te natura , vel etiam diuiuitus territi carptum omittunt . ita, corpus ablatum pa-	te natura , vel etiam diuinitus territi carptum omittunt.ita . omittunt.ita, corpus ablatum pa-
+309	22	text	tres in horto luo iepcliunt , aliquot cenotaphiis ad fallendum appofitis, fi forte	tres in horto suo sepeliunt , aliquot cenotaphiis ad fallendum appositis, si forte
+309	23	text	barbari nodu ad effodiendum atque afportandum accederent. Nec vana fuit	barbari nodu ad effodiendum atque asportandu accederent. Nec vana fuit
+309	24	text	tonicdura , Fada manu per tenebras in hortum irrupere Brafilti.pcrccnratifque	coniectura , Facta manu per tenebras in hortum irrupere Brafilti.pcrccnratifque
+309	25	text	lcpulcns, ac demum inuento corpore ( tanta fagacitas fuit ) jam extraxerant bra-	sepulcris, ac demum inuento corpore ( tanta sagacitas fuit ) jam extraxerant bra-
+309	26	text	cluum, cum excubantes in idipfum patres accurrunt ,eademque orationis animi-	chiu, cum excubantes in idipsum patres accurrunt ,eademque orationis animi-
+309	27	text	que conflantia nefarios conatus infringunt: ac, ne faepius certandum foret; ab-	que constantia nefarios conatus infringunt: ac, ne saepius certandum foret; ab-
+309	28	text	lata denuo membra intra vrbem ipiam accurate defodiunt . exalperauit ea res ve-	lata denuo membra intra vrbem ipsam accurate defodiunt . defodiunt.exafperauit ea res ve-
+309	29	text	hementius animos gentis , muliebribus prrelcrtim incenfx facibusjac parum ab-	hementius animos gentis , muliebribus præfertim incenfx facibus ac parum ab-
+309	30	text	fuit, qum agmine facto repente vrbem inuaderent . Patres quidem , luffu Prae-	fuit, quin agmine facto repente vrbem inuaderent . Patres quidem , iussu Prae-
+309	31	text	toris intra moenia remigrare coadi rantifper dum irae mitefeerent i aliud (ibi ho-	toris intra mænia remigrare coacti tantisper dum irae mitescerent aliud sibi ho-
+309	32	text	fpitium condidere qua nunc collegii noui exfiruuntur sedes. Idem Praetor, qua	spitium condidere qua nunc collegii noui exstruuntur ædes. Idem Praetor, qua
+309	33	text	erat pietate rerumque vfu , iafta in cos crimina & voces vulgi reprelsit . 1 piorum	erat pietate rerumque vsu , iacta in eos crimina & voces vulgi reprelsit . 1 Ipsorum
+309	34	text	culpa & rerum gerendarum auiditate mifccri cuinSa , pacem turbari, ferocifsima; -	culpa & rerum gerendarum auiditate misceri cuncta , pacem turbari, ferocissime; -
+309	35	text	nationis arma irritari conquerebamur. At ille negabat euentum belli excimelcen \"	nationis arma irritari conquerebantur. At ille negabat euentum belli excimelcen \"
+309	36	text	dum , quod eorum caufa conflatum foret, Deum quippe vel meliori affuturum	dum , quod eorum causa conflatum foret, Deum quippe vel meliori affuturum
+309	37	text	caulae. Vel fedatis tumultibus , e turbido ac trifti, lercnum repente nitidumque	caufæ. Vel sedatis tumultibus , e turbido ac tristi, serenum repente nitidumque
+309	38	text	diem haud dubie redditurum . V era cecinit . mitigati praeter lpem animi barba-	diem haud dubie redditurum . V Vera cecinit . mitigati praeter spem animi barba-
+309	39	text	rorum ; 3C magno omnium gaudio redintegrata pax eft . lentius inde cautiufquc	rorum ; & magno omnium gaudio redintegrata pax est . lentius inde cautiusque
+309	40	text	patres cqm Brafilns agere : uon tam quod iuo ipfi parcerent capiti, quam ne ter-	patres cum Brafilijs agere : non tam quod suo ipsi parcerent capiti, quam ne fer-
+309	41	text	monem aut oftenfionem popularibus darent : monendo, precando, foeditatem	monem aut offensione popularibus darent : monendo, precando, foeditatem
+309	42	text	reidcmonffrando, non paucos a nefaria laniena ac popina tandem auullerc . ab	rei demonstrando, non paucos a nefaria laniena ac popina tandem auulsere . ab
+309	43	text	aliis impetratum, vtiad eos , qui capti iaginarentur , laltem fibi pateret aUoquifk	aliis impetratum, vti ad eos , qui capti saginarentur , saltem sibi pateret aUoquifk
+309	44	text	horum ergo, quando lcruare corpora non dabatur, animis certe omniitiidio con-	horum ergo, quando seruare corpora non dabatur, animis certe omni studio con-
+309	45	text	litlebant: Chriiliana cdottos myftcria, atque ad lalutarcm peccatorum deteffa-	litlebant: Christiana edoctos mysteria, atque ad salutarem peccatorum deteffa-
+309	46	text	tionem addudos.priulquam raperentur ad neccm, facro luit rabant latice; dabant-	tionem adductos priusquam raperentur ad necem, sacro luit rabant latice; dabant-
+309	47	text	que operam, vt i ex hoftiu ludibriis ac teterrima feruitute , ad coeleffia regna pro-	que operam, vti ex hoftiu ludibriis ac teterrima seruitute , ad cæleftia regna pro-
+309	48	text	tinus ouolarent: fcd ne hac quidem ratione miferis diu profpicerc licuit . Mali d*	tinus cuolarent: sed ne hac quidem ratione miseris diu prospicere licuit . Mali d-
+309	49	text	monis artificio fibi pcrfuafcrant airbautquc barbari , mundis eo baptilmatc car-	æmonis artificio sibi pcrfuafcrant aiebantque barbari , intinctis eo baptismate car-
+309	50	text	pibus multum de pnttina iapons gratia deperire . ac proinde immutata volunta-	nibus multum de pristina saporis gratia deperire . ac proinde immutata volunta-
+310	0	head	LIB. QVINTVSDECIMVS.	
+310	1	margin	jor	
+310	2	text	te, ab itio religionis manere nollros arcebant. I taq. attenta confuft tione demit	te, ab illo religionis munere nollros arcebant. Itaq. attenta consultatione tione demu
+310	3	text	eo decurfum a patribus, vti neci dcltinacos, fuprcmo die ad patibulum viquc pro-	eo decursum a patribus, vti neci destinatos, Supremo die ad patibulum viquc pro-
+310	4	text	fequcrcntur, atq. interca madenti ludariofupcr aliquam corporis partem fuitim	fequcrcntur, atq. interea madenti sudario super aliquam corporis partem furtim
+310	5	text	expreflo, adhibita formula lacramcnti, iam iamq. morituros dilsnnulanter ablue-	expresso, adhibita formula sacramenti, iam iamq. morituros dilsnnulanter ablue-
+310	6	text	rent. id aliquoties tcntatum, exanimilenrentiacefsit. Per idem ferctcmpas Lu-	rent. id aliquoties tentatu, ex animi. Per idem fere tempus Lu-
+310	7	text	fitanus quidam incolarum calis oberrans, incertum vnde orto i urgio, nxaue, peri-	fitanus quidam incolarum calis oberrans, incertum vnde orto i iurgio, rixaue, peri-
+310	8	text	mitur. Accendit ea res maiorem in modum animos Europxotum. nulla turgen-	mitur. Accendit ea res maiorem in modum animos Europxotum. nulla turgen-
+310	9	text	tis etiamtum vrbis habita ratione , vindicandam tremunt cxdcin , confidendum	tis etiamtum tum vrbis habita ratione , vindicandam fremunt cædem , confidendum
+310	10	text	ipfo initio incolumitati aducnarum; neque impunitate ac focordia diutius alen-	ipso initio incolumitati aduenarum; neque impunitate ac socordia diutius alen-
+310	11	text	dam gentis audaciam, hxc minitabundi coram l’rxtore,8i inter le ladare. nec	dam gentis audaciam, hxc minitabundi & coram Prætore & inter se iactare. nec
+310	12	text	dubie ad arma itum foretjni rem Chriftianam fouens Deus , barbarorum animos	dubie ad arma itum foret ni rem Christianam fouens Deus , barbarorum animos
+310	13	text	ad a: quit at em repente Hcxillct . amicitiae ac vicinitatis iura, (anguini praetulere .	ad a: æquitate at em repente Hcxillct . amicitiae ac vicinitatis iura, sanguini praetulere .
+310	14	text	deditus piaculum 11 x noxius, 8£ , inaudito apud eas nationes genere poena;, in os	deditus piaculum 11 x noxius, &£ , inaudito apud eas nationes genere poena;, in os
+310	15	text	bombardx propalam infertus .applicato ad lpiraculuai igne dilcerpitur . ea res	bombardx propalam insertus .applicato ad spiraculum igne discerpitur . ea res
+310	16	text	per agros nuntiat ', magnum Bralilnsterrorcin inculsit; fimul etiam, vnius Lufi-	per agros nuntiata ', magnum Brafilijs terrorem inculsit; simul etiam, vnius Lusi-
+310	17	text	tani cafus, exteros m prxlcntia nonnihil ab inconiulto ac temerario difcurfu co-	tani casus, cæteros in præsentia nonnihil ab inconsulto ac temerario discursu co-
+310	18	text	hibuit. inde patribus paulo expeditior Euangelii prxdicatio carpit cfle.magnoq.	hibuit. inde patribus paulo expeditior Euangelii prædicatio cæpit cfle.magnoq.
+310	19	text	U ac fidenti animo fele multitudini lubinde immifceutes.dcnfam ignorantia- nebu-	U ac fidenti animo sese multitudini subinde immiscentes densam ignorantie- nebu-
+310	20	text	lam, veritatis luce dilpellcre, opinionum portenta ac montira fugare i magorum	lam, veritatis luce dispellere, opinionum portenta ac monstra fugare magorum
+310	21	text	ac veneficorum (quibus derilui fimul 31 quxliuieaptx mendaciis 6 1 errore luut	ac veneficorum (quibus derisui simul & quæstui captæ mendaciis 6 & errore sunt
+310	22	text	mentes )prxltigias atque fallacias aperire ac tollere nitebantur. In tisprxeipua	mentes )prxltigias atque fallacias aperire ac tollere nitebantur. In ijs præcipua
+310	23	text	allutia veterator , fummam fioi audoritatcin vbique pepcrcrat j tamquam pto	astutia veterator , summam sibi audoritatcin vbique pepererat tamquam pro
+310	24	text	Aefculjpio venditabat Iefc; ad xgrotos omnes illico aduocabatur. Hunc Nobre-	Aefculjpio venditabat sese; ad ægrotos omnes illico aduocabatur. Hunc Nobre-
+310	25	text	ga data opera aggrell'us, rogat; qua tandem vi res tant3s efficiat; illumne confutat	ga data opera aggressus, rogat; qua tandem vi res tantas efficiat; illumne consulat
+310	26	text	JX-um, qui totam hanc rerum vmuerfitatem verbo condiderit, regiamq. ac do-	Deum, qui totam hanc rerum vniuersitatem verbo condiderit, regiamq. ac do-
+310	27	text	micilium habet in cxlo; an tartarei ejeodarmonis confuetudine vtatur 61 opera .	micilium habet in cxlo; an tartarei cacodemonis consuetudine vtatur & opera .
+310	28	text	impudenrilsime arrogantifsimeq. refpondir, lc quoque Deum cfic,& Deo pro-	impudenrilsime arrogantissimeque. respondit, se quoque Deum esse & Deo pro-
+310	29	text	gnatum: cercum etiam hominem coram produxit, a quo grauiter laborante mor-	gnatum: certum etiam hominem coram produxit, a quo grauiter laborante mor-
+310	30	text	bum ipfedcpulilTct . illum prxrcrea regnatorem cxli Deum, fibi clfe amicilsimu;	bum ipse ipfedcpulilTct . illum præterea regnatorem cæli Deum, sibi esse amicilsimu;
+310	31	text	ac fxpc inter nubcs, tomtrua.ac fulmina oliendere felc:8i alia eiulmodi multa, (il	ac fæpe inter nubes, tonitrua ac fulmina ostendere sese & alia eiusmodi multa, (il
+310	32	text	perbix vanitatifq. plenifsima . Hanc Nobrega tantam audaciam impictatemque	perbix vanitatisque. plenissima . Hanc Nobrega tantam audaciam impietatemq
+310	33	text	non fercns.aduocata concione inlhtit fingtila hominis didafirmifsimis argumen	non ferens aduocata concione institit singula hominis dicta didafirmifsimis argumen
+310	34	text	tis maxima vocis contentione refellere: conuidumque tandem ac fradum, id len	tis maxima vocis contentione refellere: conuictumque tandem ac fractum, ad sen
+310	35	text	tentiant fimul morcfqtie mutandos adduxit ;am ice comiterq. pollicitus, ie prd	tentiam simul moresque mutandos adduxit amice comiterq. pollicitus, se pro
+310	36	text	C illo apud verum Deum fore deprecatorem, ac paulo polt, cum leipfc initian-	illo apud verum Deum fore deprecatorem, ac paulo post, cum se ipse initian-
+310	37	text	dum lpontc obtui i(Ter, m catechumenorum adferiptus elt numerum . is numerus	dum sponte obtulisset i(Ter, in catechumenorum adferiptus est numerum . is numerus
+310	38	text	pro multitudine rcliquaoppido exiguus erat : xgreq. admodum necelsariaChi*	pro multitudine reliqua oppido exiguus erat : egreque. admodum necessaria-
+310	39	text	(iianx lapientis prxeepta 81 dogmata capiebant, polf diuturnam inftitutionem,	Chriftianæ sapientiæ præcepta & dogmata capiebant, post diuturnam institutionem,
+310	40	text	qui maxime idonei ad baprilinum cualerc, virali fonte lultrati, cumq. vnica vxo-	qui maxime idonei ad baptismum euasere, vitali fonte lustrati, cumq. vnica vxo-
+310	41	text	re, cxrerisdimifsis, riteconiundi lunt.cx iis vnus. IxtitiagdfiensadiitpatresmQf	re, cæteris dimissis, rite coniuncti sunt ex iis vnus. lætitia gestiens adijt patres
+310	42	text	tu gcltuque fignificans 61 affirmans, proxima node iefe apud fuperos fuific , in-	nutu gestuque significans & affirmans, proxima nocte se se apud superos fuific , in-
+310	43	text	credibili gaudio SI fu au itat e perfulum. Cxtera plebs i patriis epulis, 81 ebrietate^	credibili gaudio SI & & suauitate perfusu perfulum. Cætera plebs a patriis epulis, & ebrietate^
+310	44	text	8 1 laltat Ionibus impudicis, 31 multiplici comugio abiti ahi ac diuelli non poterant .	& Ionibus impudicis, & multiplici coniugio abiti abstrahi ac diuelli non poterant .
+310	45	text	neque in iis colendis vllo pacto rclpondcbat operx fi udus . quocirca lbrit , ne-	neque in iis colendis vllo pacto respondebat operæ fi fructus . quocirca socij , ne-
+310	46	text	quaquam vitra lerereliipcrfpuias, icd puram aggredi tellurem e vctcrcprxce-	quaquam vltra ferere, super spinas sed puram aggredi tellurem e vetere præcepto-
+310	47	text	pto conltituunt . Infantes primum quamplurimos intutum rccipere(fi cui for-	constituunt . Infantes primum quamplurimos in tutum recipere cui for-
+310	48	text	te ante vfum rationis obeunda fit dies ) & (alutari fummi Palloris nota infignirc	te ante vsum rationis obeunda sit dies ) & salutari summi Pastoris nota insignire
+310	49	text	feltinant. patres dem marreique familias, piecibus, promil’sis , blandimentis ad-	festinant. patres dein matresque familias, precibus, promil’sis , blandimentis ad-
+310	50	text	ducunt, vti puerilem xtatem ac fobolem.libi in difciplinam dent, holce poltmo-	ducunt, vti puerilem ætatem ac sobolem in disciplinam dent, postmodum ipsos-
+310	51	text	dum iplos.cibo 81 crepundiis paulatim illectos, omni arte inanfuefaciunr.nec poe	cibo & crepundiis paulatim illectos, omni arte mansuefaciunt nec
+310	52	text	nitendus fuit labor . fiquidem Si tradita facile accipiebant, Bt retenta fidelitct, gv a	pænitendus fuit labor . siquidem & tradita facile accipiebant, & retenta fideliter, g
+310	53	foot	C c dioribus	
+311	0	head	jol HISTORIARVM INDICARVM	
+311	1	text	dioribus natu, quotidiani- conluetudinis Si lingux beneficio per otium inculca-	randioribus natu, quotidiani- consuetudinis & linguæ beneficio per otium inculca-
+311	2	text	bam; Si luo ipli exemplo lcnfim exteros a nefariis atq. impuris moribus aucrte- D	bant; & suo ipsi exemplo sensim cæteros a nefariis atq. impuris moribus auertebant- D
+311	3	text	bant. Parentes interca (vt cll etiam improbis iplii per ic vn tus amabilis ) filioi um	bant. Parentes interca (vt est etiam improbis ipsa per ic se virtus amabilis ) filioru um
+311	4	text	oblcquio, fobrietatc, cultu, doctrina Ixtari, colq. vitro ad proficieudu accendere,	oblcquio, sobrietate, cultu, doctrina lætari, cosq. vitro ad proficiendum accendere,
+311	5	text	ac tantus erat Chrltianx mllitutionis amor.vt piis cateclulmi carmrnibus, ac bea-	ac tantus erat Christiane institutionis amor vt piis catechismi carminibus, ac bea-
+311	6	text	tis vocibus IESV Si M ARI AE, littora, campi, lucipcrftrcptrcnt. Neq. ita multis	tis vocibus IESV Si & MARIAE , littora, campi, luci perstreperent. Neq. ita multis
+311	7	text	intericdis diebus, Brafilii centum maturi baptilmoexliitere. lsbaptilmus quan-	interiectis diebus, Brafilii centum maturi baptismo. baptismus quan-
+311	8	text	to maximo licuit apparatu pompaq. celebratus elt peracto Pafchatc, qui precipue	to maximo licuit apparatu pompaq. celebratus est peracto Paschate, qui præcipue
+311	9	text	dies, veterc Ecclcfix inliituro, lacnseiufmodi finit dcltinati. ceteros cateclmme	dies, vetere Ecclesiæ instituto, eiusmodi sunt dcltinati. destinati.cæteros cateclmme
+311	10	text	nos ad feptingentos, du amplius erudirentur, in aliud tempus, quamquam mge-	nos ad septingentos, du amplius erudirentur, in aliud tempus, quamquam ing-
+311	11	text	mifcentcs Si impatientes mors, differri placuit. Sub eiuimodi rerum initia, lubi-	emiscentes & impatientes more, differri placuit. Sub eiusmodi rerum initia, subi-
+311	12	text	to faduin, vti neophyti pene omnes in morbii alui.oculoi umuc, ac varios ; bfccf-	to factum, vti neophyti pene omnes in morbum alui oculorumue, ac varios ; bfccf-
+311	13	text	fus mciderent.hxc magi videlicet ad baptilinainuidiole referre.lauatione illaten	sus inciderent.hæc magi videlicet ad inuidiose referre.lauatione illa
+311	14	text	tari valetudincmjdodrina ac prxdicatione.pclkm ac perniciem populis impor-	tentari valetudine doctrina ac prædicatione pestem ac perniciem populis impor-
+311	15	text	tari calumniabantur. Sed ipforum mendacia Si improbitatero, Dei beneficio red	tari calumniabantur. Sed ipsorum mendacia & improbitate, Dei beneficio red
+311	16	text	dita mox Brafiliis fiimitas, aperte redarguit.ea recepta, infiiterc cum alus, moni-	dita mox Brafiliis firmitas, aperte redarguit.ea recepta, institere cum alijs, moni-
+311	17	text	tu patru.oratoriaiacrafue xdes publice cxltrucre, quo ad conciones Si catcchif-	tu patrum oratoria sacrasve ædes publice exstruere, quo ad conciones & catechis-
+311	18	text	mum vudiq. conuenirent.due duobus locis magno Chrillianx rei bono cxcitaty. g	mum vndique. conuenirent.duæ duobus locis magno Chrillianx rei bono excitatæ.
+311	19	text	Agitatum etiam a patribus (idq. dein tempore procedente peifeflu clt)vti quod	Agitatum etiam a patribus (idq. dein tempore procedente perfectum est vti quod
+311	20	text	de Thefco iadat Grxcia, fparlos per tuguria indigenas, in pagos 61 oppidacoge-	de Theseo iactat Græcia, fparlos per tuguria indigenas, in pagos & oppida cogerent;-
+311	21	text	rent; agri$ colendis adfucfaccrcnt; eorumq. coetus legibus ac nragillratibus tem-	agris$ colendis adsuefacerent; eorumq. coetus legibus ac magistratibus tem-
+311	22	text	perarent. Circa idem fere tempus.quo Prxtor in Brafiliam cft milsus, Conganis	perarent. Circa idem fere tempus quo Prætor in Brasiliam est missus, Conganis
+311	23	text	quoq. Aethiopibus ab Rege Lufitano pari diligentia St caritate fubuentu clt. Al-	quoq. Aethiopibus ab Rege Lusitano pari diligentia & caritate subuentu est. Al-
+311	24	text	phonfus tam ante dcceffcrat R ex, cuius de lingulari virtute ac pietate initio dem 5	phonfus tam ante decesserat Rex , cuius de singulari virtute ac pietate initio demonstrauimus 5
+311	25	text	Itrauimus. Succedor cius, lacobus nomine, quamqua Chriltunis initiatus iacris,	Itrauimus. Successor eius, Iacobus nomine, quamqua Christianis initiatus sacris,
+311	26	text	tamen ab illius viti vedigiis atq. itineribus longe dcdcxerat. Hunc imitati popula	tamen ab illius viri vedigiis atq. itineribus longe deflexerat. Hunc imitati popula
+311	27	text	tes, ad patria vitia leuimomento ruebant . nec multum erat in Europxis vclmfti-	res, ad patria vitia leui momento ruebant . nec multum erat in Europxis vel instito-
+311	28	text	toribus, vel etiam facrorum adminiltris , auxilii, quippe tantum aberant a mileris	ribus, vel etiam sacrorum administris , auxilii, quippe tantum aberant a miseris
+311	29	text	Aethiopibus verbo aut exemplo iuuandis, vt ipfi potius condringcndi vinculis,	Aethiopibus verbo aut exemplo iuuandis, vt ipsi potius constringendi vinculis,
+311	30	text	tnaloq. ad officium cogendi viderentur. His rebus cognitis loannes Tertius . e	maloq. ad officium cogendi viderentur. His rebus cognitis Ioannes Tertius . e
+311	31	text	Conimbrigend collegio quattuor viros in vineam illam , exteris eandem lortem	Conimbrigensi collegio quattuor viros in vineam illam , cæteris eandem fortem
+311	32	text	ardenter optantibus, impetrauit: Chriftophorum Riberiim, lacobum Diazium ,	ardenter optantibus, impetrauit: Christophorum Riberum, Iacobum Diazium ,
+311	33	text	Diducunt boueraIium, qucis Georgius Valxusprxcrat.il ab Olifiponead cele-	Didacum Soueralium, queis Georgius Vasæus præerat.ij ab Olisipone ad cele-
+311	34	text	brem Sandi Thomx infulam nauigarunt, cx qua facilis ad littora Congi traiedus	brem Sancti Thomx insulam nauigarunt, ex qua facilis ad littora Congi traie
+311	35	text	elt. in ca infula febribus aliifq. morbis acerbe vexati, necdu recuperata valetudine F	&. in ea insula febribus aliifq. morbis acerbe vexati, necdu recuperata valetudine F
+311	36	text	P indam emporiu Congani Regni rranlmittunt. Eoru aduentu auduo Rex a leu-	P Pindam emporiu Congani Regni transmittunt. Eoru aduentu audito Rex a leu-
+311	37	text	cis quinquaginta e proceribus duosobuiamifit. ab iis in regiam ligneis equis dc	cis quinquaginta e proceribus duos obuiam. misit ab iis in regiam ligneis equis de
+311	38	text	more perdudi . rudis artificii tale commentum eft. Cantherio fcu tigno dodran-	more perducti.rudis . rudis artificii tale commentum est. Cantherio seu tigno dodran-
+311	39	text	talis ferme crafsitudinis, pcdum odo longitudinis, bubulum corium ad felix am-	talis ferme crassitudinis, pedum octo longitudinis, bubulum corium ad sellæ am-
+311	40	text	plitudinem intendunt . huic ephippio diuaricaris cruribus viator infidet, baiuli	plitudinem intendunt.huic . huic ephippio diuaricatis cruribus viator insidet, baiuli
+311	41	text	iuccollant duo , &i vbi longius iter elt, fuccedunt alii.huiulmodi caballis langui-	iuccollant duo , & vbi longius iter est, succedunt alij.huiufmodi caballis langui-
+311	42	text	dos adhuc patres in interiora prouedos, comiter accepit, in loannis videlicet	dos adhuc patres in interiora prouectos, comiter accepit, in loannis videlicet
+311	43	text	gratiam , Rex , vna cura liberis 8t cruitatc ad Crucem extra moenia politam ho-	gratiam , Rex , vna cum liberis & ciuitate ad Crucem extra moenia positam ho-
+311	44	text	noris caufa progreffus . Tum illis adfignatur hofpitium , cuiulmodi Acthio-	noris causa progressus . Tum illis adsignatur hospitium , cuiusmodi Acthio-
+311	45	text	pum xdificiafunt, culmo palcifque contedum . Ibi Soueralius publice ludum	pum edificia, sunt culmo paleisq contectum . Ibi Soueralius publice ludum
+311	46	text	aperuit, fexccntos admodum pueros labore maximo & lineris, 8C Chriftia-	aperuit, sexcentos admodum pueros labore maximo & litteris, & Christia-
+311	47	text	nis prxeeptionibus imbuebat . Cxtcri ad emendandam populi ac procerum	nis prxeeptionibus imbuebat . Cæteri ad emendandam populi ac procerum
+311	48	text	vitam omni ope connixi primum , dem ad prxdicandum ethnicis Euange-	vitam omni ope connixi primum , dein ad prædicandum ethnicis Euange-
+311	49	text	lium operam contulere , nec (inefrudu : quippe intra quintum menfem Ri-	lium operam contulere , nec fine fructu : quippe intra quintum mensem Ri-
+311	50	text	berus mille leptingentos Acthiopas probe lnttuutos, ad Chrilfum adiunxit :	berus mille septingentos Aethiopas probe institutos, ad Christum adiunxit :
+311	51	text	Diazius quadungentos ; Vafxus tiecentos . idemque V alius cum fido vno	Diazius quadringentos ; Vafæus trecentos.idemque . idemque V Vasæus cum fido vno
+311	52	foot	duuta-	
+312	0	head	LIB. QVINTVSDECIMVS. *oj	
+312	1	text	A duntaxat interprete , viatico prorfus nullo in proximos pagos egreflus , duo	duntaxat interprete , viatico prorsus nullo in proximos pagos egreflus , duo
+312	2	text	millia S£ fcptmgcntos baptifmocxpiauit: ac prxtcr templa olmi in vrhe Alphott-	millia &£ septingentos baptismo: expiauit ac præter templa olim in vrbe Alphons-
+312	3	text	(i beneficio condita , tria in finibus excitauit dicauitquc i Soluatoii ritum ,	i beneficio condita , tria in finibus excitauit dicauitque i Soluatoii ritum ,
+312	4	text	MARI AE Adiutrici alterum, tertium Diuo Ioanm Baptillae . mgraiic' Icen-	Saluatori vnum MARIAE Adiutrici alterum, tertium Diuo Ioanni Baptillae . mgraiic' Icen-
+312	5	text	te dein morbo , domum redire coadus : ac reliqui item aduerla ceu Hietari	te dein morbo , domum redire coactus : ac reliqui item aduersa conflictativaletudine Hietari
+312	6	text	valetudine (fiue id e grauitatccoeli, fiueex injolcntia ditnioiis cibi contin-	valetudine (fiue id e grauitate, cæli fiue ex insolentia deterioris cibi contin-
+312	7	text	geret) a fpiritalibus mimfterijsadneceflariam corporum curationem haud fine	geret) a spiritalibus ministerijs ad necessariam corporum curationem haud fine
+312	8	text	magno iplorum dolore tradudi . Acccfsit ad pixdicationtm interrumpendam.	magno ipsorum dolore traducti . Accessit ad prædicationem interrumpendam.
+312	9	text	Regis quoque alienus alludio religionis animus cum rei Chriltianx , qnx ipfius	Regis quoque alienus a studio religionis animus cum rei Christianæ , quæ ipsius
+312	10	text	aodoruate ac munificentia in primis egeret ,1'cgniter admodu ac maligne pro liia	auctoritate ac munificentia in primis egeret segniter admodu ac maligne pro sua
+312	11	text	parce conliilcrctiarq. inter extera pcfsinii exempli delicta, ab improboruconlue-	parte consuleret. atque inter cætera pessimi exempli delicta, ab improborum consuetudine-
+312	12	text	tudine,& amultiplici pellicatu auclli non pollet. Haud paulo felicior, eadem tem-	& a multiplici pellicatu auelli non posset. Haud paulo felicior, eadem tem-
+312	13	text	petlutc, fidei proccITus erat in India. & Capralius Prxtor, tuendis ornandilq. neo	pestate, fidei processus erat in India. & Capralius Prætor, tuendis ornandisque. neo
+312	14	text	phytis cthnicosad Chriliu inuitabat. Confilio, audoritate, opc, Dcilcruis & Euan	phytis ethnicos ad Chriliu inuitabat. Consilio, auctoritate, ope, Dei feruis & Euan
+312	15	text	gelii prxeonibus aderat. Pratter hxr, attollentem lclc denuo Zamorinu, exerci-	gelii præconibus aderat. Præter hæc, attollentem sese denuo Zamorinu, exerci-
+312	16	text	tu mature coado rcprcfsit . Couletu , Titacolu, Pananem C alecutanx ditionis,	tu mature coacto repressit . Couletu , Tiracolum, Pananem C Calecutanæ ditionis,
+312	17	text	vi cepit, facibulque lubiedis incendit; agros vallauit; palmcta 1 iiccidit magnum	vi cepit, facibusque fubie incendit; agros vastauit; palmeta 1 succidit magnum
+312	18	text	^ numerum zque maioris ac minoris formae nauium Dammis abfnmpfit.ad extre-	^ numerum æque maioris ac minoris formae nauium flammis absumpsit ad extre-
+312	19	text	mi ii, orx Malabaricx proceres, Calecutani focios ac foederatos, Cocino mlnitan-	mum , oræ Malabaricæ proceres, Calecutani socios ac foederatos, Cocino minitan-
+312	20	text	tcSjUitraCiembcm mliilam deprehenfos obfeditiredadifq. iam inardii rcbusjiu-	tes intra Ciembem infulam deprehensos obsedit redactisque. iam in arctum rebus nuntius-
+312	21	text	tiusde Alphonfi Noroniaeliiccefloris aduentu m caflra perfertur. E Lufitama	de Alphonsi Noroniæ successoris aduentu in castra perfertur. E Lusitania
+312	22	text	profcdus, Ceilanum attigerat. ad cius rei famam dilapfi milites, Noronix viicndt	profectus, Ceilanum attigerat. ad eius rei famam dilapsi milites, Noronix lites
+312	23	text	• cupiditate. SC Capralius ipfcad prouinciam illi tradendam, vix anno Praetura; cir	• Noroniæ visendi cupiditate. & Capralius ipse ad prouinciam illi tradendam, vix anno Præturæ; cir
+312	24	text	cumado, difcelsit; indc loluta preter opinionem obfidio. Intcriinex vltcrioribus	cumato, discessit; inde soluta præter opinionem obsidio. Interim ex vlterioribus
+312	25	text	Indis valde iniquos infeftofq. Euangelio fele prybebanr reguli Molucenfcs. iicti	Indis valde iniquos infestosq. Euangelio sese præbebant reguli Molucenses.ij. cum
+312	26	text	denuo in Lufitanoru conlpiraflent c aedem, patefadis infidus opprefsi, vires om-	denuo in Lufitanoru conlpiraflent rassent cædem, patefactis insidijs oppressi, vires om-
+312	27	text	nes atq. confiliaad neophytos ab Chnfli cultu abfierrendos , Cacizioi ii inttindu	nes atq. consilia ad neophytos ab Christi cultu absterrendos , Caciziorum instinctu inttindu
+312	28	text	verterunt.ncq. ita difficile fuit, exacerbatosEuropxoruminiuriis; flagitns atque	verterunt.neq. ita difficile fuit, exacerbatos; Europæorum iniurijs flagitijs atque
+312	29	text	peccatis oftenios, necdu in verx fidei aciblidx virtutis amore fundatos, partim	peccatis offensos, necdu in veræ fidei ac folidæ virtutis amore fundatos, partim
+312	30	text	luadcndo, pattim infedando vexandoq. conuellerc. Ergo, cum alii, tum vero qui	suadendo, partim insectando vexandoq. conuellere. Ergo, cum alii, tum vero qui
+312	31	text	Mauricas infulas incolebant, quorum ingens in oppido T olo erat numcius, Xaue	Mauricas insulas incolebant, quorum ingens in oppido T Tolo erat numerus, Xaue
+312	32	text	ri) patruq. audoritatis atq. inDitutionis obliti, ruptobaptilmi facramcnto, pro-	rij) patrumque. auctoritatis atq. institutionis obliti, rupto baptismi sacramento, -
+312	33	text	_ palam ab Ecclcfia Chriftoq. dclciicuntiedcm Iaeram cucrtuntiCruccs & lunclo-	propalam ab Ecclesia Christoque. dclciicuntiedcm ædem sacram Cruces & sancto-
+312	34	text	J rum fignafuccidunt : LufitanoRcgecoi)tcmpto; Gcilolii tyranni imperio ac di-	ru signa fignafuccidunt : Lusitano; Rege contempto Geilolij tyranni imperio ac di-
+312	35	text	tioni Icfe fubiicinnt. Neq. impune tanta illis impietas ccfsit.primu ager, totius re-	tioni sese subijciunt. Neq. impune tanta illis impietas cessit primum ager, totius re-
+312	36	text	gionis antea fcracifsimus, mutata fubito natura, lqiialidusatq. efioetus cuafit.co-	gionis antea fcracifsimus, mutata subito natura, squalidus. atque effœtus euasit;-
+312	37	text	dit; in horrea fruges, dira tabe prorfusexcUridulces aquae, faliuginc atq. amaro-	conditæ in horrea fruges, dira tabe prorsus aquae, faliuginc atq. amaro-
+312	38	text	re contra do, uoxix reddite ifamcdcm ac pelhlcntia multi ommii c tat ii ordimiq.	re contracto , noxiæ redditæ fame dein ac pelhlcntia multi omnium c tat ordinuq ordinumque.
+312	39	text	mortales ablumpti. ac reliqui nihilominus in obttinationc pcrfiftere.fatifq. com-	mortales ablumpti. ac reliqui nihilominus in obttinationc pcrfiftere.fatifq. com-
+312	40	text	perto, (ibi nouu a Lufitanis imminere bellum, contra omni arte parare fefc; aditus	perto, sibi nouu a Lusitanis imminere bellum, contra omni arte parare sese; aditus
+312	41	text	alios niuris, ahos vallo follaq. St operibus obiedis obfiruere ; milites ac tormenta	alios muris, alios vallo fossaque. & operibus obiectis obfiruere ; milites ac tormenta
+312	42	text	clam ab Gcilolio fubmifla locis idoneis collocare. Inde rum fe aduerfus omnem	clam ab Geilolio submissa locis idoneis collocare. Inde cum se aduersus omnem
+312	43	text	externam vim fac fuperq. tutos putarent, nc deterrim us quilq. ferocifsime loque-	externam vim sat fuperq. tutos putarent, ac deterrimus quis quilq. ferocissime loque-
+312	44	text	retur; Lufitam parua, vt iblent, manu, magnx rei molem aggrcfsi, cii auxiliaribus	retur; Lusitani parua, vt solent, manu, magnæ rei molem aggressi, cum auxiliaribus
+312	45	text	manipulis aliquot fuperucniunt : mifsiiq. e clade internuntiis , blando ac benigno	manipulis aliquot superueniunt : missisque. e classe internuntiis , blando ac benigno
+312	46	text	fermone defertores ad fanitatem rcuocarc conamur. ic no armis aut multitudine	sermone desertores ad sanitatem reuocare conantur. se non armis aut multitudine
+312	47	text	fretos, autfangulnis auidosaccetsiflciverufaluris iplorii ltudio addudos,&.' om-	fretos, aut sanguinis auidos accessisse verum salutis ipsorum studio adductos.' & om-
+312	48	text	nipotentis Deiprxfidio atq. opcfubnixos: quem illi fi pergam l'perncrc, neq. eos	nipotentis Dei præfidio atq. ope subnixos: quem illi si pergant spernere, neq. eos
+312	49	text	adcnifsi facinoris poenitentia capiat ;maiore in dies mercede fenfuros, quam gra-	admissi facinoris poenitentia capiat ;maiore in dies mercede sensuros, quam gra-
+312	50	text	ni piaculo datam Chrifto fidem, SI initant cum LulitanoRegcamicituim, nr diut-	ui piaculo datam Christo fidem, & initam cum Lusitano, Rege amicitiam ac diui-
+312	51	foot	Cc a na	
+313	0	head	304 HISTORIARVM IN DIC ARV M	
+313	1	text	na pariter K humana foedera violarint. A duerfus ea cum in flato ac pertinaci ani- q	na pariter & humana foedera violarint. Aduersus ea cum in inflato ac pertinaci animo- q
+313	2	text	no refpondiffcntbarbari; iat iam ab ignoto 81 externo mercatore inlulcatiim indi-	no barbari; sat iam ab ignoto & externo mercatore insultatum indi-
+313	3	text	gems.uon vitra ferendam impotentis dominatus acerbitatemjlibi quoq. auxilia!	genis non vltra ferendam impotentis dominatus acerbitatem quoq. auxilia!
+313	4	text	machinalq.,ac bellica tormenta liippeteic; deniq.fcChihlianos nullo paclo furu-	machinasq ac bellica tormenta suppetere; deniq.fcChihlianos nullo pacto futuros cont-
+313	5	text	rosicontinuo in amentes cffcratolq. cuidentior quam vmqu.i altas, vmdiclacce-	inuo in amentes efferatosq. euidentior quam vmqua alias, vindicta cælestis-
+313	6	text	Icftis apparuit.circa meridiem oblcuratus repente lol. dculashinc tenebras cum	apparuit.circa meridiem obscuratus repente fol.densas. hinc tenebras cum
+313	7	text	pauidiac tremebundi palparent ;ecce tibi turlus.viciui montis c vcrnce, cum lior	pauidiac tremebundi palparent ;ecce tibi vicini montis e vertice, cum lior
+313	8	text	xendo mugitu crebniq. tonitribus, qualia maioribus tormentis eduntur, iordidu	xendo mugitu crebrisq. tonitribus, qualia maioribus tormentis eduntur, sordidum
+313	9	text	ac tetrum erumpit incendium; tantaq. cincris.pumiciimquc, Sl ambulionim igne	ac tetrum erumpit incendium; tantaq. cineris pumicumque, & ambustorum igne
+313	10	text	lapidum vis, vti propugnacula 81 inuri coronas arquarct.acceisit terrarum motus	lapidum vis, vti propugnacula & muri coronas arquarct.acceisit terrarum motus
+313	11	text	ingens, quo arbores auullae radicitus 81 inuerla:,tcda omnia diruta praeter vnum	ingens, quo arbores auullae radicitus & inuerfæ tecta omnia diruta praeter vnum
+313	12	text	templo nuper euerfo contiguum. quin, proxima quoq. palus, oppltta laxis 81 im-	templo nuper euerso contiguum. quin, proxima quoq. palus, oppleta faxis & improuisa co-
+313	13	text	prouilacongeriejate rellagnans, multos mortales wia cii biutis animantibus ob-	ngerie late restagnans, multos mortales vna cum brutis animantibus ob-
+313	14	text	ruit.ncq. horas paucas, vt ante , led ipfos tres dies notiefq. tartarci camini ardor	ruit. neq horas paucas, vt ante , sed ipsos tres dies noctesque. tartarei camini ardor
+313	15	text	aciieuitia tenuit. Poft triduum tietere flammae, Si caligo difcufla: faciIiq.acj>Iano	ac sæuitia tenuit. Post triduum stetere flammae, & caligo discussa: faciliq
+313	16	text	iam aditu Lulitani procul e nauibus omnia contcmpLti, defeendunt. ac delenio -	ac plano iam aditu Lusitani procul e nauibus omnia contemplati, defeendunt. ac descedunt.ac -
+313	17	text	ribus aut exitio fublatis, aut metu dilapfis.iteni nullo cei tamine cuncta pci uadiit.	defensoribus aut exitio sublatis, aut metu dilapsis nullo cei certamine cuncta peruadunt .
+313	18	text	Arma dcin illata Gcilolio is duodeuignui iam annos cuiuidam infulae , leptem a	Arma dein illata Geilolio is duodeuiginti iam annos cuiusdam infulae , septem a
+313	19	text	Ternatc leucas, arce fele tcnebat, partim litu manuq.,paitim etiam xncismunita E	Ternate leucas, arce sese tenebat, partim situ manuq partim etiam æneis munita E
+313	20	text	balliftis, quas ille Chriltiams , interpoflta holpitii fide captis , ac lubinde nudatis	ballistis, quas ille Christianis , interposita hospitij fide captis , ac subinde mactatis
+313	21	text	ademerat. ea Lulitani arcetertiu intra mcnlciuBcrnaidini Solae confilio ac vir;	ademerat. ea Lusitani arce tertiu intra mensem Bernardini Sosæ consilio ac vir;
+313	22	text	tute potiti funt.ipfe tyrannus, cum viuus in poteflatem venifsct, memor flagttio*	tute potiti funt.ipfe tyrannus, cum viuus in potestate venisset, memor flagitio-
+313	23	text	ru ac l'ce!eru, fibimet mortem veneno confciuit. in eius loeu filius ab Solii cactc-	rum ac sceleru, sibimet mortem veneno consciuit. in eius locu filius ab Sofa cæter-
+313	24	text	rilq. fuffcdus. His cognitis rebus confeltun illuc ab Tcrnate Ioannes Bcira tral-	isq. suffectus. His cognitis rebus confeltun illuc ab Ternate Ioannes Beira tran-
+313	25	text	mifit, territos incolas palatolq., iuaui oratione ac familiari vultu contraxit: mo-	sinifit, territos incolas palatosq., suaui oratione ac familiari vultu contraxit: mo-
+313	26	text	nitofq. percam defcdioncin quanto quamq. nefario IcleobRrinxiflcnt crimines	nitosq. per eam defectione quanto quamq. nefario sese IcleobRrinxiflcnt crimine
+313	27	text	docuit nihilominus, modo fadipueniteret, no cflc cur de ueniadclpcrarcnttqiup	docuit nihilominus, modo facti pæniteret, no cflc cur de venia desperaret
+313	28	text	pe nullum excogitari poffe ddicluugdnime bomtatiarq. clcmcntit par. Multipli-	quippe nullum excogitari posse diuinæ bonitati. atque clementiæ par. Multipli-
+313	29	text	ci malo emollita iam 81 iubada erat gentis duritia .hoc altius amantis limi patris	ci malo emollita iam & subacta erat gentis duritia .hoc altius amantis limi patris
+313	30	text	monita penetrarunt. ergo vbi fat magno acriq. dolore compundos,8l priora con-	monita penetrarunt. ergo vbi sat magno acriq. dolore cõpunctos & priora con-
+313	31	text	lillacu gemitu dctcRautcs, ac fibimet ipfis iratos animaduertitjbonoac fidenti ani	filia cum gemitu dctcRautcs, ac sibimet ipsis iratos animaduertit bono ac fidenti ani
+313	32	text	mo iubet efle: tu folemni ritu pet Iaeram confefsioncm expiatos , Ecclcfix facro-	mo iubet esse: tu solemni ritu per Iaeram confefsioncm expiatos , Ecclesiæ sacro-
+313	33	text	fandx, ChriRoq. laluns humans parenti rcilituit. Inde noua rerti omnui facies,	fandx, Christoq. salutis humanæ parenti restituit. Inde noua reru omniu facies,
+313	34	text	pariter hominibus reda mens, laticibus dulcor, telluri fcecunditas rediit: ludus, f	pariter hominibus recta mens, laticibus dulcor, telluri fcecunditas rediit: luctus,
+313	35	text	maeror, atq. formido, mgratiarii a d loncs, hymnos, Istitiamq. conuerla: deniq.	maeror, atq. formido, in gratiaru actiones, hymnos, Istitiamq. cõuersa: deniq.
+313	36	text	inaudito miraculo, noxii quoq. muics, qui lata per id tempus in perniciem getis	inaudito miraculo, noxii quoq. mures, qui sata per id tempus in perniciem gentis
+313	37	text	«rolcrantiaqua: luRralis adipcrginc protinus ctiinicoru in arua compulfi , tanto	eroserant: aque lustralis adspergine protinus ethnicoru in arua cõpulsi , tanto
+313	38	text	quidem eorum damno, vti vulgo cu ChriRianisiniuriamexpoRularcntanoxetia	quidem eorum damno, vti vulgo cu expostularent
+313	39	text	tantis ac tam varijs permoti prodigiis, giegatim ad Bcira baptilmigratiaconfluc-	mox etiã tantis ac tam varijs permoti prodigiis, gregatim ad Beira baptilmigratiaconfluc-
+313	40	text	rent. iis, quod pater folus cudis minfltraiCuon poflet, focios a Tcrnatc acccrfiit	rent. iis, quod pater solus cudis ministrare no poflet, socios a Ternate accersijt
+313	41	text	primum: dcin, cumncii quidem lufficcrent , magillratuum rogatu in Indiam ad	primum: dein, cum quidem lufficcrent , magistratuu rogatu in Indiam ad
+313	42	text	lubfidia petenda profedus elt. Interca Gaipai intra infulx Annnzic fines exacto	subsidia petenda profectus est. Interca Gaspar intra infulx Armuziæ fines exacto
+313	43	text	ferme triennio, Goam lupcriorum accitu reuertit, laponios inde Sinalque, (i per	ferme triennio, Goam lupcriorum accitu reuertit, laponios inde Sinasque, si per
+313	44	text	eoldemluperiotcs liceret, tum etiam Scythas, vt exeapatte immcnlo circuitu	eosdem superiores liceret, tum etiam Scythas, vt ex ea parte immenso circuitu
+313	45	text	Romam iplam adiret, vaflo 81 caelcltibus, flammis ardenti agitans animo. Verum	Romam iplam adiret, vasto & caelcltibus, flammis ardenti agitans animo. Verum
+313	46	text	in digreflii ab Arruuzianis, haudquaquam ei Icuc negotiu fuit. N6 enim precibus	in digressu ab Armuzianis, haudquaquam ei leue negotiu fuit. Non enim precibus
+313	47	text	dunt3xar, lacrvmifuc, vti mos cR, nc lc deicierct, surm pariter infimiq. tendebant;	dunta, xat lacrymisve, vti mos est , ne se desereret, surm pariter infimiq. tendebant;
+313	48	text	amica parabatur ei visipofitpq. locis opportunis infidi^, quas illcfrullrattis, celeri	amica parabatur ei vis visipofitpq. locis opportunis infidie^, quas ille frustratus, celeri
+313	49	text	lembo ad L ufitan a perucnit clallcm, capta 61 direpta Catifa Canarinos ad portus	lembo ad L Lusitanam a peruenit clallcm, capta & direpta Catifa Canarinos ad portus
+313	50	text	CO iplo tepore nauigante.ibi magno unlicuac naualis turba: gaudio m vnd ero-	CO ipso tepore nauigantem.ibi magno unlicuac naualis turbe: gaudio in vnam e ros-
+313	51	foot	ftratis	
+314	0	head	LIB. QJVINTVSDECIMVS. joy	
+314	1	text	H Aratis acceptus, ad Bazainti applicnic. A Bazaino , Antonii Laurcrii Francifcani	tratis acceptus, ad Bazainu applicuit. A Bazaino , Antonii Laurerij Franciscani
+314	2	text	inuitatu^d falutandos in vicino Chriftianos excurrit, ab eode Antonio per Euan	inuitatu ad salutandos in vicino Christianos excurrit, ab eode Antonio per Euan
+314	3	text	gelui genitos . Multa, in eo tractu ,prifcx artis X magnificctitix monumenta vi-	gelui genitos . Multa, in eo tractu priscæ artis & magnificentiæ monumenta vi-
+314	4	text	luntur.in iis Cauarini fanii quod appellant , vna cii xdibus pr luatorii multis, ite-	luntur.in iis Canarini fanum quod appellant , vna cum ædibus pri priuatorum multis, ite-
+314	5	text	que viis & angiportibus, nec non ciltemis ad centu , e (olido ac viuo lapide fer-	mque viis & angiportibus, nec non cisternis ad centu , e (olido ac viuo lapide fer-
+314	6	text	ramentis excitum. aliud item ex vna petra fanii elephantis vocatur, multis iufigne	ramentis excisum. aliud item ex vna petra fanum elephantis vocatur, multis insigne
+314	7	text	fimulacris, ac duobus praecipue colofsis ingentibus, terna queis capita, totidem	simulacris, ac duobus praecipue colossis ingentibus, terna queis capita, totidem
+314	8	text	pedes manufque . ciuldcm operis templii aliud incerto titulo, Antonius rite ex-	pedes manusq . ciuldcm operis templum aliud incerto titulo, Antonius rite ex-
+314	9	text	piatum , Chritto dicaucrat. in templum id Gafpar obuio Chriftianorum agmine,	piatum , Christo dicauerat. in templum id Gaspar obuio Christianorum agmine,
+314	10	text	praecinentibus tubis ,effu{a cum Iztitia exceptus, rem diuinam peregit , grauiq.	praecinentibus tubis effusa cum lætitia exceptus, rem diuinam peregit , grauiq.
+314	11	text	& efficaci oratione animatis ad fidem officiumq. neophytis, Tanaham inde, Ciau-	& efficaci oratione animatis ad fidem officiumq. neophytis, Tanaham inde, Ciau-
+314	12	text	lumque, po ftremo Goam eundis optatifsimus appulit . At Xauerius , ex 1 apone	lumque, postremo Goam cunctis optatissimus appulit . At Xauerius , ex 1 Japone
+314	13	text	Indiam, ex India retro Sinarum littora petiturus, primum Chiittianos in digref-	Indiam, ex India retro Sinarum littora petiturus, primum Christianos in digres-
+314	14	text	lu confirmat . Cofmum Turrianum , 8£ loanncm Fernandum, Amanguyftiano	su confirmat . Cosmum Turrianum , &£ Ioannem Fernandum, Amangutiano
+314	15	text	praeficit gregi , ipfc in Bungum, quo Lufitanorum appulfam audierat naucm, re-	praeficit gregi , ipse in Bungum, quo Lusitanorum appulsam audierat nauem, re-
+314	16	text	da contendit. Rexerat Bungi tum adolelccns , 8£ caecis errorum tenebris in-	cta contendit. Rex erat Bungi tum adolescens , &£ caecis errorum tenebris in-
+314	17	text	uolutus . attamen cognito quanta Xaucni effet vinus, quanta etiam apud Lufi-	uolutus . attamen cognito quanta Xauerij esset virtus, quanta etiam apud Lusi-
+314	18	text	g tanos audoritas, ( quorum ille, vt plcrique eius t radiis dynaftz, commercium ao	tanos auctoritas , ( quorum ille, vt plerique eius traEtus radiis dynaftz, commercium ao
+314	19	text	■ focictatem expetebat ) aducnienti patri fel? valde humanum & honorificum prae	■ societatem expetebat ) aduenienti patri sese? valde humanum & honorificum prae
+314	20	text	buit: abeunti, comitem i fuis familiaribus cum epiftola & donis ad Indix Erp-	buit: abeunti, comitem e suis familiaribus cum epistola & donis ad Indiæ Præ-
+314	21	text	torem dedit, idem, exteris e Societate, qui in I aponem poltea mifsi funt, ean-	torem dedit, idem, cæteris e Societate, qui in I Japonem postea missi sunt, ean-
+314	22	text	dem hutnanititem ac beneuolentiam przftit it j proprium in fuo regno domiciliu	dem humanitatem ac beneuolentiam præftitit j proprium in suo regno domiciliu
+314	23	text	adlignauit; aditum ad Regum finitimorum familiaritatem gratiamque litteris ac	adsignauit; aditum ad Regum finitimorum familiaritatem gratiamque litteris ac
+314	24	text	nuntiis muniit : quin etiam, in maximo rerum fuarum difcriminc , inter grauiisi-	nuntiis muniit : quin etiam, in maximo rerum suarum discrimine , inter grauiisi-
+314	25	text	mas bellorum ac fcditionum procellas, eorum faliiti & incolumitati pr xcipua fi-	mas bellorum ac seditionum procellas, eorum saluti & incolumitati pr præcipua fi-
+314	26	text	de curaque confu!uit; ac duodetrigefimo demum poft Xauerqprofedionem an-	de curaque consuluit; ac duodetrigefimo demum post Xauerij profectionem an-
+314	27	text	no, Chnftianafacrafufcipiens, qux ad id vlque tempus metu tenerioris difcipli	no, Christiana sacra suscipiens, quæ ad id vsque tempus metu tenerioris difcipli
+314	28	text	nx fuerat aucrfatus , de tanti patris nomine hrancifcum appellari fe voluit . no-	næ fuerat auersatus , de tanti patris nomine hrancifcum appellari se voluit . no-
+314	29	text	nilsime vero, ad Gregorium xiij. Pont. Max. legatos e regia ftirpe, venerationis	nilsime vero, ad Gregorium xiij. Pont. Max. legatos e regia stirpe, venerationis
+314	30	text	St oblequii nomine dellinauit: qui Olifiponemipfiusfcrmc triennii fpatio, per	& obsequij nomine dellinauit: qui Olisiponem ipsius ferme triennii spatio, per
+314	31	text	quaancipitinauigationcdeuedt, 8C a Philippo Catholico Rege in primis munifi-	ancipiti nauigatione, 8C & a Philippo Catholico Rege in primis munifi-
+314	32	text	ce comitcrquc tradati, bonam Hifpanix & Italix partem, vt inaudito poft om-	ce comiterque tractati, bonam Hispaniæ & Italiæ partem, vt inaudito post om-
+314	33	text	nium feculorum memoriam , ita grati (simo eundis principibus populilquc fpe*	nium seculorum memoriam , ita gratissimo mo cunctis principibus populisque spe-
+314	34	text	C daculi genere peragrarunt . Czterum Xauerius , przter Bungenlcm, de quo di-	ctaculi genere peragrarunt . Cæterum Xauerius , præter Bungenlcm, de quo di-
+314	35	text	cebamus, R egis internuntium, ex iplb etiam fidelium numero viros duos egregie	cebamus, Regis internuntium, ex ipso etiam fidelium numero viros duos egregie
+314	36	text	cordatos alTumpfit , Matthxum,& Bernardum, ad vrbem vlque Romam Iapo-	cordatos assumpsit , Matthæum & Bernardum, ad vrbem vlque Romam Iapo-
+314	37	text	nicx indolis exempli caula mittendos. quorum alterum Goz mors abftulir, alter,	nicx indolis exempli causa mittendos. quorum alterum Goz mors abstulit, alter,
+314	38	text	quo intenderat, curfu feliciore perucmt, X ab Ignatio in Societatem acceptu Sj	quo intenderat, cursu feliciore peruenit, & ab Ignatio in Societatem acceptus
+314	39	text	quo in vulgus obfcurior, eo per otium attentior, exquifitasEcclefix Romanx	quo in vulgus obscurior, eo per otium attentior, exquifitasEcclefix Romanx
+314	40	text	exremonias , religioncfquc,& (acrorum apparatum eft contemplatus ; celeberri-	exremonias , religionesque & sacrorum apparatum est contemplatus ; celeberri-
+314	41	text	ma (andx vrbis templa infigni cum aninu frudu , ac pietatis incremento non le-	ma sanctæ vrbis templa insigni cum animi fructu , ac pietatis incremento non se-
+314	42	text	mcl obiit ; patriam deinde repetens, multa Iaponiis narraturus; in Lufitania le-	mel obiit ; patriam deinde repetens, multa Iaponiis narraturus; in Lusitania le-
+314	43	text	tali correptus morbo, Commbrigx fupremum vitx adum haud fine plaufu	tali correptus morbo, Conimbrigæ supremum vitæ actum haud fine plausu
+314	44	text	peregit. Hifceergo comitibus a Bungo Xauerius Noucmbri mcnfeanni qum-	peregit. Hisce ergo comitibus a Bungo Xauerius Nouembri anni qui-
+314	45	text	quagefimi primi , paucis diebus pcruenit ad Sinarum infulam Sandianum ,	nquagefimi primi , paucis diebus peruenit ad Sinarum insulam Sanctianu ,
+314	46	text	quo commeabant per ea tempora Lufitani , leucas ab vrbe Cantonc trigin-	quo commeabat per ea tempora Lusitani , leucas ab vrbe Cantone trigin-
+314	47	text	ta . ibi inter alios opportune reditum ad Indos parantem Didacum Pereriam	ta . ibi inter alios opportune reditum ad Indos parantem Didacum Pereriam
+314	48	text	offendit , nauarchum experientem , & indultuum , & Sinarum vtcunquelit-	offendit , nauarchum experientem , & industrium , & Sinarum vtcunque littoribus-
+314	49	text	toribus adfuetum. Cum hoc fua pater de introitu aggrediendo confiliacon-	adsuetum. Cum hoc sua pater de introitu aggrediendo consilia contulit-
+314	50	text	tulit . Aptius nihil vtrique vifuro , quam ab Lufitano Rege ad Regem Sina-	. Aptius nihil vtrique visum , quam ab Lusitano Rege ad Regem Sina-
+314	51	foot	Cc i ruin,	
+315	0	head	HISTORIARVM INDICARVM	
+315	1	text	rum, amicitias ,8£ focietatis ineunda; cnm litteris ac donis orator, quam rem in- q	rum, amicitiæ &£ societatis ineunde; cum litteris ac donis orator, quam rem in- q
+315	2	text	feliciter olim quorundam culpa tentatam, mitigatis ipia die S marum animis, mo-	feliciter olim quorundam culpa tentatam, mitigatis ipsa die S Sinarum animis, mo-
+315	3	text	do temeritas abelfct ac fraus, mulco nm nunc melius ceflfiramjiaud uianiconie-	do temeritas abelfct ac fraus, multo iam nunc melius ceflfiramjiaud uianiconie-
+315	4	text	dura fperabant . in huius porro noui legati comitatu pofTc Chrilti nuntios in ipia	dura sperabant . in huius porro noui legati comitatu posse Christi nuntios in ipsa
+315	5	text	mediterranea difsimulanter induci, qui vel aliquam lingtixconfuetudimm, vel	mediterranea dissimulanter induci, qui vel aliquam linguæ consuetudinem, vel
+315	6	text	interpretes certe nadi lidos, magno deinde animo, diuina lfibnixi ope li mentem	interpretes certe nacti fidos, magno deinde animo, diuina subnixi ope sementem
+315	7	text	Euangelii facerent . Cum ea maxime ratio probareturjlegationcm (ibi (ni Prptor	Euangelii facerent . Cum ea maxime ratio probaretur sibi (ni Prætor
+315	8	text	abnuat) Pcreria ipfe depofeit: extera, nempe Xauerius . Hacmenteprofcdosab	abnuat) Pereria ipse deposcit: cætera, nempe Xauerius . Hac mente profectos
+315	9	text	Sandiano, atrox procella e regione Cincei portus inuafit, autillamque repente	ab Sanctiano, atrox procella e regione Cincei portus inuasit, autillamque repente
+315	10	text	fcapham. K in ea duos e nautico minifierio Mahomctanos , cx omnium oculis ab-	scapham. & in ea duos e nautico ministerio Mahometanos , ex omnium oculis ab-
+315	11	text	ltulit . Furebat ventus : aquarum inlanimontes vndiqucminsbanturcxitiuniau-	ltulit . Furebat ventus : aquarum insani montes vndique minabantur-
+315	12	text	ex maioribus dcmilsis antennis, modico tantum velo tempefiatis vim fubterfu-	maioribus demissis antennis, modico tantum velo tempestatis vim fubterfu-
+315	13	text	gere nitebantur: memoriam fcaphz, propior metus ac terror eundis exculTctat.	gere nitebantur: memoriam scaphe, propior metus ac terror cunctis excusserat.
+315	14	text	Xauetio tantum ea infidebat cura .neque id, euadcudiconlilio fi naufragium in-	Xauerio tantum ea insidebat cura .neque id, euadendi consilio si naufragium in-
+315	15	text	cideret j fed miferum illud animarum par ab fempitemo interitu vindicandi , ni-	cideret sed miserum illud animarum par ab sempiterno interitu vindicandi , ni-
+315	16	text	mirum diuinitus concepta (pe, fi reciperentur, Chriflianos aliquando fututos .	mirum diuinitus concepta spe, si reciperentur, Christianos aliquando futuros .
+315	17	text	Hoc ille (ludio accenfus, quamquam alieno tum tempore , intentos gubernaculo E	Hoc ille studio accensus, quamquam alieno tum tempore , intentos gubernaculo E
+315	18	text	nauclerum ac prxfcdum aggreditur . diu renitentem vtrunque monitis, obtefta-	nauclerum ac præfectum aggreditur . diu renitentem vtrunque monitis, obtefta-
+315	19	text	tionc, audoritate peruincit , vti dolones demitti protinus imperent, zgre id ex-	tione, auctoritate peruincit , vti dolones demitti protinus imperent, zgre id ex-
+315	20	text	fequutiproretz, mox, cum ne fic quidem e fummofpcculantibus appareret fca-	sequuti, proretæ mox, cum ne sic quidem e summo speculantibus appareret scapha pel-
+315	21	text	phaipelago fa-uicnte vela rurfus expediunt .Tu, inuido caritatis ardore ad pro-	ago fa-uicnte vela rursus expediunt .Tu, inuicto caritatis ardore ad pro-
+315	22	text	ram aduolat pater : imcdis antenna: manibus, haud intermifla ad Deum prece,	ram aduolat pater : iniectis antenna: manibus, haud intermissa ad Deum prece,
+315	23	text	paululum adhuc rnorx per fummam contentionem extorquet : puerum iubet,	paululum adhuc more per summam contentionem extorquet : puerum iubet,
+315	24	text	difpiciendi caufa, denuo rudentes afccnderc . Cum hxc maxime hcrent, ccce fu-	dispiciendi causa, denuo rudentes ascendere . Cum hæc maxime fierent, ecce su-
+315	25	text	bito aduentans prxtcr omnium opinionem fcapha conlpicitur .Protinus clamo-	bito aduentans præter omnium opinionem scapha conspicitur .Protinus clamo-
+315	26	text	re fublato contradi dolones : atque ad eam cxlpedandam , curfumq. facilius in-	re sublato contracti dolones : atque ad eam cxlpedandam , curfumq. facilius in-
+315	27	text	hibendum, obliqua oneraria contra maris impetum fiftitur . appropinquanti dcin	hibendum, obliqua oneraria contra maris impetum sistitur . appropinquanti dein
+315	28	text	eminus infici funem Xauerius vetat, affirmans ad ipfum nauis latus reda acceffu-	eminus inijci funem Xauerius vetat, affirmans ad ipsum nauis latus recta accessu-
+315	29	text	ram efle per fe : neque aliter.fadum . per medios fiudus facili admota remigio ,	ram efle per se : neque aliter . per medios fluctus facili admota remigio ,
+315	30	text	tandiu fletit, dum tenacius religaretur ad puppim, lenitum interea pelagus . Ma-	tandiu stetit, dum tenacius religaretur ad puppim, lenitum interea pelagus . Ma-
+315	31	text	hometanietanto periculo folpitcs, inflante Xauerio cxterifquc, ad Chrifium.	hometani e tanto periculo sospites, instante Xauerio cæterisq, ad Christum.
+315	32	text	extemplo conuerfi .eunda proriiis vti przdixerat , euenere. fcilicet magnitudi-	extemplo conuersi .eunda prorsus vti prædixerat , euenere. scilicet magnitudi-
+315	33	text	ne rei primo defixi omniu animi : noua dein perfufi I* titia , diuinam clementiam	ne rei primo defixi omniu animi : noua dein perfusi I* lætitia , diuinam clementiam
+315	34	text	gratulantes agnoicunt : ac profpcro demum curfu Malacam deferuntur incolu- *.	gratulantes agnoscunt : ac prospero demum cursu Malacam deferuntur incolu- *.
+315	35	text	mes . ibi folita celebritate pater acceptus, non diu fubflitit . infpcdis tantum K	mes . ibi solita celebritate pater acceptus, non diu substitit . inspectis tantum &
+315	36	text	confirmatis in opere fociis, ex ea vrbe Cocinum, Cocino Goam dcucnit Februa-	confirmatis in opere sociis, ex ea vrbe Cocinum, Cocino Goam deuenit Februa-
+315	37	text	rio mcnfe, anno fcculi huius quinquagefimo fecundo , quatuor non totis menfi-	rio mense, anno seculi huius quinquagesimo secundo , quatuor non totis mensi-
+315	38	text	bus e lapone illuc vlquc conlumptis. cius aduentus, quo diutius ac longius ab-	bus e lapone illuc vlquc conlumptis. cius aduentus, quo diutius ac longius ab-
+315	39	text	fuerat , eo maiorem vniuerfz ciuitatilztitiam attulit . ipfe ; a dcfccnfu, primum	fuerat , eo maiorem vniuerfæ ciuitati lætitiam attulit . ipse ; a descensu, primum
+315	40	text	omnium , publica nofocomia, & (aera coenobia religioforum inuifiti dein ad col-	omnium , publica nosocomia, & sacra coenobia religiosorum inuisit dein ad col-
+315	41	text	legium diuertit . IbiGalparem ac locios perquam fuauiter amplexat us, rcliquum	legium diuertit . Ibi Gaspare ac locios perquam suauiter amplexatus , reliquum
+315	42	text	vnum e(Tecognofcit, qui dudunt in ledo decumberet, is ediutnmoac letali mot	vnum cognoscit, qui dudum in lecto decumberet, is e diuturno ac letali morbo
+315	43	text	bodcfperatusacxtens, nunquam tamen lpem abicccrat ipfe, modo Xauerius	desperatus, a cæteris nunquam tamen spem abiecerat ipse, modo Xauerius
+315	44	text	antefupremumadeflet diem, neque mendax fuit fiducia . vti valetudinarium in-	ante antefupremumadeflet diem, neque mendax fuit fiducia . vti valetudinarium in-
+315	45	text	grefliis pater, iaccntem grato Termone ac falutationc vtifolebat, impertiit ; im-	gressus pater, iacentem grato sermone ac salutatione vtifolebat, impertiit ; im-
+315	46	text	pofitifque capiti manibus, confucta in eam rem ex Euangelio effatus cfl verba; il-	positisque capiti manibus, consueta in eam rem ex Euangelio effatus est verba; il-
+315	47	text	lico leuationem fenfit xgrotus , mox etiam vires omnino recepit . Obnitcntc	lico leuationem sensit ægrotus , mox etiam vires omnino recepit . Obnitente
+315	48	text	dein rurfus amicorum turba, nihilominus in maturandam profedionem intentos,	dein rursus amicorum turba, nihilominus in maturandam profectionem intentus,
+315	49	text	Epifcopo Prztoriqucfuas 8i Percrix cogitationes aperuit . laudabiles vtrique	Episcopo Prætorique suas & Pereriæ cogitationes aperuit . laudabiles vtrique
+315	50	text	vilie, « Prator haud grauate principem legationis Pcreriamdeclarauit, cidemq.	visæ, « & Prætor haud grauate principem legationis Pereriam, declarauit.
+315	51	foot	conci-	
+316	0	head	LIB. QVINTVSDECIMVS. 367	
+316	1	text	^ conciliandi fidei litteras ad Regem Sinarum, nomine Lnfitani Regis attribuit.'	^ eidemque conciliandæ fidei litteras ad Regem Sinarum, nomine Lusitani Regis attribuit.'
+316	2	text	C at teris ornamentis donifquc regalibus Pereria fuornet lurnptu magnifice lega-	C Cæteris ornamentis donisq regalibus Pereria suomet sumptu magnifice lega-
+316	3	text	tionem inftruxit . Xauerius interea, lndicx prouincix res , nequidpcriplius	tionem instruxit . Xauerius interea, lndicx prouinciæ res , ne quid per ipsius
+316	4	text	ablentiam caperent detrimenti, accurate ordinabat. Ante omnia Gafparem ,	ablentiam caperent detrimenti, accurate ordinabat. Ante omnia Gasparem ,
+316	5	text	Paulo Camerte piis aliis muneribus occupato , quamquam inuitum , & connt au-	Paulo Camerte piis aliis muneribus occupato , quamquam inuitum , & connt co-
+316	6	text	di per afpcrriinaquxquc patris cupiditate flagrantem ,Goano collegio cxterif-	mitandi per asperrima quæque patris cupiditate flagrantem ,Goano collegio cæteris-
+316	7	text	que pripoltiit . Ad Bazaini culturam Mclchiorem Nonnium; ad 1 analia;, con-	q præpofuit . Ad Bazaini culturam Melchiorem Nonnium; ad 1 analia;, Con-
+316	8	text	laluum Rhotcrigium ; adCocini, Francilcum Henricum, in Pifcarium littus	faluum Rhoterigium ; Cocini, Franciscum Henricum, in Piscarium littus
+316	9	text	Alovfium Mendium(qui deinde propter Chriflum ibidem i Barbaris iugulatus	Aloyfiu Mendium qui deinde propter Christum ibidem a Barbaris iugulatus
+316	10	text	efl)ad Saudi Thomx coloniam , loanncm Lupium abite iulsit . in Lulitaniam	ad Saudi Thomæ coloniam , Ioannem Lupium abire iulsit . in Lusitaniam
+316	11	text	vero , atque inde Romam ad dcmonlirundum loanni primum Regi , tum lgna-	vero , atque inde Romam ad demonstrandum Ioanni primum Regi , tum Igna-
+316	12	text	tio lndicx prouincix flatum , & petenda ab vtroque fuppjementa , Andteam	tio Indica prouinciæ statum , & petenda ab vtroque supplementa , Andrea
+316	13	text	Fernandum cum Bernardo lapomo , vti paulo ante diximus, dellinauit . Inla-	Fernandum cum Bernardo Iaponio , vti paulo ante diximus, dellinauit . destinauit In Inla-
+316	14	text	poneulem denique vincam, Colino Turriono, 8C loanni Fernando fubfidiarios	poneulem denique vineam, Cosmo Turriano, & loanni Fernando subsidiarios
+316	15	text	defignauit Balchaliuem Gaguin, Petrum Alcaccuam, Eduardum Syluium. holce	designauit Balthafarem Gagum, Petrum Alcaceuam, Eduardum Syluium. hosce
+316	16	text	Malacam vfque fecum ducebat . FI ifccallifque rebus, tume domcflica difcipli-	Malacam vsque secum ducebat . Hisce alijsque rebus, tume e domestica discipli-
+316	17	text	na, tum e publica vtilitate compotitis; inter pias deducentium lacrymas fauflalq.	na, tum e publica vtilitate compotitis; inter pias deducentium lacrymas faustasq.
+316	18	text	B preces, K certantia votadifcefsit xv. Kal. Mjiij, tertio circiter nienle quam e la-	preces, & certantia vota discessit xv. Kal. Maij, tertio circiter mense quam e la-
+316	19	text	pone redierat . Pcriculofa in primis ea quoque nauigatio fuit . fecundo proue-	pone redierat . Periculosa in primis ea quoque nauigatio fuit . secundo proue-
+316	20	text	dos flatu, adeo fubita ac foeda tempeftas inualit, vti neque nautarum conatus	dos flatu, adeo subita ac foeda tempestas inuasit, vti neque nautarum conatus
+316	21	text	artefue, neque vaforum onerumque iadura.luperandis fludibus , & naui regen-i	artesue, neque vasorum onerumque iactura iadura.luperandis fludibus , & naui regen-i
+316	22	text	dx fuflicerent . Inde, cum exfangues nictu, humclccntibus virorum etiam alio-	dx sufficerent . Inde, cum exsangues metu, humefcentibus virorum etiam alio-
+316	23	text	qui fortium oculis, relidas alu coniuges liberofquc, alii tetrnm & mforme genus	qui fortium oculis, relictas alij coniuges liberosque, alii tetrum & informe genus
+316	24	text	leti miferarentur; ingenti animo pater in medium prodiens , pauorem atque for-	leti miserarentur; ingenti animo pater in medium prodiens , pauorem atque for-
+316	25	text	midinem lingulis demereicxcitare iaccnccsjcerto vultu ac lermone haud dubiam	midinem singulis demere excitare certo vultu ac sermone haud dubiam
+316	26	text	Dei benignitate falutem omnibus polliceri . Caftellum dein pnerarix lcandit in-	Dei benignitate salutem omnibus polliceri . Castellum dein onerariæ scandit in-
+316	27	text	trepidus. reliquiariam thecam e collo fibimet detrahitilineaque lufpenfam, vnius	trepidus. reliquiariam thecam e collo sibimet detrahit lineaq suspensam, vnius
+316	28	text	trinique Dei nominibus fideliter inuocat is ,mari mergit j ac rurlus ad caeleflium	trinique Dei nominibus fideliter inuocatis ,mari mergit ac rursus ad cæleftium
+316	29	text	pacem expofeendam, liib tabulata fucccdrt. Haud ita in longu extenderat pre-	pacem exposcendam, sub tabulata succedit. Haud ita in longu extenderat pre-
+316	30	text	ces :cum e dira procella, turbidoque ac fulminante coelo, optata lux primum ,	ces :cum e dira procella, turbidoque ac fulminante coelo, optata lux primum ,
+316	31	text	mox plena tranquillitas rediit . Hinc recreati Lufitani cum le defundos lam pe-	mox plena tranquillitas rediit . Hinc recreati Lusitani cum se defunctos iam pe-
+316	32	text	riculis crederent, aperte monuit Dei fenius, haud leuius adhuc fupcrcfledileri-	riculis crederent, aperte monuit Dei seruus, haud leuius adhuc discrimen.-
+316	33	text	mcn. neque falla prxdixit . in breuia fyrtefquc paulo poli illata carina , cum ali-;	neque falsa prædixit . in breuia syrtesque paulo post illata carina , cum ali-;
+316	34	text	quandiu ipCi inaraflet vad3; vedoribus pariter ac nautis nouo horrore intremen-	quandiu ipsa inarasset vada; vectoribus pariter ac nautis nouo horrore intremen-
+316	35	text	C tibus, eodem deprecatore in altum cuafit . Malacam deinde peruentuni .c* ea	tibus, eodem deprecatore in altum euasit . Malacam deinde peruentum .c* ea
+316	36	text	vrbe pater BalthafaremGagumciufqne confortes inlaponem line cundatione	vrbe pater Balthafarem confortes in laponem fine cunctatione
+316	37	text	ttanfmifit .ipfecum Pereria fele ad reliquum itineris conficiendum parabat. Bo-	transmisit ipse cum Pereria sese ad reliquum itineris conficiendum parabat. Bo-
+316	38	text	no iam loco videbatur e fle res. quippe noninodico nauigationis cmenib lamlpa	no iam loco videbatur esse fle res. quippe non modico nauigationis emenso iam
+316	39	text	tio: 81 oratore cxterifque ad luas cuiufque partes rite obeundas acccnfisicumre-	spatio: & oratore cæterisq ad fuas cuiusque partes rite obeundas accensis-
+316	40	text	pentc.vndc minime oportuerat, gratii tum Chrirtranx rei damno , tum bonorum	cum repente vnde minime oportuerat, graui tum Christianæ rei damno , tum bonorum
+316	41	text	dolore difcufla tota legatio cft. Prxfedus eo tempore Malacam obtinebat, haud	dolore discussa tota legatio est. Præfectus eo tempore Malacam obtinebat, haud
+316	42	text	(atis jquo in Percrix dignitatem animo, ac proinde colonix infrequentiam cau-	fatis æquo in Pereriæ dignitatem animo, ac proinde coloniz infrequentiam cau-
+316	43	text	fatus , acceptafquc clades,»; imminens ab Accno bcllum; naucm legati, legatuniue	satus , acceptasque clades,»; & imminens ab Aceno bellu; naue legati, legatamve
+316	44	text	ipfum , eportu excedere vetuit . Neque, obfirmatam illius mcntcm, aut ajmcor	ipsum , legatumve ipsum e portu excedere vetuit . Neque, obfirmatam illius mentem, aut ajmcor
+316	45	text	rum hortamenta, aut Pererix obteftationes ,aut Prxtoris decretum ac littcrx ,	rum hortamenta, aut Pererie obtestationes ,aut Prætoris decretum ac litteræ ,
+316	46	text	aut Xauerii cxpoftulatio, caufxquc bonitas, K Pontificiaiplacuni coelellibus di-	aut Xauerii expostulatio, caufxquc bonitas, & Pontificia ipsa cum coelellibus di-
+316	47	text	ris minifquc diplomata, fledere valuerunt . denique , quantam in eo negotio di-	ris minisq diplomata, flectere valuerunt . denique , quantam in eo negotio di-
+316	48	text	ligentiam & alacritatcm.vel certa cum impenfa periculoquc prxflncrat dc Agna-	ligentiam & alacritatem vel certa cum impensa periculoque prxflncrat dc desi-
+316	49	text	tus orator, tam le alter hic, nobilifsimx legationi adiomque infeftum adtieria-	gnatus orator, tam se alter hic, nobilissimæ legationi actionique infestum aduerfar-
+316	50	text	rxum prxbuit . Neque vero , ui hac etiam vita, (ne quis indormire Deum rebus	ium præbuit . Neque vero , in hac etiam vita, (ne quis indormire Deum rebus
+316	51	foot	humanis	
+317	0	head	*o8 HISTORIARVM INDICARVM	
+317	1	text	humanis putet) debita meritis vtriufqucftipcndiadcfuerc: fiquidcm Prjefcdum q	humanis putet) debita meritis vtriufqucftipcndiadcfuerc: stipendia defuere siquidem Prjefcdum q
+317	2	text	exfccrantibus quacunque incedebat viris foeminilque , elephantiaca primum	exfccrantibus quacunque incedebat viris fœminisque , elephantiaca primum
+317	3	text	inuafit lues: deinde , haud vno crimine, icd peculatus praeiert im ac rapina i um ac-	inuasit lues: deinde , haud vno crimine, sed peculatus præfertim im ac rapinarum i um ac-
+317	4	text	cerlitus, magiftratu deiedus, catenis onufius, in Lufitaniam Regis uillu traniuc-	cerfitus, magistratu deiectus, catenis onustus, in Lusitaniam Regis iussu traniuc-
+317	5	text	duscll. ibi cognita cauta, damnatus , redactis m filium bonis ; ad hac, morbo in	duscll. ibi cognita causa, damnatus , redactis in fifcu bonis ; ad hæc, morbo in
+317	6	text	dies ingrauelcente , quod reliquum vitae fuit , per lunimam, Si animi aigritudi-	dies ingrauescente , quod reliquum vitae fuit , per summam, & animi ægritudin-
+317	7	text	nem, 8C corporis foeditatem, egens, infamis, ab omnibus contemptus exegit. Con-	em, & corporis foeditatem, egens, infamis, ab omnibus contemptus exegit. Con-
+317	8	text	tra, Pereria, egregii fludiiconatufque non modo praeclarum ex optimi cuiulq.	tra, Pereria, egregii studij conatusq non modo praeclarum ex optimi cuiufqu
+317	9	text	commendationc, atque adeo ex lpfaconlcicntia frudum, led etiam fplendida K	ecommendatione, atque adeo ex ipsa lpfaconlcicntia fructum, sed etiam splendida &
+317	10	text	opima poltmodum a munificentifsimo Rege piarmia retulit . Xautrius rutem ,	opima postmodum a munificentifsimo Rege præmia retulit . Xauerius autem ,
+317	11	text	quamquam tanto prxlidio aclpe fubitodefiitutus; haud tamen idcirco dclpon-	quamquam tanto præfidio ac spe subito destitutus; haud tamen idcirco despon-
+317	12	text	dit animum . neqnecon filium lalubcrrimac expeditionis abiccit . boletus Petc-	dit animum . neque filium faluberrimæ expeditionis abiecit . Solatus Pere-
+317	13	text	riam, atque ad obtiuifeendam iniuriam , & condonandas Chrillo inimicitias ad-	riam, atque ad obliuiscendam iniuriam , & condonandas Christo inimicitias ad-
+317	14	text	hortatus, itinere caepto perrexit ipfc cum vno e Societate Alcxio Fcrrcria.cxter-	hortatus, itinere cepto perrexit ipse cum vno e Societate Alexio Ferreria externisque-
+317	15	text	nilquc pueris duobus, quorum alter alienigena Sincnlem linguam penitus igno-	pueris duobus, quorum alter alienigena Sincnlem linguam penitus igno-
+317	16	text	rabat; alter, cui nomen Antonius a Sanda fide, genere Sina , in Coano diui Pau-	rabat; alter, cui nomen Antonius a Sanda fide, genere Sina , in Goano diui Pau-
+317	17	text	li femmario a primis educatus annis, pertenuem retinebat patriae lingux noti-	li seminario a primis educatus annis, pertenuem retinebat patriae linguæ noti-
+317	18	text	tiam . Hoc tantulo comitatu Sandianum rcuedns pater, ante omnia inlittorc E	tiam . Hoc tantulo comitatu Sanctianu rcuedns pater, ante omnia in littore
+317	19	text	temporariam aediculam ex obuia materia raptim exltruxit.ibi rem diuinam quo-	temporariam aediculam ex obuia materia raptim exstruxit.ibi rem diuinam quo-
+317	20	text	tidie facere, 81 Lufitanos negotiatores omni officio adiuuare, vtil'olcbat, infti-	tidie facere, & Lusitanos negotiatores omni officio adiuuare, solebat, infti-
+317	21	text	tuit . fimul, e Sinis qui ad eam infulam comm ercii caula ventitabant, peritum in-	tuit . simul, e Sinis qui ad eam infulam comm commercij causa ventitabant, peritum in-
+317	22	text	terpretem fibi parauit , qui tamen poftea iniedo indicii poenarumque metu , fe-	terpretem sibi parauit , qui tamen postea iniecto iudicij poenarumque metu , se-
+317	23	text	fellit fidem.ab aliis, de gentis quotidie moribus, legibus, infiitutis, diligenter que-	fellit fidem ab aliis, de gentis quotidie moribus, legibus, institutis, diligenter quæ-
+317	24	text	rebar, nec non de ratione infinuandi fc in eas vrbes, hominumq. colloquia. quam	rebat, nec non de ratione insinuandi se in eas vrbes, hominumq. colloquia. quam
+317	25	text	illi rationem, cum fine cuidenti capitis diferimine propter fcucrifsimi lnterpofi-	illi rationem, cum fine cuidenti capitis discrimine propter fcucrifsimi interpofi-
+317	26	text	ta edida iniri negarent pofle ; tamen Xauerius, ex iis qua: de S inarum indole in-	ta edicta iniri negarent pofle ; tamen Xauerius, ex iis quæ: de S Sinarum indole in-
+317	27	text	genioque fubinde audiebar. acriore indies accendebatur (ludio , tam docilem,	genioque subinde audiebat. acriore in dies accendebatur studio , tam docilem,
+317	28	text	tam politam alioqui natione e gentili caligine ac tenebris eruendiiac modo Euan	tam politam alioqui natione e gentili caligine ac tenebris eruendi ac modo Euan
+317	29	text	gelium afferre milcrisquoquoniodo liceret; omnes cruciatus ac mortem cum	gelium afferre quoquomodo liceret; omnes cruciatus ac mortem cum
+317	30	text	eorum falutc non folum aequo, led etiam libenti pacifccbatur animo. Huic pa-	eorum salute non solum aequo, sed etiam libenti paciscebatur animo. Huic pa-
+317	31	text	tris voluntati lludiifquc maxime L u fitani obfi fiebant , tum ipfius caritate , quem	tris voluntati studijsque maxime L u Lusitani obsi obsistebant , tum ipsius caritate , quem
+317	32	text	diligebant omnes ac rcucrebamur vnicc; tum vero nimia quadam folicitudine,	diligebant omnes ac reuerebantur vnice; tum vero nimia quadam folicitudine,
+317	33	text	et anxia cura fortunarum fuarum; graui fcilicet pauore concepto, ne vetitos in-	et anxia cura fortunarum suarum; graui scilicet pauore concepto, ne vetitos in-
+317	34	text	tra fines publica nulla fide fubito deprehenfus Europaeus aduena lacerdofque, q	tra fines publica nulla fide subito deprehensus Europaeus aduena sacerdosque,
+317	35	text	non ipfe tantum acerbifsimas illico daret penas, verum etiam denuo in Lufitanu ■	non ipse tantum acerbissimas illico daret penas, verum etiam denuo in Lufitanu ■
+317	36	text	omne nomen, regiorum latcllitum furorem atque iras accenderet, atque obidip-	omne nomen, regiorum satellitum furorem atque iras accenderet, atque idipfu-
+317	37	text	fum crudelitatis eorum cum vetera documenta promebant, tum etiam recens in	m crudelitatis eorum cum vetera documenta promebant, tum etiam recens in
+317	38	text	Lufitanos aliquot edita, qui tempefiate in littus cicdij comprchenfi confefiim	Lusitanos aliquot edita, qui tempestate in littus eiecti comprehensi confestim
+317	39	text	ab incolis, teterrimo etiam num carcere tenerentur, quod fi naufragis K eicditiis	ab incolis, teterrimo etiam tum carcere tenerentur, quod fi naufragis & eicditiis
+317	40	text	eueniflet ; quid tandem illi futurum , qui leie , prudens volenfque , nullis cuiuf-	euenisset ; quid tandem illi futurum , qui se se , prudens volensque , nullis cuius-
+317	41	text	quam opibus vel commendatione fultus, intra illorum prxfidia Si fepta non du-	quam opibus vel commendatione fultus, intra illorum præfidia & septa non du-
+317	42	text	bitafiet includere; Deinde, vt maxime eunda experiri libitum foret, quam tan-	bitasset includere; Deinde, vt maxime cuncta experiri libitum foret, quam tan-
+317	43	text	dem facultatem habitura eflet res ? calcaturumne cu comitibus aequora) an , cen-	dem facultatem habitura esset res ? calcaturumne cum comitibus aequora) an , cen-
+317	44	text	tum fere millia palTuum (quantum interefiet Ipatii) trabe vel tabula traicduros ?	tum fere millia passuum (quantum interesset spatij) trabe vel tabula traiecturos ?
+317	45	text	nam portitoris quidem , & nauicularij nullam omnino fore copiam. Lufitanos,	nam portitoris quidem , & nauicularij nullam omnino fore copiam. Lusitanos,
+317	46	text	omniappulfu continentis arceri. Sinis, capitale efle, quemquam externum in-	omni appulsu continentis arceri. Sinis, capitale esse, quemquam externum in-
+317	47	text	iuffu Pracfedorum inferre, quod fiquis addudus pretio, luam in id operam	iussu Præfectorum inferre, quod fi siquis adductus pretio, fuam in id operam
+317	48	text	quamuis occulte detuli (let r verendum tamcn, ncpernumcratamerccde, receptu	quamuis occulte detulisset (let verendum tamen, ne pernumerata, mercede receptu
+317	49	text	tum inermi locio pucnfque peregrinum, vel in deferta quapiam infula per fcelus	cum inermi socio puerisque peregrinum, vel in deserta quapiam insula per scelus
+317	50	text	exponeret j vel breuiorc facinoris compendio , nequid mdicij emanare pofiet, in	exponeret vel breuiore facinoris compendio , ne nequid indicij emanare posset, in
+317	51	foot	altum	
+318	0	head	LIB. QVINTVSDECIMVS. ’ 309	
+318	1	text	^ altum enauiproijceret. Cum hxcad terrorem i Lufitanis hnud abfurdo propo-	^ altum enauiproijceret. Cum hæc ad terrorem a Lusitanis haud absurde propo-
+318	2	text	gerentunnunquam tamen Xaucrius de fententia potuit dcmoueri: raimim, quod	nerentur nunquam tamen Xauerius de sententia potuit demoueri: tantum, quod
+318	3	text	ad ipforum incolumitatem ac mercimonia pertineret, omnem illis dcmplit timo-	ad ipsorum incolumitatem ac mercimonia pertineret, omnem illis dempsit timo-
+318	4	text	rem; pedande pollicitus , non ante fie quo tendebat iturum , quam conte ctis ipli	rem; persancte pollicitus , non ante se quo tendebat iturum , quam conte confectis ipsi
+318	5	text	negotiis ab Sandianololuiffcnt. exterum a tranlmilsionc 111 idtempus pr a- pa-	negotiis ab Sanctiano Sandianololuiffcnt. cæterum a tranlmilsionc in id tepus a- pr-
+318	6	text	randa non dcliitit^iliquandiu nullo lucccffu, quippc Smx inflitores.ud quos e rat	æparanda non destitit aliquandiu nullo successu, quippe Sine institores ad quos erat rat
+318	7	text	neccffario confugiendum , appellati ea de re , vulgo negabant . ad extremum ta-	neccffario confugiendum , appellati ea de re , vulgo negabant.ad . ad extremum ta-
+318	8	text	men pecunia cuidus etl vnus. huic cum Xaueno in haec pada comicnit. S ina lem-	men pecunia euictus est vnus. huic cum Xauerio in haec pacta conuenit. Sina lem-
+318	9	text	bum, occultandx rei gratia exclufo omni alio remige, nauta, vedore.iuis dunta-	bum, occultandæ rei gratia excluso omni alio remige, nauta, vectore suis dunta-
+318	10	text	xat filus famulilq. ad iter in diem certam inllrueret.tranlucdum in iuburbia Can-	xat filijs famulisque. ad iter in diem certam inllrueret.tranlucdum in suburbia Can-
+318	11	text	tonis patrem, ad tres quatuorue dies clam haberet apud lc; tum iutempelta node	tonis patrem, ad tres quatuorue dies clam haberet apud se ; tum intempesta nocte
+318	12	text	cum larcinula 8d libris ad pottam vrbis nemine conlciodeflitueret; vnde perdu-	cum sarcinula & libris ad portam vrbis nemine coscio destitueret; vnde perdu-
+318	13	text	dus( quod extemplo videlicet erat futurum) ad tribunalia, quicquid liberet ibi	ctus( quod extemplo videlicet erat futurum) ad tribunalia, quicquid liberet ibi
+318	14	text	de religione, alnfuc de rcbus.pcriculo luo palam explicaret. Xauciius vicilsim.cu	de religione, alijsve de rebus periculo suo palam explicaret. Xauerius vicilsim.cu
+318	15	text	ius opera ttanliicdus fuillet prorfus haberet occultumieidetnq. nauli nomine da	cuius opera ttanliicdus fuiffet prorsus haberet occultum. eidemque nauli nomine da
+318	16	text	ret piperis quod ducentorum paulo amplius aureorum efficeret fummam.id pi*	ret piperis quod ducentorum paulo amplius aureorum efficeret summam.id pi-
+318	17	text	per Xaucrio Lufit ani, quando cum ab incepto rcuocare nequiucrant, in ldiplum	per Xauerio Lusitani , quando eu ab incepto reuocare nequiuerant, in ldiplum
+318	18	text	® pro amicitia fuerant elargiti, ea padionctranfacta pater interca omnis tonntnti	® pro amicitia fuerant elargiti, pactione transacta pater interea omnis tormenti
+318	19	text	patientiam alsidue meditari : martyrii palmam cii animarum lalute coniundam	patientiam assidue meditari : martyrii palmam cum animarum salute coniuncta
+318	20	text	dies noctelquc fibi proponere: condictum profectioni tempus per lummam cu-	dies noctesq sibi proponere: condictum profectioni tempus per summam cu-
+318	21	text	piditatem exipcctate. inter hec abeuntibus paulatim Lufitanis, aduetia valetudi-	piditatem exspectare. inter hæc abeuntibus paulatim Lusitanis, aduersa valetudi-
+318	22	text	ne laborantem Fcricriam, nc fibi in tam ancipiti re impedimento foret, in Indiam	ne laborantem Ferreriam, ne sibi in tam ancipiti re impedimento foret, in Indiam
+318	23	text	tempefiiue remtierat.mox ipie quoque in febrem incidit: qua dies aliquot acerbe	tempestiue remiferat.mox ipse quoque in febrem incidit: qua dies aliquot acerbe
+318	24	text	vexatus, cum onerarix in ialo lactationem xgre admodum ferret, in cafam inde	vexatus, cum onerariæ in salo iactationem ægre admodum ferret, in casam inde
+318	25	text	fele recepit apertam , ventoque ac frigoripcruiam, ex iis qnas ad extremam litto-	sese recepit apertam , ventoque ac frigori, peruiam ex iis quas ad extremam litto-
+318	26	text	ris oram, Lulitani ab Sinis xdificatione prohibiti, e paleis ac ramalibus mofncn-	ris oram, Lusitani ab Sinis ædificatione prohibiti, e paleis ac ramalibus moment-
+318	27	text	to excitare, atque in dilceffu dillurbare confueueranr . Ibi quinto ab dilccfiii die,	o excitare, atque in discessu disturbare consueuerant . Ibi quinto ab discessu die,
+318	28	text	dum Sinam ex compofito portitorem exlpect.it, nauarchis lam Lufitanis prxter	dum Sinam ex composito portitorem exspectat, nauarchis iam Lusitanis preter
+318	29	text	vnum cunctis ex eo locoprofcctis; cum ad refocillandas vires nihil omnino liip-	vnum cunctis ex eo loco profectis; cum ad refocillandas vires nihil omnino supp-
+318	30	text	pctcrctpn liimma rerum omnium egcllatc, germanus Chrilti in morte pariter Si	eteret in summa rerum omnium egestate, germanus Christi in morte pariter & in
+318	31	text	m vitadifcipulus, acccnla dmino amore iacula e plalmis teimc petita lubinde in	vita discipulus, acccnla diuino amore iacula e psalmis ferme petita subinde in
+318	32	text	caelumemittens, lESVMq.ac MARIAM fuauitcrinuocans.c corpore ex quo	cælum emittens, IESVMQ ac MARIAM suauiter inuocans e corpore ex quo
+318	33	text	iampridem eminebat, cxccsfit i v. Nonas Decembris ,anno Chrillinati( nam de	iampridem eminebat, excessit Iv . Nonas Decembris ,anno Christi( nati nam de
+318	34	text	q ipfius quidem xtatcliil traditur )fupra feiquimillefimum quinquagefimo iec fi-	q ipsius quidem ætate nil traditur )supra sesquimillefimu quinquagesimo secundo fi-
+318	35	text	do : Indicx vero lux peregrinationis, vndccimo. Ea de re lerius moniti Lufi-	do : Indicæ vero fuæ peregrinationis, vndecimo. Ea de re serius moniti Lusi-
+318	36	text	tanimoerentcsaccurtunt : mirantur habitum quielccnti quam moi tuo propio-	tani mærentes accurrunt : mirantur habitum quielccnti quam moi mortuo propio-
+318	37	text	rem: compofitos artus; decoram faciem ; ipla denique pietJtem adhuc Ipirantia	rem: compositos artus; decoram faciem ; ipsa denique pietatem adhuc Ipirantia
+318	38	text	lineamenta . dcin rapi id quod erat, indignum ac nefas, tanti facerdotis corpus ,	lineamenta . dein rati id quod erat, indignum ac nefas, tanti sacerdotis corpus ,
+318	39	text	tamque de Lulitano vel in primis genere benemeriti, nullo exlcquiarum hono-	tamque de Lusitano vel in primis genere benemeriti, nullo exsequiarum hono-
+318	40	text	re, defertis in locis fit. barbaro folo rchnquerc; cum ipfis vcllimcntis inateamin-	re, desertis in locis &. barbaro solo relinquere; cum ipsis vestimentis in arcam-
+318	41	text	e Iulum, viua operiunt calcei quo celerius exefis acrimonia carnibus, nuda Itcum	inclusum, viua operiunt calce quo celerius exesis acrimonia carnibus, nuda secum
+318	42	text	offa deportent : ipfam dcin arcam dclcrto 8 i lqualido quodam in cius liilulx coi	ossa deportent : ipsam dein arcam deferto 8 & squalido quodam in eius infulæ coi
+318	43	text	lc defodiunt, polt dies aliquot confectis negotiis ad lcpulctum vniucrfi tonue-	lc defodiunt, post dies aliquot confectis negotiis ad lcpulctum vniuersi conue-
+318	44	text	niunticorpus diligenter infpiciuntartrcctantq. non modo integrum. lolidumq.,-	niunt corpus diligenter infpiciuntartrcctantq. non modo integrum. lolidumq.,-
+318	45	text	Si afpectu tucundum ioucnuuir, led etiam, quo magis obilupuei c, fuauiter admo-.	Si & aspectu iucundum inueniunt, sed etiam, quo magis obstupuere , suauiter admo-.
+318	46	text	dum fragrans . Ixti luam de viri lanctitate opinionem comprobari diuuutus , in	dum fragrans . læti suam de viri sanctitate opinionem comprobari diuinitus , in
+318	47	text	eadem viux calcis arca reconditum , venerabundi omnes in naiicm imponunt .	eadem viue calcis arca reconditum , venerabundi omnes in nauem imponunt .
+318	48	text	Inde Malacam deuectum, prodcutibus obuiam cum iolemni pompa oppidanis,	Inde Malacam deuectum, prodeuntibus obuiam cum solemni pompa oppidanis,
+318	49	text	excipitur. Kfuaimpcnlafunus procurante Didaco i crena, qui nondti abierat,	excipitur. & sua impensa funus procurante Didaco Pereria , qui nondum abierat,
+318	50	text	iuzdem Beata: V uginis, .vbi collegium cll hodie Socictatjs, dc: ciiur. iam tertius	in ædem Beate: Virginis Virginis, .vbi collegium est hodie Societatis, : defertur. iam tertius
+318	51	text	>»>ij 'a moitc	>»>ij 'a moitc
+319	0	head	Jio HISTORIARVM INDICARVM	
+319	1	text	1 morte agebatur menfis.arcam facerdotes 8d amici rurfus aperiunt : nihilominus _»	1 morte agebatur mensis.arcam sacerdotes & amici rursus aperiunt : nihilominus _-
+319	2	text	incorruptum extrahunt mirabundi, ac Lulitanico more (haud dubio Dei nuru,	incorruptum extrahunt mirabundi, ac Lusitanico more (haud dubio Dei nutu,
+319	3	text	quo liquidius poftea de admirabili integritate conflaret ) terra; ipfl mandant nul-	quo liquidius postea de admirabili integritate conflaret ) terræ; ipsi mandant nul-
+319	4	text	lo caplic tabulxue munimine, pulumo duntaxatceruici fubiedo, St obtcdafu-	lo caplic tabulæue munimine, puluino duntaxat ceruici subiecto, & obtecta sudario-
+319	5	text	dario facie, quuiq. lplos mcnfescuni in eo tumulo iacuiflet, e focus quidam mif-	facie, quinque. ipsos menses in eo tumulo iacuiflet, e socijs quidam mis-
+319	6	text	fus ad Xaucnum muefligandum ab Goal'upcrucnit(qucmnos deinde KomxhfC	sus ad Xaueriu inuestigandum ab Goa superuenit quem nos deinde Romæ hæc
+319	7	text	eadem abalus ante pcrfcnpta memorantem audiuunus) is auiditate ac (ludio ex-	eadem ab alijs ante perscripta memorantem audiuimus) is auiditate ac studio ex-
+319	8	text	plorandi ccrnendiquc oculis qux ferebat fama,(arcophagum detegit. mirum di-	plorandi cernendique oculis quæ ferebat fama sarcophagum detegit. mirum pu-
+319	9	text	duipuluinum ac ludarium purpureo cruorc tinctum offendit, dum funeris admi-	luinum ac sudarium purpureo cruore tinctum offendit, dum funeris admi-
+319	10	text	- niliri terram fuperingerunt inculcant q. inter fepeliendum expreffo . extern cor	nistri niliri terram fuperingerunt inculcant q. inter sepeliendum expresso . caeterum cor
+319	11	text	pus totum plane lllxluni ,K eadem qux ferebatur odoris luauitatc : quin etiam	pus totum plane illæfum & eadem quæ ferebatur odoris luauitatc : quin etiam
+319	12	text	(quod fuper omne miraculum fuit ) veflimeuta ipfa, crepidalque,& extimum lin	(quod super omne miraculum fuit ) vestimenta ipsa, crepidasque & extimum lin
+319	13	text	t eu, adeo recenti fpccic, vt illo iplo Melchior Nonnius in lapone deinde, quem-	t , adeo recenti specie, vt illo ipso Melchior Nonnius in lapone deinde, quem-
+319	14	text	admodum Oiui Pauliercmitx palmea quondam tunica Diuus Antonius, ita ad	admodum Diui Pauli eremitæ palmea quondam tunica Diuus Antonius, ita ad
+319	15	text	celeberrimas quafq. gratulationes & ceremonias vticonlucucrit. clara profecto	celeberrimas quafq. gratulationes & cæremonias vti consueuerit. clara profecto
+319	16	text	ac tcllata laudi patris virginitate ac lanftimoma ( quamquam aliis quoque argu-	ac testata sancti patris virginitate ac sanctimonia ( quamquam aliis quoque argu-
+319	17	text	mentis ante um nota ) quando neque calcis viux caudica vis, neque telluris hu-	mentis ante iam nota ) quando neque calcis viuæ caustica vis, neque telluris hu-
+319	18	text	mor ac (itus, defundi carnes aut amidii vlla ex parte labefadare valuerunt . Quo E	mor ac situs, defuncti carnes aut amictum vlla ex parte labefactare valuerunt . Quo E
+319	19	text	indignius vifum omnibus, vitra in defoflb liaben corpus, tanto tamque honorifi-	indignius visum omnibus, vltra in defoflb haberi corpus, tanto tamque honorifi-
+319	20	text	co Dei munere cuftoditum. In iis Didacus Percria, memor amicitia* ac meritorii,	co Dei munere custoditum. In iis Didacus Pereria, memor amicitiæ* ac meritorum,
+319	21	text	clegantiore materia formaque arcam aliam damaiceno icrico fubiucndara, au-	elegantiore materia formaque arcam aliam damasceno serico subsuendam, au-
+319	22	text	reo textili deluper obtegendam curauit. in eam translatum corpus idoneo loco	reo textili desuper obtegendam curauit. in eam translatum corpus idoneo loco
+319	23	text	ad vlque tempus Indica; nauigationiscft habitum, quo ipib tempore Indiam re-	ad vsque tempus Indicæ; nauigationis habitum, quo ipso tempore Indiam re-
+319	24	text	petens Coimi TurriammilTu Petrus Alcaceua, Malacam cx lapone delatus, im-	petens Cosmi Turriani missu Petrus Alcaceua, Malacam ex lapone delatus, im-
+319	25	text	politum in onerariam (acru thclaurum vna cti altero de quo dicebam lbcio alpor	positum in onerariam sacrum thclaurum vna cum altero de quo dicebam socio aspor
+319	26	text	tat, pf xlens vtiq. nauigantibus ac lalutarc prxfidium: (i quidem nauim, diffradoi	tat, præsens vtiq. nauigantibus ac salutare præfidiu: fi quidem nauim, diffracto
+319	27	text	gubernaculo, vadis impadam aliquoties, prffcnti illius opc, cuius vehebant cxu-i	gubernaculo, vadis impacta aliquoties, præsenti illius ope, cuius vehebant cxu-i
+319	28	text	uias, haud dubie feruatam fuilTe cum alii, tum nauarchus ipic teflatus eft: idcmq.	uias, haud dubie seruatam fuisse cum alii, tum nauarchus ipse testatus est: idemq.
+319	29	text	aduario Goam celeri curlii pr; ueniens; rem totam patribus nuntiauit.ex iis qua-	actuario Goam celeri cursu preueniens; ; rem totam patribus nuntiauit.ex iis qua-
+319	30	text	tuorcum totidem 'a catcchcli pueris, biremi regia, tardius nauiganti oncrarix ad	tuor cum totidem 'a catechesi pueris, biremi regia, tardius nauiganti onerariæ ad
+319	31	text	Baticalam occurrunt, arcam dcuuo referant fextodecimo iam ab obitu menie ;	Baticalam occurrunt, arcam denuo referant sextodecimo iam ab obitu mense ;
+319	32	text	aeque incorruptum corpus ac vcftimenta, gaudio (imul ac flupore attoniti depro	aeque incorruptum corpus ac vestimenta, gaudio simul ac stupore attoniti depro
+319	33	text	bendunt . Arca iterum claula in biremem eo quem dixi ornatu deponitur, nau-	bendunt . Arca iterum clausa in biremem eo quem dixi ornatu deponitur, nautæ sub-
+319	34	text	txlublatis vndequaq. vexillis tormenta ferto curcboarudifplodunt. codicfub p,	latis vndequaq. vexillis tormenta festo cum reboatu curcboarudifplodunt. die sub,
+319	35	text	vcfpcrama Baticala ad Goam biremis rediit, arca nodem vnam inxdicula Dei-	vesperam a Baticala ad Goam biremis rediit, arca noctem vnam in ædicula Dei-
+319	36	text	parae Virginis cufloditur , palsibus ab vrbcmille quingentis, poflridie mane con-	parae Virginis custoditur , passibus ab vrbe mille quingentis, postridie mane con-
+319	37	text	teflim Prxtor ac proceres. Canonicorum ac Milcncordix fodalitia, ingens prx-	feftim Pretor ac proceres. Canonicorum ac Misericordiæ sodalitia, ingens præ-
+319	38	text	tcrea oppidanorum uis,8C Diui Pauli collegium omne, corpori extra portas ob-	terea oppidanorum vis & Diui Pauli collegium omne, corpori extra portas ob-
+319	39	text	uiam prodit . reliqua multitudo ad fpedaculum effula, parietes, feneltras, plateas,	uiam prodit . reliqua multitudo ad spectaculum effusa, parietes, fenestras, plateas,
+319	40	text	itacoinplcucr.it, vtin reditu fummoueri vix poflet. cum cereis candidati nona-	ita compleuerat, vt in reditu summoueri vix posset.cum. cum cereis candidati nona-
+319	41	text	ginta prxibant pueri, (equebantur clerus, Si magiflratus, ac nobilium ordines: qua-<	ginta prxibant pueri, (equebantur clerus, & magistratus, ac nobilium ordines: qua-<
+319	42	text	cunq.pium incedebat agmcn, multa erant palsim odoramenta dilpoGta . feretri	pium incedebat agmen, multa erant passim odoramenta dilpoGta . feretri
+319	43	text	latus vtrunque thuribula ex argento affabre fada cingebant: Diui Pauli templum	latus vtrunque thuribula ex argento affabre facta cingebant: Diui Pauli templum
+319	44	text	quo infercbatur, cii per eos ipfos dies hebdomadx iacrofandx agerentur lolcm-	quo inferebatur, cum per eos ipsos dies hebdomadx iacrofandx agerentur solemnia nihil-
+319	45	text	nuqnihilominus albo periflromate conucflitumicunda fobriam ad hilaritatem Ix	ominus albo peristromate conuestitum cuncta sobriam ad hilaritatem Ix
+319	46	text	t itiamq. compoflta. Hoc maxime modo corpus acceptum, & rtatim in Diui Pauli	t itiamq. compoflta. Hoc maxime modo corpus acceptum, & statim in Diui Pauli
+319	47	text	iacello.tedum vti erat, magna cum veneratione repofitum crt.ibi, quominus ter-	sacello tectum vti erat, magna cum veneratione repositum est ibi, quominus ter-
+319	48	text	tium aperto iam loculo palam oflenderetur , efflagitantibus pariter Cummis in(i-	tium aperto iam loculo palam ostenderetur , efflagitantibus pariter summis infi-
+319	49	text	inifq. negari non potuit: veruntamen ad introfpiciendum obiedi cancelli ; ne ap-	misq. negari non potuit: veruntamen ad introspiciendum obiecti cancelli ; ne ap-
+319	50	text	plicuiffe rolaru, imptef\"siirc ofcula virgineis carnibus , icmcl iteruq. palpafle non	plicuisse rosaria, imptef\"siirc oscula virgineis carnibus , icmcl iterumque. palpasse non
+320	0	head	LIB. QV INTVSDECIMVS. , ft	
+320	1	text	j. Citis habcntes; infuper ( quod apparebat futurum) in frufta , X praffcgmina, Ca?te-	j. fatis habentes; insuper ( quod apparebat futurum) in frusta , & præsegmina, cæter-
+320	2	text	A ralq. reliquias inuolarent.in eo lucello tres amplius dies ac noctes habitum lumino	asque. reliquias inuolarent.in eo sacello tres amplius dies ac noctes habitum summo
+320	3	text	ac perpetuo oniniuin xtatum, nationum, ordmumq. concurlu . neque interca ab	ac perpetuo omnium ætatum, nationum, ordinumque. concursu . neque interea ab
+320	4	text	vno quopiam e luperiore loco pater elt laudatus.vt attolet-pro laudatore popu-	vno quopiam e superiore loco pater est laudatus vt assolet pro laudatore popu-
+320	5	text	lus fuit . alii quippe reconditam viri do firmam, & lapient lam, ac dicendi vini co-	lus fuit . alii quippe reconditam viri doctrinam , & sapientiam , ac dicendi vim co-
+320	6	text	piamque: alii prudentiam , vlumq. rerum, X longinquas petegrim itiones ac plu-	piamque: alii prudentiam , vsumq. rerum, & longinquas petegrim peregrinationes ac plu-
+320	7	text	rimas ; ali; comitatem ac manluetudiuem,3i fine faltu vel arrogant ia grau itarem,	rimas ; alij; comitatem ac mansuetudinem & fine fastu vel arrogantia ia grauitatem ,
+320	8	text	fine indignitate l'ummilsibncm, fine fuco pudorem atq. mode Iliam j alii cafitmo-	fine indignitate summissionem, sine fuco pudorem atq. modestiam modestiam alii castimo-
+320	9	text	niaminGgnenijX voluntariam paiipcrtatcni; X longa iciunia vigilialquc; a!ii‘ful>-	niam insignem & voluntariam paupertatem; & longa iciunia vigiliasque; alij subleuata-
+320	10	text	leuatas egentium anguillas j prborum edueannnem ac difcipluiam ; viduarum ac	s egentium angustias orborum educationem ac disciplinam ; viduarum ac
+320	11	text	virginum pudicitiam egregie cu lloditaraj furatos per liinmiatn patientiam ac le-	virginum pudicitiam egregie custoditam curatos per summam patientiam ac se-
+320	12	text	duluatcm xgrotosjdircmptas plurimorum inimicitias, aln vciilsimasprtdiflio-	dulitate diremptas plurimorum inimicitias, alij verissimas prædictiones.-
+320	13	text	nesatq. miracula; (.multo videlicet plura quam qua: nos alio properantes attigi-	atque miracula; (.multo videlicet plura quam quæ: nos alio properantes attigi-
+320	14	text	mus)ac partim Clirifliinoriim greges a perdito vit.x genere ad meliori in fruge,	mus ac partim Christianoru greges a perdito vitæ genere ad meliore in fruge,
+320	15	text	partim ethnieoriiab Satanc leruitutead Chrilti fidem obfcquiliq. traduftos; ho-	partim ethnicoru ab Satane seruitute ad Christi fidem obsequiumque. traductos; horumq tu-
+320	16	text	niq.tutelx, commodiS; ornamcntis omni ratione conliiltujaliideniq. magnitudi-	tela, comodis; ornamentis omni ratione consultum alij denique. magnitudi-
+320	17	text	nem animi in rebus arduis capelTcndis, con(t3ntiain in promonendis, X, quod iu-	nem animi in rebus arduis capessendis, constantiam in promouendis, & , quod fu-
+320	18	text	per omnia mirandum, adeo lalubri temperamento mittam adionc contemplat io-	per omnia mirandum, adeo salubri temperamento mistam actione contemplationem vt-
+320	19	text	® neinjvtcum vtranq. coleret propemodutn ex xquo, neutra tamen officeret alie-	® cum vtranq. coleret propemodum ex æquo, neutra tamen officeret alte-
+320	20	text	ri : hxc, inquam, X alia pro luo quilq. lcnlii lacrymantes in c-xluni efferre. ' nte-	ri : hæc, inquam, & alia pro suo quisque. sensu lacrymantes in cælum efferre. ' Int-
+320	21	text	rea cocto ferme quatriduo, cum latis lam in aperto fuilfe videretur, ab Ionis ar-	erea exacto ferme quatriduo, cum fatis iam in aperto fuilfe videretur, ab socijs ar-
+320	22	text	ca iuxta maxima aram loco certo reponitur, X clauftro munit ur. Huictantx gra-	ca iuxta maxima aram loco certo reponitur, & claustro munitur Huic. tantæ gra-
+320	23	text	tulationi Gafpar adette non poruit, ad aeterna, vti ipcr.indtim eft. gaudia paucos an	tulationi Gaspar adesse non potuit, ad aeterna, vti sperandum est. gaudia paucos an
+320	24	text	te mcnlcs eueetus. Is Indic x prouincix adminilt ratione fulcepta-publice priua-	te menses eueetus. Is Indicæ x prouinciæ administratione suscepta publice priua-
+320	25	text	timq. multa praeclare infhtuir, quorum hodieq. vfus cum vberrimo pcrlrucrat	timq. multa praeclare instituit, quorum hodieq. vsus cum vberrimo perseuerat
+320	26	text	animarum fructu, dumq. mdometticam pariter dilciplinam, X communem Ec-	animarum fructu, dumq. in domestica pariter disciplinam, & communem Ec-
+320	27	text	defiarum vtilitatem intentus , afiecto iam corpulculo acerbius grauiulq. quam	clefiarum vtilitatem intentus , affecto iam corpusculo acerbius grauiusque. quam
+320	28	text	ferre pollet imperitat ; inter concionandi ardorem X contentionem defectus te-	ferre posset imperitat ; inter concionandi ardorem & contentionem defectus re-
+320	29	text	pente viribus, mtra pulpitum concidit.collecto dem ipiritu domum regrcllus, a-	pente viribus, intra pulpitum concidit.collecto dein spiritu domum regressus, a-
+320	30	text	criq. correptus febri, mox. inter lodaiium caros amplexus animam cfflauir x v.	criq. correptus febri, mox. inter sodalium caros amplexus animam efflauit x v.
+320	31	text	Kal. Nouembris.anno fcculi huiulcc quinquagefimo tertio, clarus eft magno ei ■	Kalend. Nouembris anno seculi huiusce quinquagesimo tertio, elatus est magno ciuitatis ■
+320	32	text	uitatis lacta, quam fibifuifq. vniuerlam excellenti caritate officiilq deuinxerat .	uitatis lacta, quam sibi suisque. vniuersam excellenti caritate officijsque deuinxerat .
+320	33	text	Subhxc , ab iaponiis dynattis litterx ad Prxtorcm allatx . foedus X amicitiam	Sub hæc , ab iaponiis dynastis litteræ ad Prætorem allatæ . foedus & amicitiam
+320	34	text	C vitro petebant :ac nue id ex animo, fiuegratixcaufa, nuntios EuungcligX lapien-	vitro petebant :ac fiue id ex animo, fiue gratiæ, nuntios Euangelij & fapien-
+320	35	text	ti* Chrittianx magiftros.ca rc permotus, vti xquu erar,{uccclTor Galpaus Mei	tiæ Chriftianæ magiftros.ca re permotus, vti æquum erat successor Gasparis Mel
+320	36	text	chior Nonnius Luficanus, commendata vicariis citeriore prouincia, cum lociis	chior Nonnius Lusitanus, commendata vicariis citeriore prouincia, cum socijs
+320	37	text	aliquot laponcm petere intendit . Ingens dudum in iis locis erat pciturbatio re-	aliquot laponem petere intendit . Ingens dudum in iis locis erat perturbatio re-
+320	38	text	ruomniu. Amangutn Regem inter ac populares atrox ac pcriculolum exttiterat	rum. omnium Amangutij Regem inter ac populares atrox ac periculosum exstiterat
+320	39	text	bellu, nec nili Regis X filioru interitu reftmcta leditio.m Bungi quoq. R egtm.nli	bellu, nec nisi Regis & filioru interitu restincta seditio in Bungi quoq. Rege egtm.nli
+320	40	text	quot principii coniuratio eruperat, ii, commiffo dcmiiprxlio victi cxfique. c.tii	quot principum coniuratio eruperat, ii, commisso demum prælio victi cxfique. otii
+320	41	text	deinde nonnihil abarmis fuit. patres ad prxdicationem X confueta munia i cdie-	deinde nonnihil ab armis fuit. patres ad prædicationem & consueta munia rediere redi-
+320	42	text	te.ac Deus item fignis atq. miraculis adiuuabat.xgroti debilefq.,luttrali vt pluri-	ere.ac Deus item signis atq. miraculis adiuuabat ægroti debilesque lustrali vt pluri-
+320	43	text	mam aqua lanatiicx infelsis diuturna poflcfsione corporibus , Dei verbo fugata	mu aqua lanatiicx ex insessis diuturna possessione corporibus , Dei verbo fugata
+320	44	text	dzmoma.hxc X ali i minime deerant Euangelii firmamenta: icd nondum idcirco	dæmonia hæc & alia minime deerant Euangelii firmamenta: sed nondum idcirco
+320	45	text	notabilis fiebat ad rectam fidem accelsio. Pauperes ferme, X inferiorum oidinu	notabilis fiebat ad rectam fidem accelsio. Pauperes ferme, & inferiorum ordinum
+320	46	text	homines, colla falutari liibdebant iugo . contumax ctianuum. X faliidiola, verun-	homines, colla salutari subdebant iugo . contumax etiamtum. & fastidiosa, verun-
+320	47	text	tamen manus olim datura nobilitas , a Chriftiana humilitate, ac mauiiietudiuc, e-	tamen manus olim datura nobilitas , a Christiana humilitate, ac mansuetudine, e-
+320	48	text	gentiumque ac vulgi conlortio valde abhorrebat .	gentiumque ac vulgi consortio valde abhorrebat .
+320	49	text	Libri quinridecimi Finis.	Libri quinridecimi Finis.
+320	50	margin	HI STO-	

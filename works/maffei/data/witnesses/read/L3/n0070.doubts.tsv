@@ -1,0 +1,21 @@
+leaf	line	kind	note
+70	1	other	p. 59 is the last page before the scan's gap: Florence's p. 60 is not in this copy (image 71 is p. 61, printed 67). The page ends "obsessos ad-" (row 54), over the catchword "ducerent."; the words of p. 60 are not supplied here (Cologne 1589 has "Sed è regijs propinquis … Mahometis fanum in-gressi"); how p. 60 is supplied is for Nathan (works/maffei/HUMAN.md)
+70	2	other	count: 50 text lines, margin letters A, B, C at the left; running head LIBER TERTIVS. and page number 59; the catchword "ducerent." at the foot gets no row (Claude, 09:37: the reader first read it as a 51st text line; p. 60, read from the Granada copy of the same setting, begins "ducerent. Sed è regiis", so on p. 59 it is the catchword). The draft has 53 text rows, with voter lines and junk (rows 7–10 repeating line 6–7 words: "nostros». vw.", "fit , eo luis amitterent ; quod non terra , op", "noltros innuunt …"; "portis portis", "Virgi Virgine", "Calecutanus Calecutanus", "pela pelagus", "pi primo") and drops "cæptæ." and "obsessos ad-/ducerent"
+70	54	other	"ducerent." stands alone below the last full line, right of centre: it is the catchword (p. 60 in the Granada copy begins "ducerent. Sed è regiis"), so it gets no row; the reader first read it as a text line ending "ad-/ducerent." (corrected by Claude, 09:37)
+70	3	abbrev	& written out as et (first on the leaf, row 6)
+70	4	abbrev	-q. written out as -que (magnaq. → magnaque; also hominumq., fædisq., Iamq., mariq., itemq.)
+70	46	abbrev	tilde written out: anteuertendũ → anteuertendum; militũ → militum (row 49)
+70	5	unclear	auertit . Ex: the mark after auertit is between a comma and a period at 2x; read a period by the sense (capital Ex follows)
+70	8	other	eo maiore: a speck under the o of eo (eọ), left out
+70	11	other	genere: a small mark under the last e, not shaped like the page's ę; read as a speck, left out
+70	12	unclear	Castellanus . is: the stop is blurred (period or comma); read as a period, as the draft
+70	13	unclear	centum &, quinquaginta: a comma-like mark touches the & at 3x; read as part of the & sort or a speck, left out (no comma)
+70	14	other	algore: the r is a broken sort (prints like algoı e); read algore
+70	23	other	combussit: printed combuıſit at 3x, the first long s short and broken like an i; read as ſſ, combussit
+70	33	other	opem: printed like openı, the m's last stroke separate; read opem
+70	47	unclear	Cananorius, omni: the stop is blurred (comma or period); read as a comma by the sense
+70	53	other	Hæc: the H is a damaged sort (a stroke through it); Lusitanos: the t looks broken (Lusitranos at 2x); read Lusitanos
+70	7	fs	fit (vt fit), read f with its crossbar
+70	34	other	line ends without a hyphen (=): angu= (34), As= (40), mor= (44), con= (47); blurred hyphens kept as hyphens: tor- (14), vali- (43, printed like a raised dot), periclitan- (39)
+70	29	other	squeezes written apart: diebus,per (21), ad extremam (28), Virgini Victrici (V ictrici, a wide gap inside the word, joined) (31), non terra (8, printed nonterra)
+70	26	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): conatus est; sed → conatus est: sed

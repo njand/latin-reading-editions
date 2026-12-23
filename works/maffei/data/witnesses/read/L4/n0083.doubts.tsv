@@ -1,0 +1,31 @@
+leaf	line	kind	note
+83	1	other	Page 73 as due (image 83 − 10). Running head "LIBER QVARTVS." and the catchword "ciendi" with the signature "G" at the foot left out per brief; 50 text lines, the draft's 51 text rows less its catchword row ("wjjiiii ciendi"); no paragraph starts on the page
+83	2	other	Margin letter A beside text line 1 (row 3); B beside "perpetuo labbre" (row 21); C stands between "tur: per eos" and "nis cecidissent", nearer the lower: placed before row 39. A faint mark in the left margin above C (beside "tur:") is show-through, not print
+83	3	unclear	"vnam'prætoriam": an apostrophe-like mark above the gap; a stray mark, left out. The draft's "circumsistunt.neq . neque ... inuadendum ndum" doubled words: the page prints "circumſiſtunt . neque tamen ad inuadendum"
+83	3	abbrev	& written out as et (gladio & cuſpide → et); first on the leaf
+83	3	other	Faint „-like marks at the right edge beside rows 34–54 ("Cæterum" … "inſpi-") are show-through of p. 74's printed „ in its left margin (leaf 84 prints „ from its line 32 on): not this page's, no quote marks
+83	6	wording	"Eæ, ne reſpirandi": the page prints Eæ (the biremes; one voter Eæ); the draft inserted "Ex" and the OCR read "Hac"
+83	6	other	Squeezes written apart: "Cum biremibus" (row 6), "malo appoſitam" (row 14), "Chriſti nomine" (row 15), "ex ipſo" (row 31), "Chriſtiani hoſtes" (row 49)
+83	9	other	The draft lost line breaks and words here: it ran "refugientes immobile- / m" and dropped "tes," and "elude-/bant"; the page's lines are "refugien- / tes,immobilem,& hærentem … elude- / bant.quippe non pauci,& promptiſſimus fere quiſque" (draft: "& mus fere q inique")
+83	12	other	Draft dropped "opportuno, excuſſa è tormen- / to pilà" (it read "ad idum dimidiatum- / femur"): restored from the page; "pilà" with a grave as printed
+83	13	other	A speck under the o of "Eo": not a letter, left out
+83	18	unclear	"ſanguis.iam": a dot set tight against "iam" (period or comma?); read by the sense as a comma (iam sanguis, iam tela defecerant)
+83	19	other	"tela" read plain: the draft's/OCR's "tel^" mark is not on the page at 4x
+83	21	wording	"labbre": the o of labore is printed as a b-like sort with an ascender (checked at 5x); read as printed, labbre (sense: labore; voters labore). Could be a damaged o. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): perpetuo labbre → perpetuo labore
+83	25	other	"ſagittæ.cum": a clear period at the baseline (5x) before lower-case cum, kept as printed against the sense (the voters' comma); the draft's "sagittæ cum" lost it. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): sagittæ. cum → sagittæ, cum
+83	28	other	"ſeque &": the draft's "seq &:" and voter marks; the page prints "ſeque & Imperatorem vltus" (vltus, the draft's "vitus" wrong)
+83	29	other	"carcheſii" printed ii (the draft's carchesij); also "iis" rows 19 and 35, "ſtipendiis" row 34, "obiiſſet" row 49 printed ii
+83	30	other	"amiſſo" and "poſſet" (row 25): the page's ſſ ligature looks like ſl at 2x (OCR amiflo, poflet); read ſſ
+83	34	other	Parentheses as printed: "honore( vti erat æquum )&" → honore (vti erat æquum) et
+83	39	unclear	"nís" and "cóm-": acute-like marks over the i of nis and the o of com- (m printed in full); stray marks, left out. Also a mark over the a of "àctum" (row 48) and after "hæc" (row 52, "hæc',"): stray, left out
+83	41	other	"zalam" (the Muslim prayer, ṣalāt) is set in a Latin accusative ("quam ipſi vulgo zalam appellant"): plain text, no {code:}; it may be judged a foreign word
+83	43	unclear	"dignóſci": a mark over the o; stray, left out
+83	46	other	"mœſtitia": a hook under the final a (like ą); no ę belongs: a speck, left out. The draft dropped "ac mœſtitia" (it read "luctu ac reuertuntur")
+83	47	wording	"Almeidà": a grave on the final a of a nominative (Prætor Almeida); kept as printed
+83	51	other	Line ends "In" with no hyphen printed: In= / ter (row 51–52). The draft doubled "In ter hæc, Inter hæc"
+83	45	other	"cùm" printed with a grave (row 45). Draft row 44 "pæne" agrees with the page (no accent)
+83	13	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): to pilà dimidiatum → to pila dimidiatum
+83	14	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): ex eò ipso → ex eo ipso
+83	46	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): cùm in oculis → cum in oculis
+83	54	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): repetit. inspi- → repetit, inspi-
+83	48	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): Almeidà, → Almeida,

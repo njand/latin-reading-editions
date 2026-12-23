@@ -1,0 +1,25 @@
+leaf	line	kind	note
+119	1	other	page number 109 printed at the top right, as due (image 119 - 10); the 1 has a blot at its left; the running head seen behind it is show-through from p. 110
+119	2	other	margin letter A stands at the left beside the headpiece (top of the page), placed before the first title row, as on books 1-5's first pages
+119	3	other	the three title lines (HISTORIARVM / INDICARVM / LIBER SEXTVS.) taken from the page in spaced capitals written solid; the headpiece and the ornament under the title left out without a row
+119	6	other	margin letter B stands at the left just below the ornament under the title, between LIBER SEXTVS. and the first text line, nearer the text line; placed before SINARVM
+119	7	other	the S is a large pictorial woodcut initial (two horsemen; beside text lines 1-9), INARVM in spaced capitals; written whole as SINARVM (the draft's I A R V BINARVM)
+119	7	other	30 text lines on the page (the draft has 30 text rows plus two title rows and K piant x,, the signature K and the catchword plantæ, which get no row); the draft's line breaks match the page
+119	7	abbrev	& written out as et throughout; -q. as -que (Scytharumq., viribusq., radiosq., feroq.)
+119	7	other	squeezes written apart: ab Oriente (2), vel Eoum (3), monumenta,& complures,in India (8), Sed cum (9), re simili factum (10), copiam bifero tri- (16)
+119	8	other	a speck above and right of the comma after lat (the draft's lat ,'); left out
+119	13	unclear	a small mark over the u of monu- (like a grave or a short tilde) at the line's end; where none belongs (monumenta), left out as a stray mark
+119	16	abbrev	factũ: tilde written out, factum
+119	17	wording	se se: a clear space in Florence; the voters sese (Venice, Antwerp) and se (Cologne)
+119	18	other	a short stroke joins the m of magistratuum and excederet (a speck in the space, not a hyphen); written as two words
+119	20	other	quòd: grave accent printed (the draft's quod)
+119	21	other	margin letter C stands at the left between tę plagæ and ti excipit, a little nearer the first; placed before tę plagæ
+119	22	other	tę: the hook under the e is a little loose from the letter but shaped as an ę; read tempera- / tę (the voters temperatæ)
+119	23	other	semicolon after sinu (the draft has none); cælo with æ (Venice cœlo)
+119	23	fs	sic fit: s and f as read (sinu with ſ)
+119	24	other	tri / feroque: no hyphen printed after tri
+119	25	other	fœcunditatem printed with œ (the draft's fecunditatem)
+119	28	wording	licet. non priuato: a clear point, well spaced, where the sense wants a comma or colon (the draft's licet,); kept as printed
+119	32	other	è: grave accent printed (the draft's e)
+119	35	wording	Chia (tea), nomine Chia: not inflected as Latin, the language not named beside it (vt apud Iaponios only compares the custom); coded und; Chinese by the context: decide together with Li, Pù, ychan on leaf 123, which are coded zh. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept book 6"; data/review/L6-transcription.md): {und:Chia} → {zh:Chia}
+119	36	fs	sine: ſ, as read (the draft's fine)

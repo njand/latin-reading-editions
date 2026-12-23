@@ -1,0 +1,24 @@
+leaf	line	kind	note
+22	2	other	margin letter A stands beside text line 1 (quotidie cernerent ... ignominiam)
+22	3	wording	iracundiæ sexus, damnum: the vote read iracundie: (with a colon); the page prints iracundiæ with no stop, then sexus ,damnum
+22	3	other	spaces squeezed by justification written as spaces: infecti permulti (text line 7), fide atque (12), Alphonsum absentem (14), degenerasse illum (15), Rege colendo (28), vana et, et commentitia (35), dignitatis et, et honoris (36), ac liberius (40), publice coleret (43), illico edi- (45), adesse non (46), continuo per (47), apertum capitis (49), le nihilominus, multo magis (50)
+22	4	wording	consensu per se perque: the draft read consensuper per ic; the page prints consensu per se (as Venice)
+22	5	abbrev	durumq. written out as durumque; also tantaq. (text line 5), factisq., atq. (12), iacuissetq. (23), tantisq. (28), tamq. (38), suosq. (49), Deumq. (50)
+22	5	abbrev	& written out as et (here and throughout)
+22	6	wording	quod licet fruatur: the page prints quod; a hand-written a with a caret (ink, not type) is added above between o and d, making quoad, as Cologne, Venice and Antwerp print; the printed text keeps quod
+22	6	other	fruatur: neu: neu stands at the end of text line 4 on the page; the draft put it at the start of line 5
+22	12	other	Egre= / gium: no hyphen printed; also cu= / piditate (13), pa= / tri (14), Chri= / stianis (17), iuue= / nis (19), Al= / phonsum (21), exue= / ret (22), ser= / uus (23), no= / tatos (37), il= / le (49)
+22	14	abbrev	insaniã (a with tilde) written out as insaniam; also cũ (text line 34) as cum, locũ (36) as locum
+22	14	wording	insaniam; dictis factisque neophytos in fide atque in officio: the draft read insaniam dictis factisque. neophytos in fide atque.; the page prints insaniã;dictis factisq. ... fide atq.
+22	17	wording	instituunt. degenerasse: the draft garbled this (inditunnt .degenerade); the page prints instituunt .degenerasse (ss as long s pair)
+22	22	unclear	Eiusmodi: a dark mark (stain or pen stroke) crosses the m; the letters read Eiusmodi
+22	26	wording	Dei ser= / uus: the draft read Dei lcr / Dus; the page prints ser / uus
+22	29	wording	indicta caussa damnasset: the page prints caussa (ss), the draft causa (Venice, Antwerp causa; Cologne caussa)
+22	30	wording	facinora; in tuenda: the page prints a semicolon after facinora, which the vote dropped
+22	36	wording	quasi è veterno: the page prints è with a grave accent, the draft e
+22	37	other	margin letter C stands beside text line 34 (summam dissimulationem ... pror-)
+22	40	wording	gratiæ locum extemplo restituit: the OCR read loeu, retinuit; the page prints locũ, restituit
+22	47	other	haberet ue: a narrow but visible space between haberet and ue (enclitic -ue); kept as printed with the space
+22	49	other	illico edi- / ctum: the draft broke the line after illico- and put edictum on the next line; the page prints illico edi- / ctum
+22	52	other	quo progrediatur: a small speck below the line between quo and progrediatur (not a comma at the size of the page's commas), left out; the draft had ,quo.progrcdiatur
+22	54	other	catchword tuendos below the last line left out

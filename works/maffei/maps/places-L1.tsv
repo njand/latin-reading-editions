@@ -1,0 +1,49 @@
+label	modern	lat	lon	first	kind	inferred	dx	dy
+Olisīpō	Lisbon	38.7253	-9.15	L1.6	town	0	-8	-6
+Septa	Ceuta	35.8883	-5.3156	L1.9	town	0	8	-4
+Tingis	Tangier	35.7767	-5.8039	L1.10	town	0	-8	14
+Sacrum prōm.	Cape St Vincent	37.025	-8.9944	L1.10	cape	0	-8	12
+Hispalis	Seville	37.3886	-5.995	L1.42	town	0	8	4
+Ebora	Évora	38.5667	-7.9	L1.52	town	0	8	-2
+Nōn prōm.	Cape Chaunar	28.7833	-11.0667	L1.8	cape	0	8	4
+Ganaria prōm.	Cape Bojador	26.1333	-14.5	L1.11	cape	1	-8	4
+Canāriæ	Canary Islands	28.0	-16.0	L1.42	isles	0	-8	-8
+Zanāga fl.	Senegal River (mouth)	15.7881	-16.5289	L1.14	river	0	8	-2
+Caput Viride	Cap-Vert (Dakar)	14.7447	-17.5203	L1.14	cape	0	-8	8
+Gambea fl.	Gambia River (mouth)	13.4667	-16.5667	L1.38	river	0	8	8
+Hesperides	Cape Verde Islands	15.3	-23.7	L1.43	isles	0	0	-12
+Leæna	Sierra Leone (Freetown)	8.4872	-13.2356	L1.12	cape	0	8	8
+Genne	Djenné	13.9056	-4.555	L1.14	town	0	8	4
+Tungubutu	Timbuktu	16.7758	-3.0094	L1.41	town	0	8	-2
+Zaire fl.	Congo River (mouth)	-6.075	12.45	L1.19	river	0	-8	-8
+Ambasse	M’banza-Kongo	-6.2678	14.2481	L1.26	town	0	8	10
+Bonæ Speī prōm.	Cape of Good Hope	-34.3581	18.4756	L1.44	cape	0	-8	14
+Aquātiō S. Blasiī	Mossel Bay	-34.1833	22.1333	L1.57	cape	0	2	16
+Crucis īnsula	St Croix Island (Algoa Bay)	-33.8333	25.8333	L1.44	isles	0	8	14
+Nātāle	KwaZulu-Natal coast	-29.5	31.3	L1.57	coast	0	8	4
+Fluenta	Cape Correntes	-23.9267	35.53	L1.58	cape	0	8	6
+Sofāla	Nova Sofala	-20.15	34.7167	L1.49	town	0	-8	4
+Bonōrum signōrum fl.	Quelimane	-17.8764	36.8872	L1.58	river	0	8	6
+Mosambīcum	Ilha de Moçambique	-15.0367	40.7328	L1.45	isles	0	8	4
+Madagascar	Madagascar	-20.0	47.0	L1.45	isles	0	0	0
+Quiloa	Kilwa Kisiwani	-8.96	39.5128	L1.49	town	0	8	4
+Zanzibar	Zanzibar	-5.9	39.3	L1.75	isles	0	-8	4
+Mombāza	Mombasa	-4.05	39.6667	L1.62	town	0	8	4
+Melinde	Malindi	-3.2236	40.13	L1.49	town	0	8	4
+Magadaxum	Mogadishu	2.0392	45.3419	L1.75	town	0	8	4
+Guardafu	Cape Guardafui	11.8167	51.2833	L1.45	cape	0	8	4
+Adenum	Aden	12.8	45.0333	L1.48	town	0	-8	12
+Alexandrīa	Alexandria	31.1975	29.8925	L1.47	town	0	-8	-6
+Memphis	Cairo	30.0444	31.2358	L1.48	town	0	-8	12
+Suezium	Suez	29.9667	32.55	L1.47	town	0	8	-6
+Elāna (Tōrum)	El Tor	28.2417	33.6222	L1.48	town	0	8	8
+Hierosolyma	Jerusalem	31.7789	35.2256	L1.48	town	0	8	-2
+Gōa	Goa	15.5	73.83	L1.46	town	0	-8	4
+Anchedīva	Anjediva Island	14.7609	74.1113	L1.75	isles	0	-8	12
+Cananor	Kannur	11.8745	75.3704	L1.46	town	0	-8	2
+Cālecūtum	Kozhikode	11.2489	75.7839	L1.46	town	0	-8	14
+Panāne	Ponnani	10.7677	75.9254	L1.71	town	0	8	10
+Cocīnum	Kochi	9.9312	76.2673	L1.46	town	0	-8	12
+Comorīnī prōm.	Kanyakumari	8.0883	77.5385	L1.46	cape	0	-8	14
+Tāprobana	Sri Lanka	7.0	81.0	L1.46	isles	0	0	0
+Tertiæ	Terceira (Azores)	38.7278	-27.2133	L1.75	isles	0	0	-12

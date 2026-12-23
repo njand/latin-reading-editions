@@ -1,0 +1,25 @@
+leaf	line	kind	note
+97	1	other	Page number 87 printed, as due (image 97 - 10). Running head "LIBER QVARTVS." left out. Signature "H 2" and catchword "quod" at the foot get no rows (the draft keeps only the signature's H, as text row 52). 50 text lines printed; the draft has 50 text rows (2-51), broken otherwise in places (draft rows 3-4, 21-22, 33-34, 46-47). No paragraph starts on the page
+97	2	other	Margin letter A beside text line 1 (animi et corporis)
+97	3	abbrev	& written out as et (first: animi & corporis)
+97	3	unclear	Emmanuele approbante: specks over the last e of Emmanuele and the a of approbante, where no accent belongs; left out
+97	5	other	Line ends with a printed hyphen: præ-, inter-, ap-, An-, amænita-, in-, re-, profe-, compa-, co-, qui-, tre-, au-, mo-, ta-, de-, arma-, fi-, mu-, in-, equi-. Without a hyphen (=): mu= (nitionibus), perdu= (ctis), insu= (per)
+97	6	unclear	Inde, vitandis: the mark after Inde is set tight, comma or period; read as a comma by the sense
+97	6	other	insidiis, aliquot: the mark after insidiis stands high, like an apostrophe (insidiis'aliquot): read as a comma set high, the sense's comma. insidiis printed with ii (the draft had insidijs)
+97	7	abbrev	-q. written out as -que with no point where the sense runs on (iamq. magno; also mariq., deniq., eumq., animoq.)
+97	8	abbrev	tilde written out: omniũ → omnium; also nauiũ, pugnatũ, factũ
+97	9	unclear	amissa, reliqua: the mark after amissa is set tight, comma or colon; read as a comma by the sense. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): amissa, reliqua → amissa. reliqua
+97	15	other	Regemque socium: a faint mark after socium at the edge of the text block is show-through, not a comma; left out
+97	17	unclear	rato, pręcipuam: the mark after rato is set tight, comma or period; read as a comma by the sense. pręcipuam and Goę (line 16) printed with ę
+97	20	other	Margin letter B beside text line 18 (ctis. Et Albuquercio)
+97	30	unclear	pręsidiis: at 7x the letters after d read ii, though one stroke runs a little low (the draft had præfidijs); read pręsidiis, printed with ę
+97	31	wording	cæptis printed with æ (cœptis due); kept as printed
+97	36	other	The draft's "115 Inde Albuquercius nis" and "® magno" are noise; the page prints Inde Albuquercius, directis …
+97	38	other	Margin letter C stands between text lines 34 (exterritus …) and 35 (magno certamine …), nearer line 35: placed before it
+97	39	other	se se (here and line 40) printed as two words with a clear space; the draft had se sese / sese Ic
+97	40	other	permisti refugientibus: the draft dropped permisti ("reciperent refugientibus"); viis printed with ii
+97	43	other	alij printed with j, alii (line 40) with ii; both kept
+97	46	other	VII.: printed in spaced small capitals (v i i.), written solid; the draft had "VII 1 v11 ."
+97	50	other	The draft dropped "est) socium ab" (draft row 47 "omni vel negligentiæ!"); the page prints (non plus sex horis pugnatũ / est) socium ab omni
+97	54	other	millia. è Lusitanis: a clear period after millia, kept
+97	29	other	aggredi statuit: the draft dropped statuit ("interea rem aggredi. omnino")

@@ -1,0 +1,19 @@
+leaf	line	kind	note
+161	1	other	page number 151 printed at the top right, as due (image 161 - 10)
+161	2	other	margin letter A stands at the left beside the first text line
+161	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here; the catchword bum gets no row
+161	3	other	words broken with no hyphen printed at the line's end (written =): Armu / ziano, ha / bere, incur / sionibus, quadrin / gentis, meri / torum
+161	3	other	the c of creto (first word) is thickened and looks like e; read c, as in the catchword of p. 150
+161	6	wording	antiquissimam semper fuisse: read plainly (the draft garbled the adjective)
+161	6	unclear	rexerint, : dark specks stand beside and under the mark after rexerint; read as a comma
+161	13	abbrev	tilde written out: admodũ, margaritarũ, quorũ
+161	15	other	aduentitij with ij; elsewhere ii (Mamudii, iis, hospitii, alii, aduersariis, prędatoriis, sagittarii)
+161	19	other	margin letter B stands at the left midway between est, cuius ante and dictam putent; put before the upper
+161	20	unclear	est, cuius: the mark is nearly round, almost a point; read as a comma by the sense; so also Is, cum and subnixus, cuius below
+161	24	wording	cæpit with æ for cœpit, as printed
+161	27	abbrev	-q. written out as -que (seq., aggeremq.); & written out as et throughout
+161	37	other	margin letter C stands at the left beside gentis. quorũ; smudges round it are not print
+161	38	wording	gentis. quorum: a clear point against the sense; kept as printed
+161	40	other	terradas: coded as Portuguese (quos vulgo terradas vocant), not inflected as Latin; the language is not named on the page. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept both"; data/review/L8-transcription.md): {pt:terradas} → terradas
+161	46	wording	perpauci. reliqui, de: read plainly (the draft lost reliqui)
+161	46	other	ę printed for æ in pręterea, prędatoriis, hęc, bombardę, pręlio; æ elsewhere

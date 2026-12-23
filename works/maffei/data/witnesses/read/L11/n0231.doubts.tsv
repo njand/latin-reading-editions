@@ -1,0 +1,27 @@
+leaf	line	kind	note
+231	1	other	page number 222 printed at the top left, as due (image 231 - 9)
+231	2	other	margin letter D stands at the right beside the first line
+231	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here; the last line breaks vehenti-, then the catchword bus, no row
+231	3	other	Caciziorum: a native word with a Latin ending; plain text, not coded
+231	5	abbrev	-q. written out as -que: atq., vigilijsq.; itemq; printed with q; in the line rum præfectorum
+231	7	other	se se printed as two words
+231	7	other	ii in patriis, Alii, beneficiis, iis, iisdem, rediisset, alii, petiit, onerariis; ij in ijs, vigilijsq., as printed
+231	8	wording	sequuti. quos: a clear point before a small letter; kept as printed
+231	11	unclear	viri; nihil: the upper dot is faint; read as a semicolon
+231	11	abbrev	& written out as et throughout
+231	14	abbrev	tildes written out: Tertiũ, -rũ (locorum), calamitosũ, cõ-, insignẽ, idẽ, eũ, cũ
+231	16	other	a thin stroke between Galuani and beneficiis is show-through or a stray mark; no stop
+231	16	other	words broken with no hyphen printed at the line's end (written =): om / nium, Lu / sitani
+231	18	abbrev	ę for æ in quę; kept as printed
+231	18	unclear	promissa, quę: a heavy dot with a trace of a tail; read as a comma
+231	19	other	margin letter E stands at the right between the lines sitani Regis and proceribusque, a little nearer the upper; placed before sitani Regis
+231	22	wording	potuit. iam: a clear point before a small letter; kept as printed
+231	37	other	margin letter F stands at the right beside the line præfuerat
+231	42	unclear	quem: a blot over the u makes it look like h; read as quem
+231	42	other	Tamasum: a name with a Latin ending; plain text
+231	43	wording	defecerat. idẽ: a clear point before a small letter; kept as printed
+231	45	other	Cazican: a proper name (title), not inflected here (Cazicani on p. 223); plain text, not coded
+231	46	wording	castra. sed: a clear point before a small letter; kept as printed
+231	48	wording	haberet. iccirco: a clear point before a small letter; kept as printed
+231	51	wording	Carualialius: printed so, letters clear at 6x, here and on p. 223 (a form of Carualius)
+231	22	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept both"; data/review/L11-transcription.md): Casirius → Castrius

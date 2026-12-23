@@ -1,0 +1,26 @@
+leaf	line	kind	note
+42	2	other	margin letter A stands beside the first text line (in classem impositi), placed before it
+42	3	abbrev	& written out as et throughout; -q. as -que (salubrisq., solesq., semperq., atq., lateq.)
+42	3	other	no printed paragraph starts on this page; the first line continues leaf 41's paragraph
+42	4	other	mense( quem: the parenthesis printed tight to mense with a space inside; spacing set the usual way (mense (quem)
+42	6	other	Piręus: printed Pirę-us with e caudata (ę for æ; the voters read Piræus, Venice Pirzus, Antwerp Pireus); kept as printed. fœda: printed with œ (the vote has fæda)
+42	9	abbrev	vitã / dam: a tilde over a written out as n (vitan= / dam), no hyphen printed; also secundũ → secundum (12), cõ- → com- (52)
+42	9	other	line ends without a printed hyphen (written =): vitan= (9), iactatio= (13), Christia= (15), ha= (16), concele= (18), Aethiopi= (32), cæ= (35), com= (36), pu= (38), sac= (44), prę= (45), co= (47), pigmen= (48), vo= (53), ema= (54)
+42	15	other	gentèmque: printed with a grave accent over the second e (seen at 5x); kept, as book 1's caulàsque
+42	17	other	cęle- / stes: printed with e caudata (cę for cæ); kept as printed
+42	20	other	margin letter B stands between brantibus ... Re- and gem ac cæteros, nearer the lower; placed before gem ac cæteros
+42	21	other	perfudit: the t is a damaged sort (looks like a blot or x); read perfudit
+42	24	other	Brasilię: printed with e caudata (ę for æ); kept as printed
+42	26	other	Est autem: the E is damaged (looks like an E with a broken stroke, OCR hst); read Est. The draft's line here (hftautcmErafllianoui with noui inserted) was wrong: the page has Est autem Brasilia noui orbis pars
+42	27	other	a dot in the left margin before Capralis (a speck, not a letter); left out
+42	33	other	bus]obiacet: a vertical rule-like mark printed between bus and obiacet (an inked space or a broken sort, no opening bracket); left out, words written bus obiacet. a prouincia: the a is heavily inked, no accent seen
+42	35	fs	sit: printed ſit (long s, no crossbar); fit would also be a word
+42	35	wording	amæna est, cæ= / li: the page has cæli (the draft had elixa: / Ii, nonsense from the OCR); amæna as printed (Cologne amoena)
+42	37	other	margin letter C stands beside modissimi flatus, placed before it
+42	38	unclear	tempestiuè: a small mark over the final e, faint at 3x; read as a grave accent (Cologne and Antwerp print tempestiuè). disiiciunt printed with ii
+42	43	other	fœlix: printed with œ; prępinguibus with e caudata (ę for æ); both kept as printed
+42	44	unclear	solo: the first letter shows only as a short stroke like i (iolo; OCR lolo), a long s that did not ink fully; read solo. fœnore printed with œ
+42	45	other	prę= / ferendum: e caudata (ę for æ) and no hyphen; kept
+42	50	other	hodie, qua: a low comma after hodie (OCR read a period)
+42	53	other	longè latèque: printed longè latèq. with grave accents on both; kept
+42	54	other	50 text lines, as the draft's 50; the catchword nat: (the draft's foot row) is left out

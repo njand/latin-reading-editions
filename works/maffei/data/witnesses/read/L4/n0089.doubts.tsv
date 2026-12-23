@@ -1,0 +1,25 @@
+leaf	line	kind	note
+89	3	other	the draft's stray 4 at the line's start is the OCR's; the page begins Lusitanos
+89	4	other	Prętore printed with ę (the draft Pretore); adiutore socioque, : no comma after adiutore, one after socioque (the draft has them the other way)
+89	9	other	line ends without a hyphen printed: li= / gno; also cer= / tatim (row 17), rela= / tus (row 29), præcerpe= / ret (row 34), spe= / ctata (row 36), Socoto= / ra (row 42), ap= / pulisset (row 45), conti= / nenti (row 52)
+89	10	other	folijsque printed with j (the draft foliisque); the draft's doubled ligno, gno is the vote's: the page breaks li= / gno once
+89	13	other	se se: printed with a clear space (que,ſe ſe per), kept as two words (the draft sese); also temere se se (row 35); the draft's doubled fefeperpofticum is the OCR's
+89	13	other	ędibus printed with ę (the draft ædibus)
+89	13	abbrev	& written out as et (here and throughout)
+89	16	abbrev	studioq. written out as studioque; its point is the abbreviation's, not a stop (… studioque congesta, quæ …); also suisq. (row 18), culisq. (row 25)
+89	16	other	ædibus: printed (in regijs ædibus); the draft has bus
+89	19	other	spatium: printed (interea ſpatium datum Nairibus ad); the draft dropped it
+89	21	other	the draft's doubled momento momento and dein dein, and in iniu- / rias, are the vote's; the page prints each once
+89	24	other	et deprehensos: printed (impeditos, & deprehenſos errore viarum); the draft dropped it
+89	27	other	ferendam: an apostrophe-like mark after it (ferendam'trepido) is not a letter; left out
+89	29	other	hęc printed with ę (also row 41); dejecto printed with j (the descender visible; the draft deiecto)
+89	29	other	ægreque: specks under the second e and the last e (ægręquę) are specks, not ę; left out
+89	33	other	quòd printed with a grave accent (also row 51); conferunt. quòd: a period printed (the draft conferunt, quod)
+89	34	unclear	gestæ: the ſt ligature is damaged and looks like tt or lt (gettæ, the OCR's geilar); read gestæ
+89	37	other	ęque printed with ę (for æque); also gerendę (row 37), orę Cambaicę (row 43), pręter (row 47)
+89	39	other	the draft's ilitem before militemque and its a; before æstate are the vote's; not on the page
+89	42	other	e Socotora: a plain e (no accent) at 3x
+89	45	other	missus. cum: a period printed after missus (è Lusitania missus.cum ad Cocinum), kept as printed against the sense; the draft dropped missus. cum and has Cor Cocinum ni. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): missus. cum → missus, cum
+89	46	other	porrò printed with a grave accent
+89	54	other	squeezed spaces written as words: eius vrbis (row 3), quam acriter (5), ipsam occupandam (7), regijs ædibus (16), Nairibus ad (19), impetum faciunt (22), cadit: ægreque (29), ad regiam (35), Calecutum (41) and others like them
+89	54	other	the page has 50 text lines; the draft has 51 text rows, its last plu • 'r the catchword plura, left out; no signature on this page; no paragraph starts on the page; page number 79 as due (image 89 − 10); the running head reads LIBER QVARTIVS with a stray stroke between T and V (QVART|VS), not text

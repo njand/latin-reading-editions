@@ -1,0 +1,33 @@
+leaf	line	kind	note
+114	1	other	page number 104 printed at the top left, as due (image 114 - 10). 50 text lines on the page, as in the draft (its rows 1-50); its foot row and the catchword cillimo get no row. No paragraph starts on the page
+114	2	other	margin letter D stands at the right beside the first text line (... prohibitus); placed before it
+114	3	abbrev	& written out as et throughout; -q. as -que (perq., perductumq., riq., totoq., expositisq.); a tilde over u written out as m (admodū 1, magistratū 3 and 4, postmodū 4, Cæterū 9, tormentorū 35, dū 34: the tildes look like acute accents)
+114	3	other	tificari: the line begins with the end of a word broken at p. 103's foot (gra-tificari)
+114	3	other	squeezes written apart: cum admodum (1), sine mora (6), Camparana res (8), filiam habebat (10), in matrimonio (10), ferme septingenti (13), audacter inuectus (14), alueo, marginatis (16), barbari ex (17), victoria pæne (19), multitudine militum (21), sese ad (22), naui maio- (24), regia naue (38), in terram (42), vacua pæne (43), gemmisque pręfulgens (48), in captiuos (50)
+114	3	other	admodum cuperet;: the draft dropped cuperet (and doubled or garbled others: Ibi iu Ibiiussus 45, circunfusam twice 48, ministerio destituta nauis twice 30, præcipitat precipitant 29)
+114	5	wording	magistratū exercenti: Florence prints magistratum; one voter reads Præturam (the draft's Præturam scelera), the others scelera with no Præturam. Printed text keeps Florence's ac scelera magistratum exercenti
+114	6	unclear	ausus, absens postmodum: the ſ of ausus and the ſt of postmodum print short and faint, like i (auius, posimodū, as the OCR); read ausus and postmodum by shape and sense, as the voters
+114	7	other	line ends without a hyphen inside a word: de= (5), Lin= (9), ma= (10), cogni= (11, a speck after the i, not a hyphen), prę= (12), pericu= (17), ve= (45), exstru= (46). Line ends with a printed hyphen: quam- (2), re- (3), lo- (7), de- (15), pręte- (16), redde- (18), Lin- (20), a- (21), statio- (22), Lan- (23), maio- (24), na- (25), peri- (27), par- (29), ob- (30), interclu- (32), na- (33), stre- (35), errabun- (37), gra- (38), tenta- (41), con- (47, blurred to a dot), be- (49), diffi- (50)
+114	13	unclear	circunsessum: the first ſ prints short, like i or l (circunieſſum); so also subsidium (12, iubſidium); read as ſ
+114	15	other	egregij centum ... Cum ijs: printed with j (the draft's egregii, iis); copijs (14) also j; æstuarii (14), actuariis (23), varii (25), angustiis (40), beneficiis (50) printed with ii
+114	16	unclear	fauces: a short mark over the c, where none belongs; left out as a stray mark
+114	17	other	longum et angustum, de-: the draft dropped angustum, (the page prints longum & anguſtum,de-)
+114	18	other	pręte- / reuntes: ę printed in pręte- (for præ-), kept; so also prę= / fecto (12) and pręfulgens (48)
+114	20	other	margin letter E stands at the right beside the line ending redde- (lo animaduerso ...); placed before it
+114	24	other	guanus: a bracket-like mark ) in the left margin beside the line is a speck or mark of this copy, not print; militum: the i is damaged (its dot like a cross), read militum
+114	25	other	decreuit. ergo: a point printed tight against ergo, kept
+114	29	other	in eam conspectam: as printed (the draft's conspecta)
+114	30	unclear	hortatus: a mark over the u, where none belongs; left out as a stray mark
+114	31	unclear	discerpserint. quo: the mark after discerpserint sits low and is between a point and a comma at 4x; read as a point (lowercase quo follows, as elsewhere on the page)
+114	32	unclear	præcipitant, par-: the mark after præcipitant is a comma with a speck above it; read as a comma (partim ... partim)
+114	35	other	vt neque: a comma-like speck in the left margin before vt is not print
+114	36	other	certamen; et Botellius: semicolon printed (the draft's certamen &)
+114	37	other	margin letter F stands at the right beside the line ending dū (uem egregio ...); placed before it
+114	40	wording	mętu: the e of metu carries a hook joined to it, shaped like the page's ę (Rex mętu ne opprimeretur); kept as printed, a misprint for metu. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept all"; data/review/L5-transcription.md): Rex mętu → Rex metu
+114	41	other	è naui: grave accent on è; desiliit printed ii
+114	43	wording	eæ cum obstructo: Florence prints eæ (the draft's ex, OCR); clausæ: a mark over the a is a stray mark, left out
+114	43	unclear	tenerentur; et in: the mark after tenerentur is a comma with a faint dot above; read as a semicolon. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept all"; data/review/L5-transcription.md): tenerentur; et → tenerentur, et
+114	45	unclear	niterentur: a mark over the second e, where none belongs; left out as a stray mark
+114	46	other	eiecit. ita,: a point printed tight against ita, kept
+114	50	other	ignarus. confestim: a point printed tight against confestim, kept
+114	53	other	concionem de rebus ab se gestis, totoque: the draft dropped de rebus ab se gestis, (the OCR had it; the vote lost it)

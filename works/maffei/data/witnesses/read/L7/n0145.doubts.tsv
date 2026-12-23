@@ -1,0 +1,35 @@
+leaf	line	kind	note
+145	1	other	page number 135 printed at the top right, as due (image 145 - 10)
+145	2	other	margin letter A stands at the left beside the first text line
+145	3	other	50 text lines; Interea is not indented, but the last line of leaf 144 closes a sentence with a full stop at its full width: no paragraph mark is certain, none set; the signature M 2 and the catchword pemodum get no row
+145	3	other	words broken with no hyphen printed at the line's end (written =): transi / liunt, auda / cia, lon / gum, flu / men
+145	3	other	draft's line ends wrong at iam- / pridem, per / occasionem, sa- / gittis, dif- / ficultatibus, transi / liunt, auda / cia, lon / gum, flu / men, co- / natus, inter- / uallo
+145	3	other	heavy show-through on the lower half and at the right edge: faint marks after the line-end hyphens and a dot after Sudamicinus are left out
+145	4	other	ii printed throughout (iniuriis, nauigiis, insidiis, gladiis, eiiciunt), where the draft has ij at times
+145	6	abbrev	tilde written out: summũ, paratissimã, nauigiũ, primũ, nequicquã, quẽq., suorũ, cõfodit
+145	8	wording	sat se pro amicitia gesserat: read plainly (the draft garbled it: lac se)
+145	8	fs	sat with ſ, as read
+145	11	wording	in- / structa naui dimisit: read plainly (the draft garbled it)
+145	13	other	verò with a grave; à machinis, à Paceno, à barba-, è Lusitanorum, cùm: accents the draft drops
+145	13	wording	infesta; vt: a semicolon (the draft none)
+145	16	other	Neque: the first e is damaged and looks like an a or o; read e
+145	18	unclear	instituerant, si quos: a comma (the draft's point)
+145	18	unclear	egressos, per: a small stop, read as a comma
+145	21	unclear	the first letter could be a capital I or a small l, with a gap after it; read as the capital I of a river's name (the draft's lacaparini)
+145	21	other	a slanting stroke over the last i is the lower end of something from the line above or a speck; no accent
+145	22	wording	millia passuum ferme (the draft lost passuum)
+145	24	other	a slanting ink stroke crosses the n of Alanquerianus from above; a stray mark; read n (the draft garbled the name)
+145	25	wording	Ioannes Almeida Quintelanus: read plainly (the draft has Gramaxius again); four names are given and the fifth is said to be lost (postremi nomen intercidit)
+145	32	wording	densatis vtrinque scutis (the draft lost scutis)
+145	34	wording	ab socia naui (the draft lost socia)
+145	37	other	margin letter C stands at the left between re festinant and uentutis flore, a little nearer the first; placed before re festinant; a mirrored letter above it is show-through
+145	40	wording	ab ipsa desperatione (the draft doubled ipsa)
+145	44	other	IESV in capitals
+145	46	abbrev	-q. written out as -que (ipsaq., minisq., deniq., quoq., doloreq., quẽq.); & written out as et throughout
+145	46	wording	vnum. ipsaque: a clear point against the sense; kept as printed. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept book 7"; data/review/L7-transcription.md): vnum. ipsaque → vnum, ipsaque
+145	51	unclear	a faint small dot stands low between Sudamicinus and perterritos; lighter than the page's points and taken as a speck. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept book 7"; data/review/L7-transcription.md): Sudamicinus perterritos → Sudamicinus, perterritos
+145	52	wording	se ipse quoque (the draft lost ipse)
+145	52	other	ę printed: pręcipitat, Cęteri; the rest æ
+145	53	wording	est. elato: the mark is a blurred point; the sense wants a comma; kept as a point. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept book 7"; data/review/L7-transcription.md): est. elato → est, elato
+145	54	wording	inter- / uallo sequentes (the draft lost sequentes and doubled uallo)
+145	54	other	cùm: the accent has lost its lower end; read as a grave

@@ -1,0 +1,39 @@
+leaf	line	kind	note
+104	1	other	page number 94 printed at the top left, as due (image 104 - 10). 50 text lines; the catchword splendidum at the foot gets no row. The draft has 51 text rows (its row 51 iplcndiduui is the catchword). No paragraph begins on this page (no indent; the first line continues from p. 93, ripienda)
+104	2	other	margin letter D stands at the right beside the first text line (… potest;quòd,); placed before it
+104	3	abbrev	& written out as et throughout; -q. as -que (clementiaq., impositumq., victoq., Molucisq., iungendamq., comitibusq., salutemq., iamq., hodieq., perq.); the tilde: tumultũ, factũ, munitissimũ, Alodinũ, tũ written out with m
+104	3	other	conijci: printed with j (the draft's coniici); potest;quòd: semicolon set tight against quòd, which has a grave accent (the draft has potest, / quod)
+104	3	other	line ends without a printed hyphen (written =): Rho= (12), cer= (13), co= (23), tri= (25), peg= (28), ope= (42), affirma= (44), Ma= (47); every other run-on line ends in a printed hyphen
+104	3	other	squeezes written apart: vici nomine (42, vicinomine with almost no gap), præter ea (2), Ad hæc (17), in regium (4); and se se (6) is printed with a clear space, kept as two words
+104	4	other	tumultũ: tilde written out (tumultum); à mercatoribus, à militibus: grave accents printed (the draft's a). The draft dropped the line's words to quod / præter ea quæ … inter tumultu
+104	6	other	fiscum: the page prints fiscum (the draft's filium' is the voters' cum / fiscum garbled)
+104	7	other	constituendam,ac: comma printed (the draft has none)
+104	9	other	inui-: the page prints inui- (the draft's inu-)
+104	10	other	clementiaq. tractati sunt. ita,: the draft's funt.ita . ita is a doubling; the page prints sunt. ita, once
+104	13	other	tenebatur.& loco: a clear point before &, kept as printed (the sense wants a comma); mysterii printed ii (the draft has mysterij mysterij, doubled)
+104	14	other	præsidium,Rho / terico: the name Rhoterico broken at the line's end with no hyphen (the draft's Rh / oterico); the draft's prx præsidium doubles præ
+104	15	other	insuper,& vectigalia,& scripturæ: commas printed before both & (the draft has none, and a stray ’); scripturæ magistri cer / tis: the draft put magistri and certis on the next line
+104	17	other	tis:inter: colon set tight against inter, spaced the usual way; Ninachetus indigena: the draft's Ninachctus iridigcna is OCR
+104	19	other	optime: the final e is damaged (prints like a colon, optim:), read as e; the draft's Ad, hæc has a comma the page puts after hæc (Ad hæc,)
+104	20	other	margin letter E stands at the right between the lines ending Sionis and gra-, nearer the lower (Regem per litteras … gra-); placed before that line. The letter prints like a B (a damaged or blotted E); the sequence D, E, F settles it
+104	21	other	factũ probauit;& victoriam: tilde over u written out; the draft's K fidori: m is OCR
+104	22	other	instituit;& ex eo tempore: the draft's tempore pore doubles pore; vltro printed without an accent
+104	24	unclear	incundæ / ineundæ: at 3x the third letter looks more like c than e (the type's c and e differ only by a faint bar); read ineundæ by the sense, possibly a misprint incundæ
+104	25	other	sa, conuenere.: the draft's fa.conueuerc . conuenere doubles the word; Banda,Molucisq. insulis,&: commas printed; the draft's m mira doubles the m
+104	27	fs	fama (21, 23): read with f (the sense; not sama)
+104	28	other	Abreus,cum nauibus tri= / bus: the line ends tri with no hyphen
+104	29	other	missu discessit.: the draft's mifiit difceflit is OCR; the draft also put Inter on this line without hæc
+104	31	other	Alodinũ: tilde written out (Alodinum); the draft dropped the word (Alodtnudcprehenfis in the OCR). quæ printed with æ (the draft's que)
+104	32	other	exstru- / ctum: the draft's exstructum m- / dum garbles the line end
+104	33	other	fuerat; : a small comma-like mark below the line between t and ; is read as a speck (fuerat;), not a comma (the draft has fuerat,;); scelerati consilii: the draft dropped scelerati
+104	35	other	verbis,& ingenti auri pondere, quod: the draft has ingenti, auri pondere quod (comma misplaced)
+104	36	other	suorum: the u is damaged (prints like n: snorum), read as u
+104	38	other	margin letter F stands at the right beside quibus hæc ad Malacam … occa-; placed before it
+104	40	other	ij transmisso: printed ij (as the draft)
+104	42	other	habuit. cum clade: a clear point after habuit, kept as printed (the sense wants a comma)
+104	44	other	tũ: tilde written out (tum); fossas printed with ſ (foisas in the image, a faint ſ)
+104	48	wording	cæpta: æ printed where œ is due (cœpta), kept as printed; complures(de: spaced the usual way
+104	49	other	alij … alii: the first printed with j, the second with ii, as printed
+104	50	other	fæde: æ printed (for fœde), kept as printed
+104	53	other	R eges: R letterspaced from eges, written Reges; varijs printed with j; Idalcanem: the draft's 1 Idalcanem has a stray 1
+104	27	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept all"; data/review/L5-transcription.md): fortitudine ac → fortitudine, ac

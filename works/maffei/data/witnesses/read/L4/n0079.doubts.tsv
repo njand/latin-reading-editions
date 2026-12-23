@@ -1,0 +1,35 @@
+leaf	line	kind	note
+79	1	other	page number 69 printed at the top right, as due (image 79 - 10); the draft has it as a margin row (9
+79	2	other	margin letter A stands at the left beside the headpiece (top of the page), placed before the first title row, as on books 1-3's first pages
+79	5	other	the three title lines (HISTORIARVM / INDICARVM / LIBER QVARTVS.) are in the draft as head rows; taken from the page as title rows; the headpiece and the ornament under the title left out without a row
+79	6	other	margin letter B stands at the left below the ornament under the title, between the ornament and the first text line, nearer the text line; placed before SEQVITVR
+79	7	other	SEQVITVR: the S is a large pictorial woodcut initial (beside text lines 1-9), EQVITVR in spaced capitals; written whole as SEQVITVR (the draft has E EQVITVR V I T V R)
+79	7	abbrev	& written out as et throughout; -q. as -que (Regesq., monitisq., armisq., vrbiumq.); the abbreviation's point is not kept as a period (the draft's Regesque. monitisque. armisque.)
+79	7	other	31 text lines on the page (the draft has 31 text rows plus OJr uinitus, the catchword diuinitus at the foot, which gets no row); the draft's line breaks match the page
+79	7	other	line ends with a printed hyphen: insi- (7), Al- (8), Malaba- (10), in- (13), ser- (14), arbitra- (17), Dul- (24), Cam- (25), merca- (26), Idip- (30), stimu- (31), prospexe- (34), pe- (36), di- (38); without a printed hyphen (written =): prin= (18), tem= (19), vico= (21), Re= (27)
+79	7	other	squeezes written apart: gnis graui clade (8), rici maris (11), tra mœnia (14), institutis multo (15), Campsonem eiusdem (29), cognita ex Mauro monacho (33), in suo (34), sagaci coniectura (34), valido præsidio (37), dedita gens (27), fere milite (27)
+79	9	other	eximij bellatoris: the page prints no parenthesis after eximij (the draft's eximij) is the OCR's j read as a bracket)
+79	10	other	è Ceilano: printed with a grave accent (the draft has e)
+79	14	other	mœnia: printed with the œ ligature (the draft and Cologne/Venice have mænia)
+79	16	other	terrarũ: a tilde over u written out (terrarum); the page prints disiunctos, tamdiu between interuallo and vagari, which the draft dropped (OCR interuallodifiundos.tamdiu)
+79	16	other	populabundos ,: a raised speck before the comma, left out
+79	17	other	A siam: a gap after the A inside the word, and the a of -iam damaged (looks like a turned e); written Asiam
+79	18	other	tu suo: the draft's to (OCR) is tu (arbitra- / tu); the draft's prm / eipes is prin / cipes
+79	19	unclear	Regem,præpollentem: the mark after Regem is a comma, possibly with a faint dot above it (a semicolon?); read as a comma by the sense. The draft doubled Regem (Regem Regem.)
+79	20	other	quà: printed with a grave accent (the draft's qua; OCR qui)
+79	21	other	finium amplitudine: the a of amplitudine is a damaged sort (prints like a colon, :mplitudine); read as a. The draft doubled the word (amplitudine : mplttudine)
+79	21	fs	soli vbertate: ſoli, as read (foli in the draft)
+79	22	other	margin letter C stands at the left beside rum, vrbiumq. (the line after bicornis Indus); placed before that line
+79	24	other	à Septentrione Sangæ: grave accent on à; the draft has a Sanga Sangæ (a doubled name)
+79	25	other	à Meridie: grave accent on à (the draft's a)
+79	26	other	superstitionibus, et merca-: one word as printed with a comma after it (the draft has supersti tionibus. & : a split word and a period)
+79	27	other	gens, bello: the mark is a comma at 5x (the draft's gens bello); inutilis. itaque: a period, kept as printed though a comma would suit the sense
+79	28	other	quòd: printed with a grave accent (the draft's quod)
+79	29	unclear	Campsoném: an acute-like mark over the second e of Campsonem, where no accent or tilde belongs (the m is printed); left out as a stray mark
+79	30	other	vt promissa Zamorino: the draft has vt vtpromiflaZnmorino Zamorino (doubled and garbled); the page prints vt promissa Zamorino
+79	32	other	cupidior; tamen: the m of tamen is damaged (prints like ih: taihen); read as m. The draft dropped the semicolon
+79	33	other	Christianæ: the C is broken (only its left curve inked), read as C
+79	34	unclear	futurúm: an acute-like mark over the second u of futurum where none belongs; left out as a stray mark
+79	35	other	quando nihil: a faint speck under the o of quando is not a comma; left out
+79	37	other	Mammalucorum (ea: no colon is printed (the draft's Mammalucorum: ea)
+79	38	other	the catchword uinitus (for diuinitus, p. 70's first word) at the foot gets no row

@@ -1,0 +1,16 @@
+leaf	line	kind	note
+65	4	abbrev	& written out as et (here and throughout the leaf)
+65	4	unclear	Postridie: the st ligature is faintly inked (looks Poitridie at 4x); read Postridie
+65	5	abbrev	-q. written out as -que: odioq. (5), Cumq. (8), Arabasq. (18), biremiumq. (26), tantoq. (45), cumq. (49)
+65	19	abbrev	tilde written out as m: incautũ, imparatũ, Verũ, clã (19), circũ- (32)
+65	14	other	line ends without a printed hyphen (=): nume= (14), In= (21), admo= (39), fer= (43), ma= (48); every other line-end hyphen is printed
+65	21	other	margin letter E stands between rows 19 (Ludo-) and 21 (In); nearer 21, placed before it
+65	18	other	Calecutanę printed with ę (for æ); kept. Also prę- (28) and pę- (44)
+65	26	other	periods against the sense, clear in shape at 4x and kept: genere. et (26), Laurentius. patris (27), Lusitanis. prę- (28); the voters' readings not checked here. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): genere. et → genere, et
+65	31	other	MARIAE printed in spaced capitals (M A R I AE); written as one word
+65	33	other	virium: the r is a damaged sort with a stroke below the line (looks viṛium/vinum); read virium
+65	42	wording	Florence prints tum al-/uei magnitudine (rows 41-42, read at 2x); the voted draft drops aluei (its doubts row 65.38 aligns the voters' magnitudine with Florence's OCR 'al- ucitnagnitudme'), so whether the voters print alvei is not shown there. Printed text keeps aluei
+65	48	unclear	manu, multo: the mark after manu sits low and small (period or comma?); read as a comma by the sense
+65	54	other	count: 50 text lines; D, E, F at right. Catchword tormen- at the foot: no row. The draft also has 50 text rows, with voter junk (cei certari dc, iuccc successione ereptum, Almeidæ vtriqnc repeated, contendit.ea . ea, stituit.atque .atque, transilijt tranfilijt, exp expugnauit, ma-/gnitudine with aluei dropped); it reads ereptum for the printed cæptum (8) and paucos for the printed cos (3, the pau- of the previous page)
+65	27	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): Laurentius. patris → Laurentius, patris
+65	28	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): Lusitanis. prę- → Lusitanis, prę-

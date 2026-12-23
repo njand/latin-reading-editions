@@ -1,0 +1,52 @@
+leaf	line	kind	note
+100	1	other	page number 90 printed at the top left, as due (image 100 - 10); the running head HISTORIARVM INDICARVM gets no row
+100	2	other	margin letter D stands at the right beside the first text line (lo æquandam ... Ara-); this page's letters stand in the right margin (D, E, F follow p. 89's A, B, C)
+100	3	other	50 text lines on the page (the draft has 50 text rows, an empty row 0 and a last empty row; the catchword emporio at the foot gets no row); the draft's line breaks match the page except row 37/38 (cantibusque comessabundi princi- / pes tota vrbe: the draft moved the words) and row 38/39 (iactis primum, the draft's next row)
+100	3	abbrev	& written out as et throughout; -q. as -que (cantibusq.)
+100	3	abbrev	a tilde written out as m: regulũ (4), cũ (20), tũ (42), Bandoniũ (49)
+100	3	other	lo æquandam: the end of so-lo (p. 89); the draft's Io xquandam
+100	3	other	line ends with a printed hyphen: Ara- (1), dubi- (2), Em- (4), o- (7), pe- (8), Septen- (9), aliquan- (10), discrimi- (11), reno- (15), proue- (16), Nao- (18), aliquan- (20), de- (22), a- (25), es- (27), bar- (28), conten- (30), tormento- (31), magni- (32), ambu- (35), princi- (37), per- (39), illiga- (43), pri- (47), in- (48); without a printed hyphen (written =): Albuquer= (3), Lusita= (24), tri= (45)
+100	3	other	squeezes written apart: Malacensi, Armuziana (1), perderet; de minorum (12), sibi transmissum (34), cantibusque comessabundi (37), pes tota vrbe (38), præberent: ac (44), è proceribus (50), simul quærendi (50); vigintitribus (7) is kept as one word as printed (spaces elsewhere in the line are wide; a compound number the period also writes as one)
+100	3	other	è Malacensi: grave accent on è (the draft's e)
+100	4	other	expeditionibus: a gap inside the word after expedit- (expedit ionibus), not a division
+100	5	other	exempta: a gap inside the word (e xempta), not a division (the draft doubled it, exempta exempta); è Lusitania: grave accent (the draft's e)
+100	7	other	processisset; tum: the page prints processisset and a semicolon (the draft's procedi tum, word lost)
+100	8	other	intercluderet. Igitur,: a period after intercluderet and capital I (the draft's intercluderet, igitur ,)
+100	9	other	instructis, et imposito milite (ij fuere: the page prints ij and the open parenthesis (the draft's indrutf & ... ( ij)
+100	10	other	ab Rege: the draft's ab rat Rege (a doubled scrap)
+100	11	other	processerat; cum: a semicolon after processerat (the draft's procederat cum); à Septen-: grave accent (the draft's a)
+100	12	unclear	venti. quibuscum: the mark after venti is a low dot set with a space before it, a period by its shape (the sense would want a colon or semicolon; quibuscum lower-case); kept as a period. The draft's ventu aliquandiu aliquandiu frustra (garbled) is quibuscum aliquan- / diu frustra
+100	13	other	ad extremum, ne: a comma after extremum (the draft's extremum ne)
+100	16	other	è seruitute: grave accent (the draft's e); iussit.
+100	17	other	et eodem ferme quo Sequeria cursu: no paragraph indent (the line starts at the margin, after a full line ending iussit.)
+100	18	other	Pedirensi, et Paceno: a comma after Pedirensi; amicitia; dum (the draft's amicitia dum)
+100	19	other	hitur fretum; aliquot: a semicolon after fretum (the draft has none)
+100	18	other	margin letter E stands at the right between Qua in (17) and re illud ... Nao- (18), nearer the latter; placed before it
+100	21	other	Vehebatur quadam è nauibus ijs Nao- / dabeguea Malacensis: the draft repeated the name (ijs- Naodabeguea Malacenfis on row 18 and again on 19)
+100	23	other	is in itinere: lower-case is after the period, as printed
+100	24	other	corruit; vt è patulis: semicolon and grave accent on è (the draft's corruit vt e)
+100	26	other	armilla; (mirum dictu): the draft's armilla ,• (stray marks)
+100	27	other	Lusita= / ni: no hyphen printed after Lusita (the draft's Lufita / ni); repente sanguis effudit as printed (OCR fanguiscifudit)
+100	28	other	quæsijssent; cognouere: ij as printed (the draft's quæsijssent lient)
+100	29	other	{und:Cabim}: the native name of the Sionij animal, not inflected as Latin (Cabim incolæ appellant); Maffei names no language, so coded und (it may be Malay); whether to code it at all is for review
+100	29	other	Sionij (Cabim: the draft's Sionij)( (stray bracket)
+100	31	other	alijs, perijt: ij as printed (the draft's aliis, periit)
+100	32	other	pœnas: printed with œ
+100	34	other	Ad eum: the draft doubled Mamudius (Mamudius Mamudius) and has &: (a stray colon)
+100	36	other	tudinis: vnum: the draft's ab Zamorino per cos (OCR c for e); the page prints eos
+100	34	other	margin letter F stands at the right beside sibi transmissum ... cui; placed before that line
+100	38	other	sibi transmissum: the draft doubled sibi (sibi fibitranlmiffum); Malacæ Panensium (the draft's Malae z Panenfium)
+100	40	other	subditis, vt; iuncta, et aulæis: commas as printed at 4x (the draft's subditis vt and iuncta. &)
+100	41	other	cum solenni tripudio cantibusque comessabundi princi- / pes tota vrbe veherentur: the draft broke these lines otherwise
+100	42	other	anchoris iactis; primum: a semicolon after iactis (the draft has none)
+100	43	other	insolitæ classis: printed insolitæ (the draft's insolita)
+100	46	wording	cò aduenisse: the page prints cò (c with a grave accent) for eò, a turned or wrong sort, checked at 4x; Cologne/Venice/Antwerp not checked here (the draft's eo). Kept as printed. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept all"; data/review/L5-transcription.md): tenerentur, cò aduenisse → tenerentur, eò aduenisse
+100	46	other	ij ni bona fide: ij as printed (the draft's ii); a Mamudio without an accent; tum written out from tũ (the draft's tenerentu tenerentur doubled)
+100	47	other	quenquam: printed with n (not quemquam)
+100	48	other	re bello. spectatores: the period after bello is printed, spectatores lower-case (the draft's illigare. / bello spectatores)
+100	51	other	quòd: printed with a grave accent (the draft's quod)
+100	52	other	Postridie Mamudius, ab in-: comma after Mamudius
+100	53	unclear	fallacia per: a raised dot at mid-height between fallacia and per (fallacia·per), not a baseline point; left out as a stray mark by the sense (the draft's fallacia; per has no point). CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept all"; data/review/L5-transcription.md): fallacia per → fallacia. per
+100	53	other	amicitiæ ad: no semicolon printed after amicitiæ (the draft's amicitiæ;)
+100	54	other	salutandi causa, et simul quærendi: the page prints causa (the draft dropped it: salutandi, fimul); ex eo (the draft's ex exeo)
+100	54	other	the catchword emporio at the foot gets no row

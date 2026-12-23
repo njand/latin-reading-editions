@@ -1,0 +1,20 @@
+leaf	line	kind	note
+44	2	other	margin letter A beside the first text line; B stands between sus incedunt (row 20) and poris (row 21), a shade nearer the upper, placed before the upper; C beside commercium (row 38)
+44	4	other	neque (row 4) and bestiam (row 5): the first letter of each line, n and b, is printed raised, about half a line high (a sort set high or pulled); read as the line's letters
+44	4	other	fustibus ue (here) and supplicij ue (row 48): printed with a clear space before the enclitic ue; kept as two words as printed (the voters read fustibusve, supplicijue)
+44	5	abbrev	etiã (a with tilde) written out as etiam; also prælõ- (row 6, prælon-), cõ- (8, com-, before parandum), cõ (12, con=, before dit), pecorũ (14), dũ- (23, dun-), virũ (25), quis- / quã (30–31), quõ (35, quon=), cõfossos (49), persuasũ, somnũ (51–52)
+44	8	other	cõ- / parandum written out com- (the tilde before p), the voters' comparandum
+44	3	abbrev	& written out as et (here and throughout)
+44	11	abbrev	opertamq. written out as opertamque; also impo- / storibusq. (row 18), æneaq. (21), altisq. (27), habentq. (28), deq. (34), viuuntq. (41), itemq. (44)
+44	15	fs	fœtificant: read with f (crossbar visible); the OCR read loetificant
+44	18	other	lines ending without a printed hyphen: immit= (row 10), con= (12), pror= (18), cor= (20), ex= / surgit (29), gen= (32), lit= (33), quon= (35), quip= (43), tra= (45)
+44	27	wording	viæ laborem: printed viæ (clear at 4x), Cologne 1589 the same; the draft's viz (Venice, Antwerp) is not on the page; kept as printed
+44	32	wording	huic, de gentis more: Florence prints de (Venice 1589 the same); Cologne and Antwerp have no de; kept as printed
+44	32	other	inuisitur.huic and vires.huic, de: periods printed with no space after; set the usual way
+44	34	other	non nulla: printed with a clear space, kept as two words (the voters read nonnulla)
+44	46	unclear	ijdem: the first two strokes faint (ııdem / ıjdem), the second with a descender; read ijdem
+44	51	unclear	causa. necnon: a dot sits a little above the baseline before necnon (period or stray); kept as a period, the shape being a dot
+44	54	unclear	mactant: the a's and the c poorly inked (m.ct.nt); read mactant
+44	54	other	catchword rantq. below the last line left out
+44	6	other	native names kept as plain text, with Latin endings: Tamendoas (row 6), Genipapi (22), mandiocam (39)
+44	16	other	spaces squeezed by justification written as spaces: mitissimo cælo (row 16), inferiore dun- (23), lacrymas in (28), cura saginatos (54); none of the voters' joins

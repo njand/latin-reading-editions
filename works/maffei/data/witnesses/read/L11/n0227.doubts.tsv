@@ -1,0 +1,28 @@
+leaf	line	kind	note
+227	1	other	page number 218 printed at the top left, as due (image 227 - 9)
+227	2	other	margin letter D stands at the right beside the first line
+227	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here; the last line ends noxæ aut piaculi, then the catchword quippiam, no row (the draft's quippum)
+227	3	other	Ianizari: a native word with a Latin ending; plain text, not coded
+227	6	abbrev	& written out as et throughout
+227	7	abbrev	ę for æ in Madrafabę, pręcelsam, ęstu, Rumęi; kept as printed (Rumæpolim with æ)
+227	7	abbrev	tildes written out: Diũ, obsequiũ, Eodẽ, Turcicũ, cũ, Regẽq., Mamudiũ, factũ, victoriã, excogitatũ, fumũ, excitandũ, Consiliũ, marinũ, propugnaculũ, spiritũ, dũ, nimirũ, pleniluniũ, commentũ, ludibriũ, locũ, conuertũt, sũma, occũberent, Barbarã, inuictũ, partẽ
+227	7	abbrev	-q. written out as -que: quinq., atq., muralibusq., Regẽq., alijsq., tetroq., vtcunq., perq., pleriq., vndiq., vtrinq.
+227	15	unclear	Solimano;: the upper dot runs into the tail in a blot; read as a semicolon. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept both"; data/review/L11-transcription.md): Solimano; → Solimano,
+227	16	unclear	paruo Turcis: a pale speck between the words is show-through; no stop
+227	20	other	margin letter E stands at the right between the lines ex arida and excitandũ, a little nearer the lower; placed before materia pyram; the pale reversed B below it is the other side's
+227	21	other	ij in ijsdem, alijsq., præsidiarijs, Albuquercij, conijcit, ij, filij; ii in abiit, as printed
+227	24	unclear	certe, dũ: a mark with a slight tail; read as a comma
+227	25	unclear	caliginem, Turcæ: a mark with a slight tail, before a capital; read as a comma
+227	29	unclear	exitiale: a mark over the last e is show-through; read as e, not è
+227	31	wording	vir. is: a clear point before a small letter; kept as printed
+227	33	wording	cubias. continuo and emissæ. at: clear points before a small letter; kept as printed
+227	35	wording	conijcit. custodes: a clear point before a small letter; kept as printed
+227	37	other	margin letter F stands at the right beside the line occuparunt; the pale reversed marks in the right margin above and below it are the „ of the other side, showing through
+227	40	other	sese printed as one word
+227	40	other	word broken with no hyphen printed at the line's end (written =): exer / citus
+227	41	unclear	Rumęi: the hook stands just below the e; read as ę (p. 219 prints Rumęi, Rumęo, Rumæo)
+227	44	wording	Christophorus. ille: a point, a little faint, before a small letter; kept as printed
+227	47	wording	abriperet. extemplo: a clear point before a small letter; kept as printed
+227	49	other	the printer's „ stands in the right margin at five lines, each a little below its line: voce; Peto, dotem, enim, mum hoc iter, and the last line vultu; Ego verò; none at rens, inter adstantium
+227	53	unclear	oculis, & placido: a mark with a short tail; read as a comma
+227	54	wording	inquit, fili habeo: no comma after fili; as printed

@@ -1,0 +1,25 @@
+leaf	line	kind	note
+63	3	abbrev	ipseq. written out as ipseque; also ipsiusq. (row 40), regesq. (row 43), Itaq. (row 46), perq. (row 53)
+63	3	abbrev	& written out as et (here and throughout)
+63	5	other	opus , : a comma at 3x (the draft opus .)
+63	6	other	quòd: a grave over the o at 3x (the draft quod)
+63	8	other	Ea: the E's lower bar faint, so it looks like F at 2x; read Ea
+63	13	other	nostrorum: the ſ is broken (looks like i: noitrorum); read nostrorum; ictibus printed (the draft idibus)
+63	14	wording	missis: printed so, clear at 2x (the draft nullis)
+63	16	other	MARIAE printed letterspaced in capitals (M A R I AE); written MARIAE (the draft M MARIAE R 1 AH)
+63	20	other	letter E stands at the right between text lines 17 (ea insula) and 18 (quod in littus), nearer 18; placed before 18
+63	21	other	the page breaks ibi quo- / que; the draft quoque- / ex
+63	27	other	line ends without a hyphen printed: tu= / lisset; also vr= / be (row 49), Izu= / fus (row 52)
+63	31	wording	sinę: printed with a hook joined to the final e (ę) where no æ belongs (sine); kept as printed. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): sinę vlla → sine vlla
+63	34	wording	præteriro: printed so at 2x (for præterito, the draft's reading); kept as printed
+63	35	other	in bello: printed nearly joined (inbello), a squeeze; written apart
+63	42	wording	duodecjm: printed with j (the letter descends) for duodecim; kept as printed
+63	46	other	Almeidę printed with ę; also Monomotapę (row 51), Prętor (row 52)
+63	47	unclear	profectionem, : a small mark set tight against vir, comma or period; read as comma by the sense (the draft has a period)
+63	48	unclear	eo: printed like co at 3x (the e's bar not visible); read eo, since this page's e often shows so (the catchword terræ looks like tcrræ); likewise eò (row 52), printed like cò (book 2 recorded a cò as a misprint): check if wanted
+63	50	abbrev	primũ (u with tilde) written out as primum; also cũ (row 50), aurũ, effodiũt (row 51), cõmutabant (row 52), tyrãno, fraudẽ (row 53)
+63	53	abbrev	nup: a p with a stroke through its descender, written out as nuper
+63	53	fs	Izufus (Izu= / fus): the f of fus has its crossbar at 4x; read Izufus (the draft Izu / sus)
+63	53	other	tyrãno: a speck under the y; left out
+63	53	other	squeezed spaces written as words: ipseque Almeida, Quiloanos tumultus, Abrahemo; perque, profecti: et, vestes, et, astutus et, audax, defecerat, natus, Petrus, Gnaia, nauibus, tempestatibus, eodem and others like them
+63	53	other	the page has 49 text lines, as the draft; the catchword terræ at the foot left out (the draft's foot row terrx)

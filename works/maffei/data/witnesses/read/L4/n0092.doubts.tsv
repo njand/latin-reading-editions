@@ -1,0 +1,20 @@
+leaf	line	kind	note
+92	1	other	page number printed 82, the one due (image 92 − 10)
+92	2	other	margin letters at the right: D beside tegere: ... ta- (row 3); E beside id vbi Sequeriæ ... oppressus, (row 21), standing a little above it, nearer it than the line before; F beside missis, quæ ... ipse (row 38)
+92	3	other	50 text lines on the page, as the draft's text rows 1-50 (its row 51 'i xdiHciotum,' is the catchword ædificiorum, at the foot, left out without a row; its row 0 is the running head). The page continues p. 81's paragraph; no printed paragraph starts on it
+92	5	abbrev	& written out as et throughout; -q. as -que (iamq. 10, hominesq. 13, tamq. 31, atq. 40)
+92	5	other	line ends with a printed hyphen: ta- (3), quam- (5), immi- (8), si- (9), Seque- (10), gla- (11), incla- (12), pro- (14), momen- (16), protege- (17), a- (21), faces- (27), abre- (28), refelle- (44), om- (47), euri- (53); without a printed hyphen (written =): Se= (40), valetudi= (41), ope= (42), com= (51)
+92	13	other	hominesq. contestans: the point is the abbreviation's (written hominesque); the draft has Deum , Deu hominesque.
+92	23	other	anchoralibus, 'è portu: a raised apostrophe-like mark before è (a stray sort or speck); left out
+92	25	other	se se printed with a clear space (also row 30), kept as two words
+92	32	wording	fœderum printed with œ (the voters have fæderum); kept as printed
+92	33	other	iis printed with ii (Cologne, Venice ijs; Antwerp iis); likewise diis (12), furiis (9), officii (50, the voters officij), egregii (54); but Sicarij (17), ijs (26), incendijs (29) with j
+92	39	other	Bonæ: the B is a damaged sort (looks like 8); read B
+92	45	other	In primis: a narrow but visible space between In and primis; written as two words. Other squeezes written apart: ad cædem (6), tam insignem (31)
+92	50	abbrev	conspectũ: tilde written out, conspectum
+92	51	wording	Decanę: printed with e caudata (Venice Decanæ, Antwerp Decana); kept as printed
+92	51	other	nec opinata: printed with a clear space (the word necopinata), kept as two words; prouehitur.parantique: a clear period, kept
+92	52	wording	sęmel: printed with a hook under the e (e caudata where no æ belongs), checked at 5x; kept as printed, a misprint for semel. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): haud sęmel → haud semel
+92	53	other	quam. et: a clear point after quam (against the sense), checked at 4x; kept. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): quam. et → quam, et
+92	54	other	the line after the last text line holds only the catchword ædificiorum, at the right; left out without a row
+92	54	fs	soli vbertate: read soli (long s; the draft has foli, which is no word here)

@@ -1,0 +1,38 @@
+leaf	line	kind	note
+80	1	other	page number 70 printed at the top left, as due (image 80 - 10)
+80	2	other	margin letter D stands at the right beside the first text line (uinitus ... Amaralius Lu); placed before it
+80	3	abbrev	& written out as et throughout; -q. as -que (puerisq., solertiaq.); the tilde: cũ (line 10) written out as cum
+80	3	other	50 text lines on the page (the draft has 51 rows: its row 51 ' belli is the catchword belli at the foot, which gets no row). The draft's lines 27-29 broke the page's lines otherwise (muneri- / bus prudenter ac ... / nactus est); the page's breaks kept
+80	3	other	line ends with a printed hyphen: in- (4), sub- (8), tantum- (11), naua- (16), peri- (17), serui- (23), corpo- (24), e- (25), muneri- (30), dice- (34), diru- (35), sepsit- (40), recepta- (42), In- (46), vo- (48), se- (49); without a printed hyphen (written =): Lu= (3), quin= (14), præto= (32), vo= (33), pel= (39), euocan= (47), aduenien= (51), om= (53)
+80	3	other	squeezes written apart: bus prudenter ac dextere obeundis (31: prudenterac printed with no space visible at 3x, in a line whose other gaps are squeezed too), quippe generis (45), versantur apud (45), Cambaicæ seu (19), mercatoribus, ad (40), nobilem, cæterum (36)
+80	3	other	uinitus: the first word continues di- from p. 69; its u has a stroke below the line (damaged sort or offset), read as u
+80	3	unclear	omeñ: a tilde-like mark over the n of omen, where no abbreviation belongs (the n is printed); left out as a stray mark
+80	4	other	militiæ ,: a wide space before the comma, set the usual way. The draft has R Rhodiæ militie (a doubled R and e for æ); the page prints Rhodiæ militiæ
+80	8	other	inde aduerso Nilo: the draft dropped inde (tenuere . aduerso)
+80	9	other	a naualibus: printed without an accent here
+80	10	other	carinæ cũ: tilde over u written out (cum)
+80	11	other	necessariis: printed ii (the draft has necessarijs); Eæ fuere: a small gap inside Eæ, written as one word (the draft's Ex)
+80	12	other	quinque;ad: semicolon printed tight against ad; Calecutanus: the C is broken, read as C
+80	14	other	classem, præter: the comma printed (the draft has none)
+80	16	other	lingua {ar:Mir}: the bare native word, coded ar as in HUMAN.md M4's own example of this passage; Maffei says patria lingua of Hocenus Persa (Persian), the word itself being Arabic amir: the code is for phase 2 to confirm. appellatus, rei: comma printed (the draft has none)
+80	18	unclear	tus, præter: the mark after peritus is a small dot set low, read as a comma by the sense (the draft has tus.)
+80	20	other	margin letter E stands at the right between the lines ending Carmaniam and tempore, a little nearer the lower (fuisse ... tempore); placed before that line. A grey smudge below the E is not print
+80	22	other	finitimi Turcæ, prædam è Christianorum: no S Sarmata doubling (the draft's S Sarmata); è printed with a grave accent (the draft's e)
+80	23	unclear	vña cũm aliis: marks over the n of vna and the u of cum, where none belongs (the preposition cum takes no accent here); left out as stray marks: vna cum. à nutricis: grave accent (the draft's a)
+80	26	other	aliis aliisque: both with ii (the draft has alijsque)
+80	27	other	Madrafaxao Mamudii: as printed
+80	28	other	auguriis mire deditum,cum: the comma is set tight against cum; spaced the usual way
+80	29	other	præbuisset: ſſ read on the page (the draft's præbuiffet)
+80	31	other	b us: a gap inside the word bus, written bus
+80	32	other	Cùm in dies: grave accent on Cùm; pr æto: a gap inside præto, the r damaged; written præto=. The draft's natus nactus and in jn xto are garbles
+80	33	other	ergò: grave accent printed (the draft's ergo)
+80	34	other	postremo vicum: the draft's v vicum doubled the v
+80	35	other	Dium, iure: comma after Dium (the draft's Dium .); vestigiis: ii (the draft's vestigijs)
+80	37	other	margin letter F stands at the right beside Iazius, tum loci ... vel in; placed before that line; a mark like a small 3 below it, beside the next line, is a smudge or offset, not a letter
+80	38	other	quòd medio veluti è spatio: grave accents on quòd and è (the draft has quod ... e efpatio)
+80	40	unclear	perduxit;sepsit-: the mark between the words is a colon or a semicolon (a lower dot with a faint tail); read as a semicolon. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): perduxit; sepsit → perduxit: sepsit
+80	44	other	Gogala: the last a is damaged (like a turned e), read as a
+80	46	other	Europæi: the E is damaged (its lower stroke faint, like F), read as E
+80	48	wording	Gręca: printed with e caudata for æ (Græca), kept as printed; tur,: a mark after the r of tur is a speck
+80	49	other	Romæos: æ printed (the draft's Romxos, OCR)
+80	52	other	accepit, ac se / se: the mark after accepit is a comma; se se divided over the line break as printed. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): accepit, ac → accepit. ac

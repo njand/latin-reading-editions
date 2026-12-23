@@ -1,0 +1,35 @@
+leaf	line	kind	note
+21	2	other	margin letter D stands beside text line 1 (adhortationibus ... nam è duo)
+21	3	other	duo= / bus: no hyphen printed; also Chri= / stianæ (text line 10), incremen= / to (17), ho= / minis (22), do= / loris (42), sen= / sim (43)
+21	3	wording	the vote dropped è (nam è duo); the page prints è with a grave accent, as Venice and Antwerp
+21	4	wording	ac pietatem: the draft read 'ac acpictatem' (ac doubled); the page prints ac once
+21	6	abbrev	& written out as et (here and throughout)
+21	8	wording	admistis Lusitanis aliquot: the page prints admistis, which the vote dropped (Venice and Antwerp lack it too)
+21	11	abbrev	fugatisq. written out as fugatisque; also Alphonsumq. (text line 12), quæq. (40)
+21	11	other	Crucę: a hook under the final e (ę) where the ablative wants Cruce; kept as printed
+21	11	wording	fusis fugatisque rebellibus. paulo post: the draft read 'rebellibus.pauto paulo poli' (paulo doubled); the page prints paulo post once
+21	12	wording	redijt: the page prints redijt (j), the draft rediit; Ouantem (ovantem) as printed with capital O
+21	13	abbrev	fastigiũ (u with tilde) written out as fastigium; also frãgendæ (text line 27) as frangendæ
+21	15	wording	se voluit: the draft read 'lc votuit'; the page prints se voluit
+21	16	wording	lætitiam deesset, baptizati: the draft put the comma after lætitiam; the page prints it after deesset
+21	17	other	Isundos: printed I sundos with a gap after the I; a gap inside one word, written Isundos
+21	19	other	margin letter E stands between text lines 17 (rabili ... incremen) and 18 (to admodum ... sacerdotibus), a little nearer the upper; placed before 17
+21	20	wording	incremen= / to: the draft garbled this (incremen g / toadmodumlxtus); the page prints incremen / to admodum lætus
+21	21	wording	relictis in Congo sacerdotibus: the draft doubled Congo; the page prints it once; ad cępta promouenda (next line) the draft dropped cępta
+21	22	wording	et cęli grauitate: the draft read '8icyli'; the page prints & cęli
+21	24	wording	Etenim quamdiu de eccle- / siasticis: the vote dropped quamdiu de and Venice's ecclesiasticis is lowercase-split; the page prints quamdiu de eccle- / siasticis
+21	25	wording	fidei est actum: the vote dropped est actum (draft 'fidei , ea'); the page prints fidei est actum
+21	26	wording	infinitis partibus superant: the vote dropped superant; the page prints it
+21	28	wording	est cęptum, et è Christianæ: the draft read 'est c; & e'; the page prints cęptum and è with a grave accent
+21	36	wording	odisse lucem: the vote dropped odisse; the page prints it
+21	38	other	margin letter F stands beside text line 34 (ge refugere ... quis-)
+21	43	wording	Occursabant: the draft read 'labant'; the page prints Occursabant
+21	45	fs	sortes (lots, beside auspicia), read with long s; fortes would also be a word
+21	46	wording	dedita est: the vote dropped est; the page prints dedita est; iracundiæ printed with æ (the draft iracundie)
+21	50	wording	sed iam ne ad aures: the draft's line was right after the vote's insertions; checked on the page
+21	51	other	dęmonis printed with ę here (dæmonum, dæmone with æ elsewhere on the page); kept as printed
+21	52	other	cęteræ: the r is damaged (looks like ı), read cęteræ
+21	52	other	spaces squeezed by justification written as spaces: seper (text line 1), busregis, acpietatem (2), vtesset (4), nullopacto, sepassus (5), hostestendit (6), iamad (11), deprofectus, iamtum (15), eosmunere (16), toadmodum (18), grauitatecon- (19), estrerum, atqueacerba (20), deecclesiasticis (21), fideiestactum (22), partareddenda (26), velpœnæ (29), atquead (32), acditissimus (34), Rexdemum (36), traducicest (38), fermebarbaria, deditaest (42), vrgentepræsertim (43), nead (46), fermegentes (48), nupersanctionibus, sea (50)
+21	53	wording	habent loco, singuli: the vote dropped loco (Venice and Antwerp have it); the page prints it
+21	54	wording	Eæ cum ex inuectis: the draft read 'Ex cum cx inuctiis'; the page prints Eæ cum ex inuectis
+21	54	other	catchword quotidie below the last line left out

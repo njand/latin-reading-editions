@@ -1,0 +1,32 @@
+leaf	line	kind	note
+205	1	other	page number 196 printed at the top left, as due (image 205 - 9); the catchword Ataidius, gets no row
+205	2	other	margin letter D stands at the right beside the first line
+205	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here
+205	3	other	faint doubled dots and strokes stand over many letters, worst on the left half (offset or show-through); left out; they change no word
+205	3	other	the word broken with no hyphen printed at the line's end (written =): cu / pidisque
+205	3	abbrev	& written out as et throughout
+205	3	abbrev	tildes written out: auxiliũ, extẽ- / plo, quã, institerũt, dæmonũ, Momoiã, Dũ, Ataidiũ, consiliũ, arcẽ
+205	3	abbrev	-q. written out as -que: comitesq., Cumq., atq., rapinisq., pidisq., ipsiusq.
+205	6	wording	irritauit. ij: a point before a small letter; kept as printed
+205	6	other	ij (the pronoun, twice on the leaf) is printed ij; ii elsewhere (aliis, coniicitur)
+205	11	unclear	offendit: ac: at 14x two round dots, the upper at the top of the letters and no tail below; read as a colon
+205	11	wording	imprecabantur. atque: a point before a small letter; kept as printed
+205	19	wording	abditus; statum: a semicolon against the sense; kept as printed
+205	20	other	margin letter E stands between the lines num vitabat and apud se, a little nearer the lower
+205	24	other	Momoia, Moro: place names with Latin endings; plain text, not coded as foreign
+205	25	wording	agebant. eam: a point before a small letter; kept as printed
+205	28	wording	induceret; / auxilium: a semicolon against the sense; kept as printed
+205	29	wording	mittit. ij: a point before a small letter; kept as printed
+205	31	wording	ornatuque; in: a semicolon against the sense; kept as printed
+205	33	wording	amicitia; magnifico: a semicolon against the sense; kept as printed
+205	35	unclear	nomina: dynasta: at 14x two dots, the upper near the top of the letters and no tail below; read as a colon
+205	36	wording	sacerdos. huius: a point before a small letter; kept as printed
+205	36	other	ę for æ in pręsertim, and in hęc, pręfecti below; kept as printed
+205	37	other	margin letter F stands beside this line
+205	39	wording	numerus; laboranti: a semicolon against the sense; kept as printed
+205	44	wording	sunt. et: a point before &; kept as printed
+205	45	other	urbem: printed with an initial u, not v (seen at 6x); kept as printed
+205	46	wording	fiunt; Ternate: a semicolon against the sense; kept as printed
+205	50	wording	coniicitur. de- / in: a point before a small letter; kept as printed
+205	52	wording	missus. atque: a point before a small letter; kept as printed
+205	12	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept both"; data/review/L10-transcription.md): è Lusitanis → ê Lusitanis

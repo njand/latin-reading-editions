@@ -1,0 +1,23 @@
+leaf	line	kind	note
+93	1	other	page number printed 83 (the 3 in the period's old-style form, with a descender), the one due (image 93 − 10); the OCR's 85 is a misreading
+93	2	other	margin letters at the left: A beside ædificiorum ... Ab ea (row 3); C beside in ipsa insula Panginum ... (row 38)
+93	3	other	50 text lines on the page, as the draft's text rows 1-50 (its row 0 is the running head with the page number); the catchword ratu at the foot is left out without a row. The page continues p. 82's paragraph; no printed paragraph starts on it
+93	3	wording	Indię: printed with e caudata for Indiæ; kept as printed
+93	4	other	insulam, haud: a comma (the voters have a period), checked at 5x
+93	7	abbrev	& written out as et throughout; -q. as -que (quoq. 15, cæsoq. 39, iniuriisq, 51)
+93	7	other	line ends with a printed hyphen: contemnen- (4), tyran- (5), iamdu- (10), ædifi- (13), ma- (14), bel- (20), me- (24), vi- (25), constan- (27), præter- (29, a blurred hyphen), quattuorde- (32), na- (33), prę- (35), ma- (40), arci- (44), ad- (46), na- (52), appa- (54); without a printed hyphen (written =): quon= (7), mi= (9), euer= (12), tem= (15), expedi= (28), bel= (42), ho= (45), frequen= (48), Domi= (49), pau= (53)
+93	8	other	emporiis, mercaturam. itaque: the page prints the word once (the draft has mercaturam . mercaturam.itaq)
+93	8	other	printed ii where the voters have ij: Aegyptiisque (8), aliis (6), discordiis (22), actuariis (35), iniuriisque (52), varii (53); but præmijs (14), reijciant (26), ijs (38) with j
+93	14	other	squeezes written apart: in primis (3), ad omnia (24), Sub eius (33), ab euer= (12)
+93	17	other	multos e subiectis: e without accent, checked at 5x
+93	19	other	margin letter B stands between exiguo ... bel- (row 20) and lis vehementer ... (row 21), a little nearer the first; placed before row 20
+93	30	unclear	assensu: a small mark above the final u (a speck or a tilde, assensũ, which would make no sense); read assensu
+93	34	unclear	nauigatione, Goam: a comma, with a faint dot above that may make it a semicolon; read as a comma by the sense (the draft has a parenthesis)
+93	35	wording	prę-/mittit: printed with e caudata (prę-), kept as printed; Cologne, Antwerp premittit, Venice præmittit
+93	36	abbrev	alterũ: tilde written out, alterum
+93	40	other	quàm vim: printed with a grave over the a
+93	45	unclear	illecti, pulsis: a small point at the baseline, read as a comma by the sense (the voters have illecti.). CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): illecti, pulsis → illecti. pulsis
+93	52	other	iniuriisq, continuit, In na-: the mark after iniuriisq is a comma-shaped point, taken as the -q. abbreviation's (written iniuriisque); the comma after continuit is clear at 4x and kept, against the sense (a new sentence, capital I)
+93	54	other	the line after the last text line holds only the catchword ratu at the right; left out without a row
+93	20	fs	in solio: read solio (long s; folio would also be a word; the throne is meant)
+93	54	unclear	CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L4-transcription.md): cæ, armamentarium → cæ. armamentarium

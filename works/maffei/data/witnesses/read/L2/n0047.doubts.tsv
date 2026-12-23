@@ -1,0 +1,20 @@
+leaf	line	kind	note
+47	3	abbrev	& written out as et throughout; -q. as -que (cęterisq., fideiq., deq., eorumq., easq., moresq., inq., perniciemq., diuitiisq.)
+47	3	other	line count: 50 printed text lines, as the draft's 50, but the draft cuts its lines 41/42 otherwise (the page's line 41 ends Ianuario mense cursum, line 42 begins instituit.); catchword loco left out; a speck at the left edge before monopolio is not print
+47	4	other	squeezed spaces written as words: potentia ac (row 4), ac periculis (6), rei bene (11), sibi adeundum (28), Ab eo (42), vsurpandi magis (43)
+47	5	other	obnoxios. Atque: a faint colon-like mark stands before Atque, after the period; too faint to be print (speck or show-through), left out
+47	9	other	line ends with no hyphen printed: Chri= (row 9), ten= (11), Lu= (12), men= (40)
+47	10	wording	è Iogue: the first letter is a capital I (cap height, serifed), set a little apart from ogue; the draft and OCR read logue. Read Iogue (Maffei's word for a yogi, here ablative, inflected as Latin, so plain text). CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept as recommended"; the Granada copy, data/review/L2-transcription.md): è Iogue → è logue
+47	13	abbrev	tilde written out as m: Calecutũ (row 13), beneuolentiá (14, the tilde looks like an acute), Trimũparam (12), Trimũ- (24), squàmprimũ (19), effigiẽ (34), conchiliorũ (35), anguiũ (38), inaniũ (41), gaudiũ (52)
+47	19	wording	ue squàmprimum: the space is printed after ue (na- / ue), and the s is the round final s, so the page divides na-ue squàmprimum where the sense is naues quàmprimum; kept as printed (quàmprimum one word, as the period writes it); the draft reads ues quamprimum
+47	20	other	margin letter E stands between the lines in suo re- and gno sedem, a little nearer the lower; placed before gno sedem
+47	27	other	daturum: the second r is a small raised sort (sunk or damaged), read r; est. followed by a second small dot before Cananoris, a speck, left out
+47	32	other	gerendasmerces: printed with no space (round s touching m, even at 3x) in a normally spaced line; kept as printed (sense gerendas merces)
+47	33	other	facili: a hook under the final i, where no ę belongs, a speck, left out; admittit: the second t is damaged (looks like r), read t; stagna begins with a small s after the period, as printed
+47	34	unclear	ingentia, grandibus: the stop sits tight against grandibus, its tail unclear; read as comma by the sense (the draft has a period)
+47	41	other	Aedificia: printed A and e as two letters, not Æ
+47	48	unclear	Ocea-/no,: a grave-like mark over the o of no (Oceanò), where no accent belongs on the ablative; left out as a stray mark. onerariis: a speck under the second a, left out
+47	49	other	nè Saraceni: a clear grave accent over ne; kept as printed (the period's printers write nè)
+47	50	unclear	demersæ: quas: the stop is set tight against quas, colon or semicolon; read as colon. The draft drops demersæ altogether
+47	52	unclear	Africam: the r did not ink (Af icam); read from its space and the sense. Africam, Iulio: a comma (the draft has a period)
+47	54	unclear	quo: a small speck above and right of the o (quó), no accent belongs; left out

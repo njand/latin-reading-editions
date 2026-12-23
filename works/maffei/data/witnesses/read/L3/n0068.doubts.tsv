@@ -1,0 +1,19 @@
+leaf	line	kind	note
+68	3	abbrev	& written out as et (careotis,& → careotis, et); first on the leaf
+68	3	other	Running head "LIBEP. TERTIVS." (misprint LIBEP for LIBER) and page number 57; running head left out per brief
+68	4	abbrev	-q. written out as -que (itemq. → itemque); first on the leaf
+68	11	other	Hebraice: the H is a damaged sort (looks like Ŀ / a broken H), read as H
+68	12	other	Line ends without a printed hyphen (=): Tri= (stanus), mi= (litibus) line 13, Catho= line 15, Lu= lines 18 and 25, Chri= line 41. Hyphens blurred comma-like at the edge but read as hyphens: Chri- line 14, pertinacis- line 28.
+68	13	wording	cò mi=litibus: Florence prints "cò" (c with grave, checked at 3x); the sense and all three voters (Cologne, Venice, Antwerp) read "eo". Kept as printed (cf. book 2's cò for eò).. CORRECTED at gate 1, 2026-12-22 (Nathan: "Accept both"; data/review/L3-transcription.md): missis cò mi= → missis eò mi=
+68	18	abbrev	tilde written out: cũ → cum (also cũ line 31; cõtẽplatus → contemplatus line 19)
+68	21	other	ę as printed in pręfecto (also cęteri line 25, admotę and scalę line 26, Noronię line 41); the draft had æ/e
+68	21	other	Margin letter B stands at the left beside "naturam Lusitanus Imperator"
+68	26	abbrev	p with a stroke through the descender at the line end ("claustra p-") written out as per- (per-/fringunt); the voters read perfringunt
+68	26	other	transgressique: printed "transgre ssiq." with a gap inside the word, written as one word
+68	34	other	IESVM letterspaced in capitals (I E S V M), written as one word; also MARIAE (M A R I AE) line 40
+68	42	wording	Laurerius: Florence, Cologne and Venice read Laurerius; Antwerp 1605 reads Laurentius
+68	51	unclear	Inter: a small tick over the n, a stray mark, left out
+68	52	unclear	Lusitania adesset: a small mark (dot or comma-like) set tight between "Lusitania" and "adesset"; shape not settled, and the sense wants no stop, so left out
+68	53	unclear	metus: a small tick over the m, a stray mark, left out
+68	54	other	Squeezes written apart: "sol tanta" (soltanta) and "versa prodigia" line 54, "portum per" line 14, "Rege missus" line 16, "verba præit" line 12, "Lusitania adesset" line 52.
+68	54	other	Page ends at text line 50; the catchword "vt circa" at the foot gets no row. The draft had 51 text rows (its last a stray "\t"/circa row) plus a head row (running head LIBEP. TERTIVS.) and a margin row; the page has 50 printed text lines. The draft also joined/cut lines 10–14 at other words (Tri/stanus, mi/litibus, Chri/stianos, Catho/licam).

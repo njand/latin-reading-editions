@@ -1,0 +1,15 @@
+leaf	line	kind	note
+60201	1	other	PLACEHOLDER leaf id 60201: p. 192 is not in the archive.org base scan (between images 201 and 202); read from the University of Granada copy (digibug 10481/3979, A-006-165.pdf, PDF p. 100, left half) at 400 ppi, the same setting as the base copy (p192-note.md). Page number 192 printed; running head HISTORIARVM INDICARVM and catchword plo left out.
+60201	3	other	First line "daicis" continues p. 191's last line "Iu-" (image 201; Granada p. 191 the same, catchword "daicis"); the initial d is blotted.
+60201	3	abbrev	& written out as et; -q. as -que (Regemq., humanamq., eiulansq., accensisq.) and atq. as atque; tildes: cũ (l. 14), populandũ (38), etiã (46).
+60201	4	wording	Points before a small letter or &, kept: ignorabant. et (l. 2), imperauit. id (9), numero. quos (15), cæptus. ille (30), institerunt. inde (42).
+60201	22	wording	uisum with u at the start of the word; kept as printed. Also unum (l. 32).
+60201	24	other	ę printed in pręsenti; also quęstione (l. 3), publicę (6), pecunię (27), Indię (34); æ elsewhere.
+60201	33	wording	cæptus with æ for œ; kept as printed. The point before ille is printed against the small letter.
+60201	37	other	Margin letter F stands midway between ll. 33 and 34; placed before the upper line.
+60201	37	unclear	prostaret. illi: a small damaged stop with specks of ink above it; read as a point (Cologne's OCR has a point).
+60201	40	other	No hyphen printed at the line's end (written =): ar / matis; also fie / ret (l. 39).
+60201	45	unclear	telis, Lusitanos: a slanted stop with a short tail; read as a comma.
+60201	50	unclear	starent, and circumuenti,: blotted by ink from the other side; read as commas.. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept both"; data/review/L10-transcription.md): starent, pauci → starent; pauci
+60201	52	wording	se se printed as two words; Cologne and Antwerp sese (OCR).
+60201	54	unclear	postulat. graues: a point with a few faint specks above it, which could be the upper dot of a colon; read as a point (Cologne, Venice and Antwerp have a point in their OCR).

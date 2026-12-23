@@ -1,0 +1,23 @@
+leaf	line	kind	note
+23	2	other	margin letter D stands beside text line 1 (tuendos duceret ... veni-)
+23	3	other	spaces squeezed by justification written as spaces: nectendo moras (text line 3), occultissime noctu (11), confestim ad (31), nemora petiere (45), alia non (46), frustra nitente (50)
+23	5	abbrev	variasq. written out as variasque; also commemoratisq., parentemq. (14), tamq. (15), pioq. (16), ribusq. (17), tunisq. (18), paratasq. (26), inermesq. (40), cumq., pauoremq. (43), conuersisq. (44)
+23	5	abbrev	& written out as et (here and throughout)
+23	5	other	nectendo moras: a small dot at mid-height between nectendo and moras (not a full stop at the page's size, and against the sense), left out; the OCR read nectcndomoras,
+23	6	other	per multas: printed as two words with a clear space (the m of multas damaged); kept as printed; the voters give multas
+23	12	unclear	à Reginà matre: a mark like a grave accent stands over the final a of Regina (ablative); kept as printed, Reginà; the draft read Regina
+23	14	abbrev	nouarũ (u with tilde) written out as nouarum; also Lusitanorũ (text line 13), totã (14), Deũ (26)
+23	15	wording	Ibi orsus: the page prints Ibi with a capital I; the draft read ibi
+23	20	other	margin letter E stands between text lines 17 (ribusque ... for-) and 18 (tunisque ... tum), nearer line 18; placed before line 18
+23	19	unclear	fama: the a after f is faint/broken (f ma); reads fama
+23	30	other	bo= / nitate: no hyphen printed
+23	37	other	margin letter F stands beside text line 34 (Neque perterritus ... pau-)
+23	38	wording	habebat, pau- / ciores: the draft read habebat- and dropped pau; the page prints habebat,pau-
+23	40	wording	tum cæteram imbellem turbam: the page prints cæteram (OCR exteram; Venice ceteram)
+23	43	wording	pugnaturum. Nec: the draft had a stray tu after pugnaturum; the page prints pugnaturum.
+23	44	other	IESVM: printed letterspaced in capitals (I E S V M); written as one word
+23	44	wording	et Sanctum Ia- / cobum: the draft dropped Sanctum (um); the page prints & Sanctum
+23	45	wording	ingeminant. mirum dictu: the draft doubled ingeminant; the page prints it once
+23	46	unclear	afflata: the ffl ligature is oddly formed and the OCR read affllata; three tall stems after a, read as afflata
+23	51	other	paratus a venatoribus: a printed without accent
+23	54	other	catchword seruare below the last line left out
