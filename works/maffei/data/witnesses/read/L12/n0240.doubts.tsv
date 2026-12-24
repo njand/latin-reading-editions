@@ -20,7 +20,7 @@ leaf	line	kind	note
 240	37	other	margin letter C stands at the left between ciose demerendis and ueriore persona, nearer the lower; placed before ueriore
 240	41	other	a mark like an accent over the e of se (sè) is a speck; left out
 240	46	other	se se printed apart (a small gap)
-240	47	wording	raperetur. pia: a clear point where the sense wants a comma; kept as printed
+240	47	wording	raperetur. pia: a clear point where the sense wants a comma; kept as printed. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L12-transcription.md): raperetur. pia → raperetur, pia
 240	48	wording	est. ad: a clear point before a small letter; kept as printed
 240	49	unclear	exsurgere.: a clear dot with a pale upright beside it (show-through); read as a point; the next line begins with a small letter (denique)
 240	50	unclear	deniq., famuli: the abbreviation's point, then a comma; written denique,
@@ -29,3 +29,4 @@ leaf	line	kind	note
 240	53	unclear	nimium.: a pale dot; read as a point before the capital
 240	53	wording	profectum; aut: a clear semicolon where the sense wants a comma or nothing; kept as printed
 240	54	abbrev	tildes written out on the page: nimiũ, dũtaxat
+240	15	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L12-transcription.md): pauperes; et → pauperes, et

@@ -1,6 +1,6 @@
 # Book 14: the printed text, for approval (gate 1)
 
-*Prepared 2026-12-23. Nothing here is applied. The draft, `data/review/L14-orig.xml`, is built from the read lines as they stand, with the section cuts of item 2,
+*Prepared 2026-12-23. All 3 items accepted and applied the same day: `text/orig/L14.xml` is the approved text. As prepared: The draft, `data/review/L14-orig.xml`, is built from the read lines as they stand, with the section cuts of item 2,
 and passes the TEI check. It does not have the corrections of item 1. A trial build with them also passes.*
 
 **Three decisions.** Item 1 is three corrections to the read lines, item 2 the sections, item 3 the text itself. "Accept as recommended" covers all three.
@@ -36,7 +36,7 @@ files should be updated too.
 - `n0293.tsv` line 27: `curationem` → `curatiouem`
 - `n0302.tsv` line 34: `deincęps` → `deinceps`
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept all three" (books 12–14). Applied the same day.
 
 ### 2. The 78 sections
 
@@ -58,14 +58,14 @@ below is my proposal. The sections run from 69 to 199 words, 129 on average. Eve
 part of the opening word, because the line ends there (278.15 *Xaue-*, 280.11 *Ger-*, 283.41 *Cresce-*, 289.33 *Por-*, 277.41 *Ac Bon=*).
 The first line of the book already has its paragraph mark (`par`), so nothing is to be added there.
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept all three" (books 12–14). Applied the same day.
 
 ### 3. The printed text
 
 **Recommended: approve it, with items 1–2 as decided** (*approved for now*). Then the corrections go into the read lines, the 20
 page files and the cuts are gathered into `read/L14.read.tsv`, and `python -m pipeline orig maffei L14` writes `text/orig/L14.xml`.
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept all three" (books 12–14). Applied the same day.
 
 ## The sections
 

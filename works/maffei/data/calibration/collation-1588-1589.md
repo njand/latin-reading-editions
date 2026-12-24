@@ -97,3 +97,15 @@ Books 8–16 can be compared the same way once they are read.
 *Præturam* are OCR errors, Florence misprints corrected, or known (*quoad* for *quod*, p. 11.6, ordinary type in Venice 1589, canvas 77, seen; an *a* is added in ink in the Rome
 copy of Florence). So *Præturam* is the one change of wording found that Venice shares, and decided 1 stands. Not done: looking for other slips in Venice on its
 images, and whether its other two scans at MDZ (bsb12155750, bsb11345958) have this one.
+
+## Two changes of wording in book 16 (2026-12-23)
+
+Found on checking book 16's printed text; Cologne's page images seen (canvases 319 and 331, pp. 313 and 325).
+
+| Florence 1588 | Cologne 1589 (image) | Venice 1589, Antwerp 1605 (OCR only) |
+|---|---|---|
+| p. 316.8 *tum duo in primis horrenda fuere naufragia* | *tũ duo præsertim horrenda fuêre naufragia* | *præsertim* |
+| p. 327.47 *quorum plerique in iis terris nupserant* | *quorum plerique in ijs terris matrimonio sese illigauerant* | *matrimonio sese illigauerant* |
+
+Neither is a compositor's slip: the first avoids a second *in primis* three lines on, the second corrects *nubere*, properly said of a woman. With *Præturam* in book 5 they are three deliberate changes that all the later printings compared share, and they fit Cologne's title-page
+claim *Omnia ab Auctore recognita*. That Maffei made them is likely, not proved. So the finding above, that no wording differs, holds for the pages collated there, not for the whole work.

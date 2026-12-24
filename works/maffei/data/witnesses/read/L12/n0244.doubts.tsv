@@ -15,8 +15,8 @@ leaf	line	kind	note
 244	7	abbrev	-q. written out as -que: eiq., quoq.
 244	7	wording	statuit. iacebat: a clear point before a small letter; kept as printed
 244	7	other	word broken with no hyphen printed at the line's end (written =): phre=
-244	9	wording	ualentioribus: the first letter looks like u, not the v usual at the start of a word, but the other side's print lies over it at 9x; read as u, not sure
-244	10	unclear	collocat, ad eum: a dot with a slight tail, set tight; read as a comma, though the sense would take a point
+244	9	wording	ualentioribus: the first letter looks like u, not the v usual at the start of a word, but the other side's print lies over it at 9x; read as u, not sure. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L12-transcription.md): ualentioribus → valentioribus
+244	10	unclear	collocat, ad eum: a dot with a slight tail, set tight; read as a comma, though the sense would take a point. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L12-transcription.md): collocat, ad → collocat. ad
 244	11	unclear	rediit, et: a dot with a slight tail; read as a comma
 244	12	wording	è uita: the first letter has the shape of u (two stems at 4x to 9x), not the v usual at the start of a word; kept
 244	12	wording	hyeme; Prætor: a semicolon where the sense wants a comma; kept as printed
@@ -25,7 +25,7 @@ leaf	line	kind	note
 244	18	wording	uerat. hanc and concessit. ipsi: a clear point before a small letter; kept as printed
 244	21	wording	appulsa. vtrobique: a clear point before a small letter; kept as printed
 244	22	other	nauitas: so printed, with n (nauitas = gnauitas); no misprint
-244	24	unclear	die, Romæ: a small mark set tight against Romæ; read as a comma
+244	24	unclear	die, Romæ: a small mark set tight against Romæ; read as a comma. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L12-transcription.md): die, Romæ → die Romæ
 244	25	unclear	facta, pater: a small dot set tight; read as a comma by the sense
 244	26	other	ij in classiarijs; ii in iis, rediit, nosocomii, aliis, Xauerii, adiit, obsequii, as printed
 244	31	wording	Max. et: a clear point before a small letter; kept as printed
@@ -35,5 +35,6 @@ leaf	line	kind	note
 244	41	abbrev	ę for æ in pręscripto; kept as printed
 244	43	wording	profuturum. neque: a clear point before a small letter; kept as printed
 244	49	wording	cogebat. ibi: a clear point before a small letter; kept as printed
-244	52	unclear	demulcendis: the vowel before the s hardly inked (demulcend.s); read as i by the space and the sense
+244	52	unclear	demulcendis: the vowel before the s hardly inked (demulcend.s); read as i by the space and the sense. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L12-transcription.md): demulcendis → demulcendas
 244	53	wording	vocibus. easdem and reddebant. id: a clear point before a small letter; kept as printed
+244	18	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L12-transcription.md): aliis → alijs

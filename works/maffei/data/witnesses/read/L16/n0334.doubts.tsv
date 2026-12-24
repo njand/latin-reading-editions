@@ -5,7 +5,7 @@ leaf	line	kind	note
 334	2	other	49 text lines; none indented or following a short line, so no paragraph starts here; the signature Ee and the catchword nere. have no rows
 334	6	abbrev	-q. written out as -que: quisq., eiusq., auoq., neq., vsq., deniq.
 334	7	abbrev	tildes written out: cũ, loquẽs, potestatẽ, disiũctus, vnã, Ecclesiã, Constantinopolitanã, omniũ, traditũ
-334	7	wording	Dominus. cum: a dot with no tail at 5x, set tight before a small letter, where the sense wants a comma; kept as printed
+334	7	wording	Dominus. cum: a dot with no tail at 5x, set tight before a small letter, where the sense wants a comma; kept as printed. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L16-transcription.md): Dominus. cum → Dominus, cum
 334	8	abbrev	& written out as et throughout
 334	9	wording	aperiat. quo: a clear point before a small letter, set tight; kept as printed
 334	9	other	words broken with no hyphen printed (written =): ty / po, cui / piam (a pale mark there is show-through), Chri / sto, San / ctæ, om / nes

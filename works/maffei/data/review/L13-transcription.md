@@ -1,6 +1,6 @@
 # Book 13: the printed text, for approval (gate 1)
 
-*Prepared 2026-12-23. Nothing here is applied. The draft, `data/review/L13-orig.xml`, is built from the read lines as they stand, with the section cuts and the paragraph mark of item 2,
+*Prepared 2026-12-23. All 3 items accepted and applied the same day: `text/orig/L13.xml` is the approved text. As prepared: The draft, `data/review/L13-orig.xml`, is built from the read lines as they stand, with the section cuts and the paragraph mark of item 2,
 and passes the TEI check. It does not have the corrections of item 1. A trial build with them also passes.*
 
 **Three decisions.** Item 1 is ten corrections to the read lines, item 2 the sections, item 3 the text itself. "Accept as recommended" covers all three.
@@ -52,7 +52,7 @@ files should be updated too.
 - `n0280.tsv` line 31: `flnuius` → `fluuius`
 - `n0281.tsv` line 35: `uautica` → `nautica`
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept all three" (books 12–14). Applied the same day.
 
 ### 2. The 88 sections, and the paragraph mark
 
@@ -73,14 +73,14 @@ part of the opening words, because the line ends there (259.10 *Noctu profe-*, 2
 The first line of the book has no paragraph mark in the read file, though every other book's first line has it. It needs one:
 - `n0263.tsv` line 7 (*TRANQVILLA tum Lusitano*), column `mark`: now empty, to be `par`. The draft and the trial build already have it.
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept all three" (books 12–14). Applied the same day.
 
 ### 3. The printed text
 
 **Recommended: approve it, with items 1–2 as decided** (*approved for now*). Then the corrections go into the read lines, the 20
 page files and the cuts are gathered into `read/L13.read.tsv`, and `python -m pipeline orig maffei L13` writes `text/orig/L13.xml`.
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept all three" (books 12–14). Applied the same day.
 
 ## The sections
 

@@ -1,0 +1,30 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Jōannēs Petrus Maffejus, Historiārum Indicārum librī XVI: the dedication to Philip II (printed text)</title></titleStmt>
+      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <sourceDesc><bibl>Florence: Philippus Iuncta, 1588. Scan: archive bub_gb_zOibVyJgfdoC.</bibl></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text><body>
+    <div type="division" n="Ded">
+      <head>PHILIPPO REGI<lb/>CATHOLICO.</head>
+      <pb facs="https://archive.org/download/bub_gb_zOibVyJgfdoC/page/n10_w1200.jpg"/><milestone unit="section" n="Ded.1" xml:id="Ded.1"/>
+      <p><lb/>SVPERIORIBVS annis, cum ad compo<lb break="no" rend="hyphen"/>nendas Lusitaniæ res, Olisiponem ipse ve<lb break="no" rend="none"/>nisses, Catholice Rex, hortata me tua est
+      <lb/>Maiestas, vt inchoatam Henrici Regis no<lb break="no" rend="none"/>mine auunculi tui rerum Indicarum hi<lb break="no" rend="hyphen"/>storiam, pari alacritate studioque perseque<lb break="no" rend="none"/>rer. Feci quod iusseras: totumque contextum
+      <lb/>narrationis, à primo nauigationum exordio, ad vsque Soce<lb break="no" rend="hyphen"/>ri tui Ioannis eo nomine tertij Regis obitum, pro mea tenui<lb break="no" rend="hyphen"/>tate perduxi. Quo longius ne progrederer, annalium exinde
+      <lb/>series, vt in tantis et rerum motibus, et locorum interuallis,
+      <lb/>partim intercisa, partim etiam neglecta, prohibuit. <milestone unit="section" n="Ded.2" xml:id="Ded.2"/>Neque
+      <lb/>vero mihi diutius deliberandum fuit, cuinam opus hoc qua<lb break="no" rend="hyphen"/>lecunque, recepta iam consuetudine, destinarem. Debebat
+      <lb/>hoc tuis erga se meritis nostra Societas vniuersa. Idipsum no<lb break="no" rend="none"/>minatim à me tua de me iudicia, meaque summa in te pietas
+      <lb/>exigebant. Postremo res loquebatur ipsa, æquum esse, vt cu<lb break="no" rend="hyphen"/>ius in primis virtute opibusque Christiana res nititur, huic po<lb break="no" rend="none"/>tissimum, explorati pijs felicibusque maiorum suorum armis
+      <lb/>Oceani; aditarum quæ auditæ non erant, gentium; propaga<lb break="no" rend="hyphen"/>tæ vna cum imperio in vltima loca rectæ in Deum fidei, si
+      <lb/>minus facunda splendidave; certe, quoad eius fieri potuit,
+      <lb/>syncera atque accurata explicatio dicaretur. <milestone unit="section" n="Ded.3" xml:id="Ded.3"/>Quæ me, Rex
+      <lb/>Optime et Maxime, perpulerunt causæ, vti præ cæteris offer<lb break="no" rend="hyphen"/>re tibi mearum lucubrationum fœtus auderem; eædem, opi<lb break="no" rend="hyphen"/>nor, Clementiam istam fastigio tam excelso parem adducent,
+      <lb/>vt eos in lucem, sub Augusti nominis tui præsidio tutelaque
+      <lb/>prodijsse patiare. Quod reliquum est, Maiestatem tuam Deus
+      <lb/>immortalis ad sui nominis gloriam, et Ecclesiæ catholicæ fir<lb break="no" rend="none"/>mamentum, quam diutissime tueatur incolumem.</p>
+    </div>
+  </body></text>
+</TEI>

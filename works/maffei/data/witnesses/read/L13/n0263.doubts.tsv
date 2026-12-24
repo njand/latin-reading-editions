@@ -4,7 +4,7 @@ leaf	line	kind	note
 263	5	other	the third title line is printed LIB. (abbreviated), as on the page; letterspaced capitals written solid; the headpiece, the ornament under the title and the catchword tende- have no rows
 263	6	other	margin letter E stands at the right beside the ornament under the title, above the first text line; the reversed letter of p. 253 shows through at its left
 263	7	other	T is a large woodcut initial beside the first nine text lines, then RANQVILLA in capitals; written whole. 31 text lines on the page; only the first follows the title, no other is indented, no other paragraph starts here
-263	8	wording	tyraunis: the letter after a is closed at the foot and open at the head at 9x, unlike the true n beside it; a turned n, tyrannis meant. The shape is fairly sure, not certain (blurred print)
+263	8	wording	tyraunis: the letter after a is closed at the foot and open at the head at 9x, unlike the true n beside it; a turned n, tyrannis meant. The shape is fairly sure, not certain (blurred print). CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L13-transcription.md): tyraunis → tyrannis
 263	8	abbrev	-q. written out as -que: dynastisq., pacemq., tantisq.; & written out as et throughout
 263	11	wording	putabatur exortum est: no comma printed after putabatur, though one opens the clause before vnde; as printed
 263	11	other	words broken with no hyphen printed at the line's end (written =): prin / ceps, om / nis, or / be, prę / (next page)
@@ -23,3 +23,4 @@ leaf	line	kind	note
 263	32	wording	inuadere. si: a clear point before a small letter; kept as printed
 263	37	other	alto: a dot under the o is a speck; left out
 263	38	abbrev	tildes written out: tegebãtur, cõparationi, cõmento; ę for æ in hęc, Vniuersę, prę- kept as printed
+263	24	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L13-transcription.md): tradebantur; fabrum → tradebantur: fabrum

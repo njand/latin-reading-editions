@@ -20,7 +20,7 @@ leaf	line	kind	note
 307	23	other	Itamaraca, Pernambucum, Illeos: place names, Itamaraca not marked by its ending as inflected; plain text, not coded
 307	25	wording	nominauerant. ipsorum: a clear point before a small letter; kept as printed
 307	26	wording	vrbesue. dispersis: a clear point before a small letter; kept as printed
-307	31	wording	męnsis: a hook under the e as in the page's other ę (5x), where no æ belongs; kept as printed, though a speck is possible
+307	31	wording	męnsis: a hook under the e as in the page's other ę (5x), where no æ belongs; kept as printed, though a speck is possible. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): męnsis → mensis
 307	34	wording	conatus. &: a clear point before &; kept as printed
 307	35	wording	Vetereuilla. inde: a clear point before a small letter; kept as printed
 307	35	other	Vetereuilla printed as one word (the gap after V is the capital's); villam … Veterem above

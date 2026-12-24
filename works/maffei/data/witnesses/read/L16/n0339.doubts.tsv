@@ -8,14 +8,15 @@ leaf	line	kind	note
 339	8	other	words broken with no hyphen printed at the line's end (written =): cor / pusculo, au / dita, origi / ne
 339	12	wording	nunquam, vt eam reciperet procurationem adduci potuit: no comma after procurationem; as printed
 339	16	unclear	è consuetudine: the mark over e is small and nearly upright; read as the usual è
-339	21	wording	abiit. ibi: a clear point before a small letter; kept as printed
-339	21	other	a stroke under the b of ibi is a speck; left out
-339	23	wording	insumit. cæteri: a clear point before a small letter; kept as printed
-339	23	other	socij, inijt, ijsdemque with ij; the other words on the page with ii, as printed
-339	24	wording	posuere. insignem: a clear point before a small letter; kept as printed
-339	34	wording	inijt. ijsdemque: a clear point before a small letter; kept as printed
-339	36	other	margin letter F stands at the right between the lines deuehitur and nostris hominibus, nearer the upper
-339	38	wording	fuerant. ipsius: a clear point before a small letter; kept as printed
-339	41	wording	Offiranas (for Ophiranas, Ophir): the ffi ligature is the same as in difficili and difficultates on this page at 12x; kept as printed
-339	43	wording	est. quippe: a clear point before a small letter; kept as printed
-339	44	wording	intermeant. è: a clear point before a small letter; kept as printed
+339	22	wording	abiit. ibi: a clear point before a small letter; kept as printed
+339	22	other	a stroke under the b of ibi is a speck; left out
+339	24	wording	insumit. cæteri: a clear point before a small letter; kept as printed
+339	24	other	socij, inijt, ijsdemque with ij; the other words on the page with ii, as printed
+339	25	wording	posuere. insignem: a clear point before a small letter; kept as printed
+339	35	wording	inijt. ijsdemque: a clear point before a small letter; kept as printed
+339	37	other	margin letter F stands at the right between the lines deuehitur and nostris hominibus, nearer the upper
+339	39	wording	fuerant. ipsius: a clear point before a small letter; kept as printed
+339	42	wording	Offiranas (for Ophiranas, Ophir): the ffi ligature is the same as in difficili and difficultates on this page at 12x; kept as printed
+339	44	wording	est. quippe: a clear point before a small letter; kept as printed
+339	45	wording	intermeant. è: a clear point before a small letter; kept as printed
+339	20	other	margin letter E added at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L16-transcription.md): clear in the Granada copy, a grey smudge in the Rome copy

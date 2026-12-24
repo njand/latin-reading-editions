@@ -12,8 +12,8 @@ leaf	line	kind	note
 340	7	wording	sunt. post: a clear point before a small letter; kept as printed
 340	10	wording	habitura. in: a clear point before a small letter; kept as printed
 340	13	other	Naxac: a native name with no Latin ending, the language not named (the Pegusians'); coded und
-340	13	other	Scuum, and Nibam in the next line and in row 17 (in Nibam admitti): set as accusatives (persimilem agrees with Scuum) with what can be Latin endings, so plain text; if they are to be read as the bare native words they would be coded und like Naxac
-340	14	unclear	Nibam, here and in row 17: the a is broken, only its foot inked; the letter is sure enough from its two traces and the width
+340	13	other	Scuum, and Nibam in the next line and in row 17 (in Nibam admitti): set as accusatives (persimilem agrees with Scuum) with what can be Latin endings, so plain text; if they are to be read as the bare native words they would be coded und like Naxac. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L16-transcription.md): et Scuum, → et {und:Scuum},
+340	14	unclear	Nibam, here and in row 17: the a is broken, only its foot inked; the letter is sure enough from its two traces and the width. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L16-transcription.md): et Nibam, → et {und:Nibam},
 340	15	wording	notat. duobus: a clear point before a small letter; kept as printed
 340	19	other	ijs, principijs, Pegusij with ij; the other words on the page with ii, as printed
 340	20	other	margin letter B stands at the left beside prauus numinum, a little below it
@@ -27,3 +27,4 @@ leaf	line	kind	note
 340	46	wording	offenderit. alii: a clear point before a small letter; kept as printed
 340	48	wording	respuere. neque: a clear point before a small letter; kept as printed
 340	52	wording	editum. in: a clear point before a small letter; kept as printed
+340	17	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L16-transcription.md): in Nibam admitti → in {und:Nibam} admitti

@@ -1,0 +1,604 @@
+leaf	line	kind	note
+303	1	other	page number 294 printed at the top left, as due (image 303 - 9)
+303	2	other	margin letter D stands at the right beside the headpiece; placed before the first title row
+303	5	other	printed LIB., not LIBER
+303	6	other	margin letter E stands at the right beside the foot of the ornament under the title; placed before the first text line
+303	7	other	TALIS: woodcut T (beside the first nine text lines), then A L I S in spaced capitals; written whole
+303	7	other	31 text lines; the headpiece, the ornament and the catchword vt get no row; the reversed letters under the last line are the other side's
+303	10	other	Tanor: the town's name, not inflected here (Tanore and Tanoris below); a name, plain text, not coded
+303	10	other	squeezes written apart: Goam circiter, quindecim. eius, Reges; in, Quæstore (qui, ad maiorem, ta nouo, ducebant, sub
+303	11	wording	quindecim. eius: a clear point before a small letter; kept as printed
+303	12	abbrev	-q. written out as -que: pleriq., vtrumq.
+303	17	abbrev	& written out as et throughout
+303	18	wording	audiebat. horum: a clear point before a small letter; kept as printed
+303	21	other	margin letter F stands at the right between the lines ending Pau- and præfectis, nearer the upper; placed before scenderat
+303	24	other	Caimalibus: a native title with a Latin ending; plain text, not coded
+303	24	wording	alter. verum: a clear point before a small letter; kept as printed
+303	28	wording	sinu. sub: a clear point before a small letter; kept as printed
+303	30	wording	colloquendi. id: a clear point before a small letter; kept as printed
+303	34	wording	venire. esse: a clear point before a small letter; kept as printed
+303	36	wording	affecit. præclarum: a clear point before a small letter; kept as printed
+303	38	other	ij in patrijs (4x), but ii in Vincentii and iis
+304	1	other	page number 295 printed at the top right, as due (image 304 - 9)
+304	2	other	margin letter A stands at the left beside the first line
+304	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here; the catchword celeris gets no row
+304	3	other	no printer's „ in either margin (orant, obsecrant has none)
+304	6	wording	exquirunt. super and aduocat. ei: clear points before a small letter; kept as printed
+304	7	other	ij in regij, alij, spatij; ii in cęremoniis, remediis, tertii, as printed
+304	7	unclear	Quæstores: the u is thin and looks closed at the top, like n (6x); read as u, a damaged or blurred sort
+304	8	abbrev	& written out as et throughout
+304	10	wording	oporteret. ea: a clear point before a small letter; kept as printed
+304	11	abbrev	tildes written out: cũ, patriũ, Iosephũ, concedendũ, dũ, circũsistunt, suũ, alterũ, mœniũ
+304	11	other	squeezes written apart: censerent; negauit, Episcopus, neophyto, Regi, patrium, Nicodemum, et, Christi, ante, aspernaretur; enimuero, manus; eadem
+304	12	abbrev	-q. written out as -que: quoq.
+304	12	other	Arimathia: printed Arima- / thia
+304	14	wording	viros? occultos: a question mark, clear at 2.5x, in the middle of the sentence (qua fide, qua probitate viros?); kept as printed
+304	15	wording	Iudæorum. eandem: a clear point before a small letter; kept as printed
+304	16	wording	cænatione: æ for œ, clear at 2.5x (the draft has carnatione); kept as printed
+304	16	wording	latuisse. iam: a clear point before a small letter; kept as printed
+304	20	other	margin letter B stands at the left between the lines addere solitum and quem coleret, a little nearer the upper; placed before addere
+304	25	wording	diuellat. suum and tempus. id: clear points before a small letter; kept as printed
+304	26	wording	sapienti. sæpe: a clear point before a small letter; kept as printed
+304	33	wording	certiorem. ille: a clear point before a small letter; kept as printed
+304	34	wording	comparat. id: a clear point before a small letter; kept as printed
+304	36	other	margin letter C stands at the left between the lines orant, obsecrant and tæ committat, about midway; placed before the upper
+304	38	unclear	cęremoniis: the hook stands a little loose under the e (5x), shaped like the ę of cęremonias on p. 296; read as ę
+304	42	wording	muro. neque: a clear point before a small letter; kept as printed
+304	43	wording	passus. nocte: a clear point before a small letter; kept as printed
+304	46	wording	euadit. inde: a clear point before a small letter; kept as printed
+304	47	wording	demittit. ita: a clear point before a small letter; kept as printed
+304	49	wording	crus. inde: a clear point before a small letter; kept as printed
+304	49	other	words broken with no hyphen printed at the line's end (written =): Lu / sitanorum, pau / lo
+304	54	wording	obtestantur. quos: a clear point before a small letter; kept as printed
+304	54	other	a gap inside lacrymis (lacrym is); written as one word
+305	1	other	page number 296 printed at the top left, as due (image 305 - 9)
+305	2	other	margin letter D stands at the right beside the first line
+305	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here; the catchword graue gets no row; celeris at the foot is p. 295's, showing through reversed
+305	3	other	no printer's „ in either margin
+305	5	abbrev	& written out as et throughout
+305	6	other	caturibus: a native ship name with a Latin ending; plain text, not coded
+305	6	other	squeezes written apart: lembis, obuiam, offendit. eius, vocatur, et, sacra cum, insederant. postremus, Episcopus, maioris, clauium; sub, labore sub-, conciliet; cunctisque, suo (quod, medullis, eius, exspectare ne
+305	9	wording	deducitur. ibi: a clear point before a small letter; kept as printed
+305	11	wording	prouehitur. ipsum: a clear point before a small letter; kept as printed
+305	12	abbrev	tildes written out: populũque, Deũ
+305	12	wording	offendit. eius: a clear point before a small letter; kept as printed
+305	14	wording	tenebat; hospiti … offerendas, adstabant: the semicolon and the comma are both clear (the sense wants them the other way about); kept as printed
+305	16	other	Sabaianas: the i after a is thin and the word uneven (Saba iunas at 2.5x); read as Sabaianas
+305	17	abbrev	-q. written out as -que: virentiq., quoq., atq., factisq.
+305	20	wording	insederant. postremus: a clear point before a small letter; kept as printed
+305	21	other	margin letter E stands at the right beside the line Rex vrbem ingressus
+305	23	wording	umbella: printed with u-, not v-, clear at 5x (vmbellam in the lines above and below); kept as printed
+305	23	unclear	clauium; sub: a faint semicolon set tight; read as a semicolon
+305	24	other	alii: the last letter is smudged with a dash-like blot to the right; read as i. ii in alii, Prætorii, regii, consilii, Antonii, fimbriis; no ij on the page
+305	29	wording	reducitur. exceptus: a clear point before a small letter; kept as printed
+305	30	wording	petit. confestim: a clear point before a small letter; kept as printed
+305	31	wording	Prætorii. ad: a clear point before a small letter; kept as printed
+305	37	other	margin letter F stands at the right beside the line ending (quod
+305	41	other	cęremonias: ę with its hook a little loose under the e (5x); kept as printed
+305	42	wording	teneri. interea: a clear point before a small letter; kept as printed
+305	44	wording	inuocat. simul: a clear point before a small letter; kept as printed
+305	45	unclear	Episcopus, col-: a dot with only a trace of a tail; read as a comma
+305	50	unclear	obtendere. in-: a small faint dot with no tail seen; read as a point before a small letter
+305	51	unclear	regni, præpotentis: a dot with a trace of a tail; read as a comma
+305	52	wording	subnixum. haud: a clear point before a small letter; kept as printed
+305	54	unclear	putet. Lusitanis: a dot with a faint tail, followed by a wide space and a capital; read as a point
+305	54	other	specks under the e of nationem and ne and under the c of occasionem are show-through; left out
+305	43	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): medullis, eius → medullis: eius
+306	1	other	page number 297 printed at the top right, as due (image 306 - 9)
+306	2	other	margin letter A stands at the left beside the first line
+306	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here; the catchword ob gets no row
+306	3	other	no printer's „ in either margin; the page is stained brown but legible throughout
+306	3	abbrev	& written out as et throughout
+306	4	unclear	postmo: the st did not ink well (looks like poiimo at 5x); read as postmo- by its space and the sense
+306	4	other	word broken with no hyphen printed at the line's end (written =): postmo / dum
+306	5	other	squeezes written apart: vultu, sermone, pus, nequaquam, ludi, taurorumque, sanniones, et, vtinam) bonorum, cumulauit. Sunt, tent, eo, destitisse: pręsertim, Maldiuis, quarum, contigerit, incer-
+306	6	wording	visum. ita: a clear point before a small letter; kept as printed
+306	7	wording	est. seorsum: a clear point before a small letter; kept as printed
+306	8	other	ę in Prę-/tore, cęteros, pręsertim, the hook a little loose under the e (5x); kept as printed
+306	10	wording	inunxit. ab: a clear point before a small letter; kept as printed
+306	11	wording	promssis: no i between m and ſs, clear at 5x; a misprint for promissis; kept as printed
+306	12	wording	substitit. omnes: a clear point before a small letter; kept as printed
+306	13	wording	fuere. è: a clear point before a small letter; kept as printed
+306	16	wording	petoristæ: printed pe- / toristæ, clear at 2.5x (petauristæ is what the sense wants); kept as printed
+306	20	other	margin letter B stands at the left beside the line tum illi à Prætore, a little below it
+306	22	wording	natum. omni: a clear point before a small letter; kept as printed
+306	23	other	ij in abijt, Tanorij, iij.; ii in consiliariis, officii, aliis, nuntiis, Antonii, alii, patriis, sicariis, variis, commentariis, as printed
+306	25	wording	datis. quibus: a clear point before a small letter; kept as printed
+306	28	other	iij. printed in small letters with a point (Julius III)
+306	28	abbrev	tildes written out: suũ, bonorũ, fideliũ, Lusitanorũ, domũ, circũspectis, cũ
+306	28	unclear	exposuit.: the point has a pale mark above it (show-through); read as a point
+306	30	abbrev	-q. written out as -que: vbiq.
+306	38	other	margin letter C stands at the left between the lines duo, cum ad and adiuncti, nearer the lower; placed before adiuncti
+306	39	unclear	adiuncti, atque: a dot with a slight tail; read as a comma
+306	39	other	IESV printed in spaced capitals; written solid
+306	43	wording	inglorius. eius: a clear point before a small letter; kept as printed
+306	46	other	sicariis, contracta: a thin upright mark after the comma is no letter; left out
+306	48	unclear	Prætor, anno: a dot with a slight tail, a wide space before it; read as a comma
+306	50	wording	meritus. quippe: a clear point before a small letter; kept as printed
+306	51	wording	suppleuerat. sulphurei: a clear point before a small letter; kept as printed
+306	53	wording	instruxerat. inchoatam: a clear point before a small letter; kept as printed
+306	54	unclear	ab eodem: the a of ab inked only in part; read by its space and the sense; so too the a of ficationem
+307	1	other	page number 298 printed at the top left, as due (image 307 - 9)
+307	2	other	margin letter D stands at the right beside the first line, a little below it
+307	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here; the catchword Christi gets no row
+307	3	other	no printer's „ in either margin; the page is stained brown but legible throughout
+307	3	abbrev	& written out as et throughout
+307	4	unclear	iurisdictione: the first s (ſ) lost its head and looks like i; read as s, a damaged sort
+307	5	wording	suffectus. oppido: a clear point before a small letter; kept as printed
+307	5	other	squeezes written apart: strenuus, et, tentassent. Namque, submersus, celebre, reliqui, subito, siliis, interempti, Nonnius, Didacus, Deum, haud, dicebatur. alteram, Illeos, quar-, regionum, haud, torridi, quotidianum, opus. nec, quid, eleemosynę, adsignat, quo-, pelagi, vti
+307	7	wording	cæpta: æ for œ, clear at 2.5x (so too cæptis below); kept as printed
+307	7	unclear	impositum;: the semicolon stands in a brown stain, its lower part a blot; read as a semicolon
+307	7	other	IESV printed in spaced capitals; written solid (so too MARIAE)
+307	9	other	a stray dot above the e of prospero; left out
+307	10	abbrev	tildes written out: nomẽ, omniũ, Christũ, securũ, nulladũ
+307	11	wording	appellatum. reliqui: a clear point before a small letter; kept as printed
+307	19	wording	cæptis: æ for œ, clear at 2.5x; kept as printed
+307	20	other	margin letter E stands at the right beside the line reret. Paucæ
+307	22	wording	præfecturæ. antiquissima: a clear point before a small letter; kept as printed
+307	23	wording	dicebatur. alteram: a clear point before a small letter; kept as printed
+307	23	other	Itamaraca, Pernambucum, Illeos: place names, Itamaraca not marked by its ending as inflected; plain text, not coded
+307	25	wording	nominauerant. ipsorum: a clear point before a small letter; kept as printed
+307	26	wording	vrbesue. dispersis: a clear point before a small letter; kept as printed
+307	31	wording	męnsis: a hook under the e as in the page's other ę (5x), where no æ belongs; kept as printed, though a speck is possible. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): męnsis → mensis
+307	34	wording	conatus. &: a clear point before &; kept as printed
+307	35	wording	Vetereuilla. inde: a clear point before a small letter; kept as printed
+307	35	other	Vetereuilla printed as one word (the gap after V is the capital's); villam … Veterem above
+307	37	other	margin letter F stands at the right between the lines ending de- and id tem-, nearer the upper; placed before in exstructionem
+307	39	wording	cernitur. id: a clear point before a small letter; kept as printed
+307	40	other	ii in iis, Brasiliis, petiit, iidemque, commerciis, variis, iisdem, alii; no ij on the page
+307	44	wording	pecunia. excalceati: a clear point before a small letter; kept as printed
+307	45	wording	opus. nec: a clear point before a small letter; kept as printed
+307	48	wording	impertirent. eiusmodi: a clear point before a small letter; kept as printed
+307	49	other	ę in eleemosynę; kept as printed
+307	54	unclear	inquilinis,: a large round blot below the line with no clear tail; read as a comma
+308	1	other	page number 299 printed at the top right, as due (image 308 - 9)
+308	2	other	margin letter A stands at the left beside the first line, a little below it
+308	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here; the catchword rebat, gets no row
+308	3	other	no printer's „ in either margin; grey letters between and beside the lines are the other side's, showing through
+308	3	unclear	adscriptis,: a blotted comma with a pale stroke above it (show-through); read as a comma
+308	3	abbrev	tildes written out: fideliũ, terrarũ, primũ
+308	4	unclear	potissimum: the last m is half covered by a black blot; read by its first strokes and the sense
+308	5	abbrev	& written out as et throughout
+308	6	wording	versantium. itaque: a clear point before a small letter; kept as printed
+308	7	other	squeezes written apart: posset, concessis, aduenit, qui, disiunctos, atque, tis; et, vicos, vitæque, consuetudo, cum, dicebamus, mu-, res, ac, assolet, Brasilice, barbarie; satisque
+308	9	other	Cal- / uarium: the u is thick and blurred, with the serif of a u at the upper left (10x); read as u, not n
+308	14	fs	disiunctos: ſi, no crossbar to the left of the stem at 10x (finibus in the line above has one)
+308	15	other	words broken with no hyphen printed at the line's end (written =): om / ni, men / tis, offen / deret, mu / tatio
+308	17	wording	Iacobæum. ipse: a clear point before a small letter; kept as printed
+308	18	wording	incubuit. erat: a clear point before a small letter; kept as printed
+308	19	wording	implicata. obstabat: a clear point before a small letter; kept as printed
+308	20	other	margin letter B stands at the left between the lines laboriosa prouincia and quamquam, nearer the lower; placed before quamquam
+308	22	wording	abhorrentis. obstabant: a clear point before a small letter; kept as printed
+308	23	wording	diras;: a semicolon, clear at 10x, where the sense wants a comma; kept as printed
+308	25	wording	cæno: æ for œ, clear at 2.5x; kept as printed
+308	26	other	a dark mark below the line between malum and its comma is show-through; left out
+308	35	other	ij in spatijs, ij, adijciunt; ii in tuguriis, iis, beneficiis, as printed
+308	37	other	margin letter C stands at the left beside the line postoli quantas, a little below it
+308	38	wording	gessissent. &: a clear point before &; kept as printed
+308	42	unclear	aduentum: the u looks closed at the top, like n, at 10x, and at the foot too; read as u by the sense
+308	42	wording	agebant. ij: a clear point before a small letter; kept as printed
+308	50	abbrev	-q. written out as -que: certasq.
+308	51	unclear	precationes, vt: a comma with a pale streak above it (show-through) that makes it look like a semicolon at 2.5x; read as a comma
+308	51	wording	vertunt. dehinc: a clear point before a small letter; kept as printed
+309	1	other	page number 300 printed at the top left, as due (image 309 - 9)
+309	2	other	margin letter D stands at the right between text lines 1 and 2, no nearer either; placed before text line 1
+309	3	other	50 text lines, as in the draft; none is indented and none is short, so no paragraph starts here; no printer's „; the catchword te, has no row
+309	3	fs	disserebantur read with long s twice (the draft's differebantur): no crossbar joins the letters as in offensionem, afferunt
+309	3	abbrev	& written out as et throughout
+309	5	fs	sine fine: long s, then f, as read
+309	6	wording	simillimos. verum: a clear point before a small letter; kept as printed
+309	7	wording	retardabantur. eo: a clear point before a small letter; kept as printed
+309	10	wording	norat. atque: a clear point before a small letter; kept as printed
+309	12	abbrev	tildes written out: pastũ, cõ-moti, alloquiũ, hostiũ
+309	13	wording	mactarant. ea: a clear point before a small letter; kept as printed
+309	14	other	cognita, Christum: the comma has show-through above it; read as a comma
+309	16	other	ueniunt; palam: a stroke of show-through runs from the semicolon to the p; left out. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): ueniunt; palam → ueniunt: palam
+309	18	wording	fœminarum. vetulæ: a clear point before a small letter; kept as printed
+309	19	wording	libidine. hæ: a clear point before a small letter; kept as printed
+309	21	other	è faucibus: the accent is an upright stroke touching the e, not the usual grave (as in è vicinitate, è turbido); read as è
+309	22	wording	excire. inde: a point before a small letter; kept as printed
+309	24	wording	cæptum with æ, for cœptum; kept as printed
+309	24	wording	omittunt. ita: a clear point before a small letter; kept as printed
+309	27	unclear	Brasilii. pertentatisque: a dot set tight against the p, with no tail seen at 5x, where the sense wants a comma; read as a point
+309	31	wording	defodiunt. exasperauit: a clear point before a small letter; kept as printed
+309	37	other	margin letter F stands at the right between text lines 34 and 35, a little nearer the upper; placed before culpa et rerum; a speck below it is left out
+309	39	other	words broken with no hyphen printed at the line's end (written =): extimescen / dum, dæ / monis (text line 48)
+309	40	unclear	foret. Deum: a point with a faint smudge at its left foot; read as a point
+309	42	wording	cecinit. mitigati: a clear point before a small letter; kept as printed
+309	43	wording	est. lentius: a clear point before a small letter; kept as printed
+309	46	other	auulsere: a speck like a hook under the last e; left out
+309	46	wording	auulsere. ab: a clear point before a small letter; kept as printed
+309	47	unclear	alloquium: horum: a dark lower dot with a paler one above it, close against the ũ; read as a colon, but it may be a point with show-through. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): alloquium: → alloquium.
+309	54	wording	deperire. ac: a point before a small letter, with a faint mark above it taken for show-through; kept as a point
+309	52	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): euolarent; sed → euolarent: sed
+310	1	other	page number 301 printed at the top right, as due (image 310 - 9)
+310	2	other	margin letter A stands at the left between text lines 1 and 2, a little nearer the upper; placed before text line 1
+310	3	other	51 text lines; none is indented and none is short, so no paragraph starts here; no printer's „; signature Cc and catchword dioribus have no row
+310	3	unclear	consultatione: the a after consult hardly inked; read from its trace, its space and the sense
+310	3	abbrev	tildes written out: demũ, amicissimũ, grã-dioribus
+310	3	abbrev	-q. written out as -que: Itaq., atq., iamq., magnoq., regiamq., arrogantissimeq., vanitatisq., comiterq., ægreq., cumq.
+310	7	wording	abluerent. id: a clear point before a small letter; kept as printed
+310	9	wording	Europæorum. nulla: a clear point before a small letter; kept as printed
+310	12	abbrev	& written out as et throughout
+310	12	wording	audaciam. hæc and iactare. nec: clear points before a small letter; kept as printed
+310	14	wording	flexisset. amicitiæ and prætulere. deditus: clear points before a small letter; kept as printed (a pale stroke of show-through above the second)
+310	16	wording	discerpitur. ea: a clear point before a small letter; kept as printed
+310	17	unclear	nuntiata: the last a half inked; read from its trace and the sense
+310	19	wording	cohibuit. inde and esse. magnoque: clear points before a small letter; kept as printed (the second set tight, point-shaped at 5x)
+310	19	wording	cæpit with æ, for cœpit; kept as printed
+310	20	other	margin letter B (heavily inked) stands at the left beside ac fidenti animo, a little below its middle
+310	23	unclear	veneficorum: the c is blotted at its top left and looks like a t at 5x (venefitorum); at 15x its stem is broken and the shape is not settled; read as c with the sense
+310	26	other	venditabat: the third a damaged (looks like a turned letter); read as a
+310	29	wording	cælo, and cæli (text line 29), with æ; kept as printed
+310	29	wording	opera. impudentissime: a clear point before a small letter, where the sense could want a question mark; kept as printed
+310	31	other	hominem coram: a speck between the words, too high for a point; left out
+310	32	wording	depulisset. illum: a clear point before a small letter; kept as printed
+310	33	unclear	tonitrua, ac: a dot set tight, with a faint tail at 5x; read as a comma
+310	33	other	words broken with no hyphen printed at the line's end (written =): su / perbiæ, argumen / tis, sen / tentiam (text lines 32, 33), Chri / stianæ (37), pœ / nitendus (50), gran / dioribus (51, over the page)
+310	37	other	pro: a dark speck over the o; left out
+310	38	other	margin letter C stands at the left beside illo apud verum
+310	39	wording	deprecatorem. ac: a clear point before a small letter; kept as printed
+310	40	wording	numerum. is: a clear point before a small letter; kept as printed
+310	42	wording	capiebant. post: a clear point before a small letter; kept as printed
+310	44	wording	sunt. ex: a clear point before a small letter; kept as printed
+310	45	other	se se printed as two words; kept
+310	46	unclear	perfusum. Cætera: a point with a trace of a tail; read as a point before the capital
+310	46	other	ebrietate,: a pale blot joins the comma's head to the e; read as a comma
+310	47	wording	poterant. neque: a clear point before a small letter; kept as printed (pale show-through beside it)
+310	48	wording	fructus. quocirca: a clear point before a small letter; kept as printed
+310	48	wording	plebs … poterant: a plural verb with a singular collective; as printed
+310	52	wording	festinant. patres: a clear point before a small letter; kept as printed
+310	53	wording	dent. hosce: a clear point before a small letter; kept as printed
+310	54	wording	mansuefaciunt. nec: a clear point before a small letter; kept as printed
+310	55	wording	labor. siquidem: a clear point before a small letter; kept as printed
+311	1	other	page number 302 printed at the top left, as due (image 311 - 9)
+311	2	other	51 text lines; none is indented and none is short, so no paragraph starts here; no printer's „; the catchword dunta- has no row
+311	2	abbrev	& written out as et throughout
+311	3	other	margin letter D stands at the right beside inculcabant (text line 2)
+311	4	abbrev	-q. written out as -que: atq., eosq., Neq., pompaq., vndiq., idq., eorumq., quoq., maloq., aliisq.
+311	6	abbrev	tildes written out: proficiendũ, dũ, morbũ, patrũ, perfectũ, subuentũ, demõ-strauimus, quamquã, necdũ, emporiũ, Eorũ, obuiã
+311	6	wording	accendere. ac: a clear point before a small letter; kept as printed
+311	7	wording	Chrstianæ: the i before st is missing (Christianæ in text line 18 has it); a misprint, seen at 5x; kept as printed
+311	8	other	IESV, MARIAE: capitals, a little spaced; written solid
+311	9	wording	exstitere. is: a clear point before a small letter; kept as printed
+311	10	other	ę for æ in pręcipue, cęteros, pęne, duę, excitatę; kept as printed
+311	10	wording	qui pręcipue dies: pręcipue with a final e, as the voters have (præcipuè, præcipue)
+311	11	wording	destinati. cęteros: a clear point before a small letter; kept as printed
+311	11	other	words broken with no hyphen printed at the line's end (written =): catechume / nos, ten / tari (text line 13), red / dita (15), demon / strauimus (24), popula / res (26)
+311	14	wording	pęne: the hook is detached from the e but shaped like the page's other ę; read as ę, for pene / pæne
+311	14	other	abscessus: the first a hardly inked; read from its trace
+311	15	wording	inciderent. hæc and referre. lauatione: clear points before a small letter; kept as printed
+311	18	wording	redarguit. ea: a clear point before a small letter; kept as printed
+311	20	wording	conuenirent. duę: a clear point before a small letter; kept as printed
+311	21	other	margin letter E stands at the right between text lines 18 and 19, a little nearer the lower; placed before Agitatum
+311	28	other	Successor: a speck over the o; left out
+311	30	wording	ruebant. nec: a clear point before a small letter; kept as printed
+311	31	wording	auxilii. quippe: a clear point before a small letter; kept as printed
+311	33	wording	Tertius. è Conimbrigensi: a clear point, seen at 5x, inside the sentence, where the sense wants a comma or nothing; kept as printed
+311	36	wording	præerat. ij: a clear point before a small letter; kept as printed; ij so printed
+311	38	other	margin letter F stands at the right beside est. in ea insula … valetudine
+311	39	wording	est. in: a clear point before a small letter; kept as printed
+311	41	wording	misit. ab: a clear point before a small letter; kept as printed
+311	42	wording	perducti. rudis: a clear point before a small letter; kept as printed
+311	44	wording	intendunt. huic: a clear point before a small letter; kept as printed
+311	45	wording	alii. huiusmodi: a clear point before a small letter; kept as printed
+311	50	wording	aperuit. sexcentos: a clear point before a small letter, with a wide space after it; kept as printed
+311	55	unclear	quadringentos; Vasæus: the lower mark has a short tail at 5x; read as a semicolon, but it may be a colon. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): quadringentos; Vasæus → quadringentos: Vasæus
+311	55	wording	trecentos. idemque: a clear point before a small letter; kept as printed
+312	1	other	page number 303 printed at the top right, as due (image 312 - 9)
+312	2	other	margin letter A stands at the left beside text line 1
+312	3	other	50 text lines; none is indented and none is short, so no paragraph starts here; no printer's „; signature Cc 2 and catchword na have no row; the page is stained brown but legible throughout
+312	4	abbrev	& written out as et throughout
+312	4	unclear	Alphon-: the n runs into the hyphen in show-through and looks like u; read as n
+312	5	unclear	vnum: the v half inked; read from its shape and the sense
+312	6	other	MARIAE: letterspaced capitals; written solid
+312	6	wording	Baptistæ. ingrauescente: a clear point before a small letter; kept as printed
+312	9	other	ij in ministerijs, Euangelij, ij, insidijs, iniurijs, flagitijs, Xauerij, but ii in alii, Geilolii, subiiciunt, internuntiis: as printed
+312	12	abbrev	tildes written out: admodũ, improborũ, Christũ, Zamorinũ, Couletũ, Tiracolũ, extremũ, arctũ, nũtius, cũ, Lusitanorũ, Caciziorũ, necdũ, patrũq., primũ, cõditę, omniũ, ętatũ, ordinũq., nouũ, nõ, verũ, ipsorũ
+312	13	abbrev	-q. written out as -que: atq., ornandisq., redactisq., infestosq., neq., vexandoq., patrũq., Christoq., ordinũq., satisq., fossaq., superq., quisq., missisq.
+312	15	wording	India. & Capralius: a clear point before &; kept as printed
+312	15	other	words broken with no hyphen printed at the line's end (written =): neo / phytis, Euan / gelij (text line 14), cir / cumacto (23), Xaue / rij (31)
+312	16	unclear	ope, Dei: a dot with a short tail; read as a comma
+312	20	other	margin letter B stands at the left between text lines 18 and 19, a little nearer the upper; placed before numerum
+312	21	wording	absumpsit. ad: a clear point before a small letter; kept as printed
+312	23	unclear	rebus, nuntius: a small mark with a trace of a tail at 5x; read as a comma
+312	25	wording	attigerat. ad: a clear point before a small letter; kept as printed
+312	26	wording	cupiditate. & Capralius: a clear point before &, which leaves dilapsi milites without its verb; kept as printed
+312	27	other	ę for æ in pręter, prębebant, ędem, conditę, redditę, ętatum; kept as printed
+312	27	other	pręter: a speck over the second e; left out
+312	28	wording	Molucenses. ij: a point before a small letter; kept as printed
+312	31	wording	verterunt. neque: a clear point before a small letter; kept as printed
+312	31	wording	iniurijs; flagitijs: a clear semicolon, where the sense wants a comma; kept as printed
+312	31	unclear	atque: a mark under the last e looks like the hook of ę (atquę) at 5x, with other blots round the letter; taken for show-through and left out
+312	36	other	margin letter C stands at the left between text lines 33 and 34, a little nearer the upper; placed before palam ab Ecclesia
+312	38	wording	contempto; Geilolii: a clear semicolon after an ablative absolute; kept as printed
+312	39	wording	cessit. primum: a clear point before a small letter; kept as printed
+312	40	unclear	natura, squalidus: a dot with a short tail set tight; read as a comma
+312	43	wording	absumpti. ac and persistere. satisque: clear points before a small letter; kept as printed
+312	48	other	parua: a speck over the last a, like a grave; left out
+312	50	wording	conantur. se: a clear point before a small letter; kept as printed
+312	53	other	pœnitentia: the o of œ is broken at the top (like u with æ); read as œ
+313	1	other	page number 304 printed at the top left, as due (image 313 - 9)
+313	2	other	margin letter D stands at the right between text lines 1 and 2, a little nearer the upper; placed before text line 1
+313	3	other	50 text lines; none is indented and none is short, so no paragraph starts here; no printer's „; the catchword stratis has no row; the page is stained brown but legible throughout
+313	3	abbrev	& written out as et throughout
+313	5	abbrev	-q. written out as -que: quoq., machinasq., deniq., efferatosq., crebrisq., tantaq., neq., noctesq., faciliq., manuq., cæterisq., palatosq., monitosq., quamq., atq., acriq., Christoq., lætitiamq., infimiq., positęq.
+313	6	other	machinasq., ac and manuq., partim, palatosq., suaui: a comma printed after the abbreviation's point; the comma kept
+313	7	abbrev	tildes written out: vmquã, sordidũ, cũ, iterũ, peruadũt, tertiũ, flagitiorũ, scelerũ, locũ, trãsmisit, nõ, tũ, rerũ, omniũ, gratiarũ, gẽtis, ethnicorũ, etiã, Beirã, cũctis, negotiũ, Nõ, sũmi, Lusitanã, tẽpore, nauigantẽ, militũ, vnã
+313	7	unclear	alias, vindicta: a pale dot with a trace of a tail, in a stain; read as a comma
+313	8	wording	apparuit. circa and sol. densas: clear points before a small letter; kept as printed
+313	9	other	words broken with no hyphen printed at the line's end (written =): hor / rendo, quip / pe (text line 27), ani / mo (31)
+313	9	other	è vertice: the accent is upright, like a speck, but the sense and the other printed è have it; read as è
+313	11	other	cineris pumicumque: a dot at mid height between the words; taken for a speck and left out. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): cineris pumicumque → cineris, pumicumque
+313	12	wording	æquaret. accessit: a clear point before a small letter; kept as printed
+313	14	wording	contiguum. quin: a clear point before a small letter; kept as printed
+313	16	wording	obruit. neque: a clear point before a small letter; kept as printed
+313	18	unclear	contemplati: the a hardly inked; read from its trace and the sense
+313	18	wording	descendunt. ac: a clear point before a small letter; kept as printed
+313	20	wording	illata Geilolio is duodeuiginti: no stop is printed after Geilolio, seen at 5x, where the sense wants one; kept as printed
+313	21	other	margin letter E stands at the right beside Ternate leucas … munita
+313	24	wording	ademerat. ea: a clear point before a small letter; kept as printed
+313	25	wording	sunt. ipse: a clear point before a small letter; kept as printed
+313	26	wording	consciuit. in: a clear point before a small letter; kept as printed
+313	28	unclear	misit. territos: a dot with a faint blot at its right; read as a point before a small letter, but it may be a comma
+313	29	other	se se printed as two words; kept
+313	30	wording	uenia with u at the start of a word; kept as printed
+313	31	other	ę for æ in diuinę, clementię, Armuzię, positęque, insidię; kept as printed
+313	32	wording	duritia. hoc: a clear point before a small letter; kept as printed
+313	33	wording	penetrarunt. ergo: a clear point before a small letter; kept as printed
+313	36	wording	facies. pariter: a point (at 5x a squarish dot, no tail) before a small letter, where the sense may want a comma; kept as printed
+313	37	other	margin letter F stands at the right beside pariter hominibus … luctus, with show-through round it
+313	38	other	redijt, varijs, prodigijs, ij with ij, but hospitii, noxii, iis, accersiit with ii: as printed
+313	44	wording	confluerent. iis: a clear point before a small letter; kept as printed
+313	49	unclear	animo. Verum: a dot with a trace of a tail; read as a point before the capital
+313	52	wording	insidię. quas: a clear point before a small letter; kept as printed
+313	53	fs	Catifa: read with f
+313	54	wording	nauigantem. ibi: a clear point before a small letter; kept as printed
+313	54	other	è ro-stratis: è set close to ro- in a tight line; written apart
+314	1	other	page number 305 printed at the top right, as due (image 314 - 9)
+314	2	other	margin letter A stands at the left between text lines 1 and 2, a little nearer the upper; placed before text line 1
+314	3	other	50 text lines; none is indented and none is short, so no paragraph starts here; no printer's „; signature Cc 3 and catchword rum, have no row
+314	3	abbrev	tildes written out: Bazainũ, eodẽ, Euangeliũ, fanũ, cũ, priuatorũ, itẽque, centũ, templũ, domiciliũ, quã
+314	4	other	inuitatu, ad: an ink blot hangs below the comma and the a; read as a comma
+314	4	other	words broken with no hyphen printed at the line's end (written =): Euan / gelium, præ / buit (text line 19), discipli / næ (27), per / quam (30)
+314	5	abbrev	& written out as et throughout
+314	6	wording	visuntur. in: a clear point before a small letter; kept as printed
+314	6	other	Canarini: the bridge of the first n is faint, so that it looks like u at 5x; at 12x the serifs are an n's; a name, plain text, not coded
+314	8	wording	excisum. aliud: a clear point before a small letter; kept as printed
+314	10	wording	manusque. eiusdem: a clear point before a small letter; kept as printed
+314	11	wording	dicauerat. in: a clear point before a small letter; kept as printed
+314	12	abbrev	-q. written out as -que: grauiq., officiumq.
+314	13	other	Tanaham, Ciaulumque: names with Latin accusatives; plain text
+314	16	wording	Amangustiano: printed with ſt; a slanting stroke of ink, added by hand, strikes through the ſ, as if to make Amangutiano, the voted draft's reading; the type is read
+314	18	wording	cœcis with œ, seen at 5x, for cæcis; kept as printed
+314	19	wording	inuolutus. attamen: a clear point before a small letter; kept as printed
+314	20	other	margin letter B stands at the left between text lines 18 and 19, a little nearer the upper; placed before tanos auctoritas
+314	21	other	auctoritas, (quorum: a comma before the parenthesis, as printed
+314	22	other	sese: a dark blot over the last e; not an accent; left out
+314	23	other	Prę-torem with ę, but Prætor elsewhere; kept as printed
+314	24	wording	dedit. idem: a clear point before a small letter; kept as printed
+314	31	wording	voluit. nouissime: a clear point before a small letter; kept as printed
+314	32	other	xiij. in small letters, as printed; Pont. Max. abbreviations kept, as they are not the printer's contractions
+314	32	other	è regia: the accent is an upright stroke, not the usual grave; read as è
+314	33	other	per at the line's end and quã at the start of the next: joined as perquam (ancipiti), with no hyphen printed
+314	36	wording	seculorum with e; kept as printed
+314	37	other	margin letter C stands at the left beside ctaculi genere
+314	41	wording	mittendos. quorum: a clear point before a small letter; kept as printed
+314	42	unclear	acceptus; quo: a heavy comma with a paler dot above it; read as a semicolon, but it may be a comma with show-through. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): acceptus; → acceptus,
+314	51	wording	triginta. ibi: a clear point before a small letter; kept as printed
+314	52	unclear	vtcunque: the first u is damaged; read from its shape and the sense
+315	1	other	page number 306 printed at the top left, as due (image 315 - 9)
+315	2	other	margin letter D stands at the right beside the first line
+315	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here; the last line ends eidemq., then the catchword conci-, no row; no printer's „ in either margin
+315	3	abbrev	& written out as et throughout
+315	3	wording	orator. quam: a clear point before a small letter; kept as printed
+315	6	wording	sperabant. in: a clear point before a small letter; kept as printed
+315	9	wording	Euangelij facerent. Cum ea maxime ratio probaretur; legationem sibi: the draft drops legationem; it stands clear on the page
+315	9	other	ij in Euangelij, inijci; ii in sociis, as printed
+315	9	abbrev	ę for æ in Prętor; kept as printed
+315	11	other	the mark over è (here, and in è nautico, è Iapone) is blurred to a dot; read as the grave the preposition carries elsewhere on the page (è summo, è tanto)
+315	13	abbrev	tildes written out: exitiũ, Tũ, omniũ
+315	16	wording	cura. neque: a clear point before a small letter; kept as printed
+315	19	other	margin letter E stands at the right beside the line Hoc ille studio
+315	21	wording	aggreditur. diu: a clear point before a small letter; kept as printed
+315	22	other	dolones: a dark mark over the n is show-through or a blot; left out
+315	22	wording	imperent. ægre: a clear point before a small letter; kept as printed
+315	29	abbrev	-q. written out as -que: cursumq., eidemq.
+315	30	wording	sistitur. appropinquanti: a clear point before a small letter; kept as printed
+315	32	other	a small pale dot stands between aliter and factum; a speck, left out
+315	32	wording	factum. per: a clear point before a small letter; kept as printed
+315	33	wording	puppim. lenitum: a clear point before a small letter; kept as printed
+315	35	wording	conuersi. cuncta: a clear point before a small letter; kept as printed
+315	35	wording	euenere. scilicet: a clear point before a small letter; kept as printed
+315	37	other	margin letter F stands at the right between the lines ne rei primo and gratulantes agnoscunt, nearer the lower; placed before gratulantes
+315	39	wording	mes. ibi and substitit. inspectis: clear points before a small letter; kept as printed
+315	42	wording	consumptis. eius: a clear point, set tight, before a small letter; kept as printed
+315	43	wording	attulit. ipse: a clear point before a small letter; kept as printed
+315	44	other	a small hook under the second c of nosocomia is a speck; left out
+315	46	other	word broken with no hyphen printed at the line's end (written =): mor / bo
+315	46	wording	decumberet. is: a clear point before a small letter; kept as printed
+315	46	other	è diuturno: the accent looks like a circumflex at 4x; read as the usual grave
+315	48	unclear	diem. neque: a dot with the faintest trace of a tail; read as a point and kept
+315	48	wording	fiducia. vti: a clear point before a small letter; kept as printed
+315	51	other	omnino: a thin line running down from Euangelio in the line above to the last o is a hair or scratch, not an accent; left out
+315	53	unclear	aperuit. laudabiles: a dot with a slight trace of a tail; read as a point
+315	54	unclear	visæ, et: a dot with a slight tail, blurred; read as a comma by the sense, but it may be a point. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): visæ, et → visæ. et
+316	1	other	page number 307 printed at the top right, as due (image 316 - 9); the grey letters beside it and beside the running head are the other side's
+316	2	other	margin letter A stands at the left beside the first line
+316	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here; the last line ends indormire Deum rebus, then the catchword humanis, no row; no printer's „ in either margin
+316	3	abbrev	& written out as et throughout
+316	3	other	attribuit.: a grey stroke above the point is show-through; a point
+316	5	other	ij in Maij, alij (twice); ii in piis, aliis, aliisq., Xauerii, as printed
+316	9	wording	ad Tanahæ, con-saluum: consaluum with a small c, for the name (Consaluum in the voters); kept as printed, clear at 4x
+316	10	wording	ad Cocini, Franciscum: ad printed before Cocini; the draft drops it; the genitives Bazaini, Tanahæ, Cocini hang on culturam
+316	12	wording	iussit. in: a clear point before a small letter; kept as printed
+316	17	wording	Syluium. hosce: a clear point, set tight, before a small letter; kept as printed
+316	18	other	the mark over è is blurred to a dot here and in some other places on the page; read as the grave
+316	19	abbrev	-q. written out as -que: faustasq. (the page prints -que in full elsewhere)
+316	20	other	margin letter B stands at the left beside the line preces, & certantia
+316	21	other	xv. printed with the letters at x-height, close set: small letters or small capitals (x and v look alike in both); kept in small letters
+316	22	wording	fuit. secundo: a clear point before a small letter; kept as printed
+316	28	wording	excitare iacentes: iacentes stands clear on the page; the draft drops it
+316	30	unclear	trepidus. reliquiariam: a small dot with no clear tail; read as a point before a small letter and kept
+316	30	wording	detrahit: lineaque: a colon, set tight, where the sense wants a lighter stop; the shape is clear at 4x; kept as printed
+316	32	abbrev	longũ written out as longum
+316	36	wording	men. neque and prædixit. in: clear points before a small letter; kept as printed
+316	38	other	margin letter C stands at the left between the lines quandiu ipsa and tibus, eodem, nearer the lower; placed before tibus
+316	39	wording	peruentum. ex: a clear point before a small letter; kept as printed
+316	41	wording	transmisit. ipse: a clear point before a small letter; kept as printed
+316	42	other	word broken with no hyphen printed at the line's end (written =): spa / tio
+316	42	wording	res. quippe: a clear point before a small letter; kept as printed
+316	44	unclear	pente, vnde: a dot with a short tail; read as a comma
+316	46	abbrev	ę for æ in ęquo; kept as printed
+316	47	wording	nauem legati, legatumue: the draft has naue legati, legatamve; the page prints nauem and legatumue (the t blurred, its top like an r)
+316	48	other	the m of amico- has a dark stroke through its first part (show-through or a blot); read as amico-
+316	51	wording	valuerunt. denique: a clear point before a small letter; kept as printed
+317	1	other	page number 308 printed at the top left, as due (image 317 - 9)
+317	2	other	margin letter D stands at the right beside the first line
+317	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here; the last line ends emanare posset, in, then the catchword altum, no row; no printer's „ in either margin
+317	7	abbrev	& written out as et throughout; the line et anxia cura prints et in full
+317	7	wording	est. ibi: a clear point before a small letter; kept as printed
+317	10	abbrev	-q. written out as -que: cuiusq., hominumq.
+317	10	other	ii in egregii, studii, commercii, iudicii, studiisq., eiectitiis, spatii; ij in nauicularij, indicij, as printed
+317	14	wording	animum. neque: a clear point before a small letter; kept as printed
+317	14	wording	consilium: so the page, clear; the draft has filium
+317	16	wording	cæpto: æ for the usual œ; kept as printed
+317	16	other	the mark over è (è Societate, è gentili) is blurred; read as the grave
+317	18	other	Sancta fide: Sancta with a capital, fide with a small f, as printed
+317	20	other	margin letter E stands at the right beside the line tiam. Hoc tantulo
+317	22	wording	exstruxit. ibi: a clear point, set tight, before a small letter; kept as printed
+317	23	other	adiuuare, vti solebat: vti is clear on the page; the draft drops it
+317	24	wording	tuit. simul: a clear point before a small letter; kept as printed
+317	26	wording	fidem. ab: a clear point, set tight, before a small letter; kept as printed
+317	26	abbrev	ę for æ in quę-rebat; kept as printed
+317	27	wording	colloquia. quam: a clear point, set tight, before a small letter; kept as printed
+317	28	other	seuerissima: a stroke over the last a (from the foot of the q above, or show-through) is no accent; left out
+317	30	other	a second small comma-like mark stands below the comma after audiebat; a speck, left out
+317	31	abbrev	tildes written out: nationẽ, Lusitanũ, cũ, receptũ
+317	31	other	word broken with no hyphen printed at the line's end (written =): Euan / gelium
+317	37	other	margin letter F stands at the right between the lines tra fines and non ipse, a little nearer the upper; placed before tra fines
+317	39	wording	pęnas: ę where œ is due (pœnarumque on this page); a clear hook joined to the e at 4x; kept as printed
+317	40	wording	accenderet. atque ob: a clear point before a small letter; the draft drops ob, which is clear on the page
+317	42	wording	eiecti; comprehensi: a semicolon that parts the clause; its shape is clear; kept as printed
+317	43	wording	etiam num: printed apart; the draft has etiam tum; num is clear. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): etiam num → etiamtum
+317	43	wording	tenerentur. quod: a clear point before a small letter; kept as printed
+317	44	other	se se printed apart, as is siquis in one word
+317	51	unclear	inferre. quod: a dot with a slight trace of a tail, then a wide space; read as a point before a small letter
+317	54	wording	nequid: one word on the page
+318	1	other	page number 309 printed at the top right, as due (image 318 - 9); the reversed letters about the running head are the other side's
+318	2	other	margin letter A stands at the left beside the first line
+318	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here; the last line ends defertur. iam tertius, then the catchword à morte, no row; no printer's „ in either margin
+318	3	other	ij in proijceret, filijs, martyrij, ijs; ii in negotiis, aliisue, as printed
+318	7	wording	soluissent. cæterum: a clear point before a small letter; kept as printed
+318	8	unclear	institores, ad: a faint dot with a trace of a tail; read as a comma by the sense
+318	9	wording	negabant. ad extremum: a clear point before a small letter; kept as printed
+318	10	wording	vnus. huic: a clear point before a small letter; kept as printed
+318	12	abbrev	-q. written out as -que: famulisq., eidemq., IESVMq., attrectantq., solidumq.
+318	12	wording	instrueret. transuectum: a clear point, set tight, before a small letter; kept as printed
+318	14	abbrev	& written out as et throughout
+318	16	other	words broken with no hyphen printed at the line's end (written =): cu / ius, da / ret, col / le
+318	18	wording	summam. id: a clear point, set tight, before a small letter; kept as printed
+318	20	other	margin letter B stands at the left between the lines per Xauerio and pro amicitia, nearer the lower; placed before pro amicitia
+318	21	wording	elargiti. ea pactione: a clear point before a small letter; the draft drops ea, which is clear on the page
+318	22	abbrev	tildes written out: cũ, secũ-do, prodeũtibus, nondũ
+318	24	abbrev	ę for æ in hęc; kept as printed
+318	25	other	tàm: a mark over the a, small and dark like the page's other graves; kept as an accent, though the printer seldom puts one on tam
+318	26	wording	remiserat. mox: a clear point, set tight, before a small letter; kept as printed
+318	29	other	momen-: a dark stroke over the second m is show-through or a blot; left out
+318	30	unclear	die, dum: a comma with a pale dot above it; the dot is taken as show-through, but the mark may be a semicolon
+318	35	other	IESVM and MARIAM printed in letterspaced capitals; written solid
+318	35	wording	inuocans. è corpore: a clear point that cuts the sentence (inuocans … excessit); kept as printed
+318	35	unclear	è corpore: only a faint trace of the accent over the e; read as è, as elsewhere on the page
+318	36	other	IV. printed in small capitals, spaced (the I has serifs and no dot); written solid in capitals
+318	37	other	margin letter C stands at the left beside the line ipsius quidem, a little below it
+318	38	other	a hook under the last e of ætate is a speck running into the line below; left out
+318	42	wording	lineamenta. dein: a clear point before a small letter; kept as printed
+318	44	other	a small dot after & (& barbaro) is a speck; left out
+318	47	wording	defodiunt. post: a clear point before a small letter; kept as printed
+318	48	wording	integrum. solidumque: a point, set tight, against the sense (a comma is wanted); no tail is seen at 4x, but the dot is small; kept as printed
+318	48	other	solidumq., has the abbreviation's point and then a comma; written solidumque,
+318	50	wording	fragrans. læti: a clear point before a small letter; kept as printed
+318	52	other	a hook under the e of prodeuntibus is a speck; left out
+318	53	wording	excipitur. et: a point, clear at 4x, where the sense wants a lighter stop; kept as printed. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): excipitur. et → excipitur, et
+318	54	other	defertur: the f and the first r are poorly inked; read by the traces and the sense
+318	54	wording	defertur. iam: a clear point before a small letter; kept as printed
+318	25	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): tàm → tam
+318	48	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): integrum. solidumque → integrum, solidumque
+319	1	other	page number 310 printed at the top left, as due (image 319 - 9)
+319	2	other	margin letter D stands at the right between the lines à morte agebatur and incorruptum extrahunt, about midway; placed before the upper
+319	3	other	50 text lines; no line is indented and none is short, so no paragraph starts here; the last line ends palpasse non, then the catchword satis, no row; no printer's „ in either margin
+319	3	abbrev	& written out as et throughout
+319	3	wording	mensis. arcam: a clear point, set tight, before a small letter; kept as printed
+319	4	other	extrahunt: the mark over the a is a speck; left out
+319	7	wording	facie. quinque: a clear point before a small letter; kept as printed
+319	7	abbrev	-q. written out as -que: quinq., inculcantq., quasq., vtiq., idemq., vndequaq., cunq., titiamq., misq., iterũq.
+319	7	other	ij in socijs, alijs, alij, ijs (twice); ii in aliis, as printed
+319	8	abbrev	ę for æ in hęc, pręsenti, pręueniens; kept as printed
+319	9	other	a thin slanting stroke after studio, running down from the line above, is a hair or scratch; left out
+319	9	wording	audiuimus) is: no stop after the parenthesis; kept as printed
+319	10	wording	detegit. mirum: a clear point, set tight, before a small letter; mirum dictu: the draft drops dictu (di- / ctu:), clear on the page
+319	12	abbrev	tildes written out: cæterũ, linteũ, amictũ, meritorũ, sacrũ, cũ (three times), iterũq.
+319	12	wording	expresso. cæterum: a clear point before a small letter; kept as printed
+319	12	other	words broken with no hyphen printed at the line's end (written =): cor / pus, lin / teum, aspor / tat, depre / hendunt, læ / titiamq.
+319	17	wording	consueuerit. clara: a clear point before a small letter; kept as printed
+319	20	other	margin letter E stands at the right beside the line mor ac situs
+319	25	wording	curauit. in: a clear point before a small letter; kept as printed
+319	26	wording	nauigationis est habitum. quo: est is clear on the page (the draft drops it); a clear point before a small letter; kept as printed
+319	29	other	si quidem printed as two words
+319	32	wording	nuntiauit. ex: a clear point, set tight, before a small letter; kept as printed
+319	34	fs	reserant (reſerant): the letter has no crossbar at 4x, so reserant, not referant (the draft)
+319	36	wording	deponitur. nautæ: a clear point before a small letter; kept as printed
+319	37	other	margin letter F stands at the right between the lines tæ sublatis and vesperam, a little nearer the upper; placed before tæ sublatis
+319	38	wording	displodunt. eo die: a clear point before a small letter; the draft drops eo, clear on the page
+319	39	wording	rediit. arca: a clear point before a small letter; kept as printed
+319	40	wording	quingentis. postridie: a clear point before a small letter; kept as printed
+319	42	wording	uis: printed with u, not v, at the start of the word; kept as printed
+319	43	wording	prodit. reliqua: a clear point before a small letter; kept as printed
+319	44	wording	posset. cum: a clear point before a small letter; kept as printed
+319	46	wording	disposita. feretri: a clear point before a small letter; kept as printed
+319	47	other	cingebant: a mark over the a is a speck; left out
+319	51	unclear	repositum est. ibi: a small, pale dot; read as a point, which the sense wants, though it could be a speck
+320	1	other	page number 311 printed at the top right, as due (image 320 - 9); the middle figure is blurred by show-through
+320	2	other	margin letter A stands at the left midway between the first and second lines; placed before the upper
+320	3	other	48 text lines at full width, the last (gentiumque ... abhorrebat.) short because the book ends; no line is indented, so no paragraph starts here; no printer's „ in either margin; the grey reversed letters among the lines are the other side's
+320	3	abbrev	& written out as et throughout
+320	4	abbrev	-q. written out as -que: rasq., ordinumq., vsumq., atq., obsequiũq., rũq., deniq., vtranq., quisq., timq., hodieq., dumq., grauiusq., criq., suisq., quoq., debilesq.
+320	4	wording	inuolarent. in: a clear point, set tight, before a small letter; kept as printed
+320	5	wording	concursu. neque: a clear point before a small letter; kept as printed
+320	6	other	quopiam: the first u is blotted and looks like a small H; read as u
+320	6	unclear	laudatus, vt: a dot with a trace of a tail; read as a comma by the sense
+320	6	wording	assolet. pro: a clear point, set tight, before a small letter; kept as printed
+320	7	wording	fuit. alij: a clear point before a small letter; kept as printed
+320	8	other	ii and ij mixed as printed: alii (four times) and alij (three times), socijs and sociis, vicarijs, iis, ij, officijsq, Iaponiis, Amangutij, Euangelii and Euangelij, otii
+320	12	other	hooks under the t of egentium, the o of orborum and the last e of egregie are specks; left out
+320	14	abbrev	ę for æ in prędictio-nes and Satanę; kept as printed
+320	16	abbrev	tildes written out: frugẽ, ethnicorũ, obsequiũq., horũq., consultũ, maximã, æquũ, rerũ, omniũ, bellũ, filiorũ, principũ, demũ, ordinũ
+320	18	wording	commodis; ornamentis: a semicolon where the sense wants a comma; its shape is clear; kept as printed
+320	20	other	margin letter B stands at the left midway between the lines per omnia and nem; vt cum; placed before the upper
+320	23	other	cœlum: the o of œ is broken to a dot; read as œ by the space and the sense
+320	23	other	Inte-: the I is only partly inked; read by the space and the sense
+320	26	other	words broken with no hyphen printed at the line's end (written =): an / te, Mel / chior, ali / quot
+320	26	unclear	potuit, ad: a dot with a short tail; read as a comma
+320	26	unclear	est, gaudia: a dot set tight against the next word, with hardly a tail; read as a comma by the sense, but it may be a point
+320	27	unclear	suscepta, publice: a small dot set tight against the next word, no tail seen; read as a comma by the sense, but it may be a point
+320	29	wording	fructu. dumque: a clear point before a small letter; kept as printed
+320	32	wording	concidit. collecto: a clear point, set tight, before a small letter; kept as printed
+320	33	other	a pale dot after mox is a speck; left out
+320	33	other	XV. printed in small capitals, spaced (x v.), written solid in capitals, as IV. on leaf 318
+320	34	wording	tertio. elatus: a clear point before a small letter; kept as printed
+320	34	other	ci-: the hyphen has printed only as a dot at mid-height; read as a hyphen
+320	35	abbrev	officijsq is printed with no point after the q; written out as officijsque
+320	36	unclear	allatæ. fœdus: a faint dot; read as a point before a small letter and kept
+320	37	other	margin letter C stands at the left beside the line vltro petebant
+320	39	wording	magistros. ea re: a clear point, set tight, before a small letter; kept as printed
+320	43	wording	seditio. in: a clear point, set tight, before a small letter; kept as printed
+320	43	wording	in Bungi quoque Regem: Regem, clear on the page; the draft has Rege
+320	44	wording	eruperat. ij: a clear point before a small letter; kept as printed
+320	44	wording	victi cæsique. otii: a clear point before a small letter; kept as printed
+320	45	wording	fuit. patres: a clear point, set tight, before a small letter; kept as printed
+320	46	wording	re. ac Deus: a clear point, set tight, before a small letter; kept as printed
+320	46	wording	adiuuabat. ægroti: a clear point, set tight, before a small letter; kept as printed
+320	46	other	debilesq., has the abbreviation's point and then a comma; written debilesque,
+320	48	wording	dæmonia. hæc: a clear point, set tight, before a small letter; kept as printed
+320	50	wording	iugo. contumax: a clear point before a small letter; kept as printed
+320	52	other	under the text Libri quintidecimi Finis. in larger type and the catchword HISTO-; no rows; no tail-piece

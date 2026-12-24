@@ -11,7 +11,7 @@ leaf	line	kind	note
 252	16	wording	splendida circumfusus: the draft drops these words; the page prints them
 252	16	unclear	nomine,: a dark comma with a pale mark above it (show-through); read as a comma, not a semicolon
 252	16	other	Figenoiama: a Japanese mountain's name, not coded (a name)
-252	17	wording	Leucarum with a capital after a comma; kept as printed
+252	17	wording	Leucarum with a capital after a comma; kept as printed. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L12-transcription.md): Leucarum → leucarum
 252	18	abbrev	& written out as et throughout
 252	19	abbrev	ę for æ in amęnitatem, quę; kept as printed
 252	19	wording	amęnitatem: ę where œ is usual; kept as printed

@@ -1,6 +1,6 @@
 # Book 12: the printed text, for approval (gate 1)
 
-*Prepared 2026-12-23. Nothing here is applied. The draft, `data/review/L12-orig.xml`, is built from the read lines as they stand, with the section cuts of item 5, and passes the TEI check.
+*Prepared 2026-12-23. All 6 items accepted and applied the same day: `text/orig/L12.xml` is the approved text. As prepared: The draft, `data/review/L12-orig.xml`, is built from the read lines as they stand, with the section cuts of item 5, and passes the TEI check.
 It does not have the corrections of items 1–3. A trial build with them also passes.*
 
 **Six decisions.** Item 1 is ten corrections to the read lines, item 2 three places where the two copies of Florence differ, item 3 the marking of three Japanese or Chinese words, item 4 two misprints
@@ -50,7 +50,7 @@ files should be updated too.
 - `n0256.tsv` line 44: `Bonzii` → `Bonzij`
 - `n0261.tsv` line 54: `dictu; simulatque` → `dictu: simulatque`
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept all three" (books 12–14). Applied the same day.
 
 ### 2. Three places where the Granada copy has the better reading
 
@@ -71,7 +71,7 @@ Granada has it right. **Keep *nefas;*** as read: both stops make sense, and the 
 - `n0252.tsv` line 17: `Leucarum` → `leucarum`
 - `n0259.tsv` line 52: `auertete` → `auertere`
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept all three" (books 12–14). Applied the same day.
 
 ### 3. The words marked as foreign
 
@@ -89,7 +89,7 @@ The readers marked four words: *Chia* 244.13, *Camis* 247.50, *Vo* and *Dairi* 2
 - `n0256.tsv` line 50: `{ja:Camis}` → `Camis`
 - `n0258.tsv` line 16: `Dairi` → `{ja:Dairi}`
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept all three" (books 12–14). Applied the same day.
 
 ### 4. Two misprints corrected in ink in both copies: keep the type
 
@@ -101,7 +101,7 @@ type has them; the reading text will have *habeatur* and *seditiosos*.** The alt
 
 **Apply:** nothing changes in the read lines. (For the alternative: `n0245.tsv` line 54, *habebatur* to *habeatur*; `n0257.tsv` line 33, *seditisos* to *seditiosos*.)
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept all three" (books 12–14). Applied the same day.
 
 ### 5. The 101 sections
 
@@ -119,14 +119,14 @@ below is my proposal. The sections run from 69 to 226 words, 130 on average. Eve
 part of the opening words, because the line ends there (231.28 *Xa-*, 233.6 *Hor-*, 241.46 *Ha-*, 243.29 *Ex ani-*, 243.37 *Pro-*, 244.47 *Ar-*, 246.27 *Ter-*, 249.39 *Hi-*, 251.43 *Quan-*, 252.34 *Cir-*).
 The first line of the book already has its paragraph mark (`par`), so nothing is to be added there.
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept all three" (books 12–14). Applied the same day.
 
 ### 6. The printed text
 
 **Recommended: approve it, with items 1–5 as decided** (*approved for now*). Then the corrections go into the read lines, the 26
 page files and the cuts are gathered into `read/L12.read.tsv`, and `python -m pipeline orig maffei L12` writes `text/orig/L12.xml`.
 
-**Decision:**
+**Decision:** 2026-12-23, Nathan: "Accept all three" (books 12–14). Applied the same day.
 
 ## The sections
 

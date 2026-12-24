@@ -33,6 +33,8 @@ leaf	line	kind	note
 318	48	other	solidumq., has the abbreviation's point and then a comma; written solidumque,
 318	50	wording	fragrans. læti: a clear point before a small letter; kept as printed
 318	52	other	a hook under the e of prodeuntibus is a speck; left out
-318	53	wording	excipitur. et: a point, clear at 4x, where the sense wants a lighter stop; kept as printed
+318	53	wording	excipitur. et: a point, clear at 4x, where the sense wants a lighter stop; kept as printed. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): excipitur. et → excipitur, et
 318	54	other	defertur: the f and the first r are poorly inked; read by the traces and the sense
 318	54	wording	defertur. iam: a clear point before a small letter; kept as printed
+318	25	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): tàm → tam
+318	48	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): integrum. solidumque → integrum, solidumque

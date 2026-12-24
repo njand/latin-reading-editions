@@ -5,8 +5,8 @@ leaf	line	kind	text	mark
 263	4	title	INDICARVM	
 263	5	title	LIB. TERTIVSDECIMVS.	
 263	6	letter	E	
-263	7	text	TRANQVILLA tum Lusitano res erat Indica, finitimis	
-263	8	text	tyraunis dynastisque partim vi ac metu subactis; partim e-	
+263	7	text	TRANQVILLA tum Lusitano res erat Indica, finitimis	par
+263	8	text	tyrannis dynastisque partim vi ac metu subactis; partim e-	
 263	9	text	tiam æquo fœdere in amicitiam ac societatem adscitis;	
 263	10	text	cum repente periculosum et graue bellum, vnde mini-	
 263	11	text	me putabatur exortum est. Eius belli concitator ac prin=	
@@ -22,7 +22,7 @@ leaf	line	kind	text	mark
 263	21	letter	F	
 263	22	text	men, miris artibus incitarat. In eam rem, præter veteres copias, nouos quotidie	
 263	23	text	varijs è nationibus milites, ducesque belli peritos, ingentibus præmiis euocabat	
-263	24	text	Rex. iis in disciplinam tyrones et collectitij tradebantur; fabrum, artificum, ac	
+263	24	text	Rex. iis in disciplinam tyrones et collectitij tradebantur: fabrum, artificum, ac	
 263	25	text	munitorum multitudo quam maxima cogebatur. ac præter cæteros, architecti	
 263	26	text	etiam et machinatores egregij quinque à Byzantio vrbe conducti, menstruo in	
 263	27	text	singulos trecentorum aureorum pacto stipendio. armorum ac tormentorum om=	

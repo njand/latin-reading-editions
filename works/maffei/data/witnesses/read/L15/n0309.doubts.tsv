@@ -11,7 +11,7 @@ leaf	line	kind	note
 309	12	abbrev	tildes written out: pastũ, cõ-moti, alloquiũ, hostiũ
 309	13	wording	mactarant. ea: a clear point before a small letter; kept as printed
 309	14	other	cognita, Christum: the comma has show-through above it; read as a comma
-309	16	other	ueniunt; palam: a stroke of show-through runs from the semicolon to the p; left out
+309	16	other	ueniunt; palam: a stroke of show-through runs from the semicolon to the p; left out. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): ueniunt; palam → ueniunt: palam
 309	18	wording	fœminarum. vetulæ: a clear point before a small letter; kept as printed
 309	19	wording	libidine. hæ: a clear point before a small letter; kept as printed
 309	21	other	è faucibus: the accent is an upright stroke touching the e, not the usual grave (as in è vicinitate, è turbido); read as è
@@ -27,5 +27,6 @@ leaf	line	kind	note
 309	43	wording	est. lentius: a clear point before a small letter; kept as printed
 309	46	other	auulsere: a speck like a hook under the last e; left out
 309	46	wording	auulsere. ab: a clear point before a small letter; kept as printed
-309	47	unclear	alloquium: horum: a dark lower dot with a paler one above it, close against the ũ; read as a colon, but it may be a point with show-through
+309	47	unclear	alloquium: horum: a dark lower dot with a paler one above it, close against the ũ; read as a colon, but it may be a point with show-through. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): alloquium: → alloquium.
 309	54	wording	deperire. ac: a point before a small letter, with a faint mark above it taken for show-through; kept as a point
+309	52	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L15-transcription.md): euolarent; sed → euolarent: sed

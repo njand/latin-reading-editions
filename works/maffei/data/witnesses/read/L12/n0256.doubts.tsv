@@ -23,7 +23,7 @@ leaf	line	kind	note
 256	35	abbrev	tildes written out: amẽtia, superuacaneũ
 256	37	other	margin letter C stands at the left beside bisque conceptis; the pale mark at its right is show-through
 256	39	wording	inuocentur: the draft has inuocantur and drops si; the page prints si ... inuocentur
-256	44	unclear	the ending of Bonzii is faint and overlaid by show-through; read as ii
+256	44	unclear	the ending of Bonzii is faint and overlaid by show-through; read as ii. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L12-transcription.md): Bonzii → Bonzij
 256	44	wording	sit. hoc: a clear point before a small letter; kept as printed
 256	45	unclear	persimili:: a pale stroke of show-through stands between the word and two dark dots; read as persimili and a colon
 256	46	unclear	the second a and the last m of Amidam are only partly inked; read by the traces and the sense
@@ -40,3 +40,4 @@ leaf	line	kind	note
 256	52	unclear	Libero, cæterisque: a small mark with a short tail; read as a comma; the end of cæterisque is faint
 256	53	unclear	fabulantur.: the end of the word is faint, and what stands after it is a pale dot among show-through; read as a point
 256	54	unclear	conscien-: the end of the line is faint; read by the traces and the catchword tiæ
+256	50	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L12-transcription.md): {ja:Camis} → Camis

@@ -8,7 +8,7 @@ leaf	line	kind	note
 275	14	other	ii in gladiis, contuberniis, consiliariis, imperii; ij in præmijs, inijcitis, as printed
 275	21	other	margin letter E stands at the right between the lines parte circumactam and tioribus victoriæ, a little nearer the lower; placed before tioribus
 275	22	other	ę for æ in Hęc and quę (hæc with æ on the same page); kept as printed
-275	24	unclear	plerique; : the lower mark has only a short tail; read as a semicolon (a colon is not ruled out)
+275	24	unclear	plerique; : the lower mark has only a short tail; read as a semicolon (a colon is not ruled out). CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L13-transcription.md): plerique; nec → plerique: nec
 275	25	abbrev	-q. written out as -que: atq., fixosq., verbisq.
 275	26	wording	Præroris for Prætoris: at 8x the letter after æ has a flag to the right and no foot curve, an r rather than a t; fairly sure, not certain on this blurred scan; the voted draft has Prætoris
 275	27	other	the printer's „ stands in the left margin at ten lines, each a little below its line: from cia, fixosque to præstetis. Cum hæc
@@ -24,3 +24,4 @@ leaf	line	kind	note
 275	46	unclear	primo: looks like pruno; the four stems fit an undotted i and an m whose first arch has not inked; read as primo by the sense
 275	54	wording	multitudo. Lusitani: a point (a trace of a tail) before a capital, where the draft has a comma; kept as a point
 275	54	other	è at the line's end is blotted, its accent run into the e; read as è
+275	11	unclear	CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L13-transcription.md): illatum; si → illatum: si

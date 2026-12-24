@@ -53,6 +53,9 @@ small differences in wording, read on Cologne's pages, the clearest *asperumque*
 image): a correction made after printing, source unknown. Whether Cologne 1593 or Caen 1614 ("recognita &
 emendata") change anything is not checked.
 
+**Three deliberate changes found since** (2026-12-23, `data/calibration/collation-1588-1589.md`, last section): Cologne 1589 has *Præturam* for *magistratum* (book 5), *præsertim* for *in primis* (book 16, Florence p. 316) and *matrimonio sese illigauerant* for *nupserant* (book 16,
+Florence p. 327); the two in book 16 seen on Cologne's page images, Venice and Antwerp in OCR. They support Cologne's claim that the author revised the text; not proved.
+
 ## The archive.org copy of Florence 1588 (seen on reading book 1, 2026-12-21)
 
 Archive.org's scan (bub_gb_zOibVyJgfdoC, the Rome BNC copy) has at least one correction made by hand. On p. 11
@@ -77,6 +80,9 @@ dpi; Nathan read the bar of the e) and p. 22 (PDF p. 15, L1.61, rendered at 1200
 **Changes made in the press, book 12** (both copies seen 2026-12-23, `data/review/L12-transcription.md` items 2 and 4). The two copies print different type at p. 241.23 (Rome *Mecam, ibi*, Granada *Mecam. ibi*), 241.43 (*nefas;* / *nefas,*),
 243.17 (*Leucarum* / *leucarum*) and 250.52 (*auertete* / *auertere*). Both copies have the same corrections in ink: a stroke through the second *b* of *habebatur* 236.54 (→ *habeatur*) and an *o* written into *seditisos* 248.33
 (→ *seditiosos*), like *frustra* in book 4 (86.14). That they were made before the books were sold is likely, not proved. The copies were not compared letter by letter.
+
+**The same, book 15** (`data/review/L15-transcription.md` items 2 and 3): different type at p. 296.43 (Rome *medullis,*, Granada *medullis:*), 297.26 (*Ioannes Rex* / *Ioannes. Rex*) and 308.43 (*etiam num* / *etiamtum*). In both copies the long s of
+*Amangustiano* 305.16 is struck through in ink (→ *Amangutiano*).
 
 ## The MDZ scans of Cologne 1589 and Antwerp 1605 (seen 2026-12-22, on setting up books 13 and 14)
 

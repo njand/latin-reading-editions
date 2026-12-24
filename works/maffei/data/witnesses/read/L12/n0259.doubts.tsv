@@ -19,6 +19,6 @@ leaf	line	kind	note
 259	34	other	pardaum: the coin's name, taken as a Latin genitive plural (tria pardaum millia); plain text
 259	38	abbrev	ę for æ in prę- / terea, Thomęi; kept as printed (Thomæis with æ)
 259	44	unclear	oportuerat.: a point with a slanting stroke at its upper right; read as a point
-259	52	wording	auertete: printed so, t for r (Venice has auertere); the second t's shape is clear at 6x, like the first
+259	52	wording	auertete: printed so, t for r (Venice has auertere); the second t's shape is clear at 6x, like the first. CORRECTED at gate 1, 2026-12-23 (Nathan: "Accept all three"; data/review/L12-transcription.md): auertete → auertere
 259	54	wording	commendasti. eos: a clear point before a small letter; kept as printed
 259	54	unclear	è: the accent looks like a small roof (ê); read as è
