@@ -130,12 +130,18 @@ class JV(unittest.TestCase):
     def test_consonantal_i(self):
         for plain, want in (("eius", "ejus"), ("cuius", "cujus"), ("iam", "jam"), ("maiorem", "majorem"),
                             ("troia", "troja"), ("adiumentum", "adjumentum"), ("subiugo", "subjugo"),
-                            ("abicio", "abjicio"), ("iaponios", "japonios")):
+                            ("abicio", "abjicio"), ("iaponios", "japonios"), ("iurisiurandi", "jurisjurandi"), ("adiudicata", "adjudicata"), ("iusiurandum", "jusjurandum")):
             self.assertEqual(macrons.jv(plain), want, plain)
 
     def test_vocalic_i(self):
         for plain in ("iambus", "ionia", "ierunt", "redierunt", "achaia", "primordiis", "indi"):
             self.assertEqual(macrons.jv(plain), plain)
+
+
+class Ligatures(unittest.TestCase):
+    def test_hiatus(self):
+        for plain, want in (("introeunt", "introeunt"), ("coenobium", "cœnobium"), ("coerceo", "coerceo"), ("coepit", "cœpit")):
+            self.assertEqual(macrons.ligatures(plain), want)
 
 
 class Choose(unittest.TestCase):
@@ -173,6 +179,8 @@ class Choose(unittest.TestCase):
         self.assertEqual(propose.apply_stems("lūsitānōrum", stems), "lūsītānōrum")
         self.assertEqual(propose.apply_stems("Lusus", stems), "Lusus")
         self.assertEqual(propose.apply_stems("Lūsī", stems), "Lūsī")
+        self.assertEqual(propose.apply_stems("Malacā", [("malaca", "malāca")]), "Malācā")   # a decided ablative keeps its ending
+        self.assertEqual(propose.apply_stems("Goānus", [("goa", "gōa")], True), "Gōānus")
 
     def test_lone_enclitic_joins(self):
         rules = spelling.Rules([{"old": "iudaei", "new": "judaei", "scope": "word", "status": "approved", "note": ""}])

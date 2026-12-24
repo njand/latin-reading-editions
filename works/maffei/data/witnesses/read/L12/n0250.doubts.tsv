@@ -1,0 +1,31 @@
+leaf	line	kind	note
+250	1	other	page number 241 printed at the top right, as due (image 250 - 9)
+250	2	other	margin letter A stands at the left beside the first line
+250	3	other	49 text lines; no line is indented and none is short, so no paragraph starts here; the last line ends inconstantiam rerum, then the signature X and the catchword huma- (no rows)
+250	4	abbrev	tildes written out: suorũ, consiliũ, quamprimũ, populariũ, cũ, armatorũ, arcẽ, cõ-, rerũ, Indicarũ, etiã, barbarorũ
+250	6	wording	numulis: one m, as printed (for nummulis)
+250	7	other	fanones: a native word given as foreign (quos Indi ... vocant), with a Latin accusative ending; plain text, not coded
+250	9	abbrev	& written out as et throughout
+250	9	wording	censuerunt. reuecta: a clear point before a small letter; kept as printed
+250	12	unclear	mobiles: a faint mark over the e (mobilés), where no accent belongs; left out as a stray mark
+250	12	abbrev	ę for æ in infidę, pręfectis, Prętorem; kept as printed
+250	14	abbrev	-q. written out as -que: pariterq., ducibusq., egentiq., atq., fideq.
+250	14	wording	uocabat. ille: a clear point before a small letter; kept as printed
+250	20	wording	quidam. is: a clear point before a small letter; kept as printed
+250	22	other	margin letter B stands at the left beside tiam Idalcanis; the pale letter above it is the other side's
+250	24	unclear	petiturus, aue-: a dot with a slight tail; read as a comma
+250	27	wording	acceptus; in: a semicolon where the sense wants a comma; also pateret; ferme, congesserat; palam, pertimescens; veniam, commoratum; Solimanus, sede; pro, peruenit; confestim and Prætor; tandem. Kept as printed
+250	29	wording	substiterat. ea: a clear point before a small letter; kept as printed
+250	32	unclear	vti Mealem: a mark like an acute over the i of vti; left out as a stray mark or a blurred dot of the i
+250	32	wording	accersat. is: a clear point before a small letter; kept as printed
+250	34	wording	futurum. se: a clear point before a small letter; kept as printed
+250	35	wording	egentique quibus: the point after -q. is the abbreviation's; no comma printed
+250	38	other	margin letter C stands at the left beside atque alijs; the pale letter above it is the other side's
+250	39	other	ij in alijs; ii in canii, iis, sententiis, Decanii, copiis, as printed
+250	41	wording	repetit. ibi: a clear point before a small letter; kept as printed
+250	42	wording	tenuit. nam: a clear point before a small letter; kept as printed
+250	44	unclear	sententiis, cum: a mark with a tail, the other side's print beside it; read as a comma
+250	46	other	coniungere. Ha-: the H is broken and looks like a small capital E or h; read as H by the sense
+250	47	wording	edicitur. iam: a clear point before a small letter; kept as printed
+250	50	wording	deducebat. vix: a clear point before a small letter; kept as printed
+250	53	unclear	ageret: perfida: two dots, the lower blurred against the next word; read as a colon

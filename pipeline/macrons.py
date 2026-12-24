@@ -245,7 +245,7 @@ GREEK_INITIAL = ("iamb", "ion", "iasp", "iacch")
 EO = re.compile(r"^(ab|ad|amb|co|ex|in|intro|ob|per|prae|prod|red|sub|trans|inter|circum|uen|ven)?ie(r|b|n|ram|ndu)")
 GREEK_I = re.compile(r"[ae]i[ao]")
 VOCALIC_I = re.compile(r"tenui|uior")                  # tenuiōre, adsiduior: the i begins the ending
-LATIN_J = re.compile(r"^(maio|peio|plebei|eiac|aio)")
+LATIN_J = re.compile(r"^(maio|peio|plebei|petrei|eiac|aio)")
 
 
 def jv(letters):
@@ -267,21 +267,21 @@ def jv(letters):
             if i == 0 and letters.startswith(GREEK_INITIAL):
                 continue
             out[i] = "j"
-        elif letters[:i] in PREFIXES and re.match(r"i(ac|ec|ic|un|ur|us|um|uv|ug|ut|oc)", letters[i:]):
+        elif letters[:i] in PREFIXES and re.match(r"i(ac|ec|ic|un|uc|ur|us|um|uv|ug|ut|ud|oc)", letters[i:]):
             out[i] = "j"
         elif letters[:i] in JICIO_PREFIXES and re.match(r"i(ic|ec|ac)", letters[i:]):
             out[i] = "j"
         elif letters[:i] in JICIO_PREFIXES and re.match(r"ic[ie]", letters[i:]) and letters not in OBEX:
             out[i] = "ji"                                 # ab|iciō → abjiciō: the j is pronounced (C17)
-    return "".join(out).replace("jurisiur", "jurisjur")   # jūris|jūrandum
+    return "".join(out).replace("jurisiur", "jurisjur").replace("jusiur", "jusjur")   # jūris|jūrandum, jūs|jūrandum
 
 
 def ligatures(word):
     """ae → æ, oe → œ where neither vowel is marked. A co- compound's oe stays two vowels (coeō, coerceō),
-    except coepī's and coetus'."""
+    except coepī's, coetus' and coenobium's (cœnobium); so does intro-'s (introeō)."""
     out = re.sub(r"([Aa])e(?![̄̈])|AE(?![̄̈])", lambda m: "Æ" if m.group()[0] == "A" else "æ", nfc(word))
-    hiatus = re.match(r"[Cc][Oo](?=[Ee](?![PpTtLl]))", out)
-    head, out = (out[:2], out[2:]) if hiatus else ("", out)
+    hiatus = re.match(r"[Cc][Oo](?=[Ee](?![PpTtLl]|[Nn]ob))|[Ii]ntro(?=e)", out)
+    head, out = (hiatus.group(), out[hiatus.end():]) if hiatus else ("", out)
     out = re.sub(r"([Oo])e(?![̄̈])|OE(?![̄̈])", lambda m: "Œ" if m.group()[0] == "O" else "œ", out)
     return head + out
 

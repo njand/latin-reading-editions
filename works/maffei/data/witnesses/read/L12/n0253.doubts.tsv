@@ -1,0 +1,43 @@
+leaf	line	kind	note
+253	1	other	page number 244 printed at the top left, as due (image 253 - 9)
+253	2	other	margin letter D stands at the right beside the first line
+253	3	other	49 text lines; no line is indented and none is short, so no paragraph starts here; the last line ends ad iuuen-, then the catchword tutem, no row
+253	3	wording	coinquinent. tenuiores: a clear point before a small letter; kept as printed
+253	3	abbrev	ę for æ in pręsertim, pęne, ędium, lęuoris, ęstimatoribus; kept as printed
+253	4	wording	conuiuium. in: a clear point before a small letter; kept as printed
+253	6	other	pinu ue printed with a clear space; kept
+253	7	wording	coloribus. cibi: a clear point before a small letter; kept as printed
+253	7	wording	consecti, in: the draft drops the word and adds idem; the page prints consecti and no idem
+253	8	wording	prominentibus. nonnunquam: a clear point before a small letter; kept as printed
+253	9	abbrev	-q. written out as -que: pedibusq.; so too quinq. (quinque)
+253	9	abbrev	& written out as et throughout
+253	10	wording	accipiunt. conuiuandi: a clear point before a small letter; kept as printed
+253	11	wording	ignorant. oryza: a clear point before a small letter; kept as printed
+253	12	wording	quoque ante omnia delectantur haustibus aquæ: the draft drops these words; the page prints them
+253	13	other	supradiximus printed as one word; kept
+253	13	other	Chia (tea): not inflected as Latin (beside the ablative puluere), coded ja by the context; the language is not named here. Book 6 (leaf 119) codes the same word zh, and supradiximus may refer back to that place: one code to be decided
+253	13	wording	Chia. circa: a clear point before a small letter; kept as printed
+253	14	other	uiri printed with u at the beginning of the word; kept
+253	15	abbrev	tildes written out: ędiũ, aureorũ, proponũt, eorũ
+253	16	wording	stat, cortina: the draft has flat; the page prints stat
+253	17	wording	superimposita inde, venientibus: no stop after superimposita, where the sense wants one, but a comma after inde; kept as printed
+253	19	fs	fit: read with f (the bar crosses from the f to the i at 10x); not sit
+253	19	wording	fit. ea: a clear point before a small letter; kept as printed
+253	20	other	margin letter E stands at the right beside pode, infundibulum
+253	23	other	word broken with no hyphen printed at the line's end (written =): ha / bentur; the pale mark after ha is show-through
+253	26	wording	opificum. prorsus: a point before a small letter, against the sense (a comma is possible, but no tail is seen); kept as printed
+253	27	other	pale marks after the line-end hyphens here and in the lines around are show-through, not commas
+253	32	wording	visendis. magnifica: a clear point before a small letter; kept as printed
+253	34	other	Nubunanga: a Japanese name, plain text, not coded
+253	37	other	margin letter F stands at the right beside munis est omnium, a little above it
+253	39	wording	esse. quippe: a clear point before a small letter; kept as printed
+253	41	wording	vsurpant. ad: a clear point before a small letter; kept as printed
+253	43	wording	conscriptos. porro: a clear point before a small letter; kept as printed
+253	44	other	Aegy- printed with A and e apart, not Æ; kept so
+253	45	wording	contineant. ad: a clear point before a small letter; kept as printed
+253	45	other	a speck under the e of rerum is not a hook; left out
+253	48	wording	est. ea: a clear point before a small letter; kept as printed
+253	49	other	se / se is divided at the line's end with no hyphen; written as two words, as se se elsewhere
+253	51	unclear	diffindat. accedit: a point with a pale mark above it (show-through); read as a point before a small letter
+253	52	wording	appellant. hastis: a clear point before a small letter; kept as printed
+253	52	other	nanguinatam: a Japanese word with a Latin accusative ending; plain text, not coded

@@ -260,6 +260,9 @@ def analyse(head, sections, rules, forms, look, used=None, stems=()):
     decided a word are added to `used`. `stems` (load_stems) then set the quantities of a stem in every word,
     a decided one included."""
     heading = f"{sections[0].sid.split('.')[0]}.0" if sections else None      # the heading is section 0
+    for k, t in enumerate(head[:-1]):                   # LIB. NONVS.: the abbreviation written out, its stop dropped
+        if t[0] == "w" and t[1].printed.upper() == "LIB" and head[k + 1][0] == "s" and head[k + 1][1].startswith("."):
+            head[k + 1] = ("s", head[k + 1][1], " ")
     groups = [(heading, [head])] + [(s.sid, s.paras) for s in sections]
     all_words = []                                     # [(section id, the word before, Word)]
     for sid, paras in groups:
@@ -367,9 +370,10 @@ def analyse(head, sections, rules, forms, look, used=None, stems=()):
             if decided:
                 used.add(decided)
                 form, note = forms[decided]
-                w.new = macrons.finish(_letters(form), macrons.long_vowels(lexicon.unligature(form)), capital)
+                w.new = macrons.finish(_letters(form), macrons.long_vowels(lexicon.unligature(form)), capital,
+                                       "ë" in form)      # a decided ë: two vowels, no ligature (Aroezius)
                 w.how, w.reason = "decided", note or "data/decisions"
-        marked = " ".join(apply_stems(part, stems) for part in w.new.split(" "))
+        marked = " ".join(apply_stems(part, stems, w.how == "decided") for part in w.new.split(" "))
         if marked != w.new:
             w.new = marked
             w.kinds.append("stem")
@@ -385,12 +389,15 @@ def load_stems(work):
     return [(lexicon.key(r["stem"]), r["form"]) for r in tsv.read(path) if r.get("status") == "approved"]
 
 
-def apply_stems(word, stems):
-    """The word with its stem marked as an approved stem row has it (capital kept)."""
+def apply_stems(word, stems, decided=False):
+    """The word with its stem marked as an approved stem row has it (capital kept). A long last vowel that the stem covers stays long
+    in a decided word (Gōānus under the row gōa) and where the row is the whole name (Malācā, abl.)."""
     for stem, form in stems:
         head = word[:len(form)]
         if len(word) >= len(form) and lexicon.key(head) == stem:
             marked = form[:1].upper() + form[1:] if head[:1].isupper() else form
+            if (decided or len(word) == len(form)) and head[-1] in "āēīōū":
+                marked = marked[:-1] + head[-1]
             return marked + word[len(form):]
     return word
 

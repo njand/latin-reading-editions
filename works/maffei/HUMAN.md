@@ -9,6 +9,10 @@ series-wide ones are in the root `HUMAN.md`; the first work since 2026-12-20 (ro
   `data/status.tsv`.
 - **Book 2 is settled** (2026-12-23, gate 2, decided 35): the reading text is `text/L2.xml`, 52 sections, 17 notes. No map yet.
 - **Book 3 is settled** (2026-12-23, gate 2, decided 38): the reading text is `text/L3.xml`, 56 sections, 12 notes. No map yet.
+- **Books 4–11 are in phase 2** (2026-12-23): words and layout in the drafts (`text/draft/L4.xml`–`L11.xml`), all passing `check`; reports `data/review/L4-phase2-report.md` … `L11-…`; the questions
+  gathered in `data/review/L4-L11-questions.md`. Nothing of it approved yet. To come: names, notes, places, proofread.
+- **The whole printed text is read** (2026-12-23): books 12–16 and the dedication in `data/witnesses/read/`. Gate 1 to come: approval pages for books 12–14 begun.
+- **Maps** (2026-12-23): a redrawing of book 1's and drafts for books 2 and 3 wait for approval.
 - **Books 3–11's printed texts are approved** (2026-12-22/23, gate 1, decided 21–23, 25, 27–31): `text/orig/L3.xml`, 56 sections;
   `text/orig/L4.xml`, 63; `text/orig/L5.xml`, 63; `text/orig/L6.xml`, 48; `text/orig/L7.xml`, 73; `text/orig/L8.xml`, 102; `text/orig/L9.xml`, 59;
   `text/orig/L10.xml`, 71; `text/orig/L11.xml`, 82. Next: phase 2 for books 4–11, book 12's reading.
@@ -190,3 +194,4 @@ be filled before the prompts that need them.
 | 36 | 2026-12-23 | **Book 3's words, names and layout accepted for the draft** (Nathan: "Accept as recommended", `data/review/L3-words.md`, `L3-names-quantities.md`, `L3-layout.md`). 15 spelling rules added to `rules/orthography.tsv`, 15 name stems to `data/rules/macrons.tsv`; *Sultānō* corrected in settled book 1. Left: the notes and places, then the proofread. |
 | 37 | 2026-12-23 | **Book 3's notes and places** (Nathan: "Accept as recommended", `data/review/L3-notes.md`, 5 items). 12 footnotes: ten people, the Jacobites, and *lōcusta* as a sea creature. 29 rows in `places.tsv`. *Suezium* → *Suēzium* in settled book 1, the place list and book 1's map. |
 | 38 | 2026-12-23 | **Book 3 settled, approved for now** (gate 2; Nathan: "Accept as recommended", `data/review/L3-proofread.md`, 7 items, and `L3-edition.md`). 27 corrections from the proofread; new series rules *arcess-*, *sapphīr-*, *sæps-*, *artior*, *būcin-*, *holeribus*; *jūrisjūrandī* fixed in `pipeline/macrons.py`; *in præsentiā* throughout the work, one word of settled book 2 changed to match. |
+| 39 | 2026-12-23 | **Slips in settled books 1–3 corrected** (Nathan: "Approve the fixes"; `data/review/series-fixes-2026-12-23.md`, 6 items, and `L4-L11-questions.md` 5f, 14 words). The headings of books 2 and 3 have *Liber*, not *Līber*; 21 words get their right macrons (2 in book 1, 6 in book 2, 13 in book 3). In book 11's printed text *re / rum* (226.12) is one word. Corrected release `maffei-v0.3.1`. |

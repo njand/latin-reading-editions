@@ -1,0 +1,34 @@
+leaf	line	kind	note
+255	1	other	page number 246 printed at the top left, as due (image 255 - 9)
+255	2	other	margin letter D (blotted) stands at the right beside the first line
+255	3	other	49 text lines; no line is indented and none is short, so no paragraph starts here; the last line ends vel po-, then the catchword tius, no row
+255	3	abbrev	ę for æ in regię, cęptas, ęgritudines; kept as printed
+255	5	wording	cæpit, and below cęptas, cæptum: æ, ę where œ is usual; kept as printed
+255	8	wording	iuuant. quod: a clear point before a small letter; kept as printed
+255	11	abbrev	& written out as et throughout
+255	12	other	the œ of cœlibem is damaged at the left; read as œ
+255	13	other	the n of sancti- is broken and looks like r and a dot; read as the letter it is
+255	14	wording	compositi. ijdem: a clear point before a small letter; kept as printed
+255	14	abbrev	tildes written out: ducũt, quorũ
+255	14	other	ij in consilijs, ijdem, sellularij, Hesperijs, officijs, abijciunt; ii in prædiis, iis, variis, Euangelii, as printed
+255	16	other	the last word of the line is Variæ, and ac begins the next; the draft breaks after ac
+255	20	other	margin letter E stands at the right between the lines mon) bellicas and Bonzii, nearer the lower; placed before Bonzii
+255	21	other	Bonzii, Bonziorum: a Japanese word with Latin endings; plain text, not coded
+255	21	other	uocitantur and, below, uix printed with u at the beginning of the word; kept
+255	27	wording	decessit: the draft drops the word; the page prints it
+255	33	unclear	inopiam,: a comma with a pale stroke before it (show-through); read as a comma
+255	37	other	margin letter F stands at the right beside tecellit; the arc over it is show-through
+255	38	wording	cernitur. illi: a clear point before a small letter; kept as printed
+255	39	wording	præseferunt printed as one word; kept
+255	39	wording	præseferunt. hi: a clear point before a small letter; kept as printed
+255	40	wording	latinas, et litteras, et artes: the comma after latinas is clear, against the sense; kept as printed
+255	42	unclear	Maledicta, fur-: a small dot set tight against the next word, with no tail seen; read as a comma by the sense; a point is possible
+255	43	unclear	auersantur. Famæ: the point has pale strokes at its right (show-through); read as a point
+255	45	wording	sunt. nullam: a clear point before a small letter; kept as printed
+255	46	wording	ferunt. ergo: a clear point before a small letter; kept as printed
+255	47	unclear	verborum. quin: a small dot with a pale speck above it; read as a point (a colon is possible)
+255	47	wording	quin, ipsi: a clear comma after quin; kept as printed
+255	48	wording	industria. nam: a clear point before a small letter; kept as printed
+255	49	wording	cæptum: the draft drops the word; the page prints it
+255	51	wording	recedant. cauentque: a clear point before a small letter; kept as printed
+255	52	wording	appareat. atque: a clear point before a small letter; kept as printed

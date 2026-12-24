@@ -120,7 +120,7 @@ def source(name, version):
     rows.append(r"\cleartorecto\mainmatter\pagestyle{historia}")
     for division in divisions:
         rows += map_pages(name, division) if division is not divisions[0] else []
-        rows.append(rf"\Divisio{{{tex(division.name)}}}{{{stacked(edition.head_lines(division), (15, 15, 11))}}}")
+        rows.append(rf"\Divisio{{{tex(division.name)}}}{{{stacked(lines := edition.head_lines(division), (15, 15, 11)[3 - max(2, len(lines)):])}}}")
         for k, section in enumerate(division.sections):
             for j, parts in enumerate(section.paragraphs):
                 text = inline(parts, known)

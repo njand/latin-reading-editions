@@ -1,0 +1,35 @@
+leaf	line	kind	note
+323	1	other	page number 314 printed at the top left, as due (image 323 - 9)
+323	2	other	51 text lines; no line is indented and none is short, so no paragraph starts here; the catchword giore has no row
+323	2	abbrev	tildes written out: niũ, vnionũ, faciendũ, oppugnandã, subeundũ, prædã, oppugnationẽ, Queixomẽ, fortunarũ, vrbẽ, dudũ, summũ, silentiũ, nautarũ
+323	2	abbrev	-q. written out as -que: opesq., auriq., adeoq., neq., conserendasq., oppressisq., exercituq., direptamq., itemq., atq. (twice), aditaq., vicinamq.
+323	3	other	margin letter D stands at the right beside the line rant. Ergo, a little high; placed before it
+323	4	abbrev	& written out as et throughout
+323	6	wording	a clear point before a small letter; kept as printed
+323	6	wording	a point before a small letter, against the sense (the relative goes on); no tail seen at 2x; kept as printed
+323	8	wording	a clear point before a small letter; kept as printed
+323	8	other	words broken with no hyphen printed at the line's end (written =): cer / tis, pu / gna, No / roniæ, Ba / zoram
+323	12	wording	conserendasque read with ſ (the draft had conferendasq.); conserere manus by the sense too
+323	12	fs	conserendasque: long s, no crossbar seen at 10x beside the f of fuit in the same line
+323	12	other	the o of conserendasque is blotted; read as o
+323	16	abbrev	Queixomẽ written out Queixomen, as book 8 prints the name in full (text/orig/L8.xml); the tilde could also stand for m
+323	16	other	ij in petijt, ij; ii in præsidii, spoliis, præsidiis, angustiis, onerariis, iis, speculatoriis, nauigiis, eiicere, as printed
+323	17	wording	extorsit. inde: a clear point before a small letter, at the line's end; kept as printed
+323	18	other	a thin upright mark high between spoliis and classem, with a speck below, is a risen space, not a comma; left out (so also after ac in ac missilibus)
+323	19	wording	a clear point before a small letter; kept as printed
+323	20	other	margin letter E, blotted, stands at the right beside the line ctus miles; placed before it
+323	21	other	circunsideri with n, as printed
+323	23	wording	a clear point before a small letter; kept as printed
+323	25	wording	a clear point before a small letter; kept as printed
+323	28	wording	sequuturis, so printed
+323	29	wording	a clear point before a small letter; kept as printed
+323	30	unclear	spatio, per: a small mark with a faint tail; read as a comma
+323	31	other	squeezes written as words: vix tamen, ad cursum, oram attente, quidem tanta accepta
+323	35	other	a short stroke over the i of inclusique is a speck, not a tilde; left out
+323	38	other	margin letter F stands at the right beside the line zoram, Noronia; placed before it
+323	39	wording	a clear point before a small letter; kept as printed
+323	42	wording	a clear point before a small letter; kept as printed
+323	44	wording	a clear point before a small letter; kept as printed
+323	46	wording	a clear point before a small letter; kept as printed
+323	49	wording	a clear point before a small letter; kept as printed
+323	51	wording	a clear point before a small letter; kept as printed

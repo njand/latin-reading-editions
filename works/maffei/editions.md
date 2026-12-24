@@ -74,6 +74,10 @@ Also read for book 1, where the Rome scan could not settle a letter: p. 1 (PDF p
 dpi; Nathan read the bar of the e) and p. 22 (PDF p. 15, L1.61, rendered at 1200 dpi: *ſit*, against phase 1's *fit*;
 `data/review/L1-orig-fixes.md` items 2 and 4). For book 2, p. 42 (PDF p. 25, 600 dpi): *ad eũ Lau-*, where the Rome scan's blurred e looks like c (`data/witnesses/read/L2/n0053.doubts.tsv`, line 23). For book 3, p. 60 was read from it at 600 ppi again in the sense check (*confideret*, *ac tũ deniq.*). For book 10, the Rome copy's scan also lacks p. 192 (image 201 is p. 191, image 202 p. 193); the Granada copy has it (PDF p. 100, left half; seen at 130 dpi, not yet read). On p. 191 the two copies differ: Rome prints the page number *181*, Granada *191* (both seen), a change made during printing; the first four text lines agree. The rest of this copy unseen.
 
+**Changes made in the press, book 12** (both copies seen 2026-12-23, `data/review/L12-transcription.md` items 2 and 4). The two copies print different type at p. 241.23 (Rome *Mecam, ibi*, Granada *Mecam. ibi*), 241.43 (*nefas;* / *nefas,*),
+243.17 (*Leucarum* / *leucarum*) and 250.52 (*auertete* / *auertere*). Both copies have the same corrections in ink: a stroke through the second *b* of *habebatur* 236.54 (→ *habeatur*) and an *o* written into *seditisos* 248.33
+(→ *seditiosos*), like *frustra* in book 4 (86.14). That they were made before the books were sold is likely, not proved. The copies were not compared letter by letter.
+
 ## The MDZ scans of Cologne 1589 and Antwerp 1605 (seen 2026-12-22, on setting up books 13 and 14)
 
 - **Cologne 1589** (bsb10143392): the scan skips the opening pp. 254–255, in book 13. Canvas 261 is p. 253 (catchword

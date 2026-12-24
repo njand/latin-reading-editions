@@ -1,0 +1,45 @@
+leaf	line	kind	note
+254	1	other	page number 245 printed at the top right, as due (image 254 - 9)
+254	2	other	margin letter A stands at the left beside the first line
+254	3	other	49 text lines; no line is indented and none is short, so no paragraph starts here; the last line ends vim imperij, then the signature X 3 and the catchword ac, no rows
+254	3	abbrev	& written out as et throughout
+254	3	wording	the draft has iuuentutem; the page prints only tutem (iuuen- ends p. 244)
+254	4	wording	tunicam. hanc: a clear point before a small letter; kept as printed
+254	7	other	quimonem: a Japanese word with a Latin accusative ending; plain text, not coded
+254	7	wording	eminentibus. hasce: a clear point before a small letter; kept as printed
+254	9	wording	tomento; easque, ne: the draft drops easque; the page prints it
+254	13	wording	intertexta. sub: a clear point before a small letter; kept as printed
+254	15	unclear	the accent over è is blurred by show-through (it looks like two dots); read as è
+254	15	wording	incedit. / è: a clear point before a small letter; kept as printed
+254	19	wording	calefactam æstate: no word between them; the draft adds ac
+254	20	other	margin letter B stands at the left beside me potant
+254	22	wording	est. itaque: a clear point before a small letter; kept as printed
+254	22	abbrev	-q. written out as -que: itaq., eoq., quinq., rerumq.
+254	23	wording	inficiunt. fœminas: a clear point before a small letter; kept as printed
+254	24	wording	subsequuntur. equum: a clear point before a small letter; kept as printed
+254	24	abbrev	ę for æ in lęua, ęgro; kept as printed
+254	26	wording	aperiunt. aduenienti and subsidunt. nobis: clear points before a small letter; kept as printed
+254	26	other	word broken with no hyphen printed at the line's end (written =): il / lis
+254	29	wording	conchylia. pharmacis: a clear point before a small letter; kept as printed
+254	30	wording	vtuntur. nos: a clear point before a small letter; kept as printed
+254	30	other	ij in alijs, ij, ministerijs, imperij; ii in cæremoniis, aliis, iidem, cibariis, as printed
+254	34	wording	possunt. vt: a clear point before a small letter; kept as printed
+254	34	fs	sidere: read with a long s; the draft has fidere
+254	34	wording	indicium: cuiuslibet: the draft drops indicium; the page prints it
+254	35	wording	quantauis mercede: the draft drops quantauis; the page prints it
+254	36	abbrev	tildes written out: cõprimi, calorẽ, insitũ, quã, munditiarũ, referũt, cũ, tã, iidẽ, hominũ, discrimẽ, appareãt
+254	36	wording	irritari tussim: the draft drops tussim; the page prints it
+254	37	other	margin letter C stands at the left between the lines comprimi fibras and ueri calorem, nearer the lower; a pale mark under it is show-through
+254	40	wording	defendunt. et: a clear point before & ; kept as printed
+254	41	wording	sunt. ac: a clear point before a small letter; kept as printed
+254	44	wording	sequuntur. ordines: a point before a small letter; kept as printed
+254	44	unclear	quinq. at the line's end: a point with a pale smear about it (show-through); read as the abbreviation's point only, with no other stop
+254	46	other	Tonos (twice): a Japanese word with a Latin accusative ending; plain text, not coded
+254	48	wording	tum. ij: a clear point before a small letter; kept as printed
+254	48	wording	pecuniaue: quam: two clear dots, against the sense; kept as printed
+254	48	other	a pale speck over the a of quam is not shaped like an accent (it stands like a show-through mark); left out
+254	49	wording	dant. quippe: a clear point before a small letter; kept as printed
+254	49	unclear	retento,: a comma with a pale stroke over it (show-through); read as a comma
+254	51	unclear	Regi; et: a small semicolon, its dot faint; a comma is possible
+254	52	wording	obeant. sic: a clear point before a small letter; kept as printed
+254	52	fs	sic fit: read with s and f; the letters are blurred by show-through between the words
