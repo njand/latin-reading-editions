@@ -11,7 +11,8 @@ punctuation's sake, and the printed text (`text/orig/`) keeps the printer's mark
 
 One row per section in `works/<work>/data/decisions/<work>.layout.tsv` (`id	text	note`):
 - **`text`** is the section's reading text without macrons, with its punctuation, capitals and quotation marks, and
-  `¶` where the section is split into paragraphs.
+  `¶` where the section is split into paragraphs. `⟨…⟩` stands round a quotation of another author or of Scripture,
+  set in italics without quotation marks (Maffei 7.38); it may not cross a `¶`.
 - **`note`** gives the calls, each with its rule number (2.4, 2.5 …). A call the rules do not settle is marked
   **edge**, and the edge calls go to Nathan at the gate.
 

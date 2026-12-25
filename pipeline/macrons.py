@@ -231,10 +231,10 @@ def split_enclitic(word, entry):
 
 # ---------------------------------------------------------------- consonantal i, and the finished word
 
-PREFIXES = {"ab", "ad", "con", "dis", "in", "ob", "sub", "per", "e", "ex"}
+PREFIXES = {"ab", "ad", "con", "dis", "in", "ob", "sub", "per", "e", "ex", "coad", "superin"}
 # Compounds of jaciō, always with j (abjiciō, ējiciō), not Gaffiot's abiciō (brief: C16, C17).
 JICIO_PREFIXES = {"ab", "ad", "con", "dis", "in", "ob", "sub", "e", "de", "re", "pro", "tra", "trans", "circum",
-                  "inter", "super", "prae"}
+                  "inter", "super", "prae", "superin"}
 # Compounds of jaciō whose prefix is long by nature: ējiciō, dējiciō, prōjiciō, trājiciō; dījūdicō.
 LONG_BEFORE_J = re.compile(r"(e|de|pro|tra)j(?:ic|ec|ac)|(di)jud")
 OBEX = {"obicem", "obice", "obices", "obicibus", "obicum"}
@@ -246,11 +246,14 @@ EO = re.compile(r"^(ab|ad|amb|co|ex|in|intro|ob|per|prae|prod|red|sub|trans|inte
 GREEK_I = re.compile(r"[ae]i[ao]")
 VOCALIC_I = re.compile(r"tenui|uior")                  # tenuiōre, adsiduior: the i begins the ending
 LATIN_J = re.compile(r"^(maio|peio|plebei|petrei|eiac|aio)")
+MAY = {"maias": "majas", "maii": "maji"}                # the month, as majo: Gaffiot's Maius, i between vowels
 
 
 def jv(letters):
     """Consonantal i → j in a word's plain lower-case letters (u/v already decided): initial i before a vowel,
     i between vowels, i after a prefix before a vowel (con|jungō, ob|jēcit); ab|iciō → abjiciō."""
+    if letters in MAY:
+        return MAY[letters]
     if EO.match(letters) or VOCALIC_I.search(letters) or (GREEK_I.search(letters) and not LATIN_J.match(letters)):
         return letters
     out = list(letters)
@@ -278,9 +281,9 @@ def jv(letters):
 
 def ligatures(word):
     """ae → æ, oe → œ where neither vowel is marked. A co- compound's oe stays two vowels (coeō, coerceō),
-    except coepī's, coetus' and coenobium's (cœnobium); so does intro-'s (introeō)."""
+    except coepī's, coetus' and coenobium's and coemētērium's (cœnobium); so does intro-'s (introeō)."""
     out = re.sub(r"([Aa])e(?![̄̈])|AE(?![̄̈])", lambda m: "Æ" if m.group()[0] == "A" else "æ", nfc(word))
-    hiatus = re.match(r"[Cc][Oo](?=[Ee](?![PpTtLl]|[Nn]ob))|[Ii]ntro(?=e)", out)
+    hiatus = re.match(r"[Cc][Oo](?=[Ee](?![PpTtLl]|[Nn]ob|[Mm]ēt))|[Ii]ntro(?=e)", out)
     head, out = (hiatus.group(), out[hiatus.end():]) if hiatus else ("", out)
     out = re.sub(r"([Oo])e(?![̄̈])|OE(?![̄̈])", lambda m: "Œ" if m.group()[0] == "O" else "œ", out)
     return head + out

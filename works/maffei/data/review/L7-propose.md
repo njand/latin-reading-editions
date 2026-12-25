@@ -1,40 +1,40 @@
 # Hist. Ind. L7: what propose made
 
-`python -m pipeline propose maffei L7`, 2026-12-23. The draft is `text/draft/L7.xml`; the items are `L7-NN.md`.
+`python -m pipeline propose maffei L7`, 2026-12-24. The draft is `text/draft/L7.xml`; the items are `L7-NN.md`.
 
-Draft checksum: `2e741224a7f1057834db9ac0d49fc4197fa0185b1d8cb569e23d39bd4d66849c` (propose refuses to overwrite a draft changed since; --force)
+Draft checksum: `d1b23577b2fe5d18bd3d46f689ea553366e4e88f711027c528a08507b493060f` (propose refuses to overwrite a draft changed since; --force)
 
 | | Words |
 |---|---:|
-| words | 10589 |
-| marked as the dictionaries' one form | 7817 |
-| stem marked from Gaffiot against Wiktionary/Macronizer | 8 |
+| words | 10586 |
+| marked as the dictionaries' one form | 7812 |
+| stem marked from Gaffiot against Wiktionary/Macronizer | 6 |
 | fixed forms (brief.md: final -i, usque, quandoquidem) | 57 |
 | homographs (a call each) | 0 |
-| decided (forms.tsv) | 2376 |
-| no source marks | 331 |
+| decided (forms.tsv) | 2389 |
+| no source marks | 322 |
 | roman numerals as printed | 0 |
-| respelled by an approved rule | 168 |
+| respelled by an approved rule | 200 |
 | respelled to Gaffiot's headword (check) | 51 |
-| respelled to the only known form one alternation away (check) | 21 |
-| taken as names (printed spelling kept but u/v, i/j, æ/œ) | 1037 |
+| respelled to the only known form one alternation away (check) | 19 |
+| taken as names (printed spelling kept but u/v, i/j, æ/œ) | 1036 |
 | accents dropped | 149 |
-| stem marked by a work rule (data/rules/macrons.tsv) | 219 |
+| stem marked by a work rule (data/rules/macrons.tsv) | 324 |
 | small capitals lowered | 13 |
 
 ## Homographs by form (0 words)
 
 
-## Words no source marks (155 forms)
+## Words no source marks (150 forms)
 
 Each listed once, in the item of the section where it is first met; the stem is left unmarked (endings -ōrum/-ārum marked). Names among them go to the names list.
 
 - Suezium → Suēzium (L7.1, 2×)
-- Mamudium → Mamudium (L7.1)
-- Cambaię → Cambaiæ (L7.1)
+- Mamudium → Mamūdium (L7.1)
+- Cambaię → Cambajæ (L7.1)
 - Gidda → Gidda (L7.1, 2×)
 - Mahometis → Mahomētis (L7.1, 4×)
-- Hocenus → Hocenus (L7.2, 2×)
+- Hocenus → Hocēnus (L7.2, 2×)
 - Giddæ → Giddæ (L7.2, 2×)
 - Giddam → Giddam (L7.2, 10×)
 - Solimanus → Solimānus (L7.3, 6×)
@@ -43,35 +43,33 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Albuquercius → Albuquercius (L7.4, 7×)
 - Adenum → Adenum (L7.4, 4×)
 - Elach → Elach (L7.4)
-- Camaranum → Camaranum (L7.5, 5×)
-- Hocenum → Hocenum (L7.5, 3×)
-- Zebitum → Zebitum (L7.5)
+- Camaranum → Camarānum (L7.5, 5×)
+- Hocenum → Hocēnum (L7.5, 3×)
+- Zebitum → Zebītum (L7.5)
 - Solimanum → Solimānum (L7.6, 3×)
-- Paracates → Paracates (L7.7)
 - Emmanuel → Emmanuēl (L7.8, 5×)
 - Soarium → Soārium (L7.8)
 - Soarius → Soārius (L7.8, 9×)
-- Cambaiam → Cambaiam (L7.8)
+- Cambaiam → Cambajam (L7.8)
 - Armuziamque → Armūziamque (L7.8)
-- Selymum → Selymum (L7.11)
-- Aualites → Avalites (L7.12)
+- Selymum → Selȳmum (L7.11)
 - Zeila → Zeila (L7.12)
 - Goa → Gōa (L7.14, 3×)
 - Goæ → Gōæ (L7.14, 5×)
 - Pondam → Pondam (L7.14, 5×)
 - Idalcane → Idalcāne (L7.14, 3×)
-- Ancostan → Ancostan (L7.14, 3×)
+- Ancostan → Ancostān (L7.14, 3×)
 - Calderia → Calderia (L7.14)
-- Ancostane → Ancostane (L7.14, 4×)
+- Ancostane → Ancostāne (L7.14, 4×)
 - Idalcanis → Idalcānis (L7.14, 6×)
-- Ancostanem → Ancostanem (L7.15)
+- Ancostanem → Ancostānem (L7.15)
 - Calderiæ → Calderiæ (L7.15)
 - Gometium → Gometium (L7.15, 2×)
-- Ancostanis → Ancostanis (L7.15, 3×)
+- Ancostanis → Ancostānis (L7.15, 3×)
 - Calderiam → Calderiam (L7.15)
 - Fernandum → Fernandum (L7.16, 2×)
-- Machiadum → Machiadum (L7.16)
-- Machiadus → Machiadus (L7.16, 2×)
+- Machiadum → Machiādum (L7.16)
+- Machiadus → Machiādus (L7.16, 2×)
 - Fernandus → Fernandus (L7.16, 3×)
 - Ponda → Ponda (L7.17)
 - Goam → Gōam (L7.18, 8×)
@@ -80,7 +78,7 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Sylueria → Silveria (L7.21)
 - Perestrellius → Perestrellius (L7.21)
 - Saldania → Saldania (L7.21, 2×)
-- Abdalam → Abdalam (L7.22)
+- Abdalam → Abdālam (L7.22)
 - Brittus → Brittus (L7.22, 4×)
 - Nonnium → Nonnium (L7.23)
 - Pereriam → Pereriam (L7.23)
@@ -95,7 +93,7 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Andradius → Andradius (L7.26, 2×)
 - Hudiam → Hudiam (L7.26)
 - præcelsam → præcelsam (L7.26, 2×)
-- Camboianam → Cambojanam (L7.27)
+- Camboianam → Cambojānam (L7.27)
 - Sincapuram → Sincapuram (L7.27)
 - Malacensis → Malācēnsis (L7.27)
 - Emmanuelem → Emmanuēlem (L7.27, 4×)
@@ -108,28 +106,26 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Sequeria → Sequeria (L7.34, 8×)
 - Xiphiam → xiphiam (L7.35)
 - Baticalæ → Baticalæ (L7.36)
-- Corream → Corream (L7.36, 2×)
+- Corream → Corrēam (L7.36, 2×)
 - Pegu → Pegu (L7.36, 2×)
 - Triglypton → Triglypton (L7.36)
-- Correa → Correa (L7.36, 5×)
-- Martabanum → Martabanum (L7.36, 2×)
+- Correa → Corrēa (L7.36, 5×)
+- Martabanum → Martabānum (L7.36, 2×)
 - Passanium → Passanium (L7.36)
 - Melchiorem → Melchiorem (L7.36)
 - Caruallium → Carvallium (L7.36)
 - Raulinum → Raulinum (L7.36)
-- Samibeleganum → Samibeleganum (L7.36)
-- Samibeleganus → Samibeleganus (L7.37)
+- Samibeleganum → Samibelegānum (L7.36)
+- Samibeleganus → Samibelegānus (L7.37)
 - Raulinus → Raulinus (L7.37)
 - Mellus → Mellus (L7.40, 4×)
-- Bintanum → Bintanum (L7.41, 3×)
-- Pacenum → Pacenum (L7.42, 2×)
-- Acenus → Acenus (L7.42)
-- Garzias → Garzias (L7.42)
+- Bintanum → Bintānum (L7.41, 3×)
+- Acenus → Acēnus (L7.42)
 - Somatræ → Somatræ (L7.42, 2×)
-- Acenumque → Acenumque (L7.42)
+- Acenumque → Acēnumque (L7.42)
 - Passanius → Passanius (L7.43)
 - Gramaxius → Gramaxius (L7.43)
-- Sudamicinus → Sudamicinus (L7.43, 3×)
+- Sudamicinus → Sudamicīnus (L7.43, 3×)
 - lanciaram → lanciaram (L7.45)
 - Garziam → Garziam (L7.45)
 - Malacensium → Malācēnsium (L7.46)
@@ -138,10 +134,10 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - cairum → cairum (L7.47, 3×)
 - Gometius → Gometius (L7.50)
 - Ciaulum → Ciaulum (L7.51, 2×)
-- Dabulum → Dabulum (L7.51, 2×)
-- carauela → caravela (L7.51)
+- Dabulum → Dābulum (L7.51, 2×)
+- carauela → caravēla (L7.51)
 - Sosa → Sōsa (L7.51, 4×)
-- Calacinum → Calacinum (L7.51)
+- Calacinum → Calacīnum (L7.51)
 - Quiloæ → Quiloæ (L7.53)
 - Mombazæ → Mombāzæ (L7.53, 2×)
 - Matuam → Matuam (L7.53)
@@ -153,21 +149,20 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Rhotericus → Rhōterīcus (L7.57, 2×)
 - Mazua → Mazua (L7.58)
 - Barnagazius → Barnagazius (L7.60, 5×)
-- Arquicum → Arquicum (L7.60, 2×)
+- Arquicum → Arquīcum (L7.60, 2×)
 - Rhotericum → Rhōterīcum (L7.62, 2×)
 - Aluarus → Alvarus (L7.62)
 - Mahometicæ → Mahomēticæ (L7.62)
-- Molana → Molana (L7.62, 3×)
+- Molana → Molāna (L7.62, 3×)
 - Geinal → Geinal (L7.62, 2×)
 - Sequeriam → Sequeriam (L7.62)
 - Geinalem → Geinalem (L7.62)
 - Calaiatum → Calajātum (L7.62)
 - Armuziam → Armūziam (L7.62)
 - Idalcanem → Idalcānem (L7.63, 3×)
-- Crisnaraum → Crisnaraum (L7.63)
+- Crisnaraum → Crisnarāum (L7.63)
 - Narsingæ → Narsingæ (L7.63, 2×)
-- Crisnaraus → Crisnaraus (L7.63, 6×)
-- Raciolum → Raciolum (L7.63, 4×)
+- Crisnaraus → Crisnarāus (L7.63, 6×)
 - Cides → Cides (L7.64, 2×)
 - Mercar → Mercar (L7.64)
 - Cidem → Cidem (L7.64)
@@ -180,7 +175,7 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Somatram → Somatram (L7.71)
 - Geinale → Geinale (L7.71)
 - Geinalis → Geinalis (L7.72)
-- Acenum → Acenum (L7.72)
-- Acena → Acena (L7.72)
+- Acenum → Acēnum (L7.72)
+- Acena → Acēna (L7.72)
 - Abrahemus → Abrahēmus (L7.72)
 - Malacense → Malācēnse (L7.72)

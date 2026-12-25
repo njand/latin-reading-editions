@@ -212,7 +212,7 @@ In L, respell the same words in the rows of the bold sections; `propose` stops u
 In the settled books: `text/L1.xml` *licentiā illībātum* → *inlībātum* (1.9), *Crucis trophæum* → *tropæum* (1.14), *beneficiīs dēlīnītī* → *dēlēnītī* (1.16), *lībertātem assereret* → *adsereret* (1.17), *quæreret. Quīnimō* → *Quīnimmō* (1.21), *“Quīnimō Bonæ* → *“Quīnimmō* (1.44);
 `text/L2.xml` *dūrum et illīberālem* → *inlīberālem* (2.2), *lapillōs, tētrō* → *tætrō* (2.9), *tēter* → *tæter* (2.18); `text/L3.xml` *īnsidiās illiciendōs* → *inliciendōs* (3.30).
 
-**Decision:**
+**Decision:** 2026-12-24, Nathan: "Accept as recommended". Applied.
 
 ## 2. Printer's slips corrected in the reading text
 
@@ -231,16 +231,16 @@ The printed text keeps them.
 
 Three are more than a letter out of place. I recommend looking at the page first:
 - **4.55 *in frustra dissectos* → *in frusta***: horses "cut in pieces". A change of word.
-- **6.11 *petoristæ* → *petauristæ***, "tumblers": all four printings have *petoristæ*, so it may be Maffei's own. The draft has *petauristæ*; recommended, with a note.
-- **10.27 *certam … partem … convehendum curavit***: one expects *convehendam*. The draft leaves it as printed; correct it if the page has *-am*.
+- **6.11 *petoristæ* → *petauristæ***, "tumblers": all four printings have *petoristæ*, so it may be Maffei's own. (Seen again on the Rome copy, 2026-12-24.) The draft has *petauristæ*; recommended, with a note.
+- **10.27 *certam … partem … convehendum curavit***: one expects *convehendam*. The draft leaves it as printed. **Looked at 2026-12-24:** the Rome copy has *conuehendũ*, so *-um* is Florence's reading, and Cologne (its OCR) has *conuehendum* too. Recommended: keep it, with a short note.
 
 *Rē rum* → *rērum* (11.79) is item 6 of `series-fixes-2026-12-23.md`. *Mitylenæus* (7.3, 7.7) is not a slip: the draft keeps it, though the classical spelling is *Mytilēnæus*. Recommended: keep.
 
-Abbreviations written out as in book 3: *VII. Kal. Decembris* → *VII kalendās Decembrīs* (4.60), *rempub.* → *rempūblicam* (9.38). Not yet written out: *Pontificī Max.* (5.44), *viii. Kal. Quīntīleis* (8.61). Recommended: *Maximō* and *VIII kalendās Quīntīlēs*.
+Abbreviations written out as in book 3: *VII. Kal. Decembris* → *VII kalendās Decembrīs* (4.60), *rempub.* → *rempūblicam* (9.38). Not yet written out: *Pontificī Max.* (5.44), *viii. Kal. Quīntīleis* (8.61). Recommended: *Maximō* and *VIII kalendās Quīntīlīs* (accusative plural, like the settled *VIII kalendās Aprīlīs* in book 3 and *Decembrīs* above; -*eis* is an old spelling of the same ending).
 
 **Apply:** nothing for the slips, which are in the drafts. For 5.44 and 8.61, forms rows for *Max*, *Kal* and *Quintileis*, and the same words in L.
 
-**Decision:**
+**Decision:** 2026-12-24, Nathan: "Accept as recommended". Applied: *Maximō* (5.44) and *VIII kalendās Quīntīlīs* (8.61). Notes to draft with the books: 4.55 *frusta*, 6.11 *petauristæ*, 10.27 *convehendum*.
 
 ## 3. Places with two readings
 
@@ -293,10 +293,10 @@ The draft has the first; recommended: keep them all.
 | 11.9, 24, 26, 36 | *ēversā Gogā*, *fāmā … auctā*, *dēflōrātā … grātiā*, *custōdiā … commissā*: ablatives absolute | nominatives |
 | 11.24 | *dēseruēre*, "deserted" | *dēservēre*, which makes no sense |
 | 11.29 | *in prætōriā Nonnium accessit*: "Nonnius on his flagship" | *prætōria* |
-| 11.63 | *recidit*, present (so too *subsīdit*, 11.32) | *reccidit*, perfect, which suits *abierat* better |
+| 11.63 | *recidit*, present (so too *subsīdit*, 11.32) | *reccidit*, the usual spelling of the perfect. Looked at again 2026-12-24: *vixdum abierat …, cum … recidit* takes a historical present, and Morpheus gives *recidit* as a perfect too, so the printed spelling can stand |
 | 11.78 | *supervēnit*, perfect | *supervenit* |
 
-**Decision:**
+**Decision:** 2026-12-24, Nathan: "Accept as recommended". The drafts already have these readings; nothing to apply. Note to draft with book 5: 5.49 *magistrātum*.
 
 ## 4. Words to join or divide
 
@@ -357,9 +357,9 @@ In the settled books: *opus erat, nēquid* → *nē quid* (1.28), and *aliquandi
 
 If you prefer *aliquandiū*, leave out the last row and its places.
 
-**Decision, *aliquamdiū*:**
+**Decision, *aliquamdiū*:** 2026-12-24, Nathan: "Accept all". Applied.
 
-**Decision, the rest:**
+**Decision, the rest:** 2026-12-24, Nathan: "Accept all". Applied.
 
 ## 5. Treatments that must agree across the books
 
@@ -371,7 +371,7 @@ If you prefer *aliquandiū*, leave out the last row and its places.
 
 **Apply:** append to M, with status `approved`: `cambaia cambaja`; `cambaiæ cambajæ`; `cambaian cambajān`; `raia raja`; `raiæ rajæ`; `sabaii sabajī`; `sabaio sabajō`; `beian bejān`. In `text/L3.xml` and on its map, *Gnaia* → *Gnaja*, *Gnaiam* → *Gnajam*.
 
-**Decision:**
+**Decision:** 2026-12-24, Nathan: "Accept all". Applied.
 
 ### 5b. *Aroezius* and *Aerius*
 
@@ -381,7 +381,7 @@ The king of Ternate is *Aerius* in book 10 and *Āerius* in book 11 (60, 61), wh
 **Apply:** in F, set or append: `L8.60#1 aroezius Aroëzius`; `L8.61#1 aroezio Aroëziō`; `L8.77#1 aroezium Aroëzium`; `L8.78#1 aroezio Aroëziō`; `L8.78#2 aroezio Aroëziō`; `L8.78#1 aroezii Aroëziī`; `L9.30#1 aroezio Aroëziō`; `L9.30#2 aroezio Aroëziō`;
 `L9.30#1 aroezium Aroëzium`; `L9.38#1 aroezius Aroëzius`; `L9.41#1 aroezio Aroëziō`; `L11.60#1 aerii Aëriī`; `L11.61#1 aerius Aërius`. (The *ë* tells the code not to join the vowels; the draft prints *e*.)
 
-**Decision:**
+**Decision:** 2026-12-24, Nathan: "Accept all". Applied.
 
 ### 5c. Names in *-ās*
 
@@ -389,7 +389,7 @@ Book 9 has *Garziās*, *Mexiās*, *Mascareniās*, as *Cotīās* in book 2 and Ga
 
 **Apply:** in F, append or set `garzias Garziās` for `L7.42#1`, `L11.55#1`, `L11.56#1`, `L11.64#1`.
 
-**Decision:**
+**Decision:** 2026-12-24, Nathan: "Accept all". Applied.
 
 ### 5d. The same name marked in one book and not in another
 
@@ -430,7 +430,7 @@ In F, set or append:
   `L7.53#1 anconino Anconinō`; `L4.3#1 melicum Melicum`; `L10.61#1`, `L11.59#1`, `L11.59#2 michael Michaēl`; `L7.21#1 raphael Raphaēl`; `L6.48#1 petreii Petrejī` (with the row `petreii petrejī` in M).
 - *lanciar-* unmarked: `L5.51#1`, `L5.55#1`, `L9.13#1`, `L9.15#1`, `L9.16#1 lanciaras lanciarās`; `L9.13#1`, `L9.15#1`, `L9.16#1 lanciaris lanciarīs`.
 
-**Decision:**
+**Decision:** 2026-12-24, Nathan: "Accept all". Applied.
 
 ### 5e. Plain macron errors in books 4–11
 
@@ -470,7 +470,7 @@ Forms that are another word, or no word, or against Gaffiot; the other books hav
 
 **Apply:** in F, set or append: `L4.5#1 orientis Orientis`; `L4.8#1 superne superne`; `L4.14#1 persona persōnā`; `L4.14#1 elatos ēlātōs`; `L4.23#1 ducentis ducentīs`; `L4.33#1 superne superne`; `L4.38#1 orientis Orientis`; `L5.1#1 uiresque vīrēsque`; `L5.9#1 plano plānō`; `L5.12#1 uires vīrēs`; `L5.18#1 uici vīcī`; `L5.20#1 uires vīrēs`; `L5.44#1 orientis Orientis`; `L5.52#1 auia āvia`; `L5.59#1 uexilla vexilla`; `L5.62#1 leucarum leucārum`; `L6.3#1 uendentibus vendentibus`; `L6.12#1 caro carō`; `L6.21#1 ascriptis ascrīptīs`; `L6.30#1 ascripti ascrīptī`; `L7.20#1 pateret patēret`; `L7.25#1 labem lābem`; `L7.29#1 fidis fīdīs`; `L7.33#1 stipendii stīpendiī`; `L7.60#1 ducentis ducentīs`; `L7.64#1 stipendii stīpendiī`; `L7.67#1 ducentis ducentīs`; `L8.2#1 compactis compāctīs`; `L8.15#1 deduci dēdūcī`; `L8.22#1 soluere solvere`; `L8.23#1 si Sī`; `L8.83#1 cornu cornū`; `L8.94#1 olla ōlla`; `L8.94#1 ollam Ōllam`; `L9.3#1 pateret patēret`; `L9.8#1 ascripturum ascrīptūrum`; `L9.43#1 exussit exussit`; `L9.47#1 pateret patēret`; `L10.7#1 ollae ōllæ`; `L10.10#1 stipendii stīpendiī`; `L10.38#1 ascripti ascrīptī`; `L10.39#1 perciti percitī`; `L10.56#1 alterius alterīus`; `L10.58#1 componendas compōnendās`; `L10.69#1 cornu cornū`; `L11.1#1 componendam compōnendam`; `L11.11#1 exussit exussit`; `L11.21#1 elate ēlātē`; `L11.49#1 caritas cāritās`; `L11.50#1 perciti percitī`; `L11.50#1 uexillum Vexillum`; `L11.50#2 uexillum vexillum`; `L11.56#1 perciti percitī`; `L11.57#1 componendas compōnendās`; `L11.61#1 caritas cāritās`.
 
-**Decision:**
+**Decision:** 2026-12-24, Nathan: "Accept all". Applied.
 
 ### 5f. The same errors in settled books 1–3
 
@@ -507,20 +507,22 @@ Not in `series-fixes-2026-12-23.md`, which has *actīs*, *Līber*, *miserat*, *G
 
 1. **Speeches over several sections.** Only Almeida's (4.17–19). The draft opens each section with “ and closes only at the end of 19. Recommended: accept, as the rule for later books.
 2. **Rubrum mare.** Raised in 3.3, 7.13, 7.55, 7.57; lower case in 4.2 (*maris rubrī*) and 5.3 (*mare rubrum*). Recommended: raise both.
-3. **Titles.** *prætor*, *præfectus*, *quæstor*, *imperātor*, *comes* and *prætōria* (the flagship) are lower case everywhere; *Rēx* stays as printed. *Episcopus* is raised in books 2, 3 and 10 but lowered in 5.46 and 11.56 (*episcopō*, *episcopī*). *Rēgīna* is raised in books 3, 10 and 11 but
-   lowered in book 8 (60, 78). Recommended: raise both throughout, as the settled books mostly do. *Vicārius* is raised only for the Pope (5.26, 8.102) and otherwise lowered: keep.
+3. **Titles.** *prætor*, *præfectus*, *quæstor*, *imperātor*, *comes* and *prætōria* (the flagship) are lower case everywhere; *Rēx* stays as printed. Compared with the print on 2026-12-24: *Rēgīna* and *Episcopus* are raised or lowered as Florence prints them, in the settled books too (*rēgīna* lower case in 1.21 and 1.28, as printed), except one: 11.56 *episcopī jussū*, printed *Episcopi*.
+   Recommended: both as printed, like *Rēx*, so that one place is raised. (An earlier version of this page proposed raising both throughout, which would also change 1.21 and 1.28.) *Vicārius* is raised only for the Pope (5.26, 8.102) and otherwise lowered: keep.
 4. **Heavens and quarters.** *sōl*, *lūna* and *merīdiēs* lower case; *Oriēns*, *Occidēns*, *Septentriō*, *Auster* raised as printed. Book 4 keeps *Merīdiēs* as printed. Recommended: keep.
-5. **Printer's stops inside a sentence**, removed or softened: 4.34, 50; 5.6, 9, 13; 6.12, 14; 7.3, 46, 52, 73; 9.3, 13, 52, 56; 11.14, 17, 42, 52, 57, 66, 78. Commas made full stops: 4.17, 18, 48. Stops supplied where the print has none: 7.41, 51, 56, worth a look at the page. Recommended: accept.
+5. **Printer's stops inside a sentence**, removed or softened: 4.34, 50; 5.6, 9, 13; 6.12, 14; 7.3, 46, 52, 73; 9.3, 13, 52, 56; 11.14, 17, 42, 52, 57, 66, 78. Commas made full stops: 4.17, 18, 48. Stops supplied where the print has none: 7.41, 51, 56 (looked at on the Rome copy, 2026-12-24: no stop is printed in any of them). Recommended: accept.
 6. **Direct speech**: 4.10, 17–19, 42; the prayer *O Crux* in a paragraph of its own (5.40); 7.18, 24, 60, 61, and the verse of Ecclesiastes (7.38); 8.26, 33, 79; 10.68; 11.43, 48. Reported speech has no marks. Recommended: accept. By `brief.md` the verse (7.38) should be in italics, not quotation marks.
-7. **Words named**: book 6 puts foreign words in quotation marks (“martās”, “Li”, “juncōs”), book 4 leaves *zalam* (14) plain and book 11 *aquās vīvās* (46), though each stands with *vulgō … appellant*. Recommended: marks on both, as `brief.md` asks for words named; not on *Duās arborēs* (4.53), a place.
+7. **Words named.** Counted on 2026-12-24: the settled books never put such a word in quotation marks when it is declined as Latin (*quam mandiōcam appellant* 2, *quōs Amōcōs vocant* 1), nor do books 4, 5, 7, 8 and 9. Book 6 does so five times: “martās”, “sabellinās”, “juncōs”, “Lanteās”, “Banconēs”.
+   Recommended: plain in these five, and *zalam* (4.14) and *aquās vīvās* (11.46) stay plain. Marks stay on a word cited in its foreign form or as spoken (“Li”, “Pù”, “ychan”, “Valē” in book 6; “tampoi” in book 10; “Citor” in book 11) and on the two titles translated in book 11 (“Mundī umbella”, “Tigrem mundī”).
+   (An earlier version of this page proposed marks on *zalam* and *aquās vīvās*.)
 8. **Sentences left as Maffei has them**, though the grammar does not close: 6.48 (no verb before *sæva tempestās*), 9.58, 10.39, 11.51. Recommended: keep.
 9. **Paragraphs.** About 180 sections are split, none over 250 words; the reason for each is in the rows' notes. Recommended: accept.
 
 The other close calls are marked `edge:` in L.
 
-**Apply:** in L, row L4.2 `maris rubri` → `maris Rubri`, L5.3 `mare rubrum` → `mare Rubrum`; raise *episcopus* and *regina* in the rows named in item 3; add “…” round `zalam` (L4.14) and `aquas vivas` (L11.46). The rest is in the drafts.
+**Apply:** in L, row L4.2 `maris rubri` → `maris Rubri`, L5.3 `mare rubrum` → `mare Rubrum`; L11.56 `episcopi jussu` → `Episcopi jussu`; take the marks off `martas`, `sabellinas`, `juncos`, `Lanteas`, `Bancones` in book 6; the verse in L7.38 as an italic quotation (`quote`). The rest is in the drafts.
 
-**Decision:**
+**Decision:** 2026-12-24, Nathan: "Accept as recommended". Applied.
 
 ## 7. What was not checked
 

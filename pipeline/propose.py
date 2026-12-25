@@ -372,6 +372,8 @@ def analyse(head, sections, rules, forms, look, used=None, stems=()):
                 form, note = forms[decided]
                 w.new = macrons.finish(_letters(form), macrons.long_vowels(lexicon.unligature(form)), capital,
                                        "ë" in form)      # a decided ë: two vowels, no ligature (Aroezius)
+                if len(form) > 1 and form.isupper():      # a numeral printed small, viii. (Maffei 8.61)
+                    w.new = form
                 w.how, w.reason = "decided", note or "data/decisions"
         marked = " ".join(apply_stems(part, stems, w.how == "decided") for part in w.new.split(" "))
         if marked != w.new:
@@ -461,7 +463,8 @@ def text_of(tokens_, side):
         if t[0] == "w":
             out.append(escape(t[1].printed if side == "old" else t[1].new))
         elif t[0] == "s":                                # ("s", printed) or ("s", printed, as the layout row sets it)
-            out.append(escape(t[2] if side == "new" and len(t) > 2 else t[1]))
+            s = escape(t[2] if side == "new" and len(t) > 2 else t[1])
+            out.append(s.replace("⟨", "<quote>").replace("⟩", "</quote>") if side == "new" else s)
         elif t[0] == "p":                                # a paragraph break the layout row adds inside a section
             out.append("" if side == "old" else PARAGRAPH_BREAK)
         elif t[0] == "n":                                # ("n", text, number): a footnote from the notes file
@@ -483,7 +486,8 @@ def layout_path(work):
 
 def load_layout(work):
     """{section id: (text, note)} from data/decisions/<work>.layout.tsv: each section's reading text without
-    macrons, with its punctuation, capitals, quotation marks and ¶ for a paragraph break (docs/style-rules.md)."""
+    macrons, with its punctuation, capitals, quotation marks, ¶ for a paragraph break and ⟨…⟩ round a quotation
+    of another author, set in italics (docs/style-rules.md)."""
     path = layout_path(work)
     if not path.exists():
         return {}

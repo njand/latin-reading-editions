@@ -128,7 +128,7 @@ class UV(unittest.TestCase):
 
 class JV(unittest.TestCase):
     def test_consonantal_i(self):
-        for plain, want in (("eius", "ejus"), ("cuius", "cujus"), ("iam", "jam"), ("maiorem", "majorem"),
+        for plain, want in (("eius", "ejus"), ("cuius", "cujus"), ("iam", "jam"), ("maiorem", "majorem"), ("maias", "majas"), ("maii", "maji"),
                             ("troia", "troja"), ("adiumentum", "adjumentum"), ("subiugo", "subjugo"),
                             ("abicio", "abjicio"), ("iaponios", "japonios"), ("iurisiurandi", "jurisjurandi"), ("adiudicata", "adjudicata"), ("iusiurandum", "jusjurandum")):
             self.assertEqual(macrons.jv(plain), want, plain)
@@ -297,6 +297,12 @@ class Propose(unittest.TestCase):
         (path / "maffei.layout.tsv").write_text("id\ttext\tnote\n" + "".join(f"{i}\t{t}\t\n" for i, t in rows),
                                                 encoding="utf-8")
 
+    def test_layout_quotation(self):
+        self.write_layout([("L1.2", "Calecutum cœpit ⟨hoc⟩. ¶ Mihi hoc est.")])
+        self.run_propose()
+        self.assertIn("<p>Calecutum cœpit <quote>hoc</quote>.</p>", self.draft())
+        self.assertEqual(tei.check(self.draft(), "text", "L1"), [])
+
     def test_layout_row(self):
         self.write_layout([("L1.1", "Servus venit ex terra; ejus caelesti hoc est. ¶ “Roma xa hoc est.”")])
         self.run_propose()
@@ -380,6 +386,13 @@ class Propose(unittest.TestCase):
         self.run_propose()
         xml = self.draft()
         self.assertIn("cælestī hoc est. Rōmā <foreign xml:lang=\"und\">xa</foreign> hōc est.", xml)
+
+    def test_forms_numeral_keeps_its_capitals(self):
+        decisions = self.tmp / "maffei" / "data" / "decisions"
+        decisions.mkdir(parents=True)
+        (decisions / "maffei.forms.tsv").write_text("id\tword\tform\tnote\nL1.1#1\troma\tVIII\t\n", encoding="utf-8")
+        self.run_propose()
+        self.assertIn("hoc est. VIII <foreign", self.draft())
 
     def test_forms_line_must_name_one_occurrence(self):
         decisions = self.tmp / "maffei" / "data" / "decisions"
