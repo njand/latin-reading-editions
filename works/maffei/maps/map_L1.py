@@ -2,15 +2,19 @@
 
 python -I mock.py <land.geojson> <places.tsv> <outdir>
 """
-import json, math, re, sys
+import json, math, pathlib, re, sys
+import importlib.util
 from xml.sax.saxutils import escape
+
+_spec = importlib.util.spec_from_file_location("labels", pathlib.Path(__file__).resolve().parent / "labels.py")
+labels = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(labels)
 
 LON0, LON1, LAT0, LAT1 = -36.0, 92.0, -42.0, 46.0
 S = 7.75                     # px per degree (plate carrée, as many 16th-century regional maps)
 M = 44                       # margin outside the neatline
 W = (LON1 - LON0) * S
 PT = 0.4828
-PAGE_W, PAGE_H = 1110.0, 734.0
+PAGE_W, PAGE_H = 1110.0, 781.0      # the facing page; in the proportion of the map page (1046 x 736)
 H = (LAT1 - LAT0) * S
 
 
@@ -51,8 +55,7 @@ def places(path):
 REGIONS = [  # label, lat, lon, size, letter-spacing
     ("ĀFRICA", 8, 20, 30, 14), ("ÆTHIOPIA", -12.9, 23.6, 17, 6.5), ("GUINĒA", 9.6, -0.5, 14, 5),
     ("CONGUM", -9.4, 20.8, 13, 4), ("ARABIA", 22, 45, 17, 8), ("INDIA", 22.2, 80.2, 17, 7),
-    ("ÆGYPTUS", 25, 29.5, 12.5, 3), ("LŪSĪTĀNIA", 41.8, -16.6, 14, 4), ("PERSIS", 32, 56, 14, 5),
-    ("SINUS ARABICUS", 19, 39.5, 9, 2), ("SINUS PERSICUS", 26.5, 52, 9, 2),
+    ("ÆGYPTUS", 25, 29.5, 12.5, 3), ("PERSIS", 32, 56, 14, 5),
 ]
 REGION_ROT = {"SINUS ARABICUS": -58, "SINUS PERSICUS": -35}
 
@@ -381,11 +384,11 @@ def render(style_key, land, pls):
 # =====================================================================================
 
 A4 = dict(
-    name="A6", paper="#f2e8cf", ink="#3a2614", land="#eadab0", grat="#d2bf9a",
+    name="A6, plain", paper="#ffffff", ink="#262626", land="#e9e6df", grat="#d4d4d4",
     font="'EB Garamond','Garamond','Palatino Linotype','Book Antiqua',Georgia,serif",
-    region_col="#5e4026", key_ink="#24160a", key_soft="#3f2a17",
-    label_size=14.5, label_stroke=0.12, halo=3.4,  # Sitka italic is heavier than Palatino: less stroke
-    waterlines=[(7, 0.10), (3.5, 0.20), (1.4, 0.40)],
+    region_col="#666666", key_ink="#111111", key_soft="#444444",
+    label_size=14.5, label_stroke=0.12, halo=2.6,  # Sitka italic is heavier than Palatino: less stroke
+    waterlines=[],
 )
 
 # Five routes: colour, dash (butt caps), offset in px (+ = left of the direction of travel).
@@ -412,8 +415,8 @@ LABEL_FORMS = {
     "Ganaria prōm.": "Ganaria\nprōmunturium",        # "Ganariam prōmunturium"
     "Zanāga fl.": "Zanāga",                            # "Gambea et Zanāga"
     "Gambea fl.": "Gambea",
-    "Zaire fl.": "Zaires",                             # L1.19 "Zaires ab incolīs dīcitur"
-    "Bonæ Speī prōm.": "Bonæ speī\nprōmunturium",     # "Bonæ speī prōmunturium"
+    "Zaire fl.": "Zairēs",                             # L1.19 "Zairēs ab incolīs dīcitur"
+    "Bonæ Speī prōm.": "Bonæ Speī\nprōmunturium",     # "Bonæ Speī prōmunturium"
     "Aquātiō S. Blasiī": "Aquātiō\nSānctī Blasiī",    # "ad aquātiōnem, quæ dīcitur, Sānctī Blasiī"
     "Bonōrum signōrum fl.": "Bona signa",              # L1.58 "flūminī, Bona signa, nōmen impositum"
     "Tāprobana": "Ceilānum",                           # L1.46 "īnsula Ceilanum, quam ... Tāprobanam ōlim fuisse contendit"
@@ -453,13 +456,13 @@ ROUTE_NAMES = [
 ROUNDELS = [(0, (3.6, 5.6)), (6, (2.6, 1.2)), (1, (2.6, -5.0)), (2, (3.5, -24.0)), (3, (7.5, 63.0)), (4, (38.15, 5.0))]  # route index, near (lat, lon)
 
 # Manual label positions where the automatic placement reads poorly: label -> (dx, dy, anchor), from the mark.
-A4_POS = {"Īnsula\nsānctæ Crucis": (4.5, 13.5, "start"), "Ganaria\nprōmunturium": (7.0, 4.0, "start"), "Zaires": (-6.0, 4.0, "end"), "Caput Nōn": (7.0, 4.5, "start"), "Adenum": (-17.0, -11.5, "start"),
-          "Aquātiō\nSānctī Blasiī": (6.0, -27.0, "middle"), "Gambea": (7.5, 10.5, "start"), "Tertiæ": (-8.0, -9.0, "middle"), "Mombāza": (-7.0, 3.0, "end"), "Zanzibar": (-7.0, 6.0, "end"), "Quiloa": (-7.0, 5.5, "end"), "Mosambīcum": (-7.0, 4.5, "end"),
+A4_POS = {"Īnsula\nsānctæ Crucis": (4.5, 13.5, "start"), "Ganaria\nprōmunturium": (7.0, 4.0, "start"), "Zairēs": (-6.0, 4.0, "end"), "Caput Nōn": (7.0, 4.5, "start"), "Adenum": (-17.0, -11.5, "start"),
+          "Gambea": (7.0, 13.0, "start"), "Zanāga": (7.0, -5.0, "start"), "Tertiæ": (-8.0, -9.0, "middle"), "Mombāza": (-7.0, 3.0, "end"), "Zanzibar": (-7.0, 6.0, "end"), "Quiloa": (-7.0, 5.5, "end"), "Mosambīcum": (-7.0, 4.5, "end"),
           "Canāriæ": (-32.0, -3.0, "end"), "Hesperidēs": (-18.0, 2.0, "end"), "Ambasse": (6.0, 4.0, "start"), "Guardafu": (-4.0, 18.0, "end")}
 NO_DOT = {"Tertiæ", "Hesperidēs", "Canāriæ"}   # island groups: the islands are drawn, so no dot
 # Places whose label sits further off with a leader line: label -> (dx, dy, anchor)
-A4_LEADER = {"Melinde": (36.0, 4.5, "start"), "Bonæ speī\nprōmunturium": (-4.0, -66.0, "start")}   # A10: up on land, leaving room for Aquātiō   # A10: on land, clear of the approaches at sea
-A4_REGION_MOVE = {"ARABIA": (21.0, 47.0), "ÆGYPTUS": (25.4, 23.6), "PERSIS": (31.4, 65.0), "MARE INDICUM": (-31.0, 66.0), "ŌCEANUS ATLANTICUS": (-7.5, -15.0), "SINUS ARABICUS": (21.0, 38.9), "SINUS PERSICUS": (27.0, 51.6)}
+A4_LEADER = {"Melinde": (30.0, 4.5, "start"), "Bonæ Speī\nprōmunturium": (-61.0, -28.0, "end"), "Aquātiō\nSānctī Blasiī": (12.0, -46.0, "middle"), "Nātāle": (28.0, 9.0, "start"), "Viride caput": (18.0, 4.5, "start")}   # A10: up on land, leaving room for Aquātiō   # A10: on land, clear of the approaches at sea
+A4_REGION_MOVE = {"ARABIA": (21.0, 47.0), "ÆGYPTUS": (25.4, 23.6), "PERSIS": (29.9, 63.0), "MARE INDICUM": (-31.0, 66.0), "ŌCEANUS ATLANTICUS": (-7.5, -15.0), "SINUS ARABICUS": (21.0, 38.9), "SINUS PERSICUS": (27.0, 51.6)}
 REGION_ROT_A4 = {"SINUS ARABICUS": 56, "SINUS PERSICUS": 27}  # along each gulf (A3 had them across)
 REGION_SIZE = {"SINUS PERSICUS": (10, 1.2), "SINUS ARABICUS": (10, 1.5)}
 BIG_UP = {"Madagascar": 2.5}   # A11: Ceilānum at the size of the other places
@@ -480,9 +483,9 @@ def shear(P, back=False):
 
 
 BIG_POS = {"Ceilānum": (-5.0, 27.0)}  # big labels moved off their centre: (dx, dy)
-A4_POS_INSET = {"I": {"Olisīpō": (5.0, -5.0, "start"), "Ebora": (8.0, 5.0, "start"), "Hispalis": (7.0, 5.0, "start"),
-                      "Sacrum\nprōmunturium": (7.0, -23.0, "start"), "Septa": (6.0, 17.0, "middle")},
-                "II": {"Alexandrīa": (7.0, 10.0, "start"), "Suēzium": (10.0, -2.0, "start")}, "III": {"Panāne": (7.0, 7.0, "start")}}
+A4_POS_INSET = {"I": {"Olisīpō": (-17.0, -4.0, "end"), "Ebora": (8.0, 5.0, "start"), "Hispalis": (7.0, 5.0, "start"),
+                      "Sacrum\nprōmunturium": (12.0, -28.0, "start"), "Septa": (7.0, 12.0, "start"), "Tingis": (-10.0, 7.0, "end")},
+                "II": {"Hierosolyma": (0.0, 16.0, "middle"), "Alexandrīa": (6.0, 14.0, "start"), "Suēzium": (10.0, -2.0, "start")}, "III": {"Panāne": (7.0, 7.0, "start"), "Cālecūtum": (7.0, 3.0, "start")}}
 # Inset III: the routes that share the Malabar coast run in lanes: route -> (offset px, coast clearance px); thinner
 INSET_LANES = {"III": {2: (0.0, 4.5), 3: (0.0, 7.5), 5: (0.0, {"*": 9.0, 2: 3.0})}}  # A10: Cananor-Cālecūtum inshore
 INSET_ROUTE_W = {"III": 1.6}  # inset -> label -> (dx, dy, anchor)  # region label -> (lat, lon)
@@ -862,7 +865,7 @@ def chevrons(lines, grey, avoid, bounds, boxes=(), dots=(), notes=None):
             cand = sorted((j for j in range(1, len(P) - 1) if abs(s[j] - t) <= 60), key=lambda j: abs(s[j] - t))
             if i == 4:   # A11: none on the Red Sea stretch, which Covilhã sails both ways
                 cand = [j for j in cand if P[j][1] < MAIN.xy(29.0, 0)[1]]
-            if i == 6:   # none south of Zaires, which Cānus sails both ways
+            if i == 6:   # none south of Zairēs, which Cānus sails both ways
                 cand = [j for j in cand if P[j][1] < MAIN.xy(-5.0, 0)[1]]
             cand = [j for j in cand if P[j][2] not in LAND_LEGS.get(i, ())
                     and bounds[0] + 10 <= P[j][0] <= bounds[2] - 10 and bounds[1] + 10 <= P[j][1] <= bounds[3] - 10]
@@ -904,6 +907,8 @@ ITALIC_W = 0.50  # Gentium Book italic, measured on the rendered labels: mean 0.
 
 
 def est_w(text, size, caps=False, spacing=0.0):
+    if FONT_DIR:
+        return labels.width(text, size, FONT_DIR, not caps, spacing)
     n = max(len(t) for t in text.split("\n"))
     return n * size * (0.7 if caps else ITALIC_W) + n * spacing
 
@@ -1209,35 +1214,17 @@ def candidates(x, y, size, w, default, nl=1):
     return out
 
 
+INSET_LEADERS = set()    # names in the close-ups that have a line to their dot
+
+
+PINS = {"Bonæ Speī\nprōmunturium", "Aquātiō\nSānctī Blasiī", "Nātāle", "Olisīpō", "Sacrum\nprōmunturium"}             # names whose position in the tables is kept
+PANEL = {"coast": [], "frames": [], "lines": [], "arrows": []}     # the coastline and the close-ups' frames as drawn, for the placing
+
+
 def place_labels(space, items, lines, fixed):
-    """Greedy: each label takes the free candidate that crosses the fewest route samples.
-    items: [(name, x, y, size, text, default (dx, dy, anchor) or None)]. Returns {name: (tx, ty, anchor, leader)}."""
-    res = {}
-    for name, x, y, size, text, default in items:
-        w = est_w(text, size); nl = text.count("\n") + 1
-        if name in fixed:
-            dx, dy, a, lead = fixed[name]
-            res[name] = (x + dx, y + dy, a, lead)
-            space.add("place", name, [text_box(x + dx, y + dy, a, size, w, nl=nl)])
-            continue
-        best = None
-        for pref, tx, ty, a, lead in candidates(x, y, size, w, default, nl):
-            box = text_box(tx, ty, a, size, w, nl=nl)
-            if space.bounds and not inside(box, space.bounds):
-                continue
-            if space.hits([box]):
-                continue
-            score = line_hits(box, lines) * 6 + pref
-            if best is None or score < best[0]:
-                best = (score, tx, ty, a, lead, box)
-        if best is None:  # nothing free: keep the default and let the report say so
-            a = default[2] if default else "start"
-            tx, ty = (x + default[0], y + default[1]) if default else (x + 7, y + 5)
-            best = (0, tx, ty, a, False, text_box(tx, ty, a, size, w, nl=nl))
-        _, tx, ty, a, lead, box = best
-        res[name] = (tx, ty, a, lead)
-        space.add("place", name, [box])
-    return res
+    """The best set of positions (labels.py). items: [(name, x, y, size, text, _)]; returns {name: (tx, ty, anchor, with a line)}."""
+    PANEL["report"] = []
+    return labels.place(space, items, lines, fixed, PINS, PANEL["coast"], PANEL["frames"], PANEL["lines"], PANEL["arrows"], FONT_DIR, overlap, PANEL["report"])
 
 
 def default_pos(p):
@@ -1248,15 +1235,83 @@ def default_pos(p):
 text_nl = [0]
 
 
+AREAS = [("LŪSĪTĀNIA", 42.6, -17.6, 14, 4, 0, False, (40.6, -8.1)), ("CANĀRIÆ", 28.4, -23.0, 10.5, 0.8, 0, False, None), ("HESPERIDĒS", 15.8, -30.9, 10, 0.5, 0, False, None),
+         ("TERTIÆ", 40.6, -28.2, 10.5, 0.8, 0, False, None), ("MADAGASCAR", -19.9, 46.35, 9, 0.6, -71, False, None), ("CEILĀNUM", 4.3, 80.6, 10.5, 0.8, 0, False, None),
+         ("SINUS\nARABICUS", 19.6, 30.6, 10.5, 1.2, 0, True, (20.6, 37.9)), ("SINUS\nPERSICUS", 29.6, 43.4, 10.5, 1.2, 0, True, (28.0, 49.9))]
+# AREAS: names of islands, groups and gulfs, in capitals and without a dot: (text, lat, lon of its middle, size, spacing, rotation, italic, (lat, lon) a line runs to or None)
+AREAS_INSET = {}    # the same, in the close-ups: number -> list
+AREA_NAMES = {"Canāriæ", "Hesperidēs", "Tertiæ", "Madagascar", "Ceilānum"}  # the places named so: they get no dot and no label of their own
+SHOWN = {}          # a close-up's number -> the number shown
+RING = set()        # places whose dot has a white ring, to stand out from the routes
+FINE = []           # the finer coast for the close-ups; empty: the main map's
+
+
+def spaced(text, size):
+    """Spaced capitals with Æ drawn nearer to the letter before it, since its slope leaves a gap there."""
+    t = escape(text)
+    return t[0] + t[1:].replace("Æ", f'<tspan dx="{-0.17 * size:.1f}">Æ</tspan>')
+
+
+def crop(rings, ins, margin):
+    """The rings cut to a close-up and a margin round it; the cut edges fall outside its frame."""
+    out = []
+    for ring in rings:
+        P = [tuple(q[:2]) for q in ring]
+        for k, lim, sign in ((0, ins["lon0"] - margin, 1), (0, ins["lon1"] + margin, -1), (1, ins["lat0"] - margin, 1), (1, ins["lat1"] + margin, -1)):
+            Q = []
+            for a, b in zip(P, P[1:] + P[:1]):
+                ia, ib = (a[k] - lim) * sign >= 0, (b[k] - lim) * sign >= 0
+                if ia:
+                    Q.append(a)
+                if ia != ib:
+                    t = (lim - a[k]) / (b[k] - a[k]); Q.append((a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])))
+            P = Q
+        if len(P) > 2:
+            out.append(P + P[:1])
+    return out
+
+
+def draw_areas(st, lid, v, areas, space=None):
+    """The names of AREAS, with a halo like the places' and a line to what they name where it is given."""
+    ink, col, font = st["ink"], st["region_col"], st["font"]; marks, texts = [], []
+    for text, lat, lon, size, sp, rot, italic, to in areas:
+        x, y = v.xy(lat, lon); rows = text.split("\n"); step = LEAD * size; w = max(est_w(t, size, caps=True, spacing=sp) for t in rows)
+        y0 = y + 0.33 * size - step * (len(rows) - 1) / 2
+        if space:
+            space.add("region", text, [text_box(x, y0, "middle", size, w, rot, nl=len(rows))])
+        body = "".join(f'<tspan x="{x:.1f}" dy="{step if k else 0:.1f}">{spaced(t, size)}</tspan>' for k, t in enumerate(rows))
+        turn = f' transform="rotate({rot} {x:.1f} {y:.1f})"' if rot else ""
+        texts.append(f'<text x="{x:.1f}" y="{y0:.1f}" text-anchor="middle" font-size="{size}" letter-spacing="{sp}"{turn}{" font-style=" + chr(34) + "italic" + chr(34) if italic else ""}>{body}</text>')
+        if to:
+            tx, ty = v.xy(*to); marks.append(line_to_box(tx, ty, x - w / 2, y - step * len(rows) / 2, x + w / 2, y + step * len(rows) / 2, ink, 0.0))
+    g = lambda c, extra="": f'<g font-family="{font}" fill="{c}" stroke="{c}" stroke-width="{st["halo"]}" stroke-linejoin="round"{extra}>' + "".join(texts) + "</g>"
+    return "\n".join(marks + [g(st["paper"]), g(st["land"], f' clip-path="url(#{lid}-clip)"'), f'<g font-family="{font}" fill="{col}">' + "".join(texts) + "</g>"])
+
+
+def area_lines(v, areas):
+    """The lines drawn from the names of AREAS, roughly: the places' names keep off them."""
+    out = []
+    for text, lat, lon, size, sp, _, _, to in areas:
+        if to:
+            (x, y), (tx, ty) = v.xy(lat, lon), v.xy(*to); w = max(est_w(t, size, caps=True, spacing=sp) for t in text.split("\n")) / 2 + 3
+            f = min(1, w / abs(tx - x)) if tx != x else 0; out.append(((x + (tx - x) * f, y + (ty - y) * f), (tx, ty)))
+    return out
+
+
+def line_to_box(x, y, x0, y0, x1, y1, ink, gap=4.6):
+    """A thin line from a mark towards the middle of a label's box, ending just short of it."""
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2; dx, dy = cx - x, cy - y; d = math.hypot(dx, dy) or 1
+    f = max(min((x0 - x) / dx, (x1 - x) / dx) if dx else 0, min((y0 - y) / dy, (y1 - y) / dy) if dy else 0)   # where the line enters the box
+    end = max(d * f - 3.0, 0)
+    if end <= gap + 5:      # a line so short is only a speck
+        return ""
+    return f'<line x1="{x + dx * gap / d:.1f}" y1="{y + dy * gap / d:.1f}" x2="{x + dx * end / d:.1f}" y2="{y + dy * end / d:.1f}" stroke="{ink}" stroke-width="0.7"/>'
+
+
 def leader(x, y, tx, ty, a, size, w, ink, nl=1):
-    text_nl[0] = nl - 1
-    # from the mark's edge to the nearest point of the text box
+    """The line from a mark to its label: it aims at the label's middle."""
     x0 = tx if a == "start" else (tx - w if a == "end" else tx - w / 2)
-    bx = min(max(x, x0), x0 + w); by = min(max(y, ty - 0.75 * size), ty + 0.2 * size + LEAD * size * text_nl[0])
-    d = math.hypot(bx - x, by - y) or 1
-    sx, sy = x + (bx - x) * 4 / d, y + (by - y) * 4 / d
-    ex, ey = bx - (bx - x) * 2 / d, by - (by - y) * 2 / d
-    return f'<line x1="{sx:.1f}" y1="{sy:.1f}" x2="{ex:.1f}" y2="{ey:.1f}" stroke="{ink}" stroke-width="0.7"/>'
+    return line_to_box(x, y, x0, ty - 0.68 * size, x0 + w, ty + 0.12 * size + LEAD * size * (nl - 1), ink)
 
 
 def text_el(x, y, a, size, text, ink, font, italic=True, extra=""):
@@ -1364,16 +1419,16 @@ def label_layers(st, lid, labels, font, size_bold):
 
 # What belongs to this map alone; map_L2.py sets its own.
 GRAT_LONS = range(-30, 95, 10)
-SEA_LABELS = (("ŌCEANUS", -12.0, -14.5), ("ATLANTICUS", -15.0, -14.5), ("ŌCEANUS ", 20.4, 64.6), ("ARABICUS", 17.9, 64.6))
+SEA_LABELS = (("ŌCEANUS", -12.0, -14.5), ("ATLANTICUS", -15.0, -14.5), ("ŌCEANUS ", 19.3, 65.6), ("ARABICUS", 16.8, 65.6))
 CART_TEXT = ("Liber Prīmus", "Lūsītānōrum nāvigātiōnēs", "ā Septā captā ad Gammæ reditum")
-INLAND = ("Zaires", "Ambasse", 6)   # a short overland stretch between two marks, and its route
+INLAND = ("Zairēs", "Ambasse", 6)   # a short overland stretch between two marks, and its route
 CLOSE = {6: 6.4}   # routes kept further off the coast than COAST_C
 CHEV_INSETS = {"III"}   # insets with direction chevrons
 INSET_NUMS = "I–III"
 LUS_END = (40.55, -7.9)   # where the leader from Lūsītānia ends
 INDEX_Y, INDEX_COLS = 354.0, (0, 288, 620, 842)   # the index of places on the facing page
 OVERLAND = 4   # the route whose overland legs have their own line in the key
-CALLS = {0: ["Zaires"], 6: ["Zaires"], 2: ["Aquātiō\nSānctī Blasiī", "Bona signa", "Mosambīcum", "Mombāza", "Melinde"],
+CALLS = {0: ["Zairēs"], 6: ["Zairēs"], 2: ["Aquātiō\nSānctī Blasiī", "Bona signa", "Mosambīcum", "Mombāza", "Melinde"],
          3: ["Melinde", "Zanzibar", "Mosambīcum", "Aquātiō\nSānctī Blasiī"], 5: ["Sofāla"]}
 
 
@@ -1465,7 +1520,9 @@ def build_a4(rings, pls, texture=False, route_names="path", grey=False, report=N
             continue
         if p["label"] in NO_DOT:
             continue
-        r = 2.0 if p["label"] in in_inset else 3.2
+        if p["label"] in in_inset or p["label"] in AREA_NAMES:
+            continue
+        r = 3.2
         space.add("mark", p["label"], mark_poly(x, y, r))
     # tropic labels: at the map's left inner edge, as in A4-A6; the routes keep clear of them
     trop = []
@@ -1526,10 +1583,11 @@ def build_a4(rings, pls, texture=False, route_names="path", grey=False, report=N
             p = min(lines[i], key=lambda q: (q[0] - tx_) ** 2 + (q[1] - ty_) ** 2)
             space.add("route", f"roundel {ROUTE_NO[i]}", [rect(p[0] - 10, p[1] - 10, p[0] + 10, p[1] + 10)])
             rn_out.append((i, p, None))
+    draw_areas(st, "land", MAIN, AREAS, space)      # drawn later; here only to keep the numerals and the places' names off them
     # inset numerals on the main map
     for ins in INSETS:
         ax0, ay0, ax1, ay1 = ins["area"]
-        nw = est_w(ins["num"], 15, caps=True)
+        nw = est_w(SHOWN.get(ins["num"], ins["num"]), 15, caps=True)
         for nx, ny, na in ((ax0 - 8, ay0 - 5, "end"), (ax1 + 8, ay0 - 5, "start"), (ax0 - 8, ay1 + 17, "end"), (ax1 + 8, ay1 + 17, "start"),
                            (ax0 + 4, ay0 - 7, "start"), (ax0 + 4, ay1 + 19, "start")):
             box = text_box(nx, ny, na, 15, nw)
@@ -1542,7 +1600,7 @@ def build_a4(rings, pls, texture=False, route_names="path", grey=False, report=N
     # place labels
     items = []
     for p in pls:
-        if p["label"] in in_inset:
+        if p["label"] in in_inset or p["label"] in AREA_NAMES:
             continue
         x, y = MAIN.xy(float(p["lat"]), float(p["lon"]))
         text = p["label"]
@@ -1560,7 +1618,10 @@ def build_a4(rings, pls, texture=False, route_names="path", grey=False, report=N
         rep["first"] = s0.check()
     fixed = {k: (v[0], v[1], v[2], False) for k, v in A4_POS.items()}
     fixed.update({k: (v[0], v[1], v[2], True) for k, v in A4_LEADER.items()})
+    PANEL["coast"] = labels.segments(land_main); PANEL["lines"] = area_lines(MAIN, AREAS); PANEL["arrows"] = []      # here the arrows are drawn afterwards, clear of the names
+    PANEL["frames"] = [s for ins in INSETS for (a, b, c, d) in [ins["area"]] for s in (((a, b), (c, b)), ((c, b), (c, d)), ((c, d), (a, d)), ((a, d), (a, b)))]
     pos = place_labels(space, items, list(lines.values()), fixed)
+    rep["LABELS main"] = PANEL["report"]
     rep["main"] = space.check()
     under = []
     for ins in INSETS:
@@ -1580,7 +1641,7 @@ def build_a4(rings, pls, texture=False, route_names="path", grey=False, report=N
         sea = lab.startswith(("ŌCEANUS", "ATLANTICUS", "MARE", "SINUS", "ARABICUS"))
         if sea:
             tr = f' transform="{shear([(x - 1, y), (x, y), (x + 1, y)])}"'
-        o.append(f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="middle" font-size="{rs}" letter-spacing="{sp}" fill="{st["region_col"]}" font-family="{font}" font-style="{"italic" if sea else "normal"}" opacity="0.85"{tr}>{lab}</text>')
+        o.append(f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="middle" font-size="{rs}" letter-spacing="{sp}" fill="{st["region_col"]}" font-family="{font}" font-style="{"italic" if sea else "normal"}" opacity="0.85"{tr}>{spaced(lab, rs)}</text>')
     for lab, x, y, rs, sp, rot in reg_labels:
         if lab == "LŪSĪTĀNIA":   # A11: a leader onto Portuguese soil, so the name does not read as the sea's
             ex, ey = MAIN.xy(*LUS_END); hw = est_w(lab, rs, caps=True, spacing=sp) / 2
@@ -1615,17 +1676,21 @@ def build_a4(rings, pls, texture=False, route_names="path", grey=False, report=N
         nx, ny, na, nb = ins["numpos"]
         bx0, by0 = min(q[0] for q in nb), min(q[1] for q in nb); bx1, by1 = max(q[0] for q in nb), max(q[1] for q in nb)
         o.append(f'<rect x="{bx0:.1f}" y="{by0:.1f}" width="{bx1 - bx0:.1f}" height="{by1 - by0:.1f}" fill="{paper}" stroke="{ink}" stroke-width="0.6"/>'
-                 f'<text x="{(bx0 + bx1) / 2:.1f}" y="{ny:.1f}" text-anchor="middle" font-size="15" font-family="{font}" fill="{ink}">{ins["num"]}</text>')
+                 f'<text x="{(bx0 + bx1) / 2:.1f}" y="{ny:.1f}" text-anchor="middle" font-size="15" font-family="{font}" fill="{ink}">{SHOWN.get(ins["num"], ins["num"])}</text>')
     # marks: one kind; hollow when inferred
     labs = []
     for p in pls:
         x, y = MAIN.xy(float(p["lat"]), float(p["lon"]))
         inf = p["inferred"] == "1"
+        if p["label"] in in_inset or p["label"] in AREA_NAMES:      # a close-up's places stand only there
+            continue
         if p["label"] in ("Madagascar", "Ceilānum"):
             bx, by_ = BIG_POS.get(p["label"], (0, 0))
             labs.append((x + bx, y + by_, "middle", size + BIG_UP.get(p["label"], 0), p["label"], True, ink))
             continue
-        r = 1.7 if p["label"] in in_inset else 2.9
+        r = 2.9
+        if p["label"] in RING:
+            o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{paper}"/>')
         if p["label"] not in NO_DOT:
             o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{paper if inf else ink}" stroke="{ink}" stroke-width="1"/>')
         if p["label"] in pos:
@@ -1634,6 +1699,7 @@ def build_a4(rings, pls, texture=False, route_names="path", grey=False, report=N
             if lead:
                 o.append(leader(x, y, tx, ty, a, size, est_w(text, size), ink, text.count("\n") + 1))
             labs.append((tx, ty, a, size, text, True, ink))
+    o.append(draw_areas(st, "land", MAIN, AREAS))
     o.append(label_layers(st, "land", labs, font, True))
     o.append('</g>')
 
@@ -1648,7 +1714,7 @@ def build_a4(rings, pls, texture=False, route_names="path", grey=False, report=N
     b1, b2, b3 = CART["base"]
     o.append(f'<text x="{mx:.1f}" y="{cy0 + b1:.1f}" font-size="23" letter-spacing="0.5">{CART_TEXT[0]}</text>')
     o.append(f'<text x="{mx:.1f}" y="{cy0 + b2:.1f}" font-size="15.5" font-style="italic">{CART_TEXT[1]}</text>')
-    o.append(f'<text x="{mx:.1f}" y="{cy0 + b3:.1f}" font-size="14.5" font-style="italic">{CART_TEXT[2]}</text>')
+    o.append(f'<text x="{mx:.1f}" y="{cy0 + b3:.1f}" font-size="{min(14.5, 14.5 * (cw - 24) / est_w(CART_TEXT[2], 14.5)):.1f}" font-style="italic">{CART_TEXT[2]}</text>')
     o.append('</g>')
 
     x0, y0 = 8, 8; TW, TH = M + W + 18 - x0, M + H + 18 - y0
@@ -1660,6 +1726,9 @@ def build_a4(rings, pls, texture=False, route_names="path", grey=False, report=N
 
 def draw_inset(ins, rings, pls, st, texture, grey, o_defs, rep):
     ink, paper, font = st["ink"], st["paper"], st["font"]
+    coarse = rings       # the routes keep clear of this coast: the finer one's islets would bend them
+    if FINE:
+        rings = crop(FINE, ins, 60 / ins["s"])
     x0, y0, x1, y1 = ins["box"]
     v = View(ins["lon0"], ins["lat1"], ins["s"], x0, y0, x1 - x0, y1 - y0)
     num = ins["num"]; lid = f"land{num}"
@@ -1671,14 +1740,15 @@ def draw_inset(ins, rings, pls, st, texture, grey, o_defs, rep):
     o.append(f'<rect x="{x0 - 5:.1f}" y="{y0 - 5:.1f}" width="{x1 - x0 + 10:.1f}" height="{y1 - y0 + 10:.1f}" fill="{paper}" stroke="{ink}" stroke-width="1.3"/>')
     o.append(f'<g clip-path="url(#clip{num})">')
     o.append(f'<rect x="{x0:.1f}" y="{y0:.1f}" width="{x1 - x0:.1f}" height="{y1 - y0:.1f}" fill="{paper}"/>')
-    o.append(sea_and_land(st, lid, v, [(6, 0.10), (3, 0.20), (1.2, 0.40)], f"encl{num}", texture, 1.1))
+    o.append(sea_and_land(st, lid, v, st["waterlines"], f"encl{num}", texture, 1.1))
     lanes = INSET_LANES.get(num, {})
     lines = {i: offset(sample_route(r[4], v, 30), lanes.get(i, (A4_ROUTES[i][2],))[0]) for i, r in enumerate(ROUTES)}
-    cidx = CoastIndex(rings, v, ins["lon0"] - 2, ins["lon1"] + 2, ins["lat0"] - 2, ins["lat1"] + 2)
+    cidx = CoastIndex(coarse, v, ins["lon0"] - 2, ins["lon1"] + 2, ins["lat0"] - 2, ins["lat1"] + 2)
     for i in lines:
         lines[i] = clear_coast(lines[i], cidx, lanes.get(i, (0, COAST_C_INSET))[1], ports_of(ROUTES[i][4], v, cidx), LAND_LEGS.get(i, frozenset()))
     rep[f"inset {num}: route samples too near a coast"] = [f"{ROUTES[i][0]}: {coast_report(lines[i], cidx, COAST_C_INSET, ports_of(ROUTES[i][4], v, cidx), LAND_LEGS.get(i, frozenset()), (x0, y0, x1, y1))}" for i in lines]
     o.append(draw_routes(lines, "#000" if grey else None, INSET_ROUTE_W.get(num)))
+    PANEL["arrows"] = []
     if num in CHEV_INSETS:   # A10: direction chevrons, only here, where Covillānius doubles back
         for i, P in lines.items():
             col = "#000" if grey else A4_ROUTES[i][0]; acc = 0.0; nxt = 24.0
@@ -1689,7 +1759,7 @@ def draw_inset(ins, rings, pls, st, texture, grey, o_defs, rep):
                 x, y = P[j][0], P[j][1]
                 if not (x0 + 12 < x < x1 - 12 and y0 + 12 < y < y1 - 12) or P[j][2] in LAND_LEGS.get(i, ()):
                     continue
-                nxt = acc + 62.0
+                nxt = acc + 62.0; PANEL["arrows"].append((x, y))
                 ux, uy = P[j + 1][0] - P[j - 1][0], P[j + 1][1] - P[j - 1][1]; n_ = math.hypot(ux, uy) or 1
                 ux, uy = ux / n_, uy / n_
                 o.append(f'<path d="M{x - 3 * ux + 3.2 * uy:.1f},{y - 3 * uy - 3.2 * ux:.1f}L{x + 2 * ux:.1f},{y + 2 * uy:.1f}L{x - 3 * ux - 3.2 * uy:.1f},{y - 3 * uy + 3.2 * ux:.1f}" fill="none" stroke="{col}" stroke-width="1.4" stroke-linejoin="miter"/>')
@@ -1709,25 +1779,30 @@ def draw_inset(ins, rings, pls, st, texture, grey, o_defs, rep):
         if not (ins["lon0"] <= lon <= ins["lon1"] and ins["lat0"] <= lat <= ins["lat1"]):
             continue
         x, y = v.xy(lat, lon)
-        if p["label"] in NO_DOT:
+        if p["label"] in NO_DOT or p["label"] in AREA_NAMES:
             continue
-        marks.append((x, y, p["inferred"] == "1"))
+        marks.append((x, y, p["inferred"] == "1", p["label"] in RING))
         space.add("mark", p["label"], mark_poly(x, y))
         if p["label"] in ins["places"]:
             items.append((p["label"], x, y, size, p["label"], None))
-    fixed = {k: (v_[0], v_[1], v_[2], False) for k, v_ in A4_POS_INSET[num].items()}
+    fixed = {k: (v_[0], v_[1], v_[2], k in INSET_LEADERS) for k, v_ in A4_POS_INSET.get(num, {}).items()}
+    PANEL["coast"] = labels.segments(d); PANEL["frames"] = []; PANEL["lines"] = area_lines(v, AREAS_INSET.get(num, []))
     pos = place_labels(space, items, list(lines.values()), fixed)
+    rep[f"LABELS {num}"] = PANEL["report"]
     rep[f"inset {num}"] = space.check()
     labs = []
     for lab, x, y, rs, sp in reg_in:
-        o.append(f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="middle" font-size="{rs}" letter-spacing="{sp}" fill="{st["region_col"]}" font-family="{font}" opacity="0.85">{lab}</text>')
-    for x, y, inf in marks:
+        o.append(f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="middle" font-size="{rs}" letter-spacing="{sp}" fill="{st["region_col"]}" font-family="{font}" opacity="0.85">{spaced(lab, rs)}</text>')
+    for x, y, inf, ring in marks:
+        if ring:
+            o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{paper}"/>')
         o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.9" fill="{paper if inf else ink}" stroke="{ink}" stroke-width="1"/>')
     for name, x, y, sz, text, _ in items:
         tx, ty, a, lead = pos[name]
         if lead:
             o.append(leader(x, y, tx, ty, a, sz, est_w(text, sz), ink, text.count("\n") + 1))
         labs.append((tx, ty, a, sz, text, True, ink))
+    o.append(draw_areas(st, lid, v, AREAS_INSET.get(num, [])))
     o.append(label_layers(st, lid, labs, font, True))
     # degree ticks on the inner frame
     for lon in range(math.ceil(ins["lon0"]), math.floor(ins["lon1"]) + 1):
@@ -1739,7 +1814,7 @@ def draw_inset(ins, rings, pls, st, texture, grey, o_defs, rep):
     o.append('</g>')
     o.append(f'<rect x="{x0:.1f}" y="{y0:.1f}" width="{x1 - x0:.1f}" height="{y1 - y0:.1f}" fill="none" stroke="{ink}" stroke-width="0.6"/>')
     o.append(f'<rect x="{x0:.1f}" y="{y0:.1f}" width="30" height="24" fill="{paper}" stroke="{ink}" stroke-width="0.6"/>')
-    o.append(f'<text x="{x0 + 15:.1f}" y="{y0 + 17:.1f}" text-anchor="middle" font-size="15" font-family="{font}" fill="{ink}">{num}</text>')
+    o.append(f'<text x="{x0 + 15:.1f}" y="{y0 + 17:.1f}" text-anchor="middle" font-size="15" font-family="{font}" fill="{ink}">{SHOWN.get(num, num)}</text>')
     return "\n".join(o)
 
 
@@ -1919,6 +1994,8 @@ if __name__ == "__main__":
     LAND_LEGS[4] = set(range(a, a + len(egypt) - 1))   # Alexandrīa → Memphis → Suēzium → Tōrum, overland
     print("Red Sea arc:", [(round(la, 1), round(lo, 2)) for la, lo in arc], "name line:", GULFS["SINUS ARABICUS"])
     CURVED = []   # A10: no bows; every sea leg is the Catmull-Rom curve through its ports
+    GULFS.clear()      # named beside them, with a line: AREAS
+    FINE.extend(r for r in raw_rings(pathlib.Path(sys.argv[1]).with_name("ne_10m_land.geojson")) if max(p[1] for p in r) > -40)
     pls = [dict(p, label=LABEL_FORMS.get(p["label"], p["label"])) for p in pls]
     with open(f"{out}/L1-map.tsv", "w", encoding="utf-8", newline="\n") as f:      # the key as text, for the EPUB
         f.write("kind\tkey\tname\tnote\n")

@@ -14,7 +14,7 @@ m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
 
 # the frame: Brazil in, the same width on paper
 WIDTH = m.W
-m.LON0, m.LON1, m.LAT0, m.LAT1 = -60.0, 92.0, -46.0, 50.0
+m.LON0, m.LON1, m.LAT0, m.LAT1 = -60.0, 92.0, -48.0, 56.5
 m.S = WIDTH / (m.LON1 - m.LON0); m.H = (m.LAT1 - m.LAT0) * m.S
 m.MAIN = m.View(m.LON0, m.LAT1, m.S, m.M, m.M, m.W, m.H)
 m.GRAT_LONS = range(-50, 95, 10)
@@ -45,7 +45,7 @@ m.VOYAGES = [(0, "Caprālis, iter", "1500"), (1, "Caprālis, reditus", "1501"), 
 m.ROUNDELS = [(0, (-30, -20)), (1, (-10, -4)), (2, (-26.5, -17)), (3, (-20, -26)), (4, (14.2, 65.5))]
 m.LAND_LEGS = {}; m.INLAND = None; m.CLOSE = {}; m.END_BAR = {0, 1, 2, 3, 4}
 m.CALLS = {0: ["Prīmæ\nīnsulæ", "Mosambīcum", "Quiloa", "Melinde"], 2: ["Conceptiōnis\nīnsula", "Melinde", "Sānctæ Helenæ\nīnsula"], 3: ["Quiloa", "Mosambīcum"]}
-m.LABEL_FORMS = {"Bonæ speī prōmunturium": "Bonæ speī\nprōmunturium", "Conceptiōnis īnsula": "Conceptiōnis\nīnsula", "Sānctæ Helenæ īnsula": "Sānctæ Helenæ\nīnsula",
+m.LABEL_FORMS = {"Bonæ Speī prōmunturium": "Bonæ Speī\nprōmunturium", "Conceptiōnis īnsula": "Conceptiōnis\nīnsula", "Sānctæ Helenæ īnsula": "Sānctæ Helenæ\nīnsula",
                  "Cūria mūria īnsula": "Cūria mūria\nīnsula", "Arōmata prōmunturium": "Arōmata\nprōmunturium", "Prīmæ īnsulæ": "Prīmæ\nīnsulæ"}
 m.INSETS = [
     dict(num="I", lon0=72.0, lon1=78.6, lat0=7.8, lat1=15.6, s=52.0, at=(0, 0), numside=1,
@@ -59,15 +59,17 @@ m.INSET_LANES = {"I": {0: (0.0, 4.5), 1: (0.0, 6.0), 2: (0.0, 9.0), 3: (0.0, 13.
 m.INSET_ROUTE_W = {"I": 1.6, "II": 1.6}
 m.A4_POS_INSET = {"I": {"Pandarāna": (8.0, -2.0, "start"), "Cālecūtum": (8.0, 5.0, "start"), "Tanor": (8.0, 4.0, "start"), "Panāne": (8.0, 8.0, "start")},
                   "II": {"Prīmæ\nīnsulæ": (-8.0, -15.0, "end"), "Mombāza": (-10.0, 7.0, "end"), "Zanzibar": (-15.0, 5.0, "end")}}
-m.A4_POS = {"Socotora": (7.0, 5.5, "start"), "Cūria mūria\nīnsula": (8.0, -9.0, "start"), "Arōmata\nprōmunturium": (-10.0, 17.0, "end"), "Sānctæ Helenæ\nīnsula": (-7.0, 13.0, "end")}; m.A4_LEADER = {"Hesperidēs": (59.0, 4.5, "start"), "Bonæ speī\nprōmunturium": (-1.0, -40.0, "start")}; m.NO_DOT = {"Hesperidēs"}; m.BIG_POS = {}
+m.PINS = {"Visēnsis urbs", "Bonæ Speī\nprōmunturium", "Cūria mūria\nīnsula", "Arōmata\nprōmunturium"}
+m.A4_POS = {"Visēnsis urbs": (7.0, 1.0, "start"), "Socotora": (7.0, 5.5, "start"), "Cūria mūria\nīnsula": (8.0, -7.0, "start"), "Sānctæ Helenæ\nīnsula": (-7.0, 13.0, "end")}; m.A4_LEADER = {"Bonæ Speī\nprōmunturium": (22.0, -36.0, "middle"), "Arōmata\nprōmunturium": (-30.0, 31.0, "end")}; m.NO_DOT = set(); m.BIG_POS = {}
+m.AREA_NAMES = {"Hesperidēs"}
+m.AREAS = [("LŪSĪTĀNIA", 43.4, -20.8, 13, 3, 0, False, (40.6, -8.1)), ("HESPERIDĒS", 19.3, -24.7, 9.5, 0.4, 0, False, None),
+           ("SINUS\nARABICUS", 18.6, 30.4, 10.5, 1.0, 0, True, (20.0, 38.2)), ("SINUS\nPERSICUS", 30.4, 43.0, 10.5, 1.0, 0, True, (28.0, 49.9))]
 m.REGIONS = [("ĀFRICA", 14.5, 13.0, 28, 12), ("ÆTHIOPIA", -12.9, 23.0, 15, 4), ("GUINĒA", 9.6, -4.0, 13, 3), ("BRASILIA", -9, -49, 17, 5), ("ARABIA", 25.0, 43.9, 13, 1.5),
-             ("INDIA", 25.3, 79.6, 15, 5), ("ÆGYPTUS", 26.6, 21.5, 12, 2), ("LŪSĪTĀNIA", 42.6, -20.0, 13, 3), ("PERSIS", 34.6, 58.5, 13, 4),
-             ("SINUS ARABICUS", 19, 39.5, 9, 2), ("SINUS PERSICUS", 26.5, 52, 9, 2)]
+             ("INDIA", 25.3, 79.6, 15, 5), ("ÆGYPTUS", 26.6, 21.5, 12, 2), ("PERSIS", 34.6, 58.5, 13, 4)]
 m.A4_REGION_MOVE = {}; m.REGION_ROT_A4 = {}; m.REGION_SIZE = {}
 m.SEA_LABELS = (("ŌCEANUS", 30.4, -45.0), ("ATLANTICUS", 26.8, -45.0))
 m.SEA_FIT = {"ŌCEANUS INDICUS": ((-13.0, 71.0), (-17.0, -10.0, 55.0, 84.0), (16,), (5,))}
-m.GULFS["SINUS ARABICUS"] = [(31.6, 26.4), (33.2, 22.6), (34.9, 19.0), (36.6, 15.6), (38.4, 12.0)]
-m.GULFS["SINUS PERSICUS"] = [(48.8, 34.6), (51.6, 32.9), (54.6, 31.3), (58.5, 30.4), (64.5, 29.6)]
+m.GULFS = {}
 m.LUS_END = (41.7, -8.2)
 m.CART_TOP = False
 m.CART_TEXT = ("Liber Secundus", "Lūsītānōrum nāvigātiōnēs", "ā Caprāle ad Sodrēum")
@@ -75,6 +77,7 @@ m.CART_TEXT = ("Liber Secundus", "Lūsītānōrum nāvigātiōnēs", "ā Caprāl
 
 if __name__ == "__main__":
     rings = m.raw_rings(sys.argv[1]); out = sys.argv[3]; m.FONT_DIR = sys.argv[4]
+    m.FINE = m.raw_rings(pathlib.Path(sys.argv[1]).with_name("ne_10m_land.geojson"))     # for the close-ups
     pls = [dict(p, label=m.LABEL_FORMS.get(p["label"], p["label"])) for p in m.places(sys.argv[2])]
     with open(f"{out}/L2-map.tsv", "w", encoding="utf-8", newline="\n") as f:      # the key as text, for the EPUB
         f.write("kind\tkey\tname\tnote\n")

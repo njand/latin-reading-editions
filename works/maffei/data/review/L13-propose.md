@@ -2,16 +2,16 @@
 
 `python -m pipeline propose maffei L13`, 2026-12-24. The draft is `text/draft/L13.xml`; the items are `L13-NN.md`.
 
-Draft checksum: `e0869ee7cbb4759c3fa37a055b61476ceaeaf2555a00a4b63c38d59b85dc965a` (propose refuses to overwrite a draft changed since; --force)
+Draft checksum: `5cdfe8c563c0f0966932882bc603b75d56ae5317acb407faeba4694ca5d6b9fa` (propose refuses to overwrite a draft changed since; --force)
 
 | | Words |
 |---|---:|
 | words | 9947 |
-| marked as the dictionaries' one form | 7577 |
+| marked as the dictionaries' one form | 7575 |
 | stem marked from Gaffiot against Wiktionary/Macronizer | 1 |
 | fixed forms (brief.md: final -i, usque, quandoquidem) | 55 |
 | homographs (a call each) | 0 |
-| decided (forms.tsv) | 2313 |
+| decided (forms.tsv) | 2315 |
 | no source marks | 0 |
 | roman numerals as printed | 1 |
 | respelled by an approved rule | 173 |

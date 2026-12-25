@@ -2,30 +2,30 @@
 
 `python -m pipeline propose maffei L14`, 2026-12-24. The draft is `text/draft/L14.xml`; the items are `L14-NN.md`.
 
-Draft checksum: `bb5dfe092d5380bd7228139bcef1b88b95f871f68a92653c09e7f73c44dc1e46` (propose refuses to overwrite a draft changed since; --force)
+Draft checksum: `0f528397464449866be282435052e07b77ed0bf8e1e7eafee0234d037e2c4e63` (propose refuses to overwrite a draft changed since; --force)
 
 | | Words |
 |---|---:|
 | words | 10047 |
-| marked as the dictionaries' one form | 7542 |
+| marked as the dictionaries' one form | 7537 |
 | stem marked from Gaffiot against Wiktionary/Macronizer | 4 |
 | fixed forms (brief.md: final -i, usque, quandoquidem) | 65 |
 | homographs (a call each) | 0 |
-| decided (forms.tsv) | 2252 |
-| no source marks | 183 |
+| decided (forms.tsv) | 2258 |
+| no source marks | 182 |
 | roman numerals as printed | 1 |
 | respelled by an approved rule | 206 |
 | respelled to Gaffiot's headword (check) | 41 |
 | respelled to the only known form one alternation away (check) | 19 |
 | taken as names (printed spelling kept but u/v, i/j, æ/œ) | 757 |
 | accents dropped | 104 |
-| stem marked by a work rule (data/rules/macrons.tsv) | 84 |
+| stem marked by a work rule (data/rules/macrons.tsv) | 94 |
 | small capitals lowered | 8 |
 
 ## Homographs by form (0 words)
 
 
-## Words no source marks (52 forms)
+## Words no source marks (51 forms)
 
 Each listed once, in the item of the section where it is first met; the stem is left unmarked (endings -ōrum/-ārum marked). Names among them go to the names list.
 
@@ -40,11 +40,11 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Riberium → Riberium (L14.2)
 - Nonnium → Nonnium (L14.2)
 - Malacensis → Malācēnsis (L14.2)
-- Viegæ → Viegæ (L14.2)
+- Viegæ → Viēgæ (L14.2)
 - Cocinum → Cocīnum (L14.2, 2×)
 - Castrius → Castrius (L14.2)
 - Gasparem → Gasparem (L14.3, 15×)
-- Berzeum → Berzeum (L14.3)
+- Berzeum → Berzēum (L14.3)
 - Armuziam → Armūziam (L14.3, 7×)
 - Somatram → Somatram (L14.4)
 - Camertem → Camertem (L14.9)
@@ -53,13 +53,12 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Firandum → Firandum (L14.15, 3×)
 - Cangoximæ → Cangoximæ (L14.15, 2×)
 - Amangutium → Amangutium (L14.16, 3×)
-- inaudissent → inaudissent (L14.21)
 - abstergit → abstergit (L14.23)
 - Gasparis → Gasparis (L14.25, 22×)
-- Mendozę → Mendozæ (L14.25)
+- Mendozę → Mendōzæ (L14.25)
 - Gaspar → Gaspar (L14.26, 47×)
 - colluuiemque → conluviemque (L14.26)
-- Mendoza → Mendoza (L14.28)
+- Mendoza → Mendōza (L14.28)
 - Mosambicum → Mosambīcum (L14.28, 2×)
 - Goæ → Gōæ (L14.30)
 - Mascatum → Mascatum (L14.31)
@@ -68,7 +67,7 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Gaspare → Gaspare (L14.47, 5×)
 - Armuziamque → Armūziamque (L14.51)
 - Mahometis → Mahomētis (L14.53, 2×)
-- Coranum → Coranum (L14.53, 4×)
+- Coranum → Corānum (L14.53, 4×)
 - Mahometicæ → Mahomēticæ (L14.53)
 - Mahometem → Mahomētem (L14.57)
 - Mahometica → Mahomētica (L14.59, 2×)
@@ -76,8 +75,8 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Mahometicam → Mahomēticam (L14.65)
 - dynastam → dynastam (L14.65)
 - Catharina → Catharīna (L14.66)
-- Remanacoris → Remanacoris (L14.73)
+- Remanacoris → Remanacōris (L14.73)
 - Narsingæ → Narsingæ (L14.74)
-- Remanacorem → Remanacorem (L14.74)
+- Remanacorem → Remanacōrem (L14.74)
 - Corream → Corrēam (L14.76)
 - Badagæ → Badagæ (L14.77)

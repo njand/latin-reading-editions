@@ -102,8 +102,8 @@ def division_xhtml(division, known):
     return xhtml(division.name, "\n".join(rows))
 
 
-def map_xhtml(division, found, known):
-    """The division's map and insets as images, its voyages and index of places as text."""
+def map_xhtml(found, known):
+    """A map and its close-ups as images, its voyages and index of places as text."""
     voyages, places = [], []
     for row in found["key"]:
         if row["kind"] == "voyage":
@@ -114,15 +114,15 @@ def map_xhtml(division, found, known):
             link = f'<a href="{known[row["key"]]}">{cited}</a>' if row["key"] in known else cited
             places.append(f'<tr><td>{link}</td><td><i>{escape(row["name"])}</i></td>'
                           f'<td>{escape(row["note"])}</td></tr>')
-    return xhtml(f"Tabula: {division.name}", f"""<h1>{escape(f"Tabula: {division.name}".upper())}</h1>
-<div class="map"><img src="{division.id}-map.png" alt="Tabula locōrum et nāvigātiōnum, {escape(division.name)}"/></div>
+    title = escape(f"Tabula: {found['title']}")
+    insets = "\n".join(f'<div class="map"><img src="{path.name}" alt="Partēs tabulæ amplius dēpictæ"/></div>'
+                       for path in found["insets"])
+    routes = f'<h2>Itinera adumbrāta</h2>\n<ul class="voyages">\n{chr(10).join(voyages)}\n</ul>\n' if voyages else ""
+    return xhtml(f"Tabula: {found['title']}", f"""<h1>{title.upper()}</h1>
+<div class="map"><img src="{found['map'].name}" alt="{title}"/></div>
 <h2>Partēs amplius dēpictæ</h2>
-<div class="map"><img src="{division.id}-insets.png" alt="Trēs partēs tabulæ amplius dēpictæ"/></div>
-<h2>Itinera adumbrāta</h2>
-<ul class="voyages">
-{chr(10).join(voyages)}
-</ul>
-<h2>Index locōrum</h2>
+{insets}
+{routes}<h2>Index locōrum</h2>
 <table>
 {chr(10).join(places)}
 </table>""")
@@ -155,10 +155,9 @@ def write(name, path, version, stamp):
     body = {"title.xhtml": ("Titulus", title_xhtml(work, divisions, version))}
     images = {}
     for d in divisions:
-        found = edition.map_files(name, d.id)
-        if found:
-            body[f"{d.id}-map.xhtml"] = (f"Tabula: {d.name}", map_xhtml(d, found, known))
-            images |= {f"{d.id}-map.png": found["map"], f"{d.id}-insets.png": found["insets"]}
+        for found in edition.maps(name, d.id):
+            body[f"{found['id']}-map.xhtml"] = (f"Tabula: {found['title']}", map_xhtml(found, known))
+            images |= {path.name: path for path in (found["map"], *found["insets"])}
         body[f"{d.id}.xhtml"] = (d.name, division_xhtml(d, known))
     body["colophon.xhtml"] = ("Dē hāc ēditiōne", colophon_xhtml(work, bool(images)))
     items = "\n".join(f'<li><a href="{f}">{escape(label)}</a></li>' for f, (label, _) in body.items())

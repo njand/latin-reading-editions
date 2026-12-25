@@ -1,23 +1,24 @@
-label	modern	lat	lon	first	kind	inferred	dx	dy
-Sīnæ	China	35	103	L6.1	region	0	8	4
-Japonia	Japan	36	138	L6.2	region	0	8	4
-Canton	Guangzhou (Canton)	23.13	113.26	L6.34	town	0	8	4
-Cantōnia	Guangdong	23.4	113.5	L6.34	region	1	8	4
-Meacum	Kyoto; and Honshu, which Maffei names from it	35.0116	135.7681	L12.58	town	0	8	4
-Ximum	Kyushu	33	131	L12.58	isles	1	8	4
-Xicocum	Shikoku	33.75	133.5	L12.58	isles	0	8	4
-Vosuquis	Usuki	33.1261	131.8053	L12.58	town	1	8	4
-Funajum	Funai, now Ōita	33.2333	131.6067	L12.58	town	0	8	4
-Bungum	Bungo Province	32.95	131.4	L12.58	region	0	8	4
-Tosa	Tosa Province	33.5	133.4	L12.58	region	0	8	4
-Liampum	Ningbo	29.8603	121.6245	L12.59	town	0	8	4
-Gotum	Gotō Islands	32.9	129.05	L12.59	isles	0	8	4
-Amacānum	Macau	22.19	113.54	L12.59	town	1	8	4
-Figenojama	Mount Fuji	35.3608	138.7275	L12.60	mountains	0	8	4
-Cangoxima	Kagoshima	31.5969	130.5572	L14.1	town	0	8	4
-Saxuma	Satsuma Province	31.8	130.4	L14.1	region	0	8	4
-Firandum	Hirado	33.3681	129.5536	L14.15	town	0	8	4
-Figēnse rēgnum	Hizen Province	33.2	130.0	L14.15	region	1	8	4
-Amangutium	Yamaguchi	34.1781	131.4739	L14.16	town	0	8	4
-Sanctiānum	Shangchuan Island	21.6653	112.7956	L15.55	isles	0	8	4
-Cinceus portus	Zhangzhou (Portuguese Chincheo)?	24.513	117.647	L15.56	town	1	8	4
+label	modern	lat	lon	first	kind	inferred	dx	dy	id	position
+Sīnæ	China	35	103	L5.37	region	0	8	4	cina	places.tsv
+Japonia	Japan	36	138	L6.2	region	0	8	4	japonia	places.tsv
+Canton	Guangzhou (Canton)	23.13	113.26	L6.34	town	0	8	4	canton	places.tsv
+Cantōnia	Guangdong	23.4	113.5	L6.34	region	1	8	4	cantonia	places.tsv
+Tamum	Tamão, an island in the Pearl River’s mouth	22.4128	113.8036	L6.46	isles	1	8	4	tamum	Nei Lingding, one of the islands proposed (places-coordinates.md, section 3)
+Meacum	Kyoto; and Honshu, which Maffei names from it	35.0116	135.7681	L12.58	town	0	8	4	meacum	https://en.wikipedia.org/wiki/Kyoto
+Ximum	Kyushu	33	131	L12.58	isles	1	8	4	ximum	https://en.wikipedia.org/wiki/Kyushu
+Xicocum	Shikoku	33.75	133.5	L12.58	isles	0	8	4	xicocum	https://en.wikipedia.org/wiki/Shikoku
+Vosuquis	Usuki	33.1261	131.8053	L12.58	town	1	8	4	vosuquis	https://en.wikipedia.org/wiki/Usuki
+Funajum	Funai, now Ōita	33.2333	131.6067	L12.58	town	0	8	4	funajum	https://en.wikipedia.org/wiki/%C5%8Cita_(city)
+Bungum	Bungo Province	33.1797	131.3861	L12.58	region	0	8	4	bungum	https://www.wikidata.org/wiki/Q864148
+Tosa	Tosa Province	33.6164	133.4008	L12.58	region	0	8	4	tosa	https://www.wikidata.org/wiki/Q857330
+Liampum	Ningbo	29.8603	121.6245	L12.59	town	0	8	4	liampum	https://en.wikipedia.org/wiki/Ningbo
+Gotum	Gotō Islands	32.9	129.05	L12.59	isles	0	8	4	gotum	https://en.wikipedia.org/wiki/Got%C5%8D_Islands
+Amacānum	Macau	22.19	113.54	L12.59	town	1	8	4	amacanum	https://en.wikipedia.org/wiki/Macau
+Figenojama	Mount Fuji	35.3608	138.7275	L12.60	mountains	0	8	4	figenojama	https://en.wikipedia.org/wiki/Mount_Fuji
+Cangoxima	Kagoshima	31.5969	130.5572	L14.1	town	0	8	4	cangoxima	https://en.wikipedia.org/wiki/Kagoshima
+Saxuma	Satsuma Province	31.7586	130.48	L14.1	region	0	8	4	saxuma	https://www.wikidata.org/wiki/Q667475
+Firandum	Hirado	33.3681	129.5536	L14.15	town	0	8	4	firandum	https://en.wikipedia.org/wiki/Hirado,_Nagasaki
+Figēnse rēgnum	Hizen Province	33.1614	129.9486	L14.15	region	1	8	4	figense	https://www.wikidata.org/wiki/Q906926
+Amangutium	Yamaguchi	34.1781	131.4739	L14.16	town	0	8	4	amangutium	https://en.wikipedia.org/wiki/Yamaguchi_(city)
+Sanctiānum	Shangchuan Island	21.6653	112.7956	L15.55	isles	0	8	4	sanctianum	https://en.wikipedia.org/wiki/Shangchuan_Island
+Cinceus portus	Zhangzhou (Portuguese Chincheo)?	24.513	117.647	L15.56	town	1	8	4	cinceum	https://en.wikipedia.org/wiki/Zhangzhou

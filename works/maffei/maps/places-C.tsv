@@ -7,7 +7,7 @@ Socotora	Socotra	12.51	53.92	L4.15	isles	0	8	4
 Armūzia	Hormuz Island	27.0675	56.46	L4.15	isles	0	8	4
 Calajātum	Qalhat	22.7	59.3667	L4.15	town	0	8	4
 Hierosolyma	Jerusalem	31.7789	35.2256	L4.28	town	0	8	4
-Adenum	Aden	12.8	45.0333	L5.38	town	0	8	4
+Adenum	Aden	12.8	45.0333	L5.3	town	0	8	4
 Camarānum	Kamaran	15.35	42.59	L5.40	isles	0	8	4
 Faucēs Erythrææ	Bab al-Mandab	12.5833	43.3333	L5.40	strait	1	8	4
 Mehum	Perim	12.66	43.42	L5.42	isles	1	8	4
@@ -26,7 +26,7 @@ Catīfa	Qatif	26.556	49.996	L8.36	town	0	8	4
 Curiātum	Qurayyat	23.32	58.908	L8.45	town	0	8	4
 Xoar	Sohar	24.342	56.7299	L8.45	town	0	8	4
 Mascatum	Muscat	23.5889	58.4083	L8.46	town	0	8	4
-Queixomen	Qeshm Island	26.7675	55.7725	L8.54	isles	0	8	4
+Queixomen	Qeshm Island	26.7675	55.7725	L8.53	isles	0	8	4
 Dofar	Dhofar	17.0064	54.1306	L8.102	town	0	8	4
 Dalaca	Dahlak Islands	15.8333	40.2	L8.102	isles	0	8	4
 Reixelum	Rishahr	28.8961	50.8319	L11.65	town	0	8	4
@@ -35,3 +35,9 @@ Elāna (Tōrum)	El Tor	28.2417	33.6222	L11.68	town	0	8	4
 Suāquenum (Aspis)	Suakin	19.1025	37.33	L11.68	town	0	8	4
 Baroa	Debarwa	15.1	38.8333	L11.70	town	0	8	4
 Ofala mōns	Wofla	12.5	39.3333	L11.78	mountains	1	8	4
+Alexandrīa	Alexandria	31.1975	29.8925	L7.3	town	0	8	4
+Memphis	Cairo	30.0444	31.2358	L16.61	town	0	8	4
+Monajānum	Manujan	27.4031	57.4917	L14.38	town	0	8	4
+Mogastān	Minab	27.135	57.0781	L16.7	town	1	8	4
+Bazora	Basra	30.515	47.81	L16.9	town	0	8	4
+Siagrum (Rosalgatum)	Ras al-Hadd	22.517	59.767	L16.11	cape	0	8	4

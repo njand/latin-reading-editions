@@ -1,15 +1,15 @@
 # Books 12–16: names, notes and places, one set for all five books (proposals)
 
 *Prepared 2026-12-24. Nothing here is applied.* The research, with its sources and evidence, is in the five pages `L12-names-notes.md` … `L16-names-notes.md` (book 16's as saved at 21:14, its notes reach 16.102). This page puts them together, settles what touches more than one book, and is **the one to decide on**.
-**In numbers:** 87 notes, 35 stems and 42 single forms (together 97 words marked), 2 words brought to one form, 84 new places and 33 forms added to 18 places that have a row.
+**In numbers:** 93 notes, 35 stems and 42 single forms (together 97 words marked), 2 words brought to one form, 84 new places and 33 forms added to 18 places that have a row.
 A script checked that every note's word stands in the draft, in that section and at that copy; that every new place's id is new and its row has 12 columns; and that its forms stand in the text as section 2 marks it (except the two of `cialis`, which wait for the separate correction to *Ciālēns-*). The set was **not** run through the pipeline.
 The identifications rest mostly on English and Portuguese Wikipedia, often only the openings of articles, read 2026-12-24; no chronicle was read.
 
-**Order.** Apply section 1 first. Section 2 then changes 7 of its words, which must change in `maffei.notes.tsv` too: `L13.3#1` *Pataniō* → *Patāniō*; `L14.3#1` *Berzeum* → *Berzēum*; `L14.25#1` *Mendozæ* → *Mendōzæ*; `L16.1#1` *Maduniō* → *Māduniō*; `L16.43#1` *Anchieta* → *Anchiēta*; `L16.46#1` *Tupinaquinīs* → *Tupinaquīnīs*; `L16.53#1` *Oviedus* → *Oviēdus*. So must *Bactiānum* (16.102) when it is corrected to *Baciānum*, if the draft does not have that yet.
+**Order.** Apply section 1 first. Section 2 then changes 7 of its words, which must change in `maffei.notes.tsv` too: `L13.3#1` *Pataniō* → *Patāniō*; `L14.3#1` *Berzeum* → *Berzēum*; `L14.25#1` *Mendozæ* → *Mendōzæ*; `L16.1#1` *Maduniō* → *Māduniō*; `L16.43#1` *Anchieta* → *Anchiēta*; `L16.46#1` *Tupinaquinīs* → *Tupinaquīnīs*; `L16.53#1` *Oviedus* → *Oviēdus*.
 
-## 1. The notes (87)
+## 1. The notes (98)
 
-19 in book 12, 6 in book 13, 14 in book 14, 16 in book 15, 32 in book 16. One note per person, at the first mention in the work, by the formulas of `L1-notes.md`; corrections of Maffei begin *Rēctē*. Changed from the five pages:
+23 in book 12, 7 in book 13, 15 in book 14, 17 in book 15, 36 in book 16. One note per person, at the first mention in the work, by the formulas of `L1-notes.md`; corrections of Maffei begin *Rēctē*. Changed from the five pages:
 - **Left out:** *Arabicīs* (13.72, the cannon in the Lisbon museum): the article ties that gun to the siege of 1538, Maffei's to 1546. Book 16's page itself withdrew *Caprālis* (16.36): see section 5.
 - **The notes you asked for:** *intergerīnōs* (13.58), *avelam* (14.18), *in prīmīs* (16.16, at the word *prīmīs*), *nūpserant* (16.74). The last two quote the other printings as they print, without macrons, like the note at 5.49. Venice 1589 and Antwerp 1605 were seen only in OCR for these.
 - **Wording:** *Sacerdōs Societātis Jēsū* in one form (12.11 had *ē Societāte*); *Ōtomo Sōrin* with its long vowels, like *Ōuchi*; *nōminātur* in both notes that tell namesakes apart; 12.18 now says what the count was; 15.64 gives the dates in the usual words.
@@ -29,6 +29,10 @@ The least certain, if you want to look at a few:
 
 If there are too many, the least needed are *Grāna* and *Laurentius* (16.43), *Eutychētis* (16.51), and *Leōnī* and *IV* (16.64).
 
+**Checked again** 2026-12-24 by two readers who had not drafted them: every note but six stood as written. Reworded: 12.11, 12.51 *Idalcānem*, 13.3, 14.38, 14.64, 16.1 *Parēa*. *Mendozæ* (14.25) is no longer uncertain: two histories of the Jesuits name John de Mendoza as captain of that ship. **New since the first list:** *Mealēs* (12.51), *Mascareniās* (13.5), *Laureriī* (15.52), *Caprālis* (16.36), *īnsulam* (16.81), *frātribus* (16.96), which answer 1, 5, 7 and 8 of section 5. Their sources: manuspillai.com/2019/12/23 (Mealēs); search extracts of S. Mendiratta's article in JSAH 2023 (Laurerius); pt.wikipedia, Fernão Álvares Cabral; an article on the wreck of the Conceição at revistas.ufpr.br (Peros Banhos, likely). The note at 16.96 rests on general knowledge.
+
+**Added after the second search** (you asked for it, 2026-12-24): *Supānōs* (12.37), *Sianī* (12.39), *Dodrā* (12.86), *Mattiacīs* (14.25), *Ciamajō* (16.89). Sources in sections 4 and 5.
+
 **Apply:** append to `data/decisions/maffei.notes.tsv`:
 ```
 L12.2#1	Michaēl	Lūsītānus sacerdōs, obiit 1546 vel 1547.
@@ -36,21 +40,26 @@ L12.2#1	Fernandō	Lūsītānus, nātus 1510, obiit post 1568.
 L12.3#1	Paravæ	Gēns Indiæ (hodiē Paravar).
 L12.10#1	Ignātius	Societātis Jēsū conditor, 1491–1556.
 L12.10#1	Paulus	Pontifex Maximus 1534–1549.
-L12.11#1	Mascareniæ	Lūsītānus, posteā Indiæ prōrēx, obiit 1555: alius ab eō, quī L9.1 nōminātur.
+L12.11#1	Mascareniæ	Lūsītānus, posteā Indiæ prōrēx, circā 1484–1555: alius ab eō, quī L9.1 nōminātur.
 L12.11#1	Simōnem	Lūsītānus sacerdōs, 1510–1579.
 L12.11#1	Xaverium	Sacerdōs Societātis Jēsū, 1506–1552.
 L12.18#1	Castaneriānus	Lūsītānus comes, António de Ataíde, 1500–1563.
 L12.33#1	Catharīnam	Lūsītāniæ rēgīna, 1507–1578.
 L12.34#1	Macoæ	Gēns Indiæ (hodiē Mukkuvar).
 L12.35#1	tyrannus	Cankili, Jaffna rēx ab annō 1519, obiit 1565.
-L12.51#1	Idalcānem	Ibrahim Adil Shah, Bijapur rēx 1534–1558.
+L12.37#1	Supānōs	Gēns Macazaris (Suppa).
+L12.39#1	Sianī	Rēgnum Macazaris (Siang).
+L12.51#1	Idalcānem	Ibrahim Adil Shah, Bijapur rēx 1534–1558: alius ab eō, quī L4.46 nōminātur.
+L12.51#1	Mealēs	Vulgō Miyan Ali, Idalcānis patruus, obiit 1567.
 L12.67#1	Nubunanga	Vulgō Oda Nobunaga, 1534–1582.
 L12.78#1	Amidam	Vulgō Amitabha, inter Buddhās numerātus.
 L12.78#1	Xacam	Id est Buddha.
 L12.85#1	Faxiba	Vulgō Toyotomi Hideyoshi, 1537–1598.
 L12.86#1	Castriō	Lūsītānus, Indiæ prætor, 1500–1548.
 L12.86#1	Crīminālem	Italus sacerdōs, 1520–1549.
-L13.3#1	Pataniō	Rēx gentis Pathan: fortasse Islam Shah Suri, 1545–1554.
+L12.86#1	Dodrā	Hodiē Ayutthaya.
+L13.3#1	Pataniō	Fortasse Islam Shah Suri, gentis Pathan rēx 1545–1554.
+L13.5#1	Mascareniās	Lūsītānus, Diēnsis arcis præfectus: alius ab eīs, quī L9.1 et L12.11 nōminantur.
 L13.8#1	Sepulvedæ	Lūsītānus nauarchus, obiit 1553.
 L13.58#1	intergerīnōs	Id est intergerīvōs: parietēs inter ædēs commūnēs.
 L13.85#1	Nonniō	Lūsītānus mathēmaticus, 1502–1578.
@@ -66,9 +75,10 @@ L14.16#1	rēgulō	Matsura Takanobu, 1529–1599.
 L14.16#1	Rēgem	Ōuchi Yoshitaka, 1507–1551.
 L14.18#1	avelam	Orȳza sēmicocta, tosta et contūsa; Indīs aval.
 L14.25#1	Mendozæ	Lūsītānus, posteā Indiæ prætor, obiit 1578.
-L14.38#1	Rēgis	Turan Shah V, Armūziæ rēx 1544–1564.
+L14.25#1	Mattiacīs	Tac. Germ. 29; id nōmen Zelandīs tribuit Lævīnus Lemnius.
+L14.38#1	Rēgis	Turan Shah V, Armūziæ rēx circā 1544–1564.
 L14.61#1	Zeidēnsī	Vulgō sayyid.
-L14.64#1	Cerdōnis	Hæreticus Syrus, circā 138.
+L14.64#1	Cerdōnis	Hæreticus Syrus, flōruit circā 138.
 L14.74#1	Badagās	Gēns Indiæ (Tamulicē vadugar, id est septentriōnālēs).
 L15.14#1	III	Pontifex Maximus 1550–1555.
 L15.14#1	Britanniā	Annō 1554, sub Mariā rēgīnā (1553–1558).
@@ -80,6 +90,7 @@ L15.18#1	Sōsam	Lūsītānus, 1503–1579.
 L15.18#1	Aprīlī	Rēctē exeunte Mārtiō.
 L15.40#1	Jācōbus	Congī rēx 1545–1561.
 L15.43#1	Noroniæ	Lūsītānus, Indiæ prætor, circā 1498–1573: alius ab eō, quī L3.26 nōminātur.
+L15.52#1	Laureriī	Vulgō António do Porto: alius ab eō, quī L3.26 nōminātur.
 L15.53#1	Rēx	Ōtomo Sōrin, 1530–1587.
 L15.53#1	XIII	Pontifex Maximus 1572–1585.
 L15.54#1	Bernardum	Obiit annō 1557.
@@ -88,13 +99,14 @@ L15.64#1	Præfectus	Álvaro de Ataíde da Gama, Vascī fīlius, nātus 1517, obi
 L15.73#1	IV	Aliī III.
 L16.1#1	Columbānō	Vijayabahu VI, Kotte rēx, obiit 1521.
 L16.1#1	sorōris	Rēctē ipsīus fīliī.
-L16.1#1	Parēā	Vulgō Bhuvanaikabahu VII, Kotte rēx 1521–1550.
+L16.1#1	Parēa	Vulgō Bhuvanaikabahu VII, Kotte rēx 1521–1550 vel 1551.
 L16.1#1	Maduniō	Vulgō Mayadunne, Sitawaka rēx 1521–1581.
 L16.2#1	nepōtem	Vulgō Dharmapala, Kotte rēx 1551–1597.
 L16.5#1	Peribecum	Vulgō Piri Reis, obiit 1553.
 L16.13#1	Hēnrīciō	Lūsītānus sacerdōs, 1520–1600.
 L16.16#1	prīmīs	Edd. 1589, 1605: præsertim (prō in prīmīs).
 L16.22#1	Marchesius	Lūsītānus mercātor; sinum, hodiē Maputo Bay, annō 1544 explōrāvit.
+L16.36#1	Caprālis	Petrī Alvarī (L2.2) fīlius.
 L16.39#1	Barrētus	Lūsītānus, Indiæ prætor, 1520–1573.
 L16.39#1	Nizāmalucum	Hussain Nizam Shah, Ahmadnagar rēx 1554–1565.
 L16.43#1	Acosta	Lūsītānus, Brasīliæ prætor, 1504–1579.
@@ -112,15 +124,18 @@ L16.53#1	Oviedus	Hispānus sacerdōs, posteā patriarcha, 1518–1577.
 L16.64#1	Leōnī	Leō Magnus, Pontifex Maximus 440–461.
 L16.64#1	IV	Pontifex Maximus 1431–1447.
 L16.74#1	nūpserant	Edd. 1589, 1605: matrimonio sese illigauerant.
+L16.81#1	īnsulam	Peros Banhos, ut vidētur: nāvis Conceição, annō 1555.
 L16.86#1	diēbus	Rēctē duōbus ferē annīs: 1557–1559.
 L16.86#1	Adamās	Vulgō Menas, Abassīnōrum rēx 1559–1563.
-L16.91#1	Nibam	Id est nirvana.
+L16.89#1	Ciamajō	Lacus fictīcius, ā Barriō prīmum memorātus.
+L16.91#1	vōx	Id est nirvana.
 L16.95#1	Silveria	Lūsītānus sacerdōs, nātus 1521 vel 1526, obiit 1561.
+L16.96#1	frātribus	Jūdæī baptizātī, quī patriam fidem clam retinēre crēdēbantur.
 L16.98#1	Jenxuanā	Id est Zen.
-L16.102#1	Bactiānum	Hairun, Bacan rēx 1557–1577: Jōannēs in baptismō dictus.
+L16.102#1	Baciānum	Hairun, Bacan rēx 1557–1577: Jōannēs in baptismō dictus.
 ```
 
-**Decision:**
+**Decision:** accept (Nathan, "Accept names page", 2026-12-24). Applied.
 
 ## 2. Quantities of names (names rule, root `HUMAN.md` decided 18)
 
@@ -220,7 +235,7 @@ L16.102#1	soloris	Solōris	names rule (L12-L16-names-notes.md)
 L16.102#1	solorani	Solōrānī	names rule (L12-L16-names-notes.md)
 ```
 
-**Decision:**
+**Decision:** accept (Nathan, "Accept names page", 2026-12-24). Applied.
 
 ## 3. One place, one form (`works/maffei/HUMAN.md` decided 7)
 
@@ -234,13 +249,13 @@ L13.7#1	reinelum	Rainelum	one place, one form (L12-L16-names-notes.md)
 L16.95#1	manomotapam	Monomotāpam	one place, one form (L12-L16-names-notes.md)
 ```
 
-**Decision:**
+**Decision:** accept (Nathan, "Accept names page", 2026-12-24). Applied.
 
-## 4. Places (84 rows)
+## 4. Places (90 rows)
 
-60 stated by a source, 18 inferred, 6 uncertain. Index and maps only; no footnotes. Forms are as section 2 marks them.
+66 stated by a source, 21 inferred, 3 uncertain. Index and maps only; no footnotes. Forms are as section 2 marks them.
 - **Merged:** Bungo (books 12 and 15) is one row, `bungum`; *Tolānus* (12.98) and *Tolō* (15.44) are one row, `tolum`.
-- **Left out,** as in books 4–11, because nobody could say where they are, or no page read has the name: *Dodra* (12.86), *Sianum* (12.39), *Supānī* (12.37), *Tensa* (12.85), *Calvārius mōns* (15.22), *Ciembem* (15.43), *Ciamajus lacus* (16.89). Also the Mandapeshwar caves (15.52), which Maffei does not name, so the index would have no word for them. Their rows stay in the five pages.
+- **Left out,** as in books 4–11, because no source says where it was: *Calvārius mōns* (15.22), a hill the brothers named themselves in Brazil. The six others once left out are now in, after a second search. Also the Mandapeshwar caves (15.52), which Maffei does not name, so the index would have no word for them. Their rows stay in the five pages.
 - *Frātris flūmen* (15.17) is now "uncertain": it rests on the name alone.
 - *Patane* in 12.43 is Patani in Siam (7.27); *Patanem* in 13.78 is the town in Gujarat (11.11).
 
@@ -263,7 +278,7 @@ pompelo	Pompelō	Pompelonis	L12.16	Pamplona	Spain	42.8167	-1.65	town	stated	http
 travancor	Travancor	Travancōris	L12.34	Travancore	India	8.4333	76.9167	region	stated	https://en.wikipedia.org/wiki/Travancore	
 jafanapatanum	Jafanapatanum	Jafanapatanī	L12.35	Jaffna	Sri Lanka	9.6647	80.0167	region	stated	https://en.wikipedia.org/wiki/Jaffna_kingdom ; https://en.wikipedia.org/wiki/Jaffna	The kingdom; the coordinates are the city's.
 tremelanum	Tremelānum dēlūbrum	Tremelānī	L12.49	Tirumala (the Venkateswara temple)	India	13.6833	79.3472	town	inferred	https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala	Named Tremelle in https://jainqq.org/explore/032533/245 , without an identification; Tirumala is the reading of https://dharmadispatch.in/5092d4b8-502b-4f09-946d-7e998e9cc80d .
-vaccarum	Vaccārum īnsula	vaccīs	L12.49	Neduntheevu (Delft)?	Sri Lanka	9.5167	79.6833	isles	uncertain	https://en.wikipedia.org/wiki/Neduntheevu	The Portuguese called Delft Ilha das Vacas. But https://jainqq.org/explore/032533/245 puts Sousa's island "Vaqas" near Cape Comorin.
+vaccarum	Vaccārum īnsula	vaccīs	L12.49	Neduntheevu (Delft)	Sri Lanka	9.5167	79.6833	isles	stated	https://en.wikipedia.org/wiki/Neduntheevu ; https://veduta.aoficina.pt/17/garcia-de-orta-um-medico-portugues-do-renascimento/	Garcia de Orta says he was on the Ilha das Vacas with Sousa in 1543; the second source identifies it as Delft. https://jainqq.org/explore/032533/245 agrees: the fleet doubled Cape Comorin and passed Vedalai before it reached "Vaqas".
 bilganum	Bilgānum	Bilgānō Bilgānum	L12.52	Belgaum (Belagavi)	India	15.85	74.5	town	stated	https://en.wikipedia.org/wiki/Belgaum ; https://en.wikipedia.org/wiki/Asad_Khan_(Bijapuri_noble)	Asad Khan's seat.
 visapor	Visapor	Visapōre	L12.55	Bijapur (Vijayapura)	India	16.83	75.71	town	stated	https://en.wikipedia.org/wiki/Bijapur	
 meacum	Meacum	Meacum Meacō	L12.58	Kyoto; and Honshu, which Maffei names from it	Japan	35.0116	135.7681	town	stated	https://en.wikipedia.org/wiki/Kyoto ; https://en.wikipedia.org/wiki/Honshu	The tool's Wiktionary gloss: "the medieval name of Kyoto".
@@ -312,10 +327,10 @@ tiracolum	Tiracolum	Tiracolum	L15.43	Thikkodi	India (Kerala)	11.4952	75.6239	tow
 canarinifanum	Canarīnī fānum	Canarīnī	L15.52	Kanheri Caves	India (Maharashtra)	19.2083	72.9064	town	inferred	https://en.wikipedia.org/wiki/Kanheri_Caves	By the name, the cisterns and the hundred or so caves (the article: 109), near Thane and Bassein.
 elephantis	Elephantis fānum	Elephantis	L15.52	Elephanta Caves	India (Mumbai harbour)	18.9633	72.9314	town	stated	https://en.wikipedia.org/wiki/Elephanta_Caves	
 sanctianum	Sanctiānum īnsula	Sanctiānum Sanctiānō	L15.55	Shangchuan Island	China	21.6653	112.7956	isles	stated	https://en.wikipedia.org/wiki/Shangchuan_Island	Where Xavier died.
-cinceum	Cinceus portus	Cinceī	L15.56	Zhangzhou (Portuguese Chincheo)?	China	24.513	117.647	town	uncertain	https://en.wikipedia.org/wiki/Zhangzhou	By the name only; Quanzhou is also possible. Nominative not printed.
+cinceum	Cinceus portus	Cinceī	L15.56	Zhangzhou (Portuguese Chincheo)	China	24.513	117.647	town	inferred	https://en.wikipedia.org/wiki/Chinchew ; https://en.wikipedia.org/wiki/Zhangzhou	The first article: Chincheo is Zhangzhou in Spanish and Portuguese writers of the 16th and 17th centuries, Quanzhou only later. Nominative not printed.
 cotta	Cōtta	Cōttam Cōttānōs	L16.1	Kotte (Sri Jayawardenepura Kotte)	Sri Lanka	6.9108	79.8879	town	stated	https://en.wikipedia.org/wiki/Sri_Jayawardenepura_Kotte ; https://en.wikipedia.org/wiki/Kingdom_of_Kotte	The king's city, near Colombo.
 ceitavaca	Ceitāvaca	Ceitāvacam	L16.4	Avissawella (Sitawaka)	Sri Lanka	6.9531	80.2183	town	stated	https://en.wikipedia.org/wiki/Avissawella ; https://en.wikipedia.org/wiki/Kingdom_of_Sitawaka	Madunius's capital; Maffei puts it nine leagues inland from Colombo.
-mogastan	Mogastān	Mogastānem	L16.7	Mogostan, the mainland about Minab?	Iran	27.135	57.0781	region	uncertain	https://en.wikipedia.org/wiki/Minab	No page read places the name. The coordinates are Minab's, the likeliest town opposite Hormuz. Nominative not printed.
+mogastan	Mogastān	Mogastānem	L16.7	Mogostan, the mainland about Minab	Iran	27.135	57.0781	region	inferred	https://en.wikipedia.org/wiki/Kingdom_of_Hormuz ; https://en.wikipedia.org/wiki/Minab	The first article puts old Hormuz in the province of Mogostan (Mughistan) near Minab; the second has families from Hormuz take refuge in Minab in 1552, as Maffei tells. Maffei calls it a town. Nominative not printed.
 bazora	Bazora	Bazoram Bazorā	L16.9	Basra	Iraq	30.515	47.81	town	stated	https://en.wikipedia.org/wiki/Basra ; https://en.wikipedia.org/wiki/Seydi_Ali_Reis	
 punicale	Punicale	Punicale	L16.13	Punnaikayal	India	8.6322	78.1119	town	stated	https://en.wikipedia.org/wiki/Punnaikayal	The article: called Punicale by the Portuguese.
 calecare	Calecare	Calecarem	L16.14	Kilakarai	India	9.2314	78.7844	town	inferred	https://en.wikipedia.org/wiki/Kilakarai ; https://en.wikipedia.org/wiki/Paravar	By the name and the coast: the Paravar live from Kilakarai to Cape Comorin. Nominative not printed.
@@ -326,10 +341,16 @@ paragajus	Paragajus fl.	Paragajum	L16.46	Paraguay River	Brazil and Paraguay			ri
 carigia	Carigia terra	Carigiā Carigiī Carigiōrum Carigiīs Carigiōs	L16.46	coast from Cananéia to the Lagoa dos Patos	Brazil			region	inferred	https://en.wikipedia.org/wiki/Carij%C3%B3 ; https://pt.wikipedia.org/wiki/Carij%C3%B3s	The Carijós' country. The article puts others of them about Asunción. The form Carigiā first in 16.47.
 neapolis	Neāpolis	Neāpolītānō	L16.53	Naples	Italy	40.8358	14.2486	town	stated	https://en.wikipedia.org/wiki/Naples	Named only by its college.
 nicaea	Nīcæa	Nīcēnī Nīcēnus	L16.53	Nicaea (İznik)	Turkey	40.429	29.7195	town	stated	https://en.wikipedia.org/wiki/Nicaea ; https://en.wikipedia.org/wiki/Melchior_Carneiro	Only the title of Carneiro's see.
-hierapolis	Hierāpolis	Hierāpolītānī	L16.53	Hierapolis	Turkey			town	uncertain	https://en.wikipedia.org/wiki/Andr%C3%A9s_de_Oviedo ; https://en.wikipedia.org/wiki/Melchior_Carneiro ; https://en.wikipedia.org/wiki/Hierapolis ; https://en.wikipedia.org/wiki/Hierapolis_(Phrygian_Pentapolis)	Only the title of Oviedo's see. Two towns of Phrygia have the name, and neither page read says which is meant.
+hierapolis	Hierāpolis	Hierāpolītānī	L16.53	Hierapolis in Phrygia (Pamukkale)	Turkey			town	stated	https://en.wikipedia.org/wiki/Andr%C3%A9s_de_Oviedo ; https://en.wikipedia.org/wiki/Hierapolis	Only the title of Oviedo's see; the first article: "titular archbishop of Hierapolis in Phrygia".
 cosmi	Cosmī	Cosmī	L16.88	Pathein (Bassein)	Myanmar	16.7842	94.7333	town	stated	https://en.wikipedia.org/wiki/Pathein	The article: the Portuguese call it Cosmim.
 offir	Offīr	Offīrānās	L16.89	Ophir, a land of the Bible; site unknown				region	uncertain	https://en.wikipedia.org/wiki/Ophir	Named by its gold mines.
 solor	Solor	Solōris Solōrānī	L16.102	Solor	Indonesia	-8.4883	122.9739	isles	stated	https://en.wikipedia.org/wiki/Solor	Maffei's latitude, 8° 45′ south, agrees.
+supani	Supānī	Supānōs Supānus	L12.37	Suppa, near Parepare (Sulawesi)	Indonesia	-3.974	119.6098	region	stated	https://id.wikipedia.org/wiki/Kerajaan_Siang ; https://id.wikipedia.org/wiki/Suppa,_Pinrang	The first page: António de Paiva, Maffei's merchant, called at Suppa, Siang and Gowa in 1544.
+sianum	Sianum	Sianī Sianum Sianius Sianiō	L12.39	Siang, near Pangkajene (Sulawesi)	Indonesia	-4.8106	119.5427	region	stated	https://id.wikipedia.org/wiki/Kerajaan_Siang ; https://en.wikipedia.org/wiki/Early_history_of_Gowa_and_Talloq ; https://id.wikipedia.org/wiki/Bungoro,_Pangkajene_dan_Kepulauan	Paiva's own letter names the king of Siang. The point is that of the district (Bungoro) where the old centre lay. Not Siam (Sion, 4.37 and 12.86).
+tensa	Tensa	Tensam	L12.85	Tenka: the home provinces about Kyoto	Japan			region	inferred	https://www.perlego.com/book/1684492/the-japanese-and-the-jesuits-alessandro-valignano-in-sixteenth-century-japan-pdf	Moran (search extract): Tenka had come to mean only the country near Kyoto, and Nobunaga was "lord of the Tenka". The spelling with -s- (Portuguese Tença?) was not seen.
+dodra	Dodra	Dodrā	L12.86	Ayutthaya	Thailand	14.3478	100.5606	town	stated	https://toyo-bunko.repo.nii.ac.jp/record/3202/files/memoirs60_02.pdf ; https://en.wikipedia.org/wiki/Phra_Nakhon_Si_Ayutthaya_(city)	The first source (search extract) quotes Galvão, whom Maffei names here: "Dodra (Ayutthaya)". The Hudia of 7.26 is the same city.
+ciembem	Ciembem īnsula	Ciembem	L15.43	island of Bardela, near Cochin; site unknown	India (Kerala)			isles	uncertain	https://en.wikipedia.org/wiki/Jorge_Cabral ; https://pt.wikipedia.org/wiki/Jorge_Cabral	The articles tell the same siege of October 1550, on the island of Bardela; historians cannot place it. Neither has the name Ciembem. Named again in 16.4.
+ciamajus	Ciamajus lacus	Ciamajō	L16.89	Lake Chiamay, which never existed				lake	stated	https://en.wikipedia.org/wiki/Lake_Chimay	Barros first names it; maps showed it until the 18th century as the source of the rivers of Burma and Siam. The name is Chiang Mai's. No point on the map.
 ```
 To the `forms` of rows that are there, add (id, forms):
 ```
@@ -354,17 +375,22 @@ ponda	Pondæ Pondā
 ```
 To the sources of `betele` add https://pt.wikipedia.org/wiki/Conflitos_Luso-Guzerates : after the slaughter of 1531 the island was called "Ilha dos Mortos" (*Mortuōrum īnsula*, 13.61).
 
-**Decision:**
+**Decision:** accept (Nathan, "Accept names page", 2026-12-24). Applied.
 
-## 5. Left open, with nothing to apply
+## 5. The open names, after a second search
 
-1. **Meales** (12.51–56): a claimant to Bijapur; no page read settles who he is. No note.
-2. **The year Japan was found** (12.86): Maffei has 1542, after Galvão; the articles have 1543. No note, since he names his source.
-3. **_Vaccārum īnsula_** (12.49): Delft had the name, but one account puts Sosa's island near Cape Comorin.
-4. **_Zelandiā seu Mattiacīs_** (14.25): the ancient Mattiaci lived about Wiesbaden. No note until a source for the humanists' use is read.
-5. **Antonius Laurerius** (15.52): the name of the Franciscan of Socotra (3.26), forty years on. Another man, or a confusion of Maffei's.
-6. **The king of Colombo** (16.1) may already be the one of 7.30, which has no note. If you want his note there, a source for the year 1518 should be read first.
-7. **Fernandus Alvarus Caprālis** (16.36) has the name of a son of the Petrus Alvarus Caprālis of 2.2, but no page read says he is that son. If you know it: *Petrī Alvarī (L2.2) fīlius.*
-8. **Joannes Mascarenias,** captain of Diu (13.5), has no note: no page with his dates was found.
+**Found:**
+1. **Mealēs** (12.51): Miyan Ali, the Bijapur claimant, noted. (Found in the earlier check.)
+2. ***Vaccārum īnsula*** (12.49): Delft, in Palk Strait. Garcia de Orta was there with Sousa in 1543 (https://veduta.aoficina.pt/17/garcia-de-orta-um-medico-portugues-do-renascimento/). The account I had read as "near Cape Comorin" in fact has the fleet pass the cape first.
+3. ***Zelandiā seu Mattiacīs*** (14.25): Lævinus Lemnius of Zierikzee applied Tacitus's *Mattiaci* (*Germania* 29) to the Zeelanders, and one Meyer called Middelburg *Mattiacum* (quoted in Ortelius's text on Zeeland, https://orteliusmaps.com/book/ort_text78.html). Now noted.
+4. ***Dodra, Sianum, Supānī, Tensa, Ciamajus lacus***: see section 4.
+5. **_Mogastān_, _Cinceus portus_, _Hierāpolis_**: no longer uncertain (section 4).
 
-**Decision:**
+**Still open:**
+1. **The year Japan was found** (12.86): Maffei has 1542, and Galvão does too. Most give 1543; some 1542. The question is a real one among historians, so no note.
+2. **The king of Colombo in 1518** (7.30): the articles contradict each other. Vijayabahu VI is given from 1509 or 1513, but others have Parakramabahu VIII until 1518. No note there; the note at 16.1 stands.
+3. ***Ciembem*** (15.43): the event is found (the siege of Bardela, 1550), but historians cannot place the island.
+4. ***Frātris flūmen*** (15.17): still by the name only; no source found tells of the drowned friar.
+5. ***Laureriī*** (15.52), ***Caprālis*** (16.36), ***Mascareniās*** (13.5): noted since the first list.
+
+**Decision:** accept (Nathan, 2026-12-24). Nothing to apply; the names listed as still open stay open.

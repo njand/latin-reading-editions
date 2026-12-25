@@ -86,14 +86,17 @@ def load(name):
     return work, out
 
 
-def map_files(name, key):
-    """A division's map, or None: works/<work>/maps/<division>-map.pdf (two landscape pages of the book's size, for the
-    PDF), and for the EPUB <division>-map.png, <division>-insets.png and the key as text, <division>-map.tsv."""
+def maps(name, key):
+    """The maps that stand before a division, in the order of works/<work>/maps/maps.tsv (map, before, title). Each has
+    <map>-map.pdf (two landscape pages of the book's size, for the PDF), and for the EPUB <map>-map.png, its close-ups
+    <map>-insets*.png and the key as text, <map>-map.tsv."""
     folder = paths.work(name) / "maps"
-    if not (folder / f"{key}-map.pdf").exists():
-        return None
-    return {"pdf": folder / f"{key}-map.pdf", "map": folder / f"{key}-map.png", "insets": folder / f"{key}-insets.png",
-            "key": tsv.read(folder / f"{key}-map.tsv")}
+    if not (folder / "maps.tsv").exists():
+        return []
+    return [{"id": row["map"], "title": row["title"], "pdf": folder / f"{row['map']}-map.pdf",
+             "map": folder / f"{row['map']}-map.png", "insets": sorted(folder.glob(f"{row['map']}-insets*.png")),
+             "key": tsv.read(folder / f"{row['map']}-map.tsv")}
+            for row in tsv.read(folder / "maps.tsv") if row["before"] == key]
 
 
 def cite(section):
@@ -144,7 +147,9 @@ def colophon(work, mapped=False):
         ("Textus ex ēditiōne prīmā (Flōrentiæ, apud Philippum Jūnctam, 1588) sūmptus est; orthographia, "
          "interpūnctiō, vōcālium longārum notæ, sectiōnum numerī et adnotātiōnēs ab ēditōre additæ sunt.", None),
         ("Imāginēs ēditiōnis prīmæ præbuit Internet Archive:", f"https://archive.org/details/{work.base.volume}"),
-        *([("Lītora in tabulā ex Natural Earth sūmpta sunt:", "https://www.naturalearthdata.com/")] if mapped else []),
+        *([("Lītora in tabulīs ex Natural Earth sūmpta sunt:", "https://www.naturalearthdata.com/"),
+           ("Īnsulārum quārundam lītora in tabulā Indiæ Occidentālis: © OpenStreetMap contributors.",
+            "https://www.openstreetmap.org/copyright")] if mapped else []),
         ("Hæc ēditiō licentiā CC BY-SA 4.0 permittitur:", LICENCE_URL),
         ("Hæc ēditiō nōndum perfecta est: librī cēterī, cum ēditī erunt, addentur. Exemplar novissimum:",
          f"{REPOSITORY}/releases"),

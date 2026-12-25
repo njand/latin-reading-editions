@@ -2,16 +2,16 @@
 
 `python -m pipeline propose maffei L15`, 2026-12-24. The draft is `text/draft/L15.xml`; the items are `L15-NN.md`.
 
-Draft checksum: `785a9a882e46037e720d20d2bcc1221a523d8f4a1fbe11bd86b72c21f0db898c` (propose refuses to overwrite a draft changed since; --force)
+Draft checksum: `743b4832a853a33cc82a91d375210154efaa8d7c786b50d51b9f5bc2aa0d0db7` (propose refuses to overwrite a draft changed since; --force)
 
 | | Words |
 |---|---:|
 | words | 9245 |
-| marked as the dictionaries' one form | 7051 |
+| marked as the dictionaries' one form | 7049 |
 | stem marked from Gaffiot against Wiktionary/Macronizer | 2 |
 | fixed forms (brief.md: final -i, usque, quandoquidem) | 66 |
 | homographs (a call each) | 0 |
-| decided (forms.tsv) | 2013 |
+| decided (forms.tsv) | 2015 |
 | no source marks | 110 |
 | roman numerals as printed | 3 |
 | respelled by an approved rule | 167 |
@@ -19,7 +19,7 @@ Draft checksum: `785a9a882e46037e720d20d2bcc1221a523d8f4a1fbe11bd86b72c21f0db898
 | respelled to the only known form one alternation away (check) | 15 |
 | taken as names (printed spelling kept but u/v, i/j, æ/œ) | 779 |
 | accents dropped | 130 |
-| stem marked by a work rule (data/rules/macrons.tsv) | 101 |
+| stem marked by a work rule (data/rules/macrons.tsv) | 110 |
 | small capitals lowered | 12 |
 
 ## Homographs by form (0 words)
@@ -41,25 +41,25 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Gaspar → Gaspar (L15.10, 4×)
 - Nonnius → Nonnius (L15.10, 4×)
 - Catharinam → Catharīnam (L15.14)
-- Azpilcueta → Azpilcueta (L15.18)
+- Azpilcueta → Azpilcuēta (L15.18)
 - Nauarrus → Navarrus (L15.18)
 - Pireus → Pireus (L15.18)
-- Rhoterigius → Rhoterigius (L15.18)
+- Rhoterigius → Rhōterīgius (L15.18)
 - Emmanuel → Emmanuēl (L15.18)
 - Nobrega → Nobrega (L15.18, 4×)
 - Sosam → Sōsam (L15.18)
 - Itamaraca → Itamaraca (L15.19)
-- Pernambucum → Pernambucum (L15.19)
+- Pernambucum → Pernambūcum (L15.19)
 - Sosa → Sōsa (L15.20)
 - Nonnium → Nonnium (L15.23, 2×)
-- Azpilcuetæ → Azpilcuetæ (L15.26)
+- Azpilcuetæ → Azpilcuētæ (L15.26)
 - Nauarræ → Navarræ (L15.26)
-- Riberum → Riberum (L15.41)
+- Riberum → Ribērum (L15.41)
 - Diazium → Diazium (L15.41)
 - Soueralium → Soveralium (L15.41)
 - Pindam → Pindam (L15.41)
 - Soueralius → Soveralius (L15.42)
-- Riberus → Riberus (L15.42)
+- Riberus → Ribērus (L15.42)
 - Diazius → Diazius (L15.42)
 - Zamorinum → Zāmōrīnum (L15.43)
 - Couletum → Coulētum (L15.43)
@@ -82,12 +82,12 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Gasparem → Gasparem (L15.59, 2×)
 - Pereriæ → Pereriæ (L15.60, 3×)
 - Tanahæ → Tānahæ (L15.61)
-- Rhoterigium → Rhoterigium (L15.61)
+- Rhoterigium → Rhōterīgium (L15.61)
 - Aloysium → Aloysium (L15.61)
 - Mendium → Mendium (L15.61)
 - Lupium → Lupium (L15.61)
 - Balthasarem → Balthasarem (L15.61, 2×)
-- Gagum → Gagum (L15.61, 2×)
+- Gagum → Gāgum (L15.61, 2×)
 - Alcaceuam → Alcacevam (L15.61)
 - Ferreriam → Ferreriam (L15.72)
 - Xauerium → Xaverium (L15.75)

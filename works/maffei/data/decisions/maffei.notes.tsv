@@ -8,7 +8,7 @@ L1.9#1	Eduardum	Lūsītāniæ rēx 1433–1438.
 L1.9#1	Dionȳsius	Lūsītāniæ rēx 1279–1325.
 L1.10#1	Tingitānīs	Incolæ Tingis (hodiē Tangier).
 L1.12#1	Consalvus	Lūsītānus nauarchus, circā 1390–1471.
-L1.12#1	Vasæus	Lūsītānus nauarchus, circā 1395–1480.
+L1.12#1	Vasæus	Lūsītānus nauarchus, nātus circā 1395, obiit ante 1470.
 L1.13#1	Mārtīnō	Pontifex Maximus 1417–1431.
 L1.14#1	Alphonsus	Lūsītāniæ rēx 1438–1481.
 L1.17#1	Jōannēs	Lūsītāniæ rēx 1481–1495.
@@ -20,7 +20,7 @@ L1.27#1	VIII	Pontifex Maximus 1484–1492.
 L1.29#1	Isundōs	Incolæ Nsundi, prōvinciæ Congī.
 L1.37#1	Beniēnsium	Incolæ rēgnī Benin, in Āfricā.
 L1.38#1	Jalophōs	Gēns Āfricæ (hodiē Wolof).
-L1.38#1	Bemoinus	Jalophōrum prīnceps, baptizātus 1488, obiit 1489.
+L1.38#1	Bemoinus	Jalōphōrum prīnceps, baptizātus 1488, obiit 1489.
 L1.41#1	Mandingæ	Gēns Āfricæ (hodiē Mandinka).
 L1.41#1	Fullōrum	Gēns Āfricæ (hodiē Fula).
 L1.42#1	Fernandum	Castellæ rēx 1475–1504, Aragoniæ 1479–1516.
@@ -81,7 +81,8 @@ L4.3#1	Jāzius	Vulgō Malik Ayyaz, obiit 1522.
 L4.5#1	Nizāmalucus	Ahmadnagar rēx 1490–1508 vel 1509.
 L4.28#1	Joviō	Historicus Italus, 1483–1552.
 L4.30#1	Cotinium	Lūsītānus dux, nātus ante 1475, obiit 1510.
-L4.35#1	Sequeria	Lūsītānus nauarchus, 1465–1530.
+L4.35#1	Sequeria	Lūsītānus nauarchus, nātus circā 1465, obiit 1530.
+L4.35#1	Annibal	Val. Max. 9.8, ext. 1.
 L4.37#1	Mamūdiī	Malācæ rēx 1488–1511, obiit 1528.
 L4.37#1	Texeriam	Lūsītānus nauarchus, circā 1465–1510.
 L4.46#1	Timōja	Pīrāta Indus, obiit 1512.
@@ -121,7 +122,7 @@ L7.42#1	Sala	Garcia de Sá, posteā Indiæ prætor, circā 1486–1549.
 L7.57#1	Galvānī	Lūsītānus historicus et lēgātus, obiit 1517.
 L7.62#1	Alvarus	Lūsītānus sacerdōs, nātus circā 1465, obiit inter 1536 et 1541.
 L7.69#1	Brittō	Lūsītānus nauarchus, obiit 1521: alius ab eō, quī L7.23 obiit.
-L8.1#1	Magaliānes	Lūsītānus nauarchus, circā 1480–1521.
+L8.1#1	Magaliānēs	Lūsītānus nauarchus, circā 1480–1521.
 L8.3#1	Serrānus	Nauarchus, obiit 1521.
 L8.5#1	Mathānī	Lapulapu, prīnceps īnsulæ Mactan annō 1521.
 L8.5#1	Fernandī	Rēctē Carolī: rēgulus Humabon.
@@ -131,12 +132,12 @@ L8.10#1	Vardulōrum	Gēns antīqua Hispāniæ, in hodiernā Gipuzkoa.
 L8.11#1	Cingalās	Gēns īnsulæ Ceilānī (hodiē Sinhalese).
 L8.23#1	Mamūdium	Rēctē Muzaffar Shah II, Gujarat rēx 1511–1526.
 L8.28#1	Mocrinus	Baharēnī rēx, obiit 1521.
-L8.40#1	Menesiō	Lūsītānus, Indiæ prætor, nātus ante 1488, obiit post 1539.
+L8.40#1	Menesiō	Lūsītānus, Indiæ prætor, nātus ante 1488, obiit 1539.
 L8.43#1	Balochiīs	Gēns Persidis (hodiē Baloch).
 L8.54#1	Mamūdium	Armūziæ rēx 1522–1534.
 L8.59#1	Boahātem	Ternātis rēx 1521–1529.
 L8.65#1	Brigantiō	Lūsītānus, posteā Indiæ prōrēx, 1528–1575.
-L8.75#1	Mellus	Lūsītānus nauarchus, nātus circā 1480, obiit ante 1523.
+L8.75#1	Mellus	Lūsītānus nauarchus, nātus circā 1480, obiit ante 1526.
 L8.80#1	Menesius	Lūsītānus, Indiæ prætor, circā 1496–1526.
 L8.102#1	VII	Pontifex Maximus 1523–1534.
 L9.2#1	Vasæī	Lūsītānus, Indiæ prætor, nātus circā 1480, obiit 1534 vel 1538.
@@ -180,9 +181,108 @@ L4.52#1	Zufolarīnus	Posteā Azedecān (L10.65), obiit 1549.
 L5.28#1	Lacsamana	Nōmen mūneris, nōn hominis.
 L5.35#1	Occidentem	Rēctē Orientem.
 L10.7#1	Jācōbus	Īdem ac Dīdacus (L10.1).
-L11.37#1	Mamūdium	Gujarat rēx 1537–1554; rēctē frātris fīlius.
+L11.37#1	Mamūdium	Gujarat rēx 1538–1554; rēctē frātris fīlius.
 L8.69#1	fascēs	Ed. 1588: faces.
 Ded.1#1	Rēx	Philippus II, Hispāniārum rēx 1556–1598, Lūsītāniæ 1580–1598.
 Ded.1#1	Hēnrīcī	Lūsītāniæ rēx 1578–1580.
 Ded.1#1	Jōannis	Lūsītāniæ rēx 1521–1557.
 Ded.2#1	Societās	Societās Jēsū.
+L15.75#1	tunicā	Hier. Vīta Paulī 16.
+L12.2#1	Michaēl	Lūsītānus sacerdōs, obiit 1546 vel 1547.
+L12.2#1	Fernandō	Lūsītānus, nātus 1510, obiit post 1568.
+L12.3#1	Paravæ	Gēns Indiæ (hodiē Paravar).
+L12.10#1	Ignātius	Societātis Jēsū conditor, 1491–1556.
+L12.10#1	Paulus	Pontifex Maximus 1534–1549.
+L12.11#1	Mascareniæ	Lūsītānus, posteā Indiæ prōrēx, circā 1484–1555: alius ab eō, quī L9.1 nōminātur.
+L12.11#1	Simōnem	Lūsītānus sacerdōs, 1510–1579.
+L12.11#1	Xaverium	Sacerdōs Societātis Jēsū, 1506–1552.
+L12.18#1	Castaneriānus	Lūsītānus comes, António de Ataíde, 1500–1563.
+L12.33#1	Catharīnam	Lūsītāniæ rēgīna, 1507–1578.
+L12.34#1	Macoæ	Gēns Indiæ (hodiē Mukkuvar).
+L12.35#1	tyrannus	Cankili, Jaffna rēx ab annō 1519, obiit 1565.
+L12.37#1	Supānōs	Gēns Macazaris (Suppa).
+L12.39#1	Sianī	Rēgnum Macazaris (Siang).
+L12.51#1	Idalcānem	Ibrahim Adil Shah, Bijapur rēx 1534–1558: alius ab eō, quī L4.46 nōminātur.
+L12.51#1	Mealēs	Vulgō Miyan Ali, Idalcānis patruus, obiit 1567.
+L12.67#1	Nubunanga	Vulgō Oda Nobunaga, 1534–1582.
+L12.78#1	Amidam	Vulgō Amitabha, inter Buddhās numerātus.
+L12.78#1	Xacam	Id est Buddha.
+L12.85#1	Faxiba	Vulgō Toyotomi Hideyoshi, 1537–1598.
+L12.86#1	Castriō	Lūsītānus, Indiæ prætor, 1500–1548.
+L12.86#1	Crīminālem	Italus sacerdōs, 1520–1549.
+L12.86#1	Dodrā	Hodiē Ayutthaya.
+L13.3#1	Patāniō	Fortasse Islam Shah Suri, gentis Pathan rēx 1545–1554.
+L13.5#1	Mascareniās	Lūsītānus, Diēnsis arcis præfectus: alius ab eīs, quī L9.1 et L12.11 nōminantur.
+L13.8#1	Sepulvedæ	Lūsītānus nauarchus, obiit 1553.
+L13.58#1	intergerīnōs	Id est intergerīvōs: parietēs inter ædēs commūnēs.
+L13.85#1	Nonniō	Lūsītānus mathēmaticus, 1502–1578.
+L13.85#1	Lūdovīcī	Emmanuēlis rēgis fīlius, 1506–1555.
+L13.85#1	Cæsaris	Carolī V (L1.43), annō 1535.
+L14.1#1	Angerus	Vulgō Anjirō, posteā Paulus (L14.3).
+L14.3#1	Berzēum	Sacerdōs Societātis Jēsū, 1515–1553.
+L14.11#1	Turriānum	Sacerdōs Societātis Jēsū, 1510–1570.
+L14.11#1	Fernandum	Frāter Societātis Jēsū, circā 1526–1567.
+L14.13#1	Rēgem	Shimazu Takahisa, 1514–1571.
+L14.14#1	imperātōrī	Go-Nara, Japoniæ imperātor 1526–1557.
+L14.16#1	rēgulō	Matsura Takanobu, 1529–1599.
+L14.16#1	Rēgem	Ōuchi Yoshitaka, 1507–1551.
+L14.18#1	avelam	Orȳza sēmicocta, tosta et contūsa; Indīs aval.
+L14.25#1	Mendōzæ	Lūsītānus, posteā Indiæ prætor, obiit 1578.
+L14.25#1	Mattiacīs	Tac. Germ. 29; id nōmen Zelandīs tribuit Lævīnus Lemnius.
+L14.38#1	Rēgis	Turan Shah V, Armūziæ rēx circā 1544–1564.
+L14.61#1	Zeidēnsī	Vulgō sayyid.
+L14.64#1	Cerdōnis	Hæreticus Syrus, flōruit circā 138.
+L14.74#1	Badagās	Gēns Indiæ (Tamulicē vadugar, id est septentriōnālēs).
+L15.14#1	III	Pontifex Maximus 1550–1555.
+L15.14#1	Britanniā	Annō 1554, sub Mariā rēgīnā (1553–1558).
+L15.15#1	Māldīvānus	Hasan IX, Māldīvārum rēx 1551–1552, obiit 1583.
+L15.18#1	Navarrus	Sacerdōs, nātus circā 1522, obiit 1557.
+L15.18#1	Nonnius	Lūsītānus sacerdōs, 1509–1554.
+L15.18#1	Nobrega	Lūsītānus sacerdōs, 1517–1570.
+L15.18#1	Sōsam	Lūsītānus, 1503–1579.
+L15.18#1	Aprīlī	Rēctē exeunte Mārtiō.
+L15.40#1	Jācōbus	Congī rēx 1545–1561.
+L15.43#1	Noroniæ	Lūsītānus, Indiæ prætor, circā 1498–1573: alius ab eō, quī L3.26 nōminātur.
+L15.52#1	Laureriī	Vulgō António do Porto: alius ab eō, quī L3.26 nōminātur.
+L15.53#1	Rēx	Ōtomo Sōrin, 1530–1587.
+L15.53#1	XIII	Pontifex Maximus 1572–1585.
+L15.54#1	Bernardum	Obiit annō 1557.
+L15.61#1	Nonnium	Lūsītānus sacerdōs, circā 1520–1571.
+L15.64#1	Præfectus	Álvaro de Ataíde da Gama, Vascī fīlius, nātus 1517, obiit circā 1555.
+L15.73#1	IV	Aliī III.
+L16.1#1	Columbānō	Vijayabahu VI, Kotte rēx, obiit 1521.
+L16.1#1	sorōris	Rēctē ipsīus fīliī.
+L16.1#1	Parēa	Vulgō Bhuvanaikabahu VII, Kotte rēx 1521–1550 vel 1551.
+L16.1#1	Māduniō	Vulgō Mayadunne, Sitawaka rēx 1521–1581.
+L16.2#1	nepōtem	Vulgō Dharmapala, Kotte rēx 1551–1597.
+L16.5#1	Peribecum	Vulgō Piri Reis, obiit 1553.
+L16.13#1	Hēnrīciō	Lūsītānus sacerdōs, 1520–1600.
+L16.16#1	prīmīs	Edd. 1589, 1605: præsertim (prō in prīmīs).
+L16.22#1	Marchesius	Lūsītānus mercātor; sinum, hodiē Maputo Bay, annō 1544 explōrāvit.
+L16.36#1	Caprālis	Petrī Alvarī (L2.2) fīlius.
+L16.39#1	Barrētus	Lūsītānus, Indiæ prætor, 1520–1573.
+L16.39#1	Nizāmalucum	Hussain Nizam Shah, Ahmadnagar rēx 1554–1565.
+L16.43#1	Acosta	Lūsītānus, Brasīliæ prætor, 1504–1579.
+L16.43#1	Grāna	Lūsītānus sacerdōs, 1523–1609.
+L16.43#1	Laurentius	Lūsītānus sacerdōs, 1525–1605.
+L16.43#1	Anchiēta	In Canāriīs nātus patre Cantabrō, 1534–1597.
+L16.46#1	Carigiī	Gēns Brasīliæ (hodiē Carijó).
+L16.46#1	Tupinaquīnīs	Gēns Brasīliæ (hodiē Tupiniquim).
+L16.51#1	Dioscorī	Alexandrīæ patriarcha 444–451, obiit 454.
+L16.51#1	Eutychētis	Presbyter Cōnstantīnopolītānus, circā 375–454.
+L16.52#1	IV	Pontifex Maximus 1555–1559.
+L16.53#1	Barrētus	Lūsītānus sacerdōs, 1519–1562.
+L16.53#1	Carnerius	Lūsītānus sacerdōs, 1516–1583.
+L16.53#1	Oviēdus	Hispānus sacerdōs, posteā patriarcha, 1518–1577.
+L16.64#1	Leōnī	Leō Magnus, Pontifex Maximus 440–461.
+L16.64#1	IV	Pontifex Maximus 1431–1447.
+L16.74#1	nūpserant	Edd. 1589, 1605: matrimonio sese illigauerant.
+L16.81#1	īnsulam	Peros Banhos, ut vidētur: nāvis Conceição, annō 1555.
+L16.86#1	diēbus	Rēctē duōbus ferē annīs: 1557–1559.
+L16.86#1	Adamās	Vulgō Menas, Abassīnōrum rēx 1559–1563.
+L16.89#1	Ciamajō	Lacus fictīcius, ā Barriō prīmum memorātus.
+L16.91#1	vōx	Id est nirvana.
+L16.95#1	Silveria	Lūsītānus sacerdōs, nātus 1521 vel 1526, obiit 1561.
+L16.96#1	frātribus	Jūdæī baptizātī, quī patriam fidem clam retinēre crēdēbantur.
+L16.98#1	Jenxuanā	Id est Zen.
+L16.102#1	Baciānum	Hairun, Bacan rēx 1557–1577: Jōannēs in baptismō dictus.

@@ -1,44 +1,61 @@
 label	modern	lat	lon	first	kind	inferred	dx	dy
-Pegusia	Bago (Pegu)	17.3333	96.4833	L7.36	region	0	8	4
 Malāca	Malacca (Melaka)	2.2	102.25	L4.35	town	0	8	4
-Sincapurānum fretum	Singapore Strait	1.22	103.92	L5.3	strait	0	8	4
-Molūcæ	Moluccas (Maluku Islands)	-3	129	L5.32	isles	0	8	4
 Somatra	Sumatra	0	102	L4.35	isles	0	8	4
-Pedir	Pidie (Pedir)	4.6667	96	L4.37	region	0	8	4
+Chersonēsus Aurea	Malay Peninsula	7	100	L4.36	region	0	8	4
+Pedir	Pidie (Pedir)	5.3844	95.9594	L4.37	region	0	8	4
+Sion	Siam (the Ayutthaya Kingdom)	14.3478	100.5606	L4.37	region	0	8	4
 Java	Java	-7.4917	110.0044	L4.41	isles	0	8	4
+Sincapurānum fretum	Singapore Strait	1.22	103.92	L5.3	strait	0	8	4
+Pacēnum rēgnum	Pasai (Samudera Pasai)	5.1167	97.2167	L5.3	region	0	8	4
+Panēnsis urbs	Pahang (Pekan)	3.5	103.4167	L5.5	region	1	8	4
 Bintānum	Bintan	1.0767	104.5003	L5.15	isles	0	8	4
+Molūcæ	Moluccas (Maluku Islands)	0.56	127.38	L5.17	isles	0	8	4
+Banda	Banda Islands	-4.5175	129.9025	L5.17	isles	0	8	4
 Muar	Muar River	2.05	102.5667	L5.28	river	0	8	4
 Agacīnum	Gresik	-7.1539	112.6561	L5.31	town	1	8	4
 Amboīnum	Ambon	-3.6381	128.1172	L5.31	isles	0	8	4
+Rucutellum	Hitu, on Ambon	-3.588	128.0954	L5.33	town	1	8	4
 Batochīna Muaris	Seram	-3.1333	129.5	L5.34	isles	1	8	4
-Ternātes	Ternate	0.78	127.3819	L5.34	isles	0	8	4
+Ternātēs	Ternate	0.78	127.3819	L5.34	isles	0	8	4
 Tidōris	Tidore	0.6833	127.4	L5.34	isles	0	8	4
+Veranula	Luhu, on Seram	-3.4572	127.9536	L5.34	town	1	8	4
 Batochīna Maurica	Halmahera	0.65	127.9	L5.35	isles	1	8	4
 Camparis	Kampar	0.469	103.145	L5.49	region	0	8	4
 Lingua	Lingga	-0.2667	104.4833	L5.50	isles	1	8	4
 Siacāna urbs	Siak	0.7956	102.0519	L5.55	town	1	8	4
-Camboja	Cambodia	12.5	105	L7.27	region	0	8	4
-Canton	Guangzhou (Canton)	23.13	113.26	L8.75	town	0	8	4
 Hudia	Ayutthaya	14.3478	100.5606	L7.26	town	1	8	4
+Camboja	Cambodia	12.5	105	L7.27	region	0	8	4
 Patanī	Patani (Pattani)	6.8678	101.25	L7.27	region	0	8	4
 Pāgus	Pago, on the Muar river (Pagoh?)	2.15	102.7667	L7.29	town	1	8	4
+Pegusia	Bago (Pegu)	17.3333	96.4833	L7.36	region	0	8	4
 Martabānum	Mottama (Martaban)	16.53	97.6022	L7.36	town	0	8	4
 Acēnum	Aceh (Banda Aceh)	5.55	95.3175	L7.42	town	0	8	4
 Subum	Cebu	10.32	123.75	L8.5	isles	0	8	4
 Mathānus	Mactan	10.3	123.9667	L8.5	isles	0	8	4
 Baciānum	Bacan	-0.615	127.515	L8.58	isles	0	8	4
+Daja	Daya (Jaya), in Aceh	5.1	95.4667	L8.67	region	0	8	4
 Maquiēnum	Makian	0.3333	127.3667	L8.78	isles	0	8	4
-Celebes	Sulawesi (Celebes)	-2	121	L8.101	isles	0	8	4
+Mariacum	Marieko (Mareku), on Tidore	0.6848	127.3703	L8.78	town	0	8	4
+Celebēs	Sulawesi (Celebes)	-2	121	L8.101	isles	0	8	4
 Gometiī Sequeriæ īnsula	Ulithi	9.97	139.67	L8.101	isles	1	8	4
+Bornēum	Borneo	0	114	L9.10	isles	0	8	4
 Ugentāna	Johor	1.4794	103.7264	L9.19	region	1	8	4
 Sunda	Sunda Kelapa (Jakarta)	-6.1239	106.8086	L9.21	town	1	8	4
 Tolocum	Toluko (Fort Tolukko), Ternate	0.8139	127.3881	L9.41	town	1	8	4
+Geilōlum	Jailolo	1.1092	127.4733	L10.13	region	0	8	4
 Mauricæ īnsulæ	Moro: Morotai and the coast of northern Halmahera	2.3	128.4	L10.14	isles	0	8	4
-Bornēum	Borneo	0	114	L9.10	isles	0	8	4
+Tabona	Tobona (Foramadiahi), on Ternate	0.7862	127.3238	L10.21	town	0	8	4
 Bornēum urbs	Brunei (the old capital)	4.5	114.6667	L10.25	town	1	8	4
 Mindanāum	Mindanao	8	125	L10.40	isles	0	8	4
 Papuæ īnsulæ	Raja Ampat Islands	-0.2333	130.5079	L10.41	isles	1	8	4
 Vaigeus	Waigeo	-0.2	130.8333	L10.41	isles	1	8	4
-Macazar	Sulawesi (the Makassar country)	-2	121	L10.59	isles	1	8	4
+Vaigamānus	Waigama, on Misool	-1.8287	129.8253	L10.41	region	1	8	4
+Macazar	Makassar, on Sulawesi	-5.1331	119.4136	L10.59	isles	1	8	4
+Siligānum	Surigao	9.7897	125.4958	L10.62	town	1	8	4
+Cetigānum	Sarangani	5.412	125.422	L10.62	isles	1	8	4
 Butuanius rēx	Butuan	8.948	125.543	L10.63	town	1	8	4
 Camiguīnus rēx	Camiguin	9.17	124.72	L10.63	isles	1	8	4
+Pimilarānus rēx	Dumanquilas Bay, Mindanao	7.6728	123.0961	L10.63	region	1	8	4
+Tolum	Tolo, a village on Halmahera			L12.98	town	1	8	4
+Cosmī	Pathein (Bassein)	16.7842	94.7333	L16.88	town	0	8	4
+Solor	Solor	-8.4883	122.9739	L16.102	isles	0	8	4

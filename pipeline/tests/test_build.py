@@ -2,6 +2,7 @@
 citations are linked, and an element the builders cannot set stops the build."""
 
 import unittest
+from pathlib import Path
 
 from pipeline import edition, epub, pdf
 
@@ -36,10 +37,19 @@ class Build(unittest.TestCase):
         key = [{"kind": "voyage", "key": "4 #9a2a1c", "name": "Gamma, iter", "note": "1497–1498"},
                {"kind": "place", "key": "L1.2", "name": "Olisīpō", "note": "Lisbon"},
                {"kind": "place", "key": "L9.4", "name": "Gōa", "note": "Goa"}]
-        page = epub.map_xhtml(self.division, {"key": key}, KNOWN)
+        found = {"title": "Liber Prīmus", "map": Path("L1-map.png"), "insets": [Path("L1-insets.png")], "key": key}
+        page = epub.map_xhtml(found, KNOWN)
         self.assertIn('<b style="color:#9a2a1c">4</b> <i>Gamma, iter</i> 1497–1498', page)
         self.assertIn('<td><a href="L1.xhtml#L1.2">1.2</a></td><td><i>Olisīpō</i></td>', page)
         self.assertIn("<td>9.4</td><td><i>Gōa</i></td>", page)
+        self.assertNotIn("Itinera", epub.map_xhtml({**found, "key": key[1:]}, KNOWN))
+
+    def test_maps_before_a_division(self):
+        self.assertEqual([m["id"] for m in edition.maps("maffei", "L5")], ["B", "C"])
+        for key in ("L1", "L2", "L3", "L4", "L5", "L6", "L8"):
+            for found in edition.maps("maffei", key):
+                self.assertTrue(found["insets"] and found["key"], found["id"])
+                self.assertTrue(found["pdf"].exists() and found["map"].exists(), found["id"])
 
     def test_unknown_element_stops_the_build(self):
         with self.assertRaises(SystemExit):
