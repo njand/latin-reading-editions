@@ -8831,7 +8831,7 @@ L6.40#2	arca	arca	ctx
 L6.40#1	pompa	pompā	ctx: abl.
 L6.40#1	hoxiones	Hoxionēs	ending and suffix marked; the stem as macrons.tsv or unmarked
 L6.40#1	eaque	eāque	ctx
-L6.40#1	inlecti	inlēctī	ctx
+L6.40#1	inlecti	inlectī	inliciō, "enticed"; as books 1-4
 L6.40#1	sagina	sagīnā	ctx: abl.
 L6.40#1	praecipue	præcipuē	ctx: adv.
 L6.40#1	horrida	horridā	ctx: abl.
@@ -8888,7 +8888,7 @@ L6.42#1	se	sē	ctx
 L6.42#1	saeua	sævā	ctx: abl.
 L6.42#1	tetra	tætrā	ctx: abl.
 L6.42#1	custodia	custōdiā	ctx: abl.
-L6.42#1	dilatam	dilātam	ctx
+L6.42#1	dilatam	dīlātam	Gaffiot dīlātus
 L6.42#1	a	ā	ctx: prep.
 L6.42#1	comessantis	cōmissantis	ending and suffix marked; the stem as macrons.tsv or unmarked
 L6.42#1	seriae	sēriæ	ctx
@@ -8907,7 +8907,7 @@ L6.42#1	ipsa	ipsa	ctx
 L6.42#1	uerbera	verbera	ctx
 L6.42#1	nonnunquam	nōnnumquam	Gaffiot nōnnumquam; as numquam
 L6.43#1	gentis	gentis	ctx
-L6.43#1	profusa	prōfūsa	ctx
+L6.43#1	profusa	profūsa	Gaffiot profūsus
 L6.43#1	coniuncta	conjūncta	ctx
 L6.43#1	est	est	ctx
 L6.43#1	leges	Lēgēs	ctx
@@ -14560,7 +14560,7 @@ L9.37#1	rixa	rixa	ctx
 L9.37#2	uero	vērō	ctx
 L9.37#1	uiri	virī	ctx
 L9.37#1	si	sī	ctx
-L9.37#1	oppositus	oppositus	ctx
+L9.37#1	oppositus	oppositūs	accusative plural of the noun, object of pollicērī
 L9.37#1	menesiani	Menesiānī	ending and suffix marked; the stem as macrons.tsv or unmarked
 L9.37#1	nulla	nūllā	ctx: abl.
 L9.37#1	mora	morā	ctx: abl.
@@ -15887,7 +15887,7 @@ L10.16#1	se	sē	ctx
 L10.16#1	fere	ferē	ctx: adv.
 L10.16#1	praesentia	præsentiā	ctx: abl.
 L10.16#1	adulta	adultā	ctx: abl.
-L10.16#1	suspicio	suspiciō	ctx
+L10.16#1	suspicio	suspīciō	the noun; Gaffiot suspīciō
 L10.16#1	aroezium	Aroëzium	ending and suffix marked; the stem as macrons.tsv or unmarked
 L10.16#1	conlata	conlāta	ctx
 L10.16#1	est	est	ctx
@@ -16974,7 +16974,7 @@ L10.52#2	se	sē	ctx
 L10.52#1	e	ē	ctx: prep.
 L10.52#1	arce	arce	ctx
 L10.52#2	sine	sine	ctx
-L10.52#1	caeca	cæca	ctx
+L10.52#1	caeca	cæcā	ablative with aviditāte
 L10.52#1	miles	mīles	ctx
 L10.52#1	galuani	Galvanī	ending and suffix marked; the stem as macrons.tsv or unmarked
 L10.52#1	tutum	tūtum	ctx
@@ -17598,7 +17598,7 @@ L7.1#1	baduinos	Baduīnōs	ending and suffix marked; the stem as macrons.tsv or 
 L7.1#1	infesta	īnfēsta	Gaffiot īnfēstus; as L1
 L7.1#1	porro	Porrō	ctx
 L7.1#1	si	sī	ctx
-L7.1#1	occupata	occupāta	ctx
+L7.1#1	occupata	occupātā	ablative absolute with Giddā
 L7.1#1	mecanam	Mecānam	ending and suffix marked; the stem as macrons.tsv or unmarked
 L7.2#1	eo	Eō	ctx
 L7.2#1	totam	tōtam	ctx
@@ -18322,7 +18322,7 @@ L7.24#1	cura	cūrā	ctx: abl.
 L7.24#1	nomen	nōmen	ctx
 L7.24#1	nequid	nē quid	written apart, as nē quid in books 1-3
 L7.24#1	ea	eā	ctx
-L7.24#1	tumultus	tumultus	ctx
+L7.24#1	tumultus	tumultūs	genitive with quid
 L7.24#1	naualis	nāvālis	ctx
 L7.24#1	e	ē	ctx: prep.
 L7.24#1	ambo	ambō	ctx
@@ -18374,7 +18374,7 @@ L7.25#1	castra	castra	ctx
 L7.25#1	inde	inde	ctx
 L7.25#1	uti	utī	ctx
 L7.25#1	urbis	urbis	ctx
-L7.25#1	siqua	sīquā	ctx
+L7.25#1	siqua	sī quā	ctx
 L7.25#1	de	dē	ctx: prep.
 L7.25#1	more	mōre	ctx
 L7.25#1	perliceret	perliceret	ctx
@@ -19092,7 +19092,7 @@ L7.45#1	lanciaris	lanciarīs	abl. pl. of lanciara, not lanciō
 L7.45#1	interuallo	intervallō	ctx
 L7.45#1	si	sī	ctx
 L7.45#1	acrius	ācrius	ctx
-L7.45#1	opinata	opīnātā	ctx: abl.
+L7.45#1	necopinata	necopīnātā	ctx: abl.
 L7.45#1	ita	Ita	ctx
 L7.45#2	iesu	Jēsū	ctx
 L7.45#2	e	ē	ctx: prep.
@@ -20847,7 +20847,7 @@ L8.32#1	uallum	vallum	ctx
 L8.32#1	recta	rēctā	ctx: adv. or prep.
 L8.32#1	destinatis	dēstinātīs	ctx
 L8.32#1	late	lātē	ctx: adv.
-L8.32#1	genu	genu	ctx
+L8.32#1	genu	genū	ablative with tenus
 L8.32#1	aqua	aqua	ctx
 L8.32#1	sine	sine	ctx
 L8.32#1	ullo	ūllō	ctx
@@ -21550,7 +21550,7 @@ L8.57#1	more	mōre	ctx
 L8.57#1	cominus	cōminus	ctx
 L8.57#1	coepta	cœpta	ctx
 L8.57#1	est	est	ctx
-L8.57#1	praepilata	præpilāta	ctx
+L8.57#1	praepilata	præpīlāta	Gaffiot præpīlātus; "sharp-pointed", not "blunted"
 L8.57#1	tulere	tulēre	ctx
 L8.57#1	hostis	hostis	ctx
 L8.57#1	qua	quā	ctx: abl. or adv.
@@ -22362,7 +22362,7 @@ L8.87#1	lorica	lōrīcā	ctx: abl.
 L8.87#1	addita	additā	ctx: abl.
 L8.87#1	latere	latere	ctx
 L8.87#1	apte	aptē	ctx: adv.
-L8.87#1	locatis	locātis	ctx
+L8.87#1	locatis	locātīs	ablative with tormentīs
 L8.87#1	expedita	expedīta	ctx
 L8.87#1	henricum	Hēnrīcum	ctx
 L8.87#1	de	dē	ctx: prep.
@@ -23549,7 +23549,7 @@ L11.23#2	turris	turris	ctx
 L11.23#1	altera	altera	ctx
 L11.23#1	exstructa	exstrūcta	ctx
 L11.23#2	diametro	diametrō	ctx
-L11.23#1	praeside	præsidē	ctx
+L11.23#1	praeside	præside	Gaffiot præses, -idis
 L11.23#1	nomen	nōmen	ctx
 L11.23#1	muris	Mūrīs	ctx
 L11.23#1	fossa	fossa	ctx
@@ -23698,7 +23698,7 @@ L11.27#1	magna	magnā	ctx: abl.
 L11.27#2	repelini	Repelīnī	ending and suffix marked; the stem as macrons.tsv or unmarked
 L11.27#1	zamorini	Zāmōrīnī	ending and suffix marked; the stem as macrons.tsv or unmarked
 L11.27#1	calecutanam	Cālecūtānam	ending and suffix marked; the stem as macrons.tsv or unmarked
-L11.27#1	couletem	Couletem	ending and suffix marked; the stem as macrons.tsv or unmarked
+L11.27#1	couletem	Coulētum	as 8.82, 15.43
 L11.27#1	terra	terrā	ctx: abl.
 L11.27#1	praeclare	præclārē	ctx: adv.
 L11.27#1	gestis	gestīs	ctx
@@ -23928,7 +23928,7 @@ L11.35#1	est	est	ctx
 L11.36#1	e	ē	ctx: prep.
 L11.36#1	gangaridum	Gangaridum	ending and suffix marked; the stem as macrons.tsv or unmarked
 L11.36#1	natus	nātus	ctx
-L11.36#1	suspicio	suspiciō	ctx
+L11.36#1	suspicio	suspīciō	the noun; Gaffiot suspīciō
 L11.36#1	seniores	seniōrēs	ctx
 L11.36#1	se	sē	ctx
 L11.36#1	de	dē	ctx: prep.
@@ -24119,7 +24119,7 @@ L11.41#1	large	largē	ctx: adv.
 L11.41#1	munifice	mūnificē	ctx: adv.
 L11.41#1	solimano	Solimānō	ending and suffix marked; the stem as macrons.tsv or unmarked
 L11.41#1	repente	repente	ctx
-L11.41#1	securi	sēcūrī	ctx
+L11.41#1	securi	secūrī	securis, axe
 L11.41#1	mustafae	Mustafæ	ending and suffix marked; the stem as macrons.tsv or unmarked
 L11.41#1	mammaluco	Mammalucō	ending and suffix marked; the stem as macrons.tsv or unmarked
 L11.41#1	zebito	Zebitō	ending and suffix marked; the stem as macrons.tsv or unmarked
@@ -24306,7 +24306,7 @@ L11.47#1	constantia	cōnstantiā	ctx: abl.
 L11.47#1	is	is	ctx
 L11.47#1	proxima	proximā	ctx: abl.
 L11.47#1	egregie	ēgregiē	ctx: adv.
-L11.47#1	armatis	armātis	ctx
+L11.47#1	armatis	armātīs	ablative with caturibus
 L11.47#1	caturibus	caturibus	ending and suffix marked; the stem as macrons.tsv or unmarked
 L11.47#1	eo	eō	ctx
 L11.47#1	e	ē	ctx: prep.
@@ -25280,7 +25280,7 @@ L11.76#1	adesse	adesse	ctx
 L11.76#1	e	ē	ctx: prep.
 L11.76#1	sua	suā	ctx
 L11.76#1	inopia	inopiā	ctx: abl.
-L11.76#1	uastatis	vāstātis	ctx
+L11.76#1	uastatis	vāstātīs	ablative with fīnibus
 L11.76#2	castra	castra	ctx
 L11.76#1	conuehere	convehere	ctx
 L11.76#1	gamma	Gamma	ctx
@@ -25662,7 +25662,7 @@ Ded.1#1	tua	tua	ctx
 Ded.1#1	est	est	ctx
 Ded.1#1	henrici	Hēnrīcī	ctx
 Ded.1#1	pari	parī	ctx
-Ded.1#1	totumque	totumque	ctx
+Ded.1#1	totumque	tōtumque	tōtus
 Ded.1#1	a	ā	ctx: prep.
 Ded.1#1	ioannis	Jōannis	ctx
 Ded.1#1	eo	eō	ctx
@@ -25763,11 +25763,11 @@ L12.2#1	ciorano	Cioranō	ending and suffix marked; the stem as macrons.tsv or un
 L12.2#1	fanis	fānīs	ctx
 L12.2#1	eorum	eōrum	ctx
 L12.2#1	cura	cūrā	ctx: abl.
-L12.2#1	disturbatis	disturbātis	ctx
+L12.2#1	disturbatis	disturbātīs	ablative with fānīs, dēlūbrīs
 L12.3#1	fere	ferē	ctx: adv.
 L12.3#1	christiana	Chrīstiāna	ctx
 L12.3#1	populi	populī	ctx
-L12.3#1	comorini	Comorinī	ending and suffix marked; the stem as macrons.tsv or unmarked
+L12.3#1	comorini	Comorīnī	as 1.46
 L12.3#1	cori	Cōrī	as books 1-5
 L12.3#1	praecipue	præcipuē	ctx: adv.
 L12.3#1	inde	Inde	ctx
@@ -26001,7 +26001,7 @@ L12.13#1	lusitania	Lūsītāniā	ctx: abl.
 L12.13#1	est	est	ctx
 L12.13#1	sit	sit	ctx
 L12.13#1	illa	illa	ctx
-L12.13#1	suspicio	suspiciō	ctx
+L12.13#1	suspicio	suspīciō	the noun; Gaffiot suspīciō
 L12.13#1	de	dē	ctx: prep.
 L12.13#1	prodita	prōdita	ctx
 L12.13#1	a	ā	ctx: prep.
@@ -26687,7 +26687,7 @@ L12.34#1	habebatur	habeātur	printer's slip (corrected by hand in both copies; L
 L12.34#1	fama	fāmā	ctx: abl.
 L12.34#1	populi	populī	ctx
 L12.34#1	e	ē	ctx: prep.
-L12.34#1	comorini	Comorinī	ending and suffix marked; the stem as macrons.tsv or unmarked
+L12.34#1	comorini	Comorīnī	as 1.46
 L12.34#1	latus	latus	ctx
 L12.34#1	parauis	Paravīs	ending and suffix marked; the stem as macrons.tsv or unmarked
 L12.34#1	pares	parēs	ctx
@@ -28294,7 +28294,7 @@ L12.91#1	annua	Annua	ctx
 L12.91#1	porro	porrō	ctx
 L12.91#1	mahometis	Mahomētis	ending and suffix marked; the stem as macrons.tsv or unmarked
 L12.91#1	solita	solita	ctx
-L12.91#1	cialensi	Cialēnsī	ending and suffix marked; the stem as macrons.tsv or unmarked
+L12.91#1	cialensi	Ciālēnsī	as 11.10
 L12.91#1	a	ā	ctx: prep.
 L12.91#1	michaele	Michaēle	ctx
 L12.91#1	si	sī	ctx
@@ -28302,7 +28302,7 @@ L12.91#1	e	ē	ctx: prep.
 L12.91#1	meis	meīs	ctx
 L12.91#1	pondera	Pondera	ctx
 L12.91#1	pretia	pretia	ctx
-L12.91#1	thomaeis	Thomæīs	ending and suffix marked; the stem as macrons.tsv or unmarked
+L12.91#1	thomaeis	Thōmæīs	Thōmās; as books 11, 13
 L12.91#1	cocinensi	Cocīnēnsī	ending and suffix marked; the stem as macrons.tsv or unmarked
 L12.91#1	diuendunt	dīvendunt	Gaffiot dīvendō
 L12.91#1	piper	piper	ctx
@@ -28312,7 +28312,7 @@ L12.91#1	pacto	pactō	ctx
 L12.91#1	eorum	eōrum	ctx
 L12.91#1	praecipue	præcipuē	ctx: adv.
 L12.91#1	diligentissime	dīligentissimē	ctx: adv.
-L12.91#1	thomaei	Thomæī	ending and suffix marked; the stem as macrons.tsv or unmarked
+L12.91#1	thomaei	Thōmæī	Thōmās; as books 11, 13
 L12.91#1	eosque	eōsque	ctx
 L12.91#1	uti	utī	ctx
 L12.91#1	est	est	ctx
@@ -29430,7 +29430,7 @@ L13.27#1	excussit	excussit	ctx
 L13.27#1	eo	eō	ctx
 L13.27#1	perfectus	perfectus	ctx
 L13.27#1	e	ē	ctx: prep.
-L13.27#1	ouales	ovālēs	ctx
+L13.27#1	ouales	ōvālēs	ōvum, "egg-shaped"
 L13.27#1	pilae	pilæ	ctx
 L13.27#1	plena	plēna	ctx
 L13.28#1	inde	inde	ctx
@@ -30143,7 +30143,7 @@ L13.56#1	ea	eā	ctx
 L13.56#1	parte	parte	ctx
 L13.56#1	exitus	exitus	ctx
 L13.56#1	uallo	vallō	ctx
-L13.56#1	deturbatis	dēturbātis	ctx
+L13.56#1	deturbatis	dēturbātīs	ablative with dēfēnsōribus
 L13.56#1	noua	nova	ctx
 L13.56#1	e	ē	ctx: prep.
 L13.56#1	esse	esse	ctx
@@ -30677,7 +30677,7 @@ L13.78#1	patem	Patem	ending and suffix marked; the stem as macrons.tsv or unmark
 L13.78#1	tractus	tractūs	ctx
 L13.78#1	alia	alia	ctx
 L13.78#1	multa	multa	ctx
-L13.78#1	occidit	occidit	ctx
+L13.78#1	occidit	occīdit	transitive, "killed"
 L13.78#2	alia	aliā	ctx: abl.
 L13.78#1	omnis	omnis	ctx
 L13.78#1	generis	generis	ctx
@@ -30791,7 +30791,7 @@ L13.82#2	aluarus	Alvarus	ending and suffix marked; the stem as macrons.tsv or un
 L13.82#1	camigna	Camigna	ending and suffix marked; the stem as macrons.tsv or unmarked
 L13.82#3	aluarus	Alvarus	ending and suffix marked; the stem as macrons.tsv or unmarked
 L13.82#1	gamma	Gamma	ctx
-L13.82#1	persona	Persona	ctx
+L13.82#1	persona	Persōna	as Persōnā 5.30
 L13.82#1	fernandus	Fernandus	ending and suffix marked; the stem as macrons.tsv or unmarked
 L13.82#1	uexillifer	vexillifer	ctx
 L13.82#1	magis	magis	ctx
@@ -30839,7 +30839,7 @@ L13.84#1	alia	alia	ctx
 L13.84#1	uiris	virīs	ctx
 L13.84#1	diuisa	dīvīsa	ctx
 L13.84#1	bazainum	Bazainum	ending and suffix marked; the stem as macrons.tsv or unmarked
-L13.84#1	amplissimis	amplissimis	ctx
+L13.84#1	amplissimis	amplissimīs	ablative with verbīs
 L13.84#1	proregis	Prōrēgis	ending and suffix marked; the stem as macrons.tsv or unmarked
 L13.84#2	est	est	ctx
 L13.84#1	eidem	eīdem	ctx
@@ -30994,7 +30994,7 @@ L14.2#1	iussit	jussit	ctx
 L14.2#1	egregie	ēgregiē	ctx: adv.
 L14.2#1	periculosa	perīculōsā	ctx: abl.
 L14.2#1	inde	inde	ctx
-L14.2#1	cori	Corī	ctx
+L14.2#1	cori	Cōrī	as every other book
 L14.2#1	suis	suīs	ctx
 L14.2#1	ea	eā	ctx: abl.
 L14.2#1	adhortatus	adhortātus	ctx
@@ -33194,7 +33194,7 @@ L15.1#1	reges	Rēgēs	ctx
 L15.1#1	nomen	nōmen	ctx
 L15.1#1	a	ā	ctx: prep.
 L15.1#1	pueritia	pueritiā	ctx
-L15.1#1	cialensis	Cialēnsis	ending and suffix marked; the stem as macrons.tsv or unmarked
+L15.1#1	cialensis	Ciālēnsis	as 11.10
 L15.1#1	arcis	arcis	ctx
 L15.1#1	xiralupo	Xiralupō	ending and suffix marked; the stem as macrons.tsv or unmarked
 L15.1#2	a	ā	ctx: prep.
@@ -33205,7 +33205,7 @@ L15.1#1	franciscanum	Franciscānum	ending and suffix marked; the stem as macrons
 L15.1#1	goani	Gōānī	ending and suffix marked; the stem as macrons.tsv or unmarked
 L15.1#1	episcopi	Episcopī	ctx
 L15.1#1	soarium	Soārium	ending and suffix marked; the stem as macrons.tsv or unmarked
-L15.1#1	cialensem	Cialēnsem	ending and suffix marked; the stem as macrons.tsv or unmarked
+L15.1#1	cialensem	Ciālēnsem	as 11.10
 L15.1#1	se	sē	ctx
 L15.1#1	praecipue	præcipuē	ctx: adv.
 L15.1#1	baptizatus	baptizātus	ctx
@@ -33220,7 +33220,7 @@ L15.1#2	nomen	nōmen	ctx
 L15.2#1	quoque	quoque	ctx
 L15.2#1	lustrata	lūstrāta	ctx
 L15.2#1	e	ē	ctx: prep.
-L15.2#1	cialensis	Cialēnsis	ending and suffix marked; the stem as macrons.tsv or unmarked
+L15.2#1	cialensis	Ciālēnsis	as 11.10
 L15.2#2	e	ē	ctx: prep.
 L15.2#1	uerum	vērum	ctx
 L15.2#1	quis	quis	ctx
@@ -35014,7 +35014,7 @@ L15.75#1	ipsa	ipsa	ctx
 L15.75#1	palmea	palmeā	ctx: abl.
 L15.75#1	tunica	tunicā	ctx: abl.
 L15.75#1	ita	ita	ctx
-L15.75#1	uti	utī	ctx
+L15.75#1	uti	ūtī	infinitive of ūtor
 L15.75#1	clara	clārā	ctx: abl.
 L15.75#1	profecto	profectō	ctx
 L15.75#1	testata	testātā	ctx: abl.
@@ -35626,7 +35626,7 @@ L16.16#1	diensi	Diēnsī	ending and suffix marked; the stem as macrons.tsv or un
 L16.16#1	uti	utī	ctx
 L16.16#1	est	est	ctx
 L16.16#1	ducta	ductā	ctx: abl.
-L16.16#1	eleonora	Eleonorā	ctx: abl.
+L16.16#1	eleonora	Eleonōrā	as books 1
 L16.16#1	filia	fīliā	ctx: abl.
 L16.16#1	tactus	tāctus	ctx
 L16.16#1	cocini	Cocīnī	ending and suffix marked; the stem as macrons.tsv or unmarked
@@ -35642,7 +35642,7 @@ L16.16#1	ora	ōrā	ctx: abl.
 L16.16#1	explorata	explōrāta	ctx
 L16.16#1	postulat	postulat	ctx
 L16.17#1	sosa	Sōsa	ending and suffix marked; the stem as macrons.tsv or unmarked
-L16.17#1	coulanum	Coulānum	ending and suffix marked; the stem as macrons.tsv or unmarked
+L16.17#1	coulanum	Colānum	as elsewhere
 L16.17#1	mense	mēnse	ctx
 L16.17#1	profectus	profectus	ctx
 L16.17#1	aprilis	Aprīlīs	ctx
@@ -36096,7 +36096,7 @@ L16.33#1	delicta	dēlicta	ctx
 L16.34#1	inde	inde	ctx
 L16.34#1	immobilis	immōbilīs	ctx
 L16.34#1	cara	cāra	ctx
-L16.34#1	iuges	jugēs	ctx
+L16.34#1	iuges	jūgēs	Gaffiot jūgis
 L16.34#1	sosae	Sōsæ	ending and suffix marked; the stem as macrons.tsv or unmarked
 L16.34#1	altus	altus	ctx
 L16.34#1	uocem	vōcem	ctx
@@ -36552,7 +36552,7 @@ L16.53#1	antistitis	antistitis	ctx
 L16.53#1	niceni	Nīcēnī	ending and suffix marked; the stem as macrons.tsv or unmarked
 L16.54#1	eorum	eōrum	ctx
 L16.54#1	ulla	ūlla	ctx
-L16.54#1	suspicio	suspiciō	ctx
+L16.54#1	suspicio	suspīciō	the noun; Gaffiot suspīciō
 L16.54#1	tanta	tanta	ctx
 L16.54#1	onera	onera	ctx
 L16.54#1	gradus	gradūs	ctx
@@ -36745,7 +36745,7 @@ L16.64#1	haeresis	hæresis	ctx
 L16.64#1	decreta	dēcrēta	ctx
 L16.64#1	quoque	quoque	ctx
 L16.64#1	a	ā	ctx: prep.
-L16.64#1	iacobitis	Jacobītīs	ending and suffix marked; the stem as macrons.tsv or unmarked
+L16.64#1	iacobitis	Jācōbītīs	as 3.24
 L16.64#2	est	est	ctx
 L16.64#1	tenere	tenēre	ctx
 L16.64#1	esse	esse	ctx
@@ -37241,7 +37241,7 @@ L16.87#1	nicenus	Nīcēnus	ending and suffix marked; the stem as macrons.tsv or 
 L16.87#1	episcopus	Episcopus	ctx
 L16.87#1	pari	parī	ctx
 L16.87#1	se	sē	ctx
-L16.87#1	thomaeos	Thomæōs	ending and suffix marked; the stem as macrons.tsv or unmarked
+L16.87#1	thomaeos	Thōmæōs	Thōmās; as books 11, 13
 L16.87#1	e	ē	ctx: prep.
 L16.87#1	nestorianum	Nestoriānum	ending and suffix marked; the stem as macrons.tsv or unmarked
 L16.87#1	pseudoepiscopum	pseudoëpiscopum	ending and suffix marked; the stem as macrons.tsv or unmarked
@@ -37542,7 +37542,7 @@ L16.100#1	baptizati	baptizātī	ctx
 L16.100#1	iesu	Jēsū	ctx
 L16.100#1	ducenti	ducentī	ctx
 L16.101#1	regia	rēgia	ctx
-L16.101#1	adulta	adulta	ctx
+L16.101#1	adulta	adultā	ablative of quality with ætāte
 L16.101#1	filia	fīlia	ctx
 L16.101#1	generis	generis	ctx
 L16.101#1	destinata	dēstināta	ctx
@@ -37585,7 +37585,7 @@ L16.101#1	alimenta	alimenta	ctx
 L16.102#1	quoque	quoque	ctx
 L16.102#1	molucarum	Molūcārum	ending and suffix marked; the stem as macrons.tsv or unmarked
 L16.102#1	is	is	ctx
-L16.102#1	bactianum	Bactiānum	ending and suffix marked; the stem as macrons.tsv or unmarked
+L16.102#1	bactianum	Baciānum	decision 50
 L16.102#1	obnitente	obnītente	ctx
 L16.102#1	ternatensi	Ternatēnsī	ending and suffix marked; the stem as macrons.tsv or unmarked
 L16.102#1	se	sē	ctx
@@ -37669,3 +37669,44 @@ L14.8#1	itane	Itane	proofread (L12-L16-words.md)
 L14.48#1	itane	Itane	proofread (L12-L16-words.md)
 L14.16#1	perhonorifice	perhonōrificē	proofread (L12-L16-words.md)
 L6.12#1	consident	cōnsident	proofread (L12-L16-words.md)
+L6.8#1	contabulatis	contabulātīs	ablative with nāvibus
+L7.28#1	approbatis	approbātīs	ablative with condiciōnibus
+L15.21#1	conflictatis	cōnflīctātīs	dative with adsignat
+L16.4#1	exacerbatis	exacerbātīs	ablative with oppidānīs
+L16.36#1	constipatis	cōnstīpātīs	ablative with oneribus
+L5.31#1	molucarum	Molūcārum	genitive plural
+L5.34#1	molucarum	Molūcārum	genitive plural
+L10.46#1	molucarum	Molūcārum	genitive plural
+L10.41#1	papuarum	Papuārum	genitive plural
+L10.62#1	celebiorum	Celebiōrum	genitive plural
+L12.60#1	cacodæmon	cacodæmōn	Gaffiot dæmōn; as 12.72
+L12.67#1	sinensi	Sīnēnsī	Sīnæ; as 15.66
+L12.17#1	refocilandis	refōcilandīs	Gaffiot refōcilō
+L13.19#1	immo	īmō	īmus, "at the bottom"; print imo
+L14.25#1	agnete	Agnēte	Gaffiot Agnēs, -ētis
+L14.2#1	parauana	Paravāna	-ānus; as books 12, 16
+L14.9#1	parauanæ	Paravānæ	-ānus; as books 12, 16
+L14.73#1	parauanæ	Paravānæ	-ānus; as books 12, 16
+L15.73#1	refocilandas	refōcilandās	Gaffiot refōcilō
+L16.1#1	parea	Parēa	nominative with nōmine
+L16.28#1	æthiopas	Æthiopas	Greek accusative; as elsewhere
+L16.28#1	iamdiu	jamdiū	as elsewhere
+L16.29#1	operiri	opperīrī	opperior, "await"; print operiri
+L16.67#1	deest	deest	Gaffiot; decision 49
+L7.1#2	gidda	Giddā	ablative absolute
+L5.40#1	sicuti	sīcutī	as utī, velutī
+L10.26#1	sicuti	sīcutī	as utī, velutī
+L13.23#1	sicuti	sīcutī	as utī, velutī
+L14.6#1	sicuti	sīcutī	as utī, velutī
+L16.61#1	sicuti	sīcutī	as utī, velutī
+L14.47#1	operiebantur	opperiēbantur	opperior, "await"; print operiebantur
+L16.23#1	eleonoræ	Eleonōræ	as book 1
+L16.24#1	eleonoram	Eleonōram	as book 1
+L16.31#1	eleonoram	Eleonōram	as book 1
+L16.31#1	eleonoræ	Eleonōræ	as book 1
+L16.33#1	eleonora	Eleonōra	as book 1
+L16.34#1	eleonoram	Eleonōram	as book 1
+L15.14#1	ipsiusmet	ipsīusmet	as ipsīus
+L12.68#1	pilum	pīlum	pīlum, the weapon
+L8.12#1	conniuere	cōnīvēre	Gaffiot cōnīveō
+L7.65#1	quoquouersum	quōquōversum	as 7.22

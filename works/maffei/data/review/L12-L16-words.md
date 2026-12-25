@@ -107,11 +107,11 @@ In `pipeline/macrons.py`: *coad-* and *superin-* as prefixes before *j* (*coadj�
 ## 3. Places that needed a judgment
 
 - **12.94** *impiās (avunculīne an parentis?) effugiēns manūs*: "his uncle's, or his father's?"; the print sets *ne* apart.
-- **_Cōnsidet_, _cōnsident_** (6.12, 6.26, 16.2): by the usual *cōnsīdō* these would be futures, but the sense and the verbs around them are present. Three times, so Maffei uses a verb *cōnsideō*, "sit". Keep the words, with a short *i*.
+- **_Cōnsidet_, _cōnsident_** (6.12, 6.26, 16.2; at 16.2 *cōnsidet*): by the usual *cōnsīdō* these would be futures, but the sense and the verbs around them are present. Three times, so Maffei uses a verb *cōnsideō*, "sit". Keep the words, with a short *i*.
 - **Florence kept against the later printings:** *in prīmīs horrenda* (16.16; they have *præsertim*) and *nūpserant* (16.74; they have *matrimonio sese illigauerant*). Both with a note, as at 5.49.
 - **13.74** *nova fossa novīque mūrī circumdatī*, nominative. **14.27** *bene mōrātam familiam*, "well-mannered". **16.19** *ex īmō*, "from the bottom", where a rule had made it *immō*.
 - **13.58** *intergerīnōs* and **14.18** *avelam* (a food) are in no dictionary: kept, each with a note.
-- **16.4** *quam inventā pecūniā lætior*: a word such as *potius* seems to be missing; kept as printed.
+- **16.4** *quam inventā pecūniā lætior*: a word such as *potius* seems to be missing; kept as printed. (Corrected 2026-12-24, `L1-L16-last-read.md` 3: nothing is missing.)
 - *Deōs*, *deōrum* lower case for gods in the plural (14.62, 14.74), as in book 10.
 - **The other places with two readings** (about 50) keep the draft's; they are listed in the reports.
 

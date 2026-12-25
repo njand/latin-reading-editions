@@ -2,16 +2,16 @@
 
 `python -m pipeline propose maffei L8`, 2026-12-24. The draft is `text/draft/L8.xml`; the items are `L8-NN.md`.
 
-Draft checksum: `c82f88e4bc9472b6e3dd2eed69bf3afbe5f7b1033b88025317ad4c4ea8fc802a` (propose refuses to overwrite a draft changed since; --force)
+Draft checksum: `ed950d1f6e76d9b28b4f3ddbe7c6e9a44b116f007dca71daaa511de0a39867f9` (propose refuses to overwrite a draft changed since; --force)
 
 | | Words |
 |---|---:|
 | words | 13175 |
-| marked as the dictionaries' one form | 9964 |
+| marked as the dictionaries' one form | 9963 |
 | stem marked from Gaffiot against Wiktionary/Macronizer | 3 |
 | fixed forms (brief.md: final -i, usque, quandoquidem) | 84 |
 | homographs (a call each) | 0 |
-| decided (forms.tsv) | 2858 |
+| decided (forms.tsv) | 2859 |
 | no source marks | 264 |
 | roman numerals as printed | 2 |
 | respelled by an approved rule | 265 |

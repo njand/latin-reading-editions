@@ -1,8 +1,8 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
-      <titleStmt><title>Historiārum Indicārum Liber Nōnus (reading text, draft)</title></titleStmt>
-      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <titleStmt><title>Historiārum Indicārum Liber Nōnus (reading text)</title></titleStmt>
+      <publicationStmt><p>Trial releases: https://github.com/njand/latin-reading-editions. CC BY-SA 4.0.</p></publicationStmt>
       <sourceDesc><bibl>Florence: Philippus Iuncta, 1588.</bibl></sourceDesc>
     </fileDesc>
   </teiHeader>
@@ -126,7 +126,7 @@
         <p>Contrā hoc malum Menesius utī parī magnitūdine āctuārium sine morā parāret, cum aliunde, tum ex inchoātō Garziæ (necdum enim ex eā regiōne discesserat) juncō fabrōs prō imperiō arcessit. Id Garziās nōn necessitāte, sed odiō ac malevolentiā factum ratus, extemplō ad amīcōs refert. In iīs erat mysta quīdam, cōnsors ejusdem negōtiātiōnis (adeō sacrātās quoque mentēs amor pecūniæ dē rēctō sēnsū dētorquet), cui, modo nē sordidum lucellum āmitteret, nihil erat pēnsī, quid faceret dīceretve. Hujus maximē īnstīnctū Garziās, indignum facinus clāmitāns, profectiōnem suam sine causā impedīrī, nāvālia, ubi tum præfectus agēbat, petit īnfēnsus; abductās operās reposcit; injūriam acerbē ac vehementer expostulat. Menesius contrā et jūre factum tuērī, et ipsās temporum difficultātēs obtendere.</p>
       </div>
       <div type="section" n="L9.37" xml:id="L9.37">
-        <p>Eam excūsātiōnem cum alter haudquāquam acciperet, magis magisque accēnsī ambō; et inter altercātiōnem prōvectus intemperantiā linguæ Menesius Garziam īnsānum appellat. Ad eam vērō vōcem Garziās adeō exārsit, ut strictō gladiī capulō audācius quam prīvātum hominem decet, præfectō cum maledictīs intenderet minās. Concursū dein hominum factō, sēdāta rixa. Tum vērō Garziæ sectātōrēs laudāre cōnstantiam virī; suādēre, ut in inceptō persistat; suōrum laterum, sī perīculum immineat, oppositus pollicērī. Contrā Menesiānī Garziæ facinus et impudentiam exaggerāre verbīs; pessimī exemplī rem nūllā morā interpositā vindicandam, et sēditiōsī ūnīus capite sanciendum imperium dīcere. Hīsce ratiōnibus adductus Menesius, missō viātōre, Garziam citat. Quō ille sprētō cum īnsuper vim parāret, jūstō dolōre commōtus Menesius tormenta ex arce ad ædēs Garziæ dīruendās obvertī jubet. Minuit nōnnihil ea rēs ferōciam virī. Et abjectīs in præsentiā pugnæ cōnsiliīs (sīc tamen, ut in vōce vultūque contumāciam cernerēs) contemptim obit vadimōnium, atque inde sēmet in custōdiam dat.</p>
+        <p>Eam excūsātiōnem cum alter haudquāquam acciperet, magis magisque accēnsī ambō; et inter altercātiōnem prōvectus intemperantiā linguæ Menesius Garziam īnsānum appellat. Ad eam vērō vōcem Garziās adeō exārsit, ut strictō gladiī capulō audācius quam prīvātum hominem decet, præfectō cum maledictīs intenderet minās. Concursū dein hominum factō, sēdāta rixa. Tum vērō Garziæ sectātōrēs laudāre cōnstantiam virī; suādēre, ut in inceptō persistat; suōrum laterum, sī perīculum immineat, oppositūs pollicērī. Contrā Menesiānī Garziæ facinus et impudentiam exaggerāre verbīs; pessimī exemplī rem nūllā morā interpositā vindicandam, et sēditiōsī ūnīus capite sanciendum imperium dīcere. Hīsce ratiōnibus adductus Menesius, missō viātōre, Garziam citat. Quō ille sprētō cum īnsuper vim parāret, jūstō dolōre commōtus Menesius tormenta ex arce ad ædēs Garziæ dīruendās obvertī jubet. Minuit nōnnihil ea rēs ferōciam virī. Et abjectīs in præsentiā pugnæ cōnsiliīs (sīc tamen, ut in vōce vultūque contumāciam cernerēs) contemptim obit vadimōnium, atque inde sēmet in custōdiam dat.</p>
         <p>Hīc amīcī et fautōrēs Garziæ, licet factum ægerrimē ferrent, tamen quiēvēre aliquamdiū, ratī fore, ut eā satisfactiōne lēnītus Menesius īrās pōneret, solūtōque Garziæ tandem aliquandō cum suīs proficīscendī faceret potestātem.</p>
       </div>
       <div type="section" n="L9.38" xml:id="L9.38">

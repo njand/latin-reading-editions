@@ -1,0 +1,57 @@
+label	modern	lat	lon	first	kind	inferred	dx	dy	id	position
+Cocīnum	Kochi (Cochin)	9.9312	76.2673	L4.1	town	0	8	4	cocinum	places.tsv
+Cambaja	Gujarat	23.22	72.655	L4.1	region	0	8	4	cambaja	places.tsv
+Mandoa	Malwa (Mandu)	22.3353	75.4158	L4.1	region	1	8	4	mandoa	places.tsv
+Decania	Deccan	15	77	L4.1	region	0	8	4	decania	places.tsv
+Ceilānum	Sri Lanka	7.0	81.0	L4.1	isles	0	8	4	ceilanum	places.tsv
+Dīum	Diu	20.7158	70.9858	L4.3	isles	0	8	4	dium	places.tsv
+Ciaulum	Chaul	18.5461	72.9272	L4.5	town	0	8	4	ciaulum	places.tsv
+Cananor	Kannur (Cannanore)	11.8745	75.3704	L4.15	town	0	8	4	cananor	places.tsv
+Anchedīva	Anjediva Island	14.7609	74.1113	L4.16	isles	0	8	4	anchediva	places.tsv
+Gōa	Old Goa	15.503	73.912	L4.19	town	0	8	4	goa	https://en.wikipedia.org/wiki/Old_Goa (places.tsv has 15.5, 73.83, which is at Panaji)
+Dābulum	Dabhol	17.5868	73.1752	L4.19	town	0	8	4	dabulum	places.tsv
+Cālecūtum	Kozhikode (Calicut)	11.2489	75.7839	L4.22	town	0	8	4	calecutum	places.tsv
+Baticala	Bhatkal	13.967	74.567	L4.29	town	0	8	4	baticala	places.tsv
+Surratum	Surat	21.205	72.84	L4.35	town	1	8	4	surratum	places.tsv
+Cōrī prōmunturium	Cape Comorin	8.0883	77.5385	L4.35	cape	0	8	4	comorinum	places.tsv
+Ticuarīna īnsula	Tiswadi (Goa)	15.4986	73.8293	L4.45	region	1	8	4	ticuarina	places.tsv
+Onor	Honavar	14.28	74.4439	L4.46	town	0	8	4	onor	places.tsv
+Pangīnum	Panaji (Panjim)	15.4989	73.8278	L4.47	town	0	8	4	panginum	places.tsv
+Bārdēsium	Bardez (Goa)	15.5894	73.8183	L4.47	town	1	8	4	bardesium	places.tsv
+Narsinga	Vijayanagara	15.3333	76.46	L4.48	region	0	8	4	narsinga	places.tsv
+Ponda	Ponda	15.4028	74.0078	L7.14	town	0	8	4	ponda	places.tsv
+Columbum	Colombo	6.9344	79.8428	L7.30	town	1	8	4	columbanum	places.tsv
+Māldīvæ	Maldives	4.18	73.51	L7.46	isles	0	8	4	maldivae	places.tsv
+Rāciōlum	Raichur	16.2	77.37	L7.63	town	0	8	4	raciolum	places.tsv
+Concanum	Konkan	15.6	73.8	L7.66	region	0	8	4	concanium	places.tsv
+Madāba	Champaner	22.4859	73.5371	L8.20	town	1	8	4	madaba	places.tsv
+Madrafāba	Jafrabad	20.8667	71.3667	L8.38	town	1	8	4	madrafaba	places.tsv
+Cōromandel	Coromandel Coast	13.3667	80.3333	L8.62	region	0	8	4	coromandel	places.tsv
+Meliāpōr	Mylapore (Chennai)	13.0368	80.2676	L8.63	town	0	8	4	meliapor	places.tsv
+Paleacāte	Pulicat	13.4177	80.3185	L8.65	town	0	8	4	paleacate	places.tsv
+Panāne	Ponnani	10.7677	75.9254	L8.81	town	0	8	4	panane	places.tsv
+Coulētum	Koyilandy	11.439	75.695	L8.82	town	0	8	4	couletum	places.tsv
+Bacanor	Barkur	13.4668	74.7498	L9.3	river	1	8	4	bacanor	places.tsv
+Colānum	Kollam (Quilon)	8.8851	76.5914	L9.22	town	0	8	4	colanum	places.tsv
+Catua	Chettuva	10.5583	76.0347	L9.45	river	0	8	4	catua	places.tsv
+Termapatanum	Dharmadom	11.7935	75.4709	L9.45	town	0	8	4	termapatanum	places.tsv
+Bombaīnum	Mumbai (Bombay)	19.0761	72.8775	L9.48	bay	0	8	4	bombainum	places.tsv
+Maīnus flūmen	Mahim Creek	19.035	72.84	L9.48	river	1	8	4	mainus	places.tsv
+Nagotane	Nagothane	18.53	73.13	L9.49	river	0	8	4	nagotane	places.tsv
+Tānaha	Thane	19.1972	72.9722	L9.49	town	0	8	4	tanaha	places.tsv
+Bazaīnum	Vasai (Bassein)	19.47	72.8	L9.49	town	0	8	4	bazainum	places.tsv
+Ciāles amnis	Chaliyar	11.16	75.8	L9.59	river	1	8	4	ciales	places.tsv
+Rainelum	Rander	21.2189	72.7962	L10.1	town	0	8	4	rainelum	places.tsv
+Damanum	Daman	20.4169	72.8383	L10.5	town	0	8	4	damanum	places.tsv
+Mangalōr	Mangaluru	12.8717	74.8425	L10.8	town	0	8	4	mangalor	places.tsv
+Salsetāna portōria	Salcete (Goa)	15.2125	74.0732	L10.65	region	1	8	4	salsetagoa	places.tsv
+Raciolum	Rachol (Goa)	15.3081	74.0053	L10.66	town	0	8	4	rachol	places.tsv
+Goga	Ghogha	21.68	72.28	L11.9	town	0	8	4	goga	places.tsv
+Ciālis	Chaliyam	11.1559	75.8082	L11.10	town	0	8	4	cialis	places.tsv
+Bandora	Bandra	19.0576	72.8297	L11.11	town	1	8	4	bandora	places.tsv
+Patane	Prabhas Patan	20.8897	70.4067	L11.11	town	1	8	4	patane	places.tsv
+Mangalōr	Mangrol	21.12	70.12	L11.11	town	0	8	4	mangalorguzarat	places.tsv
+Salsetānæ īnsulæ	Salsette (Mumbai)	19.2	72.9	L11.17	isles	1	8	4	salsetae	places.tsv
+Citōr	Chittorgarh	24.88	74.63	L11.17	town	0	8	4	citor	places.tsv
+Doceris	Mandsaur	24.072	75.069	L11.21	town	1	8	4	doceris	places.tsv
+Repelīnum	Edappally	10.0254	76.3096	L11.27	town	0	8	4	repelinum	places.tsv

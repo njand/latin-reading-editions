@@ -12,10 +12,10 @@ Made by `python -m pipeline propose maffei Ded` on 2026-12-24 from `text/orig/De
 
 1. **Ded.1** · 77 words
    - small capitals set as a capitalized word: SVPERIORIBVS → Superiōribus
-   - decided (forms.tsv): compōnendās, vēnissēs, Catholice, hortāta, tua, est, Hēnrīcī, parī, totumque, ā, Jōannis, eō, meā, intervallīs, intercīsa, neglēcta
+   - decided (forms.tsv): compōnendās, vēnissēs, Catholice, hortāta, tua, est, Hēnrīcī, parī, tōtumque, ā, Jōannis, eō, meā, intervallīs, intercīsa, neglēcta
    - stem marked by a work rule (data/rules/macrons.tsv): narrātiōnis
    **Apply:** `maffei:Ded.1` text: `SVPERIORIBVS annis, cum ad componendas Lusitaniæ res, Olisiponem ipse venisses, Catholice Rex, hortata me tua est Maiestas, vt inchoatam Henrici Regis nomine auunculi tui rerum Indicarum historiam, pari alacritate studioque persequerer.` → `Superiōribus annīs, cum ad compōnendās Lūsītāniæ rēs Olisīpōnem ipse vēnissēs, Catholice Rēx<note place="foot" n="1">Philippus II, Hispāniārum rēx 1556–1598, Lūsītāniæ 1580–1598.</note>, hortāta mē tua est Majestās, ut inchoātam Hēnrīcī<note place="foot" n="2">Lūsītāniæ rēx 1578–1580.</note> Rēgis nōmine, avunculī tuī, rērum Indicārum historiam parī alacritāte studiōque persequerer.`
-   **Apply:** `maffei:Ded.1` text: `Feci quod iusseras: totumque contextum narrationis, à primo nauigationum exordio, ad vsque Soceri tui Ioannis eo nomine tertij Regis obitum, pro mea tenuitate perduxi.` → `Fēcī, quod jusserās, totumque contextum narrātiōnis ā prīmō nāvigātiōnum exōrdiō ad usque socerī tuī Jōannis<note place="foot" n="3">Lūsītāniæ rēx 1521–1557.</note> eō nōmine tertiī Rēgis obitum prō meā tenuitāte perdūxī.`
+   **Apply:** `maffei:Ded.1` text: `Feci quod iusseras: totumque contextum narrationis, à primo nauigationum exordio, ad vsque Soceri tui Ioannis eo nomine tertij Regis obitum, pro mea tenuitate perduxi.` → `Fēcī, quod jusserās, tōtumque contextum narrātiōnis ā prīmō nāvigātiōnum exōrdiō ad usque socerī tuī Jōannis<note place="foot" n="3">Lūsītāniæ rēx 1521–1557.</note> eō nōmine tertiī Rēgis obitum prō meā tenuitāte perdūxī.`
    **Apply:** `maffei:Ded.1` text: `Quo longius ne progrederer, annalium exinde series, vt in tantis et rerum motibus, et locorum interuallis, partim intercisa, partim etiam neglecta, prohibuit.` → `Quō longius nē prōgrederer, annālium exinde seriēs, ut in tantīs et rērum mōtibus et locōrum intervallīs, partim intercīsa, partim etiam neglēcta, prohibuit.`
 
 2. **Ded.2** · 92 words

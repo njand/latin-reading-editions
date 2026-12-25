@@ -108,7 +108,8 @@ into `<div>-notes.md` with Apply lines against the preview. Every identification
 
 **Proofread**: independent readers who never saw the drafting reasoning read the preview against the printed text
 (and a translation, where the work has one, for the sense) for omissions, sense errors, odd macrons and quotation
-mismatches; their finds become items.
+mismatches; their finds become items. Then, once the notes are in, a last read for sense, and **a second reader for endings
+only** (ablative *-ā* or *-īs* against its short twin, *-ūs*, *-ēre*, the homograph pairs), before gate 2.
 
 **Series-wide slips** found on the way (a settled division or work with a form the new one decides otherwise, a
 shared rule that over-applies) go into a running `works/<work>/data/review/series-fixes-<date>.md` for that work and,

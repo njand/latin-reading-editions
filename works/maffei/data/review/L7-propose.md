@@ -2,22 +2,22 @@
 
 `python -m pipeline propose maffei L7`, 2026-12-24. The draft is `text/draft/L7.xml`; the items are `L7-NN.md`.
 
-Draft checksum: `d1b23577b2fe5d18bd3d46f689ea553366e4e88f711027c528a08507b493060f` (propose refuses to overwrite a draft changed since; --force)
+Draft checksum: `8a8cd21093b26d2d74b92a9ebffd3bbe26b51b0cf88d15662ca766134c496980` (propose refuses to overwrite a draft changed since; --force)
 
 | | Words |
 |---|---:|
-| words | 10586 |
-| marked as the dictionaries' one form | 7812 |
+| words | 10584 |
+| marked as the dictionaries' one form | 7808 |
 | stem marked from Gaffiot against Wiktionary/Macronizer | 6 |
 | fixed forms (brief.md: final -i, usque, quandoquidem) | 57 |
 | homographs (a call each) | 0 |
-| decided (forms.tsv) | 2389 |
-| no source marks | 322 |
+| decided (forms.tsv) | 2392 |
+| no source marks | 321 |
 | roman numerals as printed | 0 |
-| respelled by an approved rule | 200 |
+| respelled by an approved rule | 205 |
 | respelled to Gaffiot's headword (check) | 51 |
 | respelled to the only known form one alternation away (check) | 19 |
-| taken as names (printed spelling kept but u/v, i/j, æ/œ) | 1036 |
+| taken as names (printed spelling kept but u/v, i/j, æ/œ) | 1035 |
 | accents dropped | 149 |
 | stem marked by a work rule (data/rules/macrons.tsv) | 324 |
 | small capitals lowered | 13 |
@@ -32,7 +32,7 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Suezium → Suēzium (L7.1, 2×)
 - Mamudium → Mamūdium (L7.1)
 - Cambaię → Cambajæ (L7.1)
-- Gidda → Gidda (L7.1, 2×)
+- Gidda → Gidda (L7.1)
 - Mahometis → Mahomētis (L7.1, 4×)
 - Hocenus → Hocēnus (L7.2, 2×)
 - Giddæ → Giddæ (L7.2, 2×)

@@ -2,7 +2,7 @@
 
 `python -m pipeline propose maffei L11`, 2026-12-24. The draft is `text/draft/L11.xml`; the items are `L11-NN.md`.
 
-Draft checksum: `234eeb3d82fa9019ba91bef1401be1cc937732b4e4287759c3868f1a3e04afc1` (propose refuses to overwrite a draft changed since; --force)
+Draft checksum: `ee10261bb2f258c53407f0baf41682740d5cce7aa4b155e7feb569f42fb95ebe` (propose refuses to overwrite a draft changed since; --force)
 
 | | Words |
 |---|---:|
@@ -14,12 +14,12 @@ Draft checksum: `234eeb3d82fa9019ba91bef1401be1cc937732b4e4287759c3868f1a3e04afc
 | decided (forms.tsv) | 2774 |
 | no source marks | 0 |
 | roman numerals as printed | 0 |
-| respelled by an approved rule | 241 |
+| respelled by an approved rule | 245 |
 | respelled to Gaffiot's headword (check) | 60 |
 | respelled to the only known form one alternation away (check) | 23 |
-| taken as names (printed spelling kept but u/v, i/j, æ/œ) | 1009 |
+| taken as names (printed spelling kept but u/v, i/j, æ/œ) | 1005 |
 | accents dropped | 180 |
-| stem marked by a work rule (data/rules/macrons.tsv) | 194 |
+| stem marked by a work rule (data/rules/macrons.tsv) | 193 |
 | small capitals lowered | 5 |
 
 ## Homographs by form (0 words)

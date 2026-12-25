@@ -1,0 +1,44 @@
+label	modern	lat	lon	first	kind	inferred	dx	dy
+Pegusia	Bago (Pegu)	17.3333	96.4833	L7.36	region	0	8	4
+Malāca	Malacca (Melaka)	2.2	102.25	L4.35	town	0	8	4
+Sincapurānum fretum	Singapore Strait	1.22	103.92	L5.3	strait	0	8	4
+Molūcæ	Moluccas (Maluku Islands)	-3	129	L5.32	isles	0	8	4
+Somatra	Sumatra	0	102	L4.35	isles	0	8	4
+Pedir	Pidie (Pedir)	4.6667	96	L4.37	region	0	8	4
+Java	Java	-7.4917	110.0044	L4.41	isles	0	8	4
+Bintānum	Bintan	1.0767	104.5003	L5.15	isles	0	8	4
+Muar	Muar River	2.05	102.5667	L5.28	river	0	8	4
+Agacīnum	Gresik	-7.1539	112.6561	L5.31	town	1	8	4
+Amboīnum	Ambon	-3.6381	128.1172	L5.31	isles	0	8	4
+Batochīna Muaris	Seram	-3.1333	129.5	L5.34	isles	1	8	4
+Ternātes	Ternate	0.78	127.3819	L5.34	isles	0	8	4
+Tidōris	Tidore	0.6833	127.4	L5.34	isles	0	8	4
+Batochīna Maurica	Halmahera	0.65	127.9	L5.35	isles	1	8	4
+Camparis	Kampar	0.469	103.145	L5.49	region	0	8	4
+Lingua	Lingga	-0.2667	104.4833	L5.50	isles	1	8	4
+Siacāna urbs	Siak	0.7956	102.0519	L5.55	town	1	8	4
+Camboja	Cambodia	12.5	105	L7.27	region	0	8	4
+Canton	Guangzhou (Canton)	23.13	113.26	L8.75	town	0	8	4
+Hudia	Ayutthaya	14.3478	100.5606	L7.26	town	1	8	4
+Patanī	Patani (Pattani)	6.8678	101.25	L7.27	region	0	8	4
+Pāgus	Pago, on the Muar river (Pagoh?)	2.15	102.7667	L7.29	town	1	8	4
+Martabānum	Mottama (Martaban)	16.53	97.6022	L7.36	town	0	8	4
+Acēnum	Aceh (Banda Aceh)	5.55	95.3175	L7.42	town	0	8	4
+Subum	Cebu	10.32	123.75	L8.5	isles	0	8	4
+Mathānus	Mactan	10.3	123.9667	L8.5	isles	0	8	4
+Baciānum	Bacan	-0.615	127.515	L8.58	isles	0	8	4
+Maquiēnum	Makian	0.3333	127.3667	L8.78	isles	0	8	4
+Celebes	Sulawesi (Celebes)	-2	121	L8.101	isles	0	8	4
+Gometiī Sequeriæ īnsula	Ulithi	9.97	139.67	L8.101	isles	1	8	4
+Ugentāna	Johor	1.4794	103.7264	L9.19	region	1	8	4
+Sunda	Sunda Kelapa (Jakarta)	-6.1239	106.8086	L9.21	town	1	8	4
+Tolocum	Toluko (Fort Tolukko), Ternate	0.8139	127.3881	L9.41	town	1	8	4
+Mauricæ īnsulæ	Moro: Morotai and the coast of northern Halmahera	2.3	128.4	L10.14	isles	0	8	4
+Bornēum	Borneo	0	114	L9.10	isles	0	8	4
+Bornēum urbs	Brunei (the old capital)	4.5	114.6667	L10.25	town	1	8	4
+Mindanāum	Mindanao	8	125	L10.40	isles	0	8	4
+Papuæ īnsulæ	Raja Ampat Islands	-0.2333	130.5079	L10.41	isles	1	8	4
+Vaigeus	Waigeo	-0.2	130.8333	L10.41	isles	1	8	4
+Macazar	Sulawesi (the Makassar country)	-2	121	L10.59	isles	1	8	4
+Butuanius rēx	Butuan	8.948	125.543	L10.63	town	1	8	4
+Camiguīnus rēx	Camiguin	9.17	124.72	L10.63	isles	1	8	4

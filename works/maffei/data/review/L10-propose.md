@@ -2,30 +2,30 @@
 
 `python -m pipeline propose maffei L10`, 2026-12-24. The draft is `text/draft/L10.xml`; the items are `L10-NN.md`.
 
-Draft checksum: `d327f2b66715e8afcc4d0e9a204a66616bd7e1b5113d4ed22a7c3036b3054287` (propose refuses to overwrite a draft changed since; --force)
+Draft checksum: `fb0821cffcc0a963a8ed330c74e674d10e87d31c16e3f131f39646c6c2100d4e` (propose refuses to overwrite a draft changed since; --force)
 
 | | Words |
 |---|---:|
 | words | 9864 |
 | marked as the dictionaries' one form | 7339 |
 | stem marked from Gaffiot against Wiktionary/Macronizer | 4 |
-| fixed forms (brief.md: final -i, usque, quandoquidem) | 77 |
+| fixed forms (brief.md: final -i, usque, quandoquidem) | 76 |
 | homographs (a call each) | 0 |
-| decided (forms.tsv) | 2199 |
-| no source marks | 245 |
+| decided (forms.tsv) | 2203 |
+| no source marks | 242 |
 | roman numerals as printed | 0 |
 | respelled by an approved rule | 196 |
 | respelled to Gaffiot's headword (check) | 48 |
 | respelled to the only known form one alternation away (check) | 22 |
 | taken as names (printed spelling kept but u/v, i/j, æ/œ) | 855 |
 | accents dropped | 176 |
-| stem marked by a work rule (data/rules/macrons.tsv) | 280 |
+| stem marked by a work rule (data/rules/macrons.tsv) | 279 |
 | small capitals lowered | 5 |
 
 ## Homographs by form (0 words)
 
 
-## Words no source marks (118 forms)
+## Words no source marks (115 forms)
 
 Each listed once, in the item of the section where it is first met; the stem is left unmarked (endings -ōrum/-ārum marked). Names among them go to the names list.
 
@@ -109,14 +109,12 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Mindanaum → Mindanāum (L10.40, 2×)
 - Siriagum → Siriagum (L10.40)
 - Pintus → Pintus (L10.40, 2×)
-- Papuarum → Papuarum (L10.41)
 - Sodreus → Sodrēus (L10.45)
 - Turutum → Turutum (L10.45)
 - Palatiam → Palatiam (L10.45)
 - Calamatam → Calamatam (L10.45)
 - Gicum → Gicum (L10.45)
 - Camaranum → Camarānum (L10.46)
-- Molucarum → Molūcarum (L10.46)
 - Galuanus → Galvānus (L10.48, 16×)
 - classiculam → classiculam (L10.49)
 - Cacile → Cacile (L10.53)
@@ -128,7 +126,6 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Atiuam → Ativam (L10.59)
 - Nuciuelem → Nucivelem (L10.59)
 - Macazar → Macazar (L10.60)
-- Celebiorum → Celebiorum (L10.62)
 - Cetiganum → Cetigānum (L10.62)
 - Siliganum → Siligānum (L10.62)
 - Butuanius → Butuanius (L10.63)

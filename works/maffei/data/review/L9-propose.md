@@ -2,7 +2,7 @@
 
 `python -m pipeline propose maffei L9`, 2026-12-24. The draft is `text/draft/L9.xml`; the items are `L9-NN.md`.
 
-Draft checksum: `4c04ae1f16f1fb928bfdea8af6a37b31511f7a75d7badf089069b72a907ca147` (propose refuses to overwrite a draft changed since; --force)
+Draft checksum: `fec765d95bcafb5c38c6842980bbbf7dab6272153da773705aab94cd291ddba7` (propose refuses to overwrite a draft changed since; --force)
 
 | | Words |
 |---|---:|

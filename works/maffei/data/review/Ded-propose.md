@@ -2,7 +2,7 @@
 
 `python -m pipeline propose maffei Ded`, 2026-12-24. The draft is `text/draft/Ded.xml`; the items are `Ded-NN.md`.
 
-Draft checksum: `3b03cd3f0ab4a23921df31240bd9e1212f332d0c90c50c226e557893556f011d` (propose refuses to overwrite a draft changed since; --force)
+Draft checksum: `b2ea2f2713ac00b15512e628ff3dc575254b7a4241ca59dfedfb575f351e8a46` (propose refuses to overwrite a draft changed since; --force)
 
 | | Words |
 |---|---:|

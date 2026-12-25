@@ -2,17 +2,17 @@
 
 `python -m pipeline propose maffei L14`, 2026-12-24. The draft is `text/draft/L14.xml`; the items are `L14-NN.md`.
 
-Draft checksum: `5f5277349b7e187e9d4a84762010db1989735d84982358cd1e51c278c809caba` (propose refuses to overwrite a draft changed since; --force)
+Draft checksum: `bb5dfe092d5380bd7228139bcef1b88b95f871f68a92653c09e7f73c44dc1e46` (propose refuses to overwrite a draft changed since; --force)
 
 | | Words |
 |---|---:|
 | words | 10047 |
-| marked as the dictionaries' one form | 7544 |
+| marked as the dictionaries' one form | 7542 |
 | stem marked from Gaffiot against Wiktionary/Macronizer | 4 |
-| fixed forms (brief.md: final -i, usque, quandoquidem) | 66 |
+| fixed forms (brief.md: final -i, usque, quandoquidem) | 65 |
 | homographs (a call each) | 0 |
-| decided (forms.tsv) | 2246 |
-| no source marks | 186 |
+| decided (forms.tsv) | 2252 |
+| no source marks | 183 |
 | roman numerals as printed | 1 |
 | respelled by an approved rule | 206 |
 | respelled to Gaffiot's headword (check) | 41 |
@@ -25,7 +25,7 @@ Draft checksum: `5f5277349b7e187e9d4a84762010db1989735d84982358cd1e51c278c809cab
 ## Homographs by form (0 words)
 
 
-## Words no source marks (54 forms)
+## Words no source marks (52 forms)
 
 Each listed once, in the item of the section where it is first met; the stem is left unmarked (endings -ōrum/-ārum marked). Names among them go to the names list.
 
@@ -33,7 +33,6 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Saxumam → Saxumam (L14.1)
 - Xauerium → Xaverium (L14.1, 5×)
 - Xauerius → Xaverius (L14.1, 13×)
-- Parauana → Paravana (L14.2)
 - Angerum → Angerum (L14.2, 2×)
 - Goam → Gōam (L14.2, 4×)
 - Beiram → Beiram (L14.2)
@@ -49,7 +48,6 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Armuziam → Armūziam (L14.3, 7×)
 - Somatram → Somatram (L14.4)
 - Camertem → Camertem (L14.9)
-- Parauanæ → Paravanæ (L14.9, 2×)
 - Fernandum → Fernandum (L14.11, 4×)
 - Cangoximam → Cangoximam (L14.11)
 - Firandum → Firandum (L14.15, 3×)

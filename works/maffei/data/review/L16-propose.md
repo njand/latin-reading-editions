@@ -2,17 +2,17 @@
 
 `python -m pipeline propose maffei L16`, 2026-12-24. The draft is `text/draft/L16.xml`; the items are `L16-NN.md`.
 
-Draft checksum: `933f9997f65cc5a12e9a400bc35388a4efe010892faf9bc6acf55d64762de2b3` (propose refuses to overwrite a draft changed since; --force)
+Draft checksum: `907bf5db7c20bb4f7bcb0b8900f266f8b7b7a6335e301ad7b514a853afb101b4` (propose refuses to overwrite a draft changed since; --force)
 
 | | Words |
 |---|---:|
 | words | 11325 |
-| marked as the dictionaries' one form | 8639 |
+| marked as the dictionaries' one form | 8633 |
 | stem marked from Gaffiot against Wiktionary/Macronizer | 6 |
-| fixed forms (brief.md: final -i, usque, quandoquidem) | 65 |
+| fixed forms (brief.md: final -i, usque, quandoquidem) | 64 |
 | homographs (a call each) | 0 |
-| decided (forms.tsv) | 2469 |
-| no source marks | 142 |
+| decided (forms.tsv) | 2483 |
+| no source marks | 135 |
 | roman numerals as printed | 4 |
 | respelled by an approved rule | 222 |
 | respelled to Gaffiot's headword (check) | 58 |
@@ -25,7 +25,7 @@ Draft checksum: `933f9997f65cc5a12e9a400bc35388a4efe010892faf9bc6acf55d64762de2b
 ## Homographs by form (0 words)
 
 
-## Words no source marks (91 forms)
+## Words no source marks (87 forms)
 
 Each listed once, in the item of the section where it is first met; the stem is left unmarked (endings -ōrum/-ārum marked). Names among them go to the names list.
 
@@ -62,10 +62,6 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Sofalam → Sofālam (L16.20, 2×)
 - Mosambicum → Mosambīcum (L16.20, 3×)
 - Marchesius → Marchesius (L16.22)
-- Eleonoræ → Eleonoræ (L16.23, 2×)
-- Eleonoram → Eleonoram (L16.24, 3×)
-- iam diu → jamdiu (L16.28)
-- Eleonora → Eleonora (L16.33)
 - Aluarus → Alvarus (L16.36)
 - Mesquita → Mesquita (L16.37, 2×)
 - Perestrellius → Perestrellius (L16.37)

@@ -2,17 +2,17 @@
 
 `python -m pipeline propose maffei L12`, 2026-12-24. The draft is `text/draft/L12.xml`; the items are `L12-NN.md`.
 
-Draft checksum: `2f12f3ac6fbee64e578bcc4e4a46c77bbfcc714526c7300b95634d3025d5d54c` (propose refuses to overwrite a draft changed since; --force)
+Draft checksum: `eb047125b76cfb3d3c51db994ebd7a6b136fb90ca1a015c21cd6ccafd5fe0a9e` (propose refuses to overwrite a draft changed since; --force)
 
 | | Words |
 |---|---:|
 | words | 13153 |
-| marked as the dictionaries' one form | 9896 |
+| marked as the dictionaries' one form | 9893 |
 | stem marked from Gaffiot against Wiktionary/Macronizer | 3 |
 | fixed forms (brief.md: final -i, usque, quandoquidem) | 132 |
 | homographs (a call each) | 0 |
-| decided (forms.tsv) | 2923 |
-| no source marks | 198 |
+| decided (forms.tsv) | 2927 |
+| no source marks | 197 |
 | roman numerals as printed | 1 |
 | respelled by an approved rule | 238 |
 | respelled to Gaffiot's headword (check) | 64 |
@@ -25,7 +25,7 @@ Draft checksum: `2f12f3ac6fbee64e578bcc4e4a46c77bbfcc714526c7300b95634d3025d5d54
 ## Homographs by form (0 words)
 
 
-## Words no source marks (101 forms)
+## Words no source marks (100 forms)
 
 Each listed once, in the item of the section where it is first met; the stem is left unmarked (endings -ōrum/-ārum marked). Names among them go to the names list.
 
@@ -106,7 +106,6 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Funaium → Funajum (L12.58)
 - Xicocum → Xicocum (L12.58)
 - Gotum → Gotum (L12.59, 2×)
-- cacodæmon → cacodæmon (L12.60)
 - Nubunanga → Nubunanga (L12.67, 2×)
 - nanguinatam → nanguinatam (L12.68)
 - quimonem → quimonem (L12.68)

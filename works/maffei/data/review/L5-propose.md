@@ -2,30 +2,30 @@
 
 `python -m pipeline propose maffei L5`, 2026-12-24. The draft is `text/draft/L5.xml`; the items are `L5-NN.md`.
 
-Draft checksum: `51b9cc17ce60729e67ade5970f456bbde4f022cb7e5140525dad637b7614b045` (propose refuses to overwrite a draft changed since; --force)
+Draft checksum: `09df8215da58195ff57420d3c4c103b31019f193fa35b2496a1e07b3a69c3e49` (propose refuses to overwrite a draft changed since; --force)
 
 | | Words |
 |---|---:|
 | words | 9932 |
 | marked as the dictionaries' one form | 7398 |
 | stem marked from Gaffiot against Wiktionary/Macronizer | 1 |
-| fixed forms (brief.md: final -i, usque, quandoquidem) | 72 |
+| fixed forms (brief.md: final -i, usque, quandoquidem) | 71 |
 | homographs (a call each) | 0 |
-| decided (forms.tsv) | 2185 |
-| no source marks | 275 |
+| decided (forms.tsv) | 2188 |
+| no source marks | 273 |
 | roman numerals as printed | 1 |
 | respelled by an approved rule | 146 |
 | respelled to Gaffiot's headword (check) | 49 |
 | respelled to the only known form one alternation away (check) | 20 |
 | taken as names (printed spelling kept but u/v, i/j, æ/œ) | 903 |
 | accents dropped | 162 |
-| stem marked by a work rule (data/rules/macrons.tsv) | 260 |
+| stem marked by a work rule (data/rules/macrons.tsv) | 258 |
 | small capitals lowered | 9 |
 
 ## Homographs by form (0 words)
 
 
-## Words no source marks (109 forms)
+## Words no source marks (108 forms)
 
 Each listed once, in the item of the section where it is first met; the stem is left unmarked (endings -ōrum/-ārum marked). Names among them go to the names list.
 
@@ -83,7 +83,6 @@ Each listed once, in the item of the section where it is first met; the stem is 
 - Maxelizius → Maxelizius (L5.30, 4×)
 - Agacinum → Agacīnum (L5.31)
 - Amboinum → Amboīnum (L5.31, 3×)
-- Molucarum → Molūcarum (L5.31, 2×)
 - Bandam → Bandam (L5.31, 4×)
 - macim → macim (L5.31)
 - myristicam → myristicam (L5.31)
