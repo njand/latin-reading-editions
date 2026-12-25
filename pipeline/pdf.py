@@ -104,13 +104,13 @@ def map_pages(name, division):
 def source(name, version):
     work, divisions = edition.load(name)
     known = {s.id for d in divisions for s in d.sections}
-    state = "Ēditiō nōndum perfecta" + (f" · {tex(version)}" if version else "")
+    state = edition.state(work, divisions) + (f" · {tex(version)}" if version else "")
     rows = [PREAMBLE, rf"\newcommand{{\Opus}}{{{tex(edition.title_lines(work)[0])}}}",
             rf"\title{{{tex(work.title)}}}\author{{{tex(work.author)}}}", r"\begin{document}",
             r"\frontmatter\pagestyle{empty}\begingroup\centering\vspace*{14mm}",
             stacked(work.byline or [work.author], (19, 14.4)), r"\vspace{11mm}",
             stacked(edition.title_lines(work), (20, 15)), r"\vspace{13mm}",
-            rf"{{\large\itshape {tex(edition.contents_line(divisions))}\par}}\vfill",
+            rf"{{\large\itshape {tex(edition.contents_line(work, divisions))}\par}}\vfill",
             rf"{{Ēdidit {tex(edition.EDITOR)}\par}}\vspace{{2mm}}{{\small {state}\par}}",
             r"\clearpage\endgroup"]
     if len(divisions) > 1:
@@ -134,7 +134,7 @@ def source(name, version):
                 rows += [text, ""]
     rows.append(r"\clearpage\thispagestyle{empty}\vspace*{\fill}\begingroup\small\raggedright\setlength{\parindent}{0pt}"
                 r"\setlength{\parskip}{6pt}")
-    for text, url in edition.colophon(work, any(edition.maps(name, d.id) for d in divisions)):
+    for text, url in edition.colophon(work, divisions, any(edition.maps(name, d.id) for d in divisions)):
         rows += [tex(text) + (rf"\\\href{{{url}}}{{{tex(url.removeprefix('https://'))}}}" if url else ""), ""]
     rows += [r"\endgroup", r"\end{document}", ""]
     return "\n".join(rows)

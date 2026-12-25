@@ -1,14 +1,14 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
-      <titleStmt><title>Historiārum Indicārum Liber Sextusdecimus (reading text, draft)</title></titleStmt>
-      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <titleStmt><title>Historiārum Indicārum Liber Sextus Decimus (reading text)</title></titleStmt>
+      <publicationStmt><p>Trial releases: https://github.com/njand/latin-reading-editions. CC BY-SA 4.0.</p></publicationStmt>
       <sourceDesc><bibl>Florence: Philippus Iuncta, 1588.</bibl></sourceDesc>
     </fileDesc>
   </teiHeader>
   <text><body>
     <div type="division" n="L16">
-      <head>Historiārum Indicārum Liber Sextusdecimus.</head>
+      <head>Historiārum Indicārum Liber Sextus Decimus.</head>
       <div type="section" n="L16.1" xml:id="L16.1">
         <p>Inter hōsce tam variōs dubiōsque reī Chrīstiānæ successūs, repentīnum et grave apud Ceilāniōs quoque bellum exārsit. Columbānō<note place="foot" n="1">Vijayabahu VI, Kotte rēx, obiit 1521.</note> Rēgī, quī Cōttam pariter īnsignem obtinēbat urbem, trēs erant sorōris<note place="foot" n="2">Rēctē ipsīus fīliī.</note> fīliī, ad quōs, dē mōre gentis, hērēditās pertinēbat. Iī, expetītum ab īnsitā dominandī libīdine rēgnum senectā avunculī dētinērī ægrē ferentēs, factā conjūrātiōne Rēgem interimunt. Inde ita inter sē opēs et imperium partiuntur, utī nātū maximus, nōmine Parēa<note place="foot" n="3">Vulgō Bhuvanaikabahu VII, Kotte rēx 1521–1550 vel 1551.</note> Pandar, jūs populīs ē rēgālī soliō dīceret; minimus, cui Māduniō<note place="foot" n="4">Vulgō Mayadunne, Sitawaka rēx 1521–1581.</note> nōmen (mediō paucōs intrā diēs exstīnctō), mīlitāribus cōpiīs cum stīpendiō ac potestāte præesset. Ac prīmō quidem concordibus inter sē animīs agere vīsī; mox (ut est omnis dominātiōnis male fīda societās) capitālēs inter utrumque dissēnsiōnēs exortæ.</p>
       </div>

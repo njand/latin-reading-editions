@@ -134,13 +134,24 @@ def head_lines(division):
     return head.replace(", ", ",\n").split("\n")
 
 
-def contents_line(divisions):
-    """What the edition holds so far: "Liber Prīmus" or "Liber Prīmus – Liber Tertius"."""
+def complete(work, divisions):
+    return len(divisions) == len(work.divisions)
+
+
+def state(work, divisions):
+    """The title page's word on how far the edition is."""
+    return "Ēditiō adhūc corrigitur" if complete(work, divisions) else "Ēditiō nōndum perfecta"
+
+
+def contents_line(work, divisions):
+    """What the edition holds so far: "Liber Prīmus" or "Liber Prīmus – Liber Tertius"; nothing once it is whole."""
+    if complete(work, divisions):
+        return ""
     names = [d.name for d in divisions]
     return names[0] if len(names) == 1 else f"{names[0]} – {names[-1]}"
 
 
-def colophon(work, mapped=False):
+def colophon(work, divisions, mapped=False):
     """[(text, url or None)]: the last page of every format."""
     return [
         (f"Ēdidit {EDITOR}.", None),
@@ -151,6 +162,7 @@ def colophon(work, mapped=False):
            ("Īnsulārum quārundam lītora in tabulā Indiæ Occidentālis: © OpenStreetMap contributors.",
             "https://www.openstreetmap.org/copyright")] if mapped else []),
         ("Hæc ēditiō licentiā CC BY-SA 4.0 permittitur:", LICENCE_URL),
-        ("Hæc ēditiō nōndum perfecta est: librī cēterī, cum ēditī erunt, addentur. Exemplar novissimum:",
+        ("Hæc ēditiō adhūc corrigitur. Exemplar novissimum:" if complete(work, divisions) else
+         "Hæc ēditiō nōndum perfecta est: librī cēterī, cum ēditī erunt, addentur. Exemplar novissimum:",
          f"{REPOSITORY}/releases"),
     ]

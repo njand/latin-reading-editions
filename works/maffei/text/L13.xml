@@ -1,14 +1,14 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
-      <titleStmt><title>Historiārum Indicārum Liber Tertiusdecimus (reading text, draft)</title></titleStmt>
-      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <titleStmt><title>Historiārum Indicārum Liber Tertius Decimus (reading text)</title></titleStmt>
+      <publicationStmt><p>Trial releases: https://github.com/njand/latin-reading-editions. CC BY-SA 4.0.</p></publicationStmt>
       <sourceDesc><bibl>Florence: Philippus Iuncta, 1588.</bibl></sourceDesc>
     </fileDesc>
   </teiHeader>
   <text><body>
     <div type="division" n="L13">
-      <head>Historiārum Indicārum Liber Tertiusdecimus.</head>
+      <head>Historiārum Indicārum Liber Tertius Decimus.</head>
       <div type="section" n="L13.1" xml:id="L13.1">
         <p>Tranquilla tum Lūsītānō rēs erat Indica, fīnitimīs tyrannīs dynastīsque partim vī ac metū subāctīs, partim etiam æquō fœdere in amīcitiam ac societātem adscītīs, cum repente perīculōsum et grave bellum, unde minimē putābātur, exortum est. Ejus bellī concitātor ac prīnceps fuit Sofar, quī post fœdum ab urbe Dīō Solimānī discessum pācemque redditam Lūsītānīs numquam animum remīserat ā colligendīs per ōtium vīribus, quibus, ubi mātūrum esset, ad eōrum perniciem ūterētur. Sex amplius annōrum spatium līberum in omnēs apparātūs habuerat. Quō tempore ita sēsē in Mamūdiī adultā jam ætāte Rēgis grātiam īnsinuārat, ut omnium arcānōrum nōn particeps esset modo, sed pæne moderātor et arbiter; ac simul animum adulēscentis, et suō ipsum dolōre et muliebribus jam sat incēnsum facibus, ad ulcīscendōs avunculī Baduriī mānēs dēlendumque ex Indiā Lūsītānum omne nōmen mīrīs artibus incitārat.</p>
       </div>

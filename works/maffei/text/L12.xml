@@ -1,14 +1,14 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
-      <titleStmt><title>Historiārum Indicārum Līber Duodecimus (reading text, draft)</title></titleStmt>
-      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <titleStmt><title>Historiārum Indicārum Liber Duodecimus (reading text)</title></titleStmt>
+      <publicationStmt><p>Trial releases: https://github.com/njand/latin-reading-editions. CC BY-SA 4.0.</p></publicationStmt>
       <sourceDesc><bibl>Florence: Philippus Iuncta, 1588.</bibl></sourceDesc>
     </fileDesc>
   </teiHeader>
   <text><body>
     <div type="division" n="L12">
-      <head>Historiārum Indicārum Līber Duodecimus.</head>
+      <head>Historiārum Indicārum Liber Duodecimus.</head>
       <div type="section" n="L12.1" xml:id="L12.1">
         <p>Plūra jam hinc et ūberiōra dē prōgressū Euangeliī dēque rēctæ in Deum fideī prōpāgātiōne dīcentur. Quippe ad hæc usque tempora, cōnstituendīs emporiīs, arcibus exstruendīs, tuendō marī et prōpulsandīs fīnitimōrum armīs distentī, Lūsītānī ducēs ac procerēs, in magnā inlūstrandī nōminis Chrīstiānī voluntāte, hūmānæ tamen magis quam dīvīnæ reī operam dederant. Et ē Franciscānā familiā frātrēs, cum domicilium in Indiā prīdem cōnstitūtum habērent essentque amplificandæ religiōnis Chrīstiānæ percupidī, tamen cotīdiānā psalmōdiā fūneribusque et cēterīs diurnīs pariter ac nocturnīs cærimōniīs impedītī, satis ōtiī nēquāquam suppeditāre poterant peregrīnātiōnī, catēchismō aliīsque mūneribus, quæ ad conversiōnem gentium et cūrātiōnem et cultum haud dubiē requīruntur.</p>
       </div>

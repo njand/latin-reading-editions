@@ -135,14 +135,14 @@ def title_xhtml(work, divisions, version):
     return xhtml(work.title, f"""<div class="title" epub:type="titlepage">
 <p class="author">{author}</p>
 <p class="work">{title}</p>
-<p>{escape(edition.contents_line(divisions))}</p>
-<p class="state">Ēdidit {escape(edition.EDITOR)}<br/>Ēditiō nōndum perfecta{f" · {escape(version)}" if version else ""}</p>
+{f"<p>{escape(line)}</p>" if (line := edition.contents_line(work, divisions)) else ""}
+<p class="state">Ēdidit {escape(edition.EDITOR)}<br/>{edition.state(work, divisions)}{f" · {escape(version)}" if version else ""}</p>
 </div>""")
 
 
-def colophon_xhtml(work, mapped=False):
+def colophon_xhtml(work, divisions, mapped=False):
     rows = []
-    for text, url in edition.colophon(work, mapped):
+    for text, url in edition.colophon(work, divisions, mapped):
         shown = f'<br/><a href="{escape(url)}">{escape(url.removeprefix("https://"))}</a>' if url else ""
         rows.append(f"<p>{escape(text)}{shown}</p>")
     return xhtml("Dē hāc ēditiōne", '<div class="colophon">\n' + "\n".join(rows) + "\n</div>")
@@ -159,7 +159,7 @@ def write(name, path, version, stamp):
             body[f"{found['id']}-map.xhtml"] = (f"Tabula: {found['title']}", map_xhtml(found, known))
             images |= {path.name: path for path in (found["map"], *found["insets"])}
         body[f"{d.id}.xhtml"] = (d.name, division_xhtml(d, known))
-    body["colophon.xhtml"] = ("Dē hāc ēditiōne", colophon_xhtml(work, bool(images)))
+    body["colophon.xhtml"] = ("Dē hāc ēditiōne", colophon_xhtml(work, divisions, bool(images)))
     items = "\n".join(f'<li><a href="{f}">{escape(label)}</a></li>' for f, (label, _) in body.items())
     nav = xhtml("Index", f'<nav epub:type="toc" id="toc">\n<h1>Index</h1>\n<ol>\n{items}\n</ol>\n</nav>\n'
                          f'<nav epub:type="landmarks" hidden="hidden"><ol>'

@@ -1,8 +1,8 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
-      <titleStmt><title>Philippō Rēgī Catholicō (reading text, draft)</title></titleStmt>
-      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <titleStmt><title>Philippō Rēgī Catholicō (reading text)</title></titleStmt>
+      <publicationStmt><p>Trial releases: https://github.com/njand/latin-reading-editions. CC BY-SA 4.0.</p></publicationStmt>
       <sourceDesc><bibl>Florence: Philippus Iuncta, 1588.</bibl></sourceDesc>
     </fileDesc>
   </teiHeader>

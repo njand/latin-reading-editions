@@ -5,6 +5,8 @@ series-wide ones are in the root `HUMAN.md`; the first work since 2026-12-20 (ro
 
 ## Now
 
+- **The whole work is settled, approved for now** (2026-12-25, decided 65): the dedication and all sixteen books in `text/`, released as
+  `maffei-v0.16`. Next: Nathan's notes on the maps (decided 64) and his reading in depth. What follows is the history.
 - **Book 1 is settled** (2026-12-22, gate 2, decided 14): the reading text is `text/L1.xml`; the ledger is
   `data/status.tsv`.
 - **Book 2 is settled** (2026-12-23, gate 2, decided 35): the reading text is `text/L2.xml`, 52 sections, 17 notes. No map yet.
@@ -220,3 +222,4 @@ be filled before the prompts that need them.
 | 62 | 2026-12-25 | **Names on the maps are placed by weighing** (Nathan: "Don't be too rigid with your rules … Treat this as an optimization problem"): `maps/labels.py` measures each name in the book's font, tries many positions round its dot and takes the best set for the whole map. Coasts, frames and distance cost something; a name may cover a plain stretch of a voyage, not an arrow, an end, a sharp bend or several voyages together. A position chosen by eye is kept (`PINS`). |
 | 63 | 2026-12-25 | **The maps, second round of comments** (Nathan's list on the review PDF; pages 1–15). A strait is named like a sea, in sloping capitals and without a dot (*Sincapurānum fretum, Eurīpus, Faucēs Erythrææ*). On map C Cairo is *Cairum (Memphis)*, one dot: Maffei's Memphis at 16.61 is Cairo. The course of Gnaja's voyage (book 3) runs a degree further south round the Cape, clear of its name. A line that would run along a coast is avoided. |
 | 64 | 2026-12-25 | **The eight maps accepted for now** (Nathan: "Accept them for now, and publish. I will send notes later."; `data/review/maps-A-E.md`). Books 1–3 have their own; A stands before book 4, B and C before 5, E before 6, D before 8 (`maps/maps.tsv`). The positions of `data/review/places-coordinates.md` are in `data/places.tsv`. Released as `maffei-v0.11.1`, with the corrections to books 1–11 of decisions 57–59; books 12–16 and the dedication wait for gate 2. |
+| 65 | 2026-12-25 | **Books 12–16 and the dedication settled, approved for now** (gate 2; Nathan: "Settle and publish"; `data/review/Ded-L16-edition.md`): `text/Ded.xml`, `text/L12.xml` to `L16.xml`, 103 notes. **With them the whole work is settled.** Ordinals are two words, the headings of books 13–16 included (*Liber Tertius Decimus*); 1.20, 6.40 and 11.71 changed to match. The dedication is *Dēdicātiō* in the contents; the whole work calls itself *Ēditiō adhūc corrigitur*. Released as `maffei-v0.16`; `v1.0` waits for Nathan's reading in depth. |

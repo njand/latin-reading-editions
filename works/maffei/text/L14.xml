@@ -1,14 +1,14 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
-      <titleStmt><title>Historiārum Indicārum Liber Quārtusdecimus (reading text, draft)</title></titleStmt>
-      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <titleStmt><title>Historiārum Indicārum Liber Quārtus Decimus (reading text)</title></titleStmt>
+      <publicationStmt><p>Trial releases: https://github.com/njand/latin-reading-editions. CC BY-SA 4.0.</p></publicationStmt>
       <sourceDesc><bibl>Florence: Philippus Iuncta, 1588.</bibl></sourceDesc>
     </fileDesc>
   </teiHeader>
   <text><body>
     <div type="division" n="L14">
-      <head>Historiārum Indicārum Liber Quārtusdecimus.</head>
+      <head>Historiārum Indicārum Liber Quārtus Decimus.</head>
       <div type="section" n="L14.1" xml:id="L14.1">
         <p>Sub idem tempus, quō hæc in Indiā gerēbantur, in ultimās quoque terrās porta præter spem et exspectātiōnem ingēns Euangeliō patuit. Angerus<note place="foot" n="1">Vulgō Anjirō, posteā Paulus (L14.3).</note> erat in Japōne quīdam, maritimō in oppidō Cangoximā honestō locō nātus, rēgnī quod Saxumam appellant. Is, contractā cum Lūsītānīs īnstitōribus amīcitiā, dē religiōnis Chrīstiānæ mystēriīs ac simul dē Xaveriī sacerdōtis vītā rēbusque, quās gereret, multa ex iīs in familiārī sermōne percēpit. Inde paulātim et vēritātis et Xaveriī tantō studiō est captus, utī ad eum inquīrendum vāstō et ignōtō sēsē marī absque ūllā dubitātiōne crēdiderit. Profectus ducibus Lūsītānīs iīsdem, post variōs errōrēs atque discrīmina Malācæ Xaverium (quī, ē Molūcīs Indiam repetēns, eādem in urbe substiterat) summā suā cum animī voluptāte convēnit. Atque ut pater item dē Japoniīs mīra quædam audierat, advenārum congressū et aspectū valdē lætātus, crēbrīs deinde conloquiīs varia ex iīsdem scīscitārī nōn dēstitit. Percommodē ad singula respondēbant; minimēque vulgāris inesse cūnctīs ac præsertim Angerō tum indolēs, tum hūmānitās vīsa. Ergō Xaverius, ut prīmum Indica negōtia trānsēgisset, Japoniōs (quod jam ante cōgitārat) omnīnō adīre cōnstituit.</p>
       </div>

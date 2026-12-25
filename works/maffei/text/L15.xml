@@ -1,14 +1,14 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
-      <titleStmt><title>Historiārum Indicārum Liber Quīntusdecimus (reading text, draft)</title></titleStmt>
-      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <titleStmt><title>Historiārum Indicārum Liber Quīntus Decimus (reading text)</title></titleStmt>
+      <publicationStmt><p>Trial releases: https://github.com/njand/latin-reading-editions. CC BY-SA 4.0.</p></publicationStmt>
       <sourceDesc><bibl>Florence: Philippus Iuncta, 1588.</bibl></sourceDesc>
     </fileDesc>
   </teiHeader>
   <text><body>
     <div type="division" n="L15">
-      <head>Historiārum Indicārum Liber Quīntusdecimus.</head>
+      <head>Historiārum Indicārum Liber Quīntus Decimus.</head>
       <div type="section" n="L15.1" xml:id="L15.1">
         <p>Tālis virī nece ac neophytōrum acerbā vexātiōne commōtīs bonōrum omnium animīs, haud exigua spēs aliunde rērum utique lætiōrum adfulsit. Maritimum est oppidum Tanōr, leucās ultrā Gōam circiter octōgintā, cis Cālecūtum ad quīndecim. Ejus oppidī Rēx ē Brachmānārum ōrdine ac disciplīnā, cujusmodī plērīque Malabāricæ terræ sunt Rēgēs, in Lūsītānum nōmen ā pueritiā valdē prōpēnsus, cum Ciālēnsis arcis præfectō Lūdovīcō Xiralupō (quam arcem ā Nonniō prætōre exstrūctam in līmite Cālecūtānō docuimus) amīcitiam ac familiāritātem inierat. Īdem Vincentium Franciscānum, Gōānī Episcopī comitem, et Jōannem Soārium, Ciālēnsem antistitem, ventitantēs ad sē libenter audiēbat. Hōrum præcipuē stimulīs discussō torpōre, baptizātus ā Soāriō, susceptus ā Xiralupō et Cosmō Anniō quæstōre (quī tum forte Cocīnō rediēns Tanōre salūtandī ejus causā dēscenderat), Jōannis maximē nōmen in grātiam Lūsītānī Rēgis dēsūmpsit.</p>
       </div>
