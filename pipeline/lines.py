@@ -13,7 +13,7 @@ import collections
 import difflib
 import re
 
-from pipeline import archive, hocr, longs, mdz, paths, tsv, vote, works
+from pipeline import archive, djvu, hocr, longs, mdz, paths, tsv, vote, works
 
 HEAD_WORDS = re.compile(r"HISTORI|INDICAR|LIBER|^LIB\.?$")
 NUMBER = re.compile(r"^[\dIlO.,]+$")
@@ -21,27 +21,35 @@ HEAD_LINES = 3                                     # a running head is looked fo
 HEADS = ("HISTORIARVMINDICARVM", "HISTORIARVM", "INDICARVM")
 
 
-def is_head(ws):
-    """A short line that looks like the running head (HISTORIARVM INDICARVM, LIBER …) however the OCR garbled it."""
+def letters_of(text):
+    return re.sub(r"[^A-Z]", "", text.upper().replace("U", "V"))
+
+
+def is_head(ws, heads=()):
+    """A short line that looks like the running head however the OCR garbled it: one of the work's own `heads`, or
+    without them HISTORIARVM INDICARVM, LIBER …"""
     if len(ws) > 8:
         return False
-    letters = re.sub(r"[^A-Z]", "", " ".join(w.text for w in ws).upper().replace("U", "V"))
+    letters = letters_of(" ".join(w.text for w in ws))
     if len(letters) < 5:
         return False
+    if heads:
+        return any(difflib.SequenceMatcher(None, letters, letters_of(h)).ratio() >= 0.7 for h in heads)
     if any(difflib.SequenceMatcher(None, letters, h).ratio() >= 0.7 for h in HEADS):
         return True
     return difflib.SequenceMatcher(None, letters[:5], "LIBER").ratio() >= 0.6 and len(letters) <= 20
 
 
 def leaves(work, division):
-    """{witness key: range} for the division, from leaves.tsv."""
+    """{witness key: [page]} for the division, from leaves.tsv. A witness may have several rows, in order, where its
+    scan skips or repeats pages."""
     path = paths.witnesses(work.name) / "leaves.tsv"
     if not path.exists():
         return {}
     out = {}
     for row in tsv.read(path):
         if row["division"] == division:
-            out[row["witness"]] = range(int(row["first"]), int(row["last"]) + 1)
+            out.setdefault(row["witness"], []).extend(range(int(row["first"]), int(row["last"]) + 1))
     return out
 
 
@@ -53,8 +61,8 @@ def page_lines(words):
     return lines
 
 
-def classify(words, width=None):
-    """{line number: kind} for one page's words."""
+def classify(words, width=None, heads=()):
+    """{line number: kind} for one page's words. `heads`: the work's running heads (is_head)."""
     lines = page_lines(words)
     kinds = {}
     numbers = list(lines)
@@ -65,9 +73,10 @@ def classify(words, width=None):
         ws = [w for w in lines[n] if not w.margin]
         if not ws:
             kinds[n] = "margin"
-        elif n == numbers[0] and (any(HEAD_WORDS.search(w.text) for w in ws) or all(NUMBER.match(w.text) for w in ws)):
+        elif n == numbers[0] and ((not heads and any(HEAD_WORDS.search(w.text) for w in ws))
+                                  or all(NUMBER.match(w.text) for w in ws)):
             kinds[n] = "head"
-        elif n in [m for m in numbers if any(not w.margin for w in lines[m])][:HEAD_LINES] and is_head(ws):
+        elif n in [m for m in numbers if any(not w.margin for w in lines[m])][:HEAD_LINES] and is_head(ws, heads):
             for m in numbers[:numbers.index(n) + 1]:      # a garbled head, and the scraps above it
                 kinds[m] = "head" if kinds.get(m) != "margin" else "margin"
         elif n == numbers[-1] and len(ws) <= 3 and ws[0].box[0] > left + 0.3 * (width - left):
@@ -77,22 +86,53 @@ def classify(words, width=None):
     return kinds
 
 
-def base_pages(work, witness, span):
+def read_pages(work, witness, span):
+    """{page: [hocr.Word]} from the witness's library; an MDZ page's hOCR is fetched if it is not there yet."""
+    if witness.library == "mdz":
+        mdz.fetch(work.name, witness, span)
+        return {canvas: [hocr.Word(canvas, w.text, w.box, w.line, 0, 100, w.margin)      # MDZ gives no paragraph or
+                         for w in mdz.read_page(work.name, witness, canvas)] for canvas in span}     # confidence
     path = archive.folder(work.name, witness) / "hocr.html"
+    older = path.with_name("djvu.xml")
+    if not path.exists() and older.exists():         # an item without hOCR
+        return {leaf: djvu.leaf_words(older, leaf) for leaf in span}
     if not path.exists():
-        raise SystemExit(f"lines: no hOCR for {witness.key}; run `python -m pipeline fetch {work.name} "
+        raise SystemExit(f"lines: no hOCR or djvu.xml for {witness.key}; run `python -m pipeline fetch {work.name} "
                          f"--witness {witness.key} --hocr`")
-    return {leaf: vote.unfuse(hocr.leaf_words(path, leaf)) for leaf in span}
+    return {leaf: hocr.leaf_words(path, leaf) for leaf in span}
+
+
+def base_pages(work, witness, span):
+    return {page: vote.unfuse(words) for page, words in read_pages(work, witness, span).items()}
+
+
+GUTTER = (0.015, 0.15)                             # how far in from the image's edge the text can start, as shares
+
+
+def gutter(spans, width):
+    """How far a facing page's scraps can reach in from the image's edge: the innermost of the places within GUTTER
+    that the fewest words cross. On a page with no scraps that is where the text starts, or short of it.
+    spans: each word's (near end, far end), measured from that edge."""
+    first, last = (round(share * width) for share in GUTTER)
+    return min(range(first, last + 1), key=lambda x: (sum(a < x < b for a, b in spans), -x))
+
+
+def inside(words, width):
+    """The words of the page's text block, on an image `width` pixels wide: those that lie mostly in the scraps of a
+    facing page, at either side, left out."""
+    left = gutter([(w.box[0], w.box[2]) for w in words], width)
+    right = width - gutter([(width - w.box[2], width - w.box[0]) for w in words], width)
+    return [w for w in words if left < (w.box[0] + w.box[2]) / 2 < right]
 
 
 def voter_words(work, witness, span):
-    """The voter's text words over its pages, heads and feet left out."""
-    mdz.fetch(work.name, witness, span)
+    """The voter's text words over its pages: heads and feet left out, and, for a scan that shows the facing
+    page (work.tsv's `facing`), the words outside the text block."""
     out = []
-    for canvas in span:
-        words = mdz.read_page(work.name, witness, canvas)
-        kinds = classify(words)
-        out.extend(w for w in words if kinds.get(w.line) == "text" and not w.margin)
+    for page, words in read_pages(work, witness, span).items():
+        kinds = classify(words, heads=work.heads)
+        text = [w for w in words if kinds.get(w.line) == "text" and not w.margin]
+        out.extend(inside(text, mdz.page_width(work.name, witness, page)) if witness.key in work.facing else text)
     return out
 
 
@@ -115,7 +155,7 @@ def make(work, division, base_span=None):
     if not span:
         raise SystemExit(f"lines: no pages for {division} in {work.base.key}; give --leaves or add them to leaves.tsv")
     pages = base_pages(work, work.base, span)
-    kinds = {leaf: classify(words) for leaf, words in pages.items()}
+    kinds = {leaf: classify(words, heads=work.heads) for leaf, words in pages.items()}
     text_words = [w for leaf, words in pages.items() for w in words
                   if kinds[leaf].get(w.line) == "text" and not w.margin]
     voters = {}

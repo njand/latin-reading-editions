@@ -1,0 +1,60 @@
+leaf	line	kind	note
+22	7	abbrev	primũ = primum
+22	17	abbrev	Novísq; = Novísque
+23	4	abbrev	cęterísq; = cęterísque
+23	16	abbrev	intentũ = intentum
+23	17	abbrev	quodcunq; = quodcunque
+23	23	abbrev	quidnã = quidnam
+23	23	abbrev	lõgiore = longiore
+24	2	abbrev	compendiũ = compendium
+24	4	abbrev	tãdem = tandem
+24	8	abbrev	rerũ = rerum
+24	10	abbrev	obtundẽti = obtundenti
+24	12	abbrev	consignãdum = consignandum
+24	16	abbrev	debebã = debeban
+25	3	abbrev	auritíq; = auritíque
+25	8	abbrev	usq; = usque
+25	10	abbrev	quoq; = quoque
+25	10	abbrev	figmẽtorum = figmentorum
+25	12	abbrev	protritáq; = protritáque
+25	13	abbrev	molestiã = molestiam
+25	21	abbrev	quisquã = quisquam
+25	23	abbrev	magísq; = magísque
+26	7	abbrev	natũ = natum
+27	7	abbrev	atq; = atque
+27	8	abbrev	distinctissimã = distinctissimam
+27	12	abbrev	cúmq; = cúmque
+27	14	abbrev	Geographiã = Geographiam
+28	5	abbrev	Personarúmq; = Personarúmque
+28	6	abbrev	Chorographiã = Chorographiam
+28	12	wording	grave in both commutatìs and litterulìs, clear in both copies; elsewhere such ablatives have a circumflex (elementîs, argumentîs)
+28	14	typeface	Versius, Pol-
+28	15	typeface	altus, Ilibessus, Arcondus, Al-
+28	16	typeface	corus, Therulanus, Lucianus,
+28	17	typeface	Histor, Pilsia, Brigenorma.
+28	18	typeface	Pilsiam
+28	19	typeface	Arcondum
+28	22	abbrev	quædã = quædam
+28	23	typeface	Syn-
+29	2	typeface	andron
+29	3	abbrev	cõgregationem = congregationem
+29	4	typeface	Lithodia
+29	5	typeface	Tripolis
+29	6	typeface	Laura
+29	6	typeface	Athenáis
+29	7	typeface	Pelicani Ly-
+29	8	typeface	ceum
+29	16	other	centred last line, then a rule across the page; below it a list with hanging indents (each entry's first line flush left, marked ¶)
+29	17	typeface	Annibal Aquilonaris.
+29	21	typeface	Alaricus.
+30	3	typeface	Leontarchus.
+30	8	typeface	Neachilles.
+30	10	abbrev	Tã = Tam
+30	12	typeface	Essæus.
+30	12	abbrev	Monach9 = Monachus
+30	14	typeface	Essæarchus.
+30	16	typeface	Druida.
+30	18	typeface	Sic in cæteris.
+30	18	other	a rule across the page ends the list; the farewell below it is set in lines narrowing to the centre
+30	19	abbrev	Iámq; = Iámque
+30	21	abbrev	tuóq; = tuóque

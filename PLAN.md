@@ -158,7 +158,7 @@ The prompts of `docs/busbecq-proposal.md` §5, each ending where Nathan looks an
 | F | Edit and annotate book 1 (phase 2) | S3 (`brief.md` approved), M5, M7 |
 | G | Build book 1 and take stock (retrospective here, in a new §4) | S4, S5, M3 |
 | H | Books 2–16 | the retrospective |
-| I | The second work (from `docs/candidates.md`: Bidermann's *Utopia* next; Busbecq when resumed) | Maffei's pilot sound |
+| I | The second work (from `docs/candidates.md`: Bissel's *Icaria* next, then *Gyges Gallus*; Busbecq when resumed) | Maffei's pilot sound |
 
 ## 4. Risks
 

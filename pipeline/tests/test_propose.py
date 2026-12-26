@@ -1,3 +1,4 @@
+import re
 import shutil
 import tempfile
 import unittest
@@ -60,6 +61,10 @@ class Printed(unittest.TestCase):
         base, info = spelling.printed("fructûs")
         self.assertEqual((base, info["long"]), ("fructus", {5}))
         self.assertTrue(spelling.printed("poëta")[1]["hiatus"])
+
+    def test_accent_on_a_consonant(self):
+        self.assertEqual(spelling.printed("inauditæq\u0301ue")[0], "inauditæque")
+        self.assertEqual([t[0] for t in propose.tokens([("t", "ignorantiæq\u0301ue pœnis")])], ["w", "s", "w"])
 
     def test_caps_and_numerals(self):
         self.assertEqual(spelling.printed("AETERNAE")[0], "Aeternae")
@@ -311,6 +316,24 @@ class Propose(unittest.TestCase):
                       "<foreign xml:lang=\"und\">xa</foreign> hoc est.”</p>", xml)
         self.assertEqual(tei.check(xml, "text", "L1"), [])
 
+    def test_verse_titles_and_printed_numbers(self):
+        source = self.tmp / "maffei" / "text" / "orig" / "L1.xml"
+        xml = source.read_text(encoding="utf-8")
+        source.write_text(xml.replace("Calecutum", "2. Calecutum", 1), encoding="utf-8")
+        (self.tmp / "maffei" / "titles.tsv").write_text("section\ttitle\n1\tServus.\n2\tEx terra Roma.\n", encoding="utf-8")
+        self.work.titles = {"L1": "titles.tsv"}
+        self.write_layout([("L1.1", "⟦Servus venit / ex terra // ejus caelesti⟧ hoc est. ¶ Roma xa hoc est."),
+                           ("L1.2t", "Ex terra Roma"), ("L1.2", "Calecutum cœpit: ⟦hoc. / Mihi hoc est.⟧")])
+        report = self.run_propose()
+        xml = self.draft()
+        self.assertEqual(tei.check(xml, "text", "L1"), [])
+        flat = re.sub(r">\s+<", "><", xml)
+        self.assertIn("<head>Servus.</head><lg><l>Servus venit</l><l>ex terrā</l></lg><lg><l>ejus cælestī</l></lg>"
+                      "<p>hoc est.</p><p>Rōma", flat)
+        self.assertIn("<head>Ex terrā Rōma</head><p>Calecutum cœpit:</p><lg><l>hoc.</l><l>Mihi hoc est.</l></lg></div>", flat)
+        items = [i for path in report["written"] for i in review.parse(path.read_text(encoding="utf-8"))]
+        self.assertEqual(review.failed(review.apply(items)[0]), [])
+
     def test_layout_row_with_other_words_is_refused(self):
         self.write_layout([("L1.1", "Servus venit ex terra: ejus caelesti hoc erat. Roma xa hoc est.")])
         with self.assertRaises(SystemExit) as caught:
@@ -393,6 +416,17 @@ class Propose(unittest.TestCase):
         (decisions / "maffei.forms.tsv").write_text("id\tword\tform\tnote\nL1.1#1\troma\tVIII\t\n", encoding="utf-8")
         self.run_propose()
         self.assertIn("hoc est. VIII <foreign", self.draft())
+
+    def test_forms_keep_their_own_j(self):
+        self.assertEqual(propose.keep_decided_j("Majānum", "Maiānum"), "Majānum")
+        self.assertEqual(propose.keep_decided_j("jentāculō", "ientāculō"), "jentāculō")
+        self.assertEqual(propose.keep_decided_j("eius", "ejus"), "ejus")
+        self.assertEqual(propose.keep_decided_j("abjiciō", "abiciō"), "abiciō")
+
+    def test_verse_break_inside_a_joined_word(self):
+        word = propose.Word("Deumtunc")                  # two words the print runs together (Icaria 172)
+        word.new = "deum. / Tunc"
+        self.assertEqual(propose.text_of([("w", word)], "new"), f"deum.</l>{propose.LINE}Tunc")
 
     def test_forms_line_must_name_one_occurrence(self):
         decisions = self.tmp / "maffei" / "data" / "decisions"

@@ -9,6 +9,7 @@ Each base word then gets a status:
   ok        a voter agrees with the base's OCR
   voted     no voter agrees, and two or more agree with each other: their form replaces the OCR's
   single    no voter agrees, one voter read the place: its form replaces the OCR's
+  lone      as `single`, but the work has only that one voter: the OCR is kept
   split     the voters disagree with the base and with each other: the OCR is kept
   unvoted   no voter has a word here: the OCR is kept
   long-s    a voter agrees but for a long s the OCR read as f: f becomes s there (not a doubt)
@@ -287,6 +288,8 @@ def run(base_words, voters):
             else:
                 vote.voters[name] = None
         vote = decide(vote)
+        if vote.status == "single" and len(voters) == 1:      # one voter is no majority: its reading is only a doubt
+            vote.status, vote.form = "lone", ""
         vote.insert = agreed_insert(inserts.get(i, {}))
         votes.append(vote)
         i += len(span)

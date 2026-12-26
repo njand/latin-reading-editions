@@ -1,0 +1,17 @@
+division	witness	first	last	note
+Ded	ingolstadt-1637	11	21	the dedication, Epistola Dedicatoria; ends on 21, LECTORI starts on 22
+Lect	ingolstadt-1637	22	30	Ad Lectorem; 31 is the provincial's licence, 32 the map
+Ic	ingolstadt-1637	33	375	pp. 1-343: canvas = page + 32
+Ded	allopoli-1667	5	14	the dedication; ends on 14
+Lect	allopoli-1667	15	24	Ad Lectorem; 25 is the licence, 26 the map, 27-30 the reprint's own preface and errata
+Ic	allopoli-1667	31	373	pp. 1-343: canvas = page + 30, matched page by page with 1637 (OCR text), no exception
+Ded	ingolstadt-1637-ia	8	18	image = MDZ canvas - 3
+Lect	ingolstadt-1637-ia	19	27	image = MDZ canvas - 3
+Ic	ingolstadt-1637-ia	30	60	pp. 1-31 (page + 29); images 61-64 show pp. 30-31 twice more
+Ic	ingolstadt-1637-ia	65	88	pp. 32-55 (page + 33); 89-90 repeat pp. 54-55
+Ic	ingolstadt-1637-ia	91	154	pp. 56-119 (page + 35); 155-156 repeat pp. 118-119
+Ic	ingolstadt-1637-ia	157	226	pp. 120-189 (page + 37); 227-228 repeat pp. 188-189
+Ic	ingolstadt-1637-ia	229	230	pp. 190-191 (page + 39); 231-232 repeat them
+Ic	ingolstadt-1637-ia	233	316	pp. 192-275 (page + 41); 317-318 repeat pp. 274-275
+Ic	ingolstadt-1637-ia	319	356	pp. 276-313 (page + 43); 357-358 repeat pp. 312-313
+Ic	ingolstadt-1637-ia	359	388	pp. 314-343 (page + 45)

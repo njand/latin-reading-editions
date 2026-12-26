@@ -9,6 +9,9 @@
                                       the voters' (pages from data/witnesses/leaves.tsv; --leaves overrides the base's)
                                       → data/witnesses/voted/DIVISION.voted.tsv and .doubts.tsv
   lines WORK --heads --leaves A-B     each base page's running head and book titles, for finding a division's pages
+  pages WORK DIVISION [--leaves A-B]  phase 1's reading where the pages are typed as printed (pipeline/pages.py):
+        [--check]                     read/DIVISION/nNNNN.txt → read/DIVISION.read.tsv and .doubts.tsv; --check only
+                                      lists, page by page, where the reading and the voted OCR differ
   orig WORK DIVISION                  the printed text: data/witnesses/read/DIVISION.read.tsv → text/orig/DIVISION.xml
                                       (TEI, docs/tei.md), checked; never overwrites an approved file
   score WORK DIVISION [--wrong]        the voted lines (and raw OCR) scored on the gold pages read on the image
@@ -35,7 +38,7 @@ import sys
 
 import pathlib
 
-from pipeline import archive, epub, latin, lines, mdz, orig, paths, pdf, propose, review, score, tei, tsv, works
+from pipeline import archive, epub, latin, lines, mdz, orig, pages, paths, pdf, propose, review, score, tei, tsv, works
 
 
 def span(text):
@@ -89,6 +92,15 @@ def cmd_lines(args):
     report = lines.make(work, args.division, span(args.leaves) if args.leaves else None)
     print(" ".join(f"{k}={v}" for k, v in report.items()))
     return 0
+
+
+def cmd_pages(args):
+    if args.check:
+        first, _, last = (args.leaves or "").partition("-")
+        pages.check(args.work, args.division, range(int(first), int(last or first) + 1) if first else None)
+        return
+    done = pages.merge(args.work, args.division)
+    print(f"{args.division}: {len(done)} pages merged" + (f", {done[0]}-{done[-1]}" if done else ""))
 
 
 def cmd_orig(args):
@@ -199,6 +211,12 @@ def main(argv):
     p.add_argument("--leaves")
     p.add_argument("--heads", action="store_true")
     p.set_defaults(run=cmd_lines)
+    p = sub.add_parser("pages")
+    p.add_argument("work")
+    p.add_argument("division")
+    p.add_argument("--leaves")
+    p.add_argument("--check", action="store_true")
+    p.set_defaults(run=cmd_pages)
     p = sub.add_parser("orig")
     p.add_argument("work")
     p.add_argument("division")

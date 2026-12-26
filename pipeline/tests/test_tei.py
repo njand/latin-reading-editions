@@ -35,6 +35,18 @@ class DocsExamples(unittest.TestCase):
         self.assertTrue(tei.check(EXAMPLES[1], "orig", "Ded"))
 
 
+class HeadingBreak(unittest.TestCase):
+    def test_a_word_broken_in_the_heading(self):
+        from pipeline import propose
+        read = rows(("10", "0", "page", "", ""), ("10", "1", "title", "INFERIORIS AU-", ""), ("10", "2", "title", "STRIÆ", ""),
+                    ("10", "3", "text", "§Libellus.", "par"))
+        xml = orig.build(works.load("maffei"), "Ded", read)
+        self.assertIn('<head>INFERIORIS AU<lb break="no" rend="hyphen"/>STRIÆ</head>', xml)
+        self.assertEqual(tei.check(xml, "orig", "Ded"), [])
+        old = xml.replace('AU<lb break="no" rend="hyphen"/>STRIÆ', "Au-<lb/>striæ")
+        self.assertIn("Austriæ", [t[1].printed for t in propose.read(old)[0] if t[0] == "w"])
+
+
 class Check(unittest.TestCase):
     def test_rejects(self):
         good = EXAMPLES[1]
@@ -43,12 +55,21 @@ class Check(unittest.TestCase):
             "wrong number": good.replace('n="Ded.1" xml:id="Ded.1"', 'n="Ded.2" xml:id="Ded.2"'),
             "wrong division": good.replace('n="Ded">', 'n="L1">'),
             "p in division": good.replace("<head>", "<p>x</p><head>"),
+            "two headings in a section": good.replace("<p>Superiōribus", "<head>A</head><head>B</head><p>Superiōribus"),
+            "a heading after its paragraph": good.replace("</p>\n      </div>", "</p><head>A</head>\n      </div>"),
+            "a heading in a paragraph": good.replace("<p>Superiōribus", "<p><head>A</head>Superiōribus"),
             "margin note in reading text": good.replace('place="foot"', 'place="margin"'),
             "not xml": good.replace("</TEI>", ""),
         }
         for name, xml in cases.items():
             with self.subTest(name):
                 self.assertTrue(tei.check(xml, "text", "Ded"))
+
+    def test_section_heading(self):
+        good = EXAMPLES[1].replace("<p>Superiōribus", "<head>Dē opere</head><p>Superiōribus")
+        self.assertEqual(tei.check(good, "text", "Ded"), [])
+        bad = EXAMPLES[0].replace("<p><lb/>", "<p><head>A</head><lb/>", 1)
+        self.assertTrue(any("<head>" in p for p in tei.check(bad, "orig", "Ded")))
 
     def test_orig_text_before_section(self):
         bad = EXAMPLES[0].replace('<milestone unit="section" n="Ded.1" xml:id="Ded.1"/>\n      <p><lb/>',

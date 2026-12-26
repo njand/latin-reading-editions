@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from pipeline import edition, epub, pdf
+from pipeline import edition, epub, pdf, works
 
 XML = """<TEI xmlns="http://www.tei-c.org/ns/1.0"><text><body><div type="division" n="L1"><head>Liber Prīmus.</head>
 <div type="section" n="L1.1" xml:id="L1.1"><p>Æternæ mentis<note place="foot" n="1">Vidē L1.2 et L9.4.</note> nūmen &amp; <foreign xml:lang="ml">betele</foreign>.</p><p>Alterum.</p></div>
@@ -48,7 +48,7 @@ class Build(unittest.TestCase):
     def test_a_map_in_the_contents_stands_under_its_book(self):
         maps = {"L1": [{"id": "L1", "title": "Liber Prīmus"}, {"id": "A", "title": "India"}]}
         with mock.patch.object(edition, "maps", side_effect=lambda name, key: maps.get(key, [])):
-            page = "\n".join(pdf.contents("opus", [self.division]))
+            page = "\n".join(pdf.contents("opus", works.Work("opus"), [self.division]))
         self.assertIn("\\Linea{L1}{Liber Prīmus}\n\\LineaTabulae{tabula.L1}{Tabula geōgraphica}\n"
                       "\\LineaTabulae{tabula.A}{Tabula geōgraphica: India}", page)
         self.assertEqual(edition.map_label(maps["L1"][0]), "Tabula geōgraphica: Liber Prīmus")
@@ -60,9 +60,66 @@ class Build(unittest.TestCase):
                 self.assertTrue(found["insets"] and found["key"], found["id"])
                 self.assertTrue(found["pdf"].exists() and found["map"].exists(), found["id"])
 
+    def test_a_plain_division_is_cited_by_number(self):
+        self.assertEqual(edition.cite("Ic.82", True), "82")
+        self.division.plain = True
+        self.assertIn('id="L1.2">2</span>', epub.division_xhtml(self.division, KNOWN))
+
+    def test_a_long_heading_shares_its_lines_and_keeps_an_abbreviation(self):
+        head = "Nōbilī dominō, dominō Jōachīmō, dē et in Kirperg, Windhang, Pragtall, cōnsiliāriō, Jōannēs s. d."
+        self.assertEqual(edition.head_lines(edition.Division("Ded", "Dēdicātiō", head)),
+                         ["Nōbilī dominō,", "dominō Jōachīmō,", "dē et in Kirperg, Windhang, Pragtall,", "cōnsiliāriō, Jōannēs s. d."])
+
+    def test_a_plate(self):
+        found = {"id": "T", "title": "Īcaria", "plate": True, "map": Path("T-map.png"), "caption": "Īcariam in pelagō / inter stāgna",
+                 "insets": [], "key": []}
+        self.assertIn("Īcariam in pelagō<br/>inter stāgna", epub.map_xhtml(found, {}))
+        self.assertIn(r"\includegraphics", "".join(pdf.plate(found)))
+        self.assertIsNone(pdf.plate({"plate": False}))
+
+    def test_preface_key_and_index(self):
+        self.assertEqual(edition.italics("Clāvis, ⟨Vēlum⟩, est"), [("Clāvis, ", False), ("Vēlum", True), (", est", False)])
+        self.assertIn("<i>Vēlum</i>", epub.preface_xhtml(("Præfātiō", ["Clāvis, ⟨Vēlum⟩, est"])))
+        self.assertIn(r"\Clavis{Versius}{Servius.}", pdf.name_key(("Vēlum", [("Versius", "Servius.")])))
+        self.division.sections[0].head = [("text", "Profectiō"), ("note", "1", [("text", "x")])]
+        self.assertIn(r"\Indicis{L1.1}{1}{Profectiō}", pdf.section_index(self.division, "Index"))
+
+    def test_section_heading(self):
+        xml = XML.replace('<p>Post dīram.', '<head>Dē <foreign xml:lang="el">λόγῳ</foreign> ipsō'
+                          '<note place="foot" n="2">Nota.</note></head><p>Post dīram.')
+        division = edition.division(xml, "Liber Prīmus")
+        self.assertEqual(len(division.sections[1].paragraphs), 1)
+        self.assertEqual([n for n, _ in edition.notes(division)], ["1", "2"])
+        page = epub.division_xhtml(division, KNOWN)
+        self.assertIn('<h2 class="section"><span class="at" id="L1.2">1.2</span>Dē <i', page)
+        self.assertIn('<p class="opening">Post dīram.</p>', page)
+        self.assertEqual(page.count('id="L1.2"'), 1)
+        work = works.Work("opus", title="Opus", author="Auctor", base=works.Witness("a", "archive", "v"), divisions=[("L1", "")])
+        for div, wanted in ((division, True), (self.division, False)):
+            with mock.patch.object(edition, "load", return_value=(work, [div])), \
+                    mock.patch.object(edition, "maps", return_value=[]):
+                tex = pdf.source("opus", "")
+            self.assertEqual("\\newcommand{\\Titulus}" in tex, wanted)
+            self.assertEqual("\\Titulus{Dē\\Sectio{L1.2}{1.2} " in tex, wanted)
+            self.assertEqual(tex.count("\\Sectio{L1.2}"), 1)
+
     def test_unknown_element_stops_the_build(self):
         with self.assertRaises(SystemExit):
-            edition.division(XML.replace("<p>Post dīram.</p>", "<lg><l>Arma</l></lg>"))
+            edition.division(XML.replace("<p>Post dīram.</p>", "<table>Arma</table>"))
+
+    def test_verse(self):
+        xml = XML.replace("<p>Post dīram.</p>", '<p>Canit:</p><lg><l>Arma<note place="foot" n="2">N.</note> &amp;</l>'
+                          "<l>virum.</l></lg><p>et cētera.</p><p>Tum abit.</p>")
+        division = edition.division(xml, "Liber Prīmus")
+        self.assertEqual([n for n, _ in edition.notes(division)], ["1", "2"])
+        page = epub.division_xhtml(division, KNOWN)
+        self.assertIn('<div class="verse"><p>Arma<a class="note"', page)
+        self.assertIn('<p>virum.</p></div>\n<p class="opening">et cētera.</p>\n<p>Tum abit.</p>', page)
+        work = works.Work("opus", title="Opus", author="Auctor", base=works.Witness("a", "archive", "v"), divisions=[("L1", "")])
+        with mock.patch.object(edition, "load", return_value=(work, [division])), \
+                mock.patch.object(edition, "maps", return_value=[]):
+            tex = pdf.source("opus", "")
+        self.assertIn("\\begin{Versus}\nArma\\Nota{2}{N.} \\&\n\n\\nobreak virum.\n\\end{Versus}\n\n\\noindent et cētera.", tex)
 
 
 if __name__ == "__main__":

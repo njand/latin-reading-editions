@@ -82,6 +82,11 @@ def read_page(work, witness, canvas):
     return page_words(canvas, path.read_text(encoding="utf-8", errors="ignore"))
 
 
+def page_width(work, witness, canvas):
+    """The width of a cached page's image, in the hOCR's pixels."""
+    return int(PAGE.search(hocr_path(work, witness, canvas).read_text(encoding="utf-8", errors="ignore")).group(3))
+
+
 def search(witness, query):
     """MDZ's search within the volume: [(canvas, (x, y, w, h))] for each hit."""
     found = net.get_json(SEARCH_URL.format(volume=witness.volume), q=query)

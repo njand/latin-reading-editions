@@ -8,7 +8,21 @@ Columns `field`, `value`, `note`; a field may repeat where it lists things, in o
                            item) or `mdz` (an MDZ id); the note says which printing it is
   base                     the key of the base edition's witness
   voter                    the key of a voting witness, in the order they vote
+  facing                   the key of a voter whose scan shows the edge of the facing page: its words outside the text
+                           block do not vote; repeats
+  head                     a running head of the work's printings (`ICARIA`), so that `lines` keeps it out of the text;
+                           repeats; without one, Maffei's heads and LIBER … are looked for
   division                 a division id (`Ded`, `L1` … `L16`), in reading order; the note names it
+  titles                   `<division> <file>`: the table of its sections' titles, a path in the work's folder
+  plain                    a division whose sections are cited by their number alone (Icaria 82); repeats
+
+For the published formats (pipeline/edition.py), each a path in the work's folder or Latin text:
+
+  textus                   the colophon's sentence on where the text comes from and what the editor added
+  credit                   a line of the colophon on a library whose scans were used; the note is its address; repeats
+  preface                  the editor's preface: a title line, then paragraphs with an empty line between
+  index                    `<division> <title>`: an index of that division's section titles after it
+  key                      `<file> <title>`: a table (name, key) printed at the end, the author's key to his names
 """
 
 from dataclasses import dataclass, field
@@ -16,7 +30,8 @@ from dataclasses import dataclass, field
 from pipeline import paths, tsv
 
 LIBRARIES = ("archive", "mdz")
-FIELDS = ("title", "author", "byline", "short", "witness", "base", "voter", "division")
+FIELDS = ("title", "author", "byline", "short", "witness", "base", "voter", "facing", "head", "division", "titles", "plain",
+          "textus", "credit", "preface", "index", "key")
 
 
 @dataclass(frozen=True)
@@ -34,10 +49,20 @@ class Work:
     author: str = ""
     short: str = ""
     byline: list = field(default_factory=list)          # [str]
+    heads: list = field(default_factory=list)           # [str] running heads; [] for lines.HEADS
     witnesses: dict = field(default_factory=dict)      # key → Witness, in file order
     base: Witness = None
     voters: list = field(default_factory=list)          # [Witness]
+    facing: list = field(default_factory=list)          # [str] keys of voters read only inside their text block
     divisions: list = field(default_factory=list)       # [(id, note)]
+    titles: dict = field(default_factory=dict)          # division → its table of section titles, a path in the work's folder
+
+    plain: list = field(default_factory=list)           # [str] divisions cited by the section's number alone
+    textus: str = ""
+    credits: list = field(default_factory=list)         # [(text, address)]
+    preface: str = ""
+    index: dict = field(default_factory=dict)           # division → the title of the index of its sections
+    key: tuple = ()                                     # (file, title)
 
     def division_ids(self):
         return [d for d, _ in self.divisions]
@@ -56,10 +81,24 @@ def parse(name, rows):
         where = f"works/{name}/work.tsv line {n}"
         if key not in FIELDS:
             raise SystemExit(f"{where}: unknown field {key!r}")
-        if key in ("title", "author", "short"):
+        if key in ("title", "author", "short", "textus", "preface"):
             setattr(work, key, value)
         elif key == "byline":
             work.byline.append(value)
+        elif key == "facing":
+            work.facing.append(value)
+        elif key == "head":
+            work.heads.append(value)
+        elif key == "plain":
+            work.plain.append(value)
+        elif key == "credit":
+            work.credits.append((value, note))
+        elif key == "index":
+            work.index.update([value.split(maxsplit=1)])
+        elif key == "key":
+            work.key = tuple(value.split(maxsplit=1))
+        elif key == "titles":
+            work.titles.update([value.split(maxsplit=1)])
         elif key == "witness":
             parts = value.split()
             if len(parts) != 3 or parts[1] not in LIBRARIES:
@@ -81,6 +120,9 @@ def parse(name, rows):
         raise SystemExit(f"works/{name}/work.tsv: no base")
     work.base = work.witness(base)
     work.voters = [work.witness(key) for key in voters]
+    for key in work.facing:
+        if key not in voters or work.witness(key).library != "mdz":
+            raise SystemExit(f"works/{name}/work.tsv: `facing` takes an MDZ voter, not {key!r}")
     if work.base in work.voters:
         raise SystemExit(f"works/{name}/work.tsv: the base cannot also vote")
     return work

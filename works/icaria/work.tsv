@@ -1,0 +1,28 @@
+field	value	note
+title	Īcaria	
+author	Jōannēs Bisselius	Johannes Bissel SJ, 1601–1682
+byline	Jōannis Bisseliī	the title page: IOANNIS BISSELII, E SOCIETATE IESV (1637, MDZ canvas 9)
+byline	ē Societāte Jēsū	
+short	Īcaria	cited by section number, works/icaria/HUMAN.md decided 3
+witness	ingolstadt-1637 mdz bsb10608814	Ingolstadt: Gregor Haenlin, 1637; the first edition; MDZ hOCR
+witness	allopoli-1667 mdz bsb11103790	"Allopoli", 1667 (Icaria recusa, in the author's absence); MDZ hOCR
+witness	ingolstadt-1637-ia archive bub_gb__YB4xmAbQoAC	Ingolstadt 1637, another copy; archive.org; not a voter (HUMAN.md decided 8): the reader's second image, sharper than MDZ's
+base	ingolstadt-1637	decided 1
+voter	allopoli-1667	alone, so its readings are doubts only (decided 8)
+facing	allopoli-1667	its images show the edge of the facing page (HUMAN.md decided 7)
+division	Ded	Dēdicātiō
+division	Lect	Ad Lēctōrem
+division	Ic	Īcaria
+plain	Ic	cited as Icaria 82 (decided 3)
+titles	Ic data/index-icariae.tsv	the author's titles, from the printed index (decided 10)
+head	ICARIA	the running head, for `lines`
+head	Epistola	the dedication's left-hand pages
+head	Dedicatoria	
+head	Ad Lectorem	
+textus	Textus ex ēditiōne prīmā (Ingolstadiī, apud Gregorium Hænlīnum, 1637) sūmptus est; orthographia, interpūnctiō, vōcālium longārum notæ et adnotātiōnēs ab ēditōre additæ sunt.	
+credit	Imāginēs ēditiōnis prīmæ præbuit Bibliothēca Pūblica Bavarica Monacēnsis (MDZ):	https://www.digitale-sammlungen.de/details/bsb10608814
+credit	Alterīus exemplāris imāginēs, tabulæ quoque geōgraphicæ, præbuērunt Bibliothēca Nātiōnālis Rōmāna et Internet Archive:	https://archive.org/details/bub_gb__YB4xmAbQoAC
+credit	Clāvis nōminum imāginēs præbuit Bibliothēca Ūniversitātis Eystettēnsis-Ingolstadiēnsis:	https://nbn-resolving.org/urn:nbn:de:bvb:824-04-1-n-ii-671-angeb-5
+preface	preface.txt	the editor's preface (decided 13, 15)
+index	Ic Index seu periocha	the author's own index, by section (decided 2)
+key	data/velum.tsv Vēlum Īcariæ re-vēlātum	the author's key (decided 4)

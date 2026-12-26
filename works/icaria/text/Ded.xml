@@ -1,0 +1,45 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Prænōbilī ac strēnuō dominō, dominō Jōachīmō Enzmillerō, dē et in Kirperg, Windhang, Pragtall et Saxenegg, S. Cæs. M. cōnsiliāriō et regiminis Īnferiōris Austriæ prōvinciārum assessōrī etc., Jōannēs Bisselius ē Societāte Jēsū s. d (reading text, draft)</title></titleStmt>
+      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <sourceDesc><bibl>Ingolstadt: Gregor Haenlin, 1637.</bibl></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text><body>
+    <div type="division" n="Ded">
+      <head>Prænōbilī ac strēnuō dominō, dominō Jōachīmō Enzmillerō, dē et in Kirperg, Windhang, Pragtall et Saxenegg, S. Cæs. M. cōnsiliāriō et regiminis Īnferiōris Austriæ prōvinciārum assessōrī etc., Jōannēs Bisselius ē Societāte Jēsū s. d.</head>
+      <div type="section" n="Ded.1" xml:id="Ded.1">
+        <p>Libellus iste, quī Viennam ad sinum tuum, prænōbilis domine<note place="foot" n="1">Jōachīmus Enzmiller, jūriscōnsultus, 1600–1678.</note>, tamquam in portum abnāvigat, sī poēta foret, tēcum multa fortasse loquerētur, quibus tū sēcūrā crēdulitāte numquam īnsisterēs. Nam quid vulgō vātem inter et figulum interest, quōrum ab utrōque quidvīs ex quōvīs, utcumque libuerit, fingitur et diffingitur?</p>
+      </div>
+      <div type="section" n="Ded.2" xml:id="Ded.2">
+        <p>Nunc meus hic labor, carminum abstinentior, plērumque prōsā simplice stilum dēdūcit, ac sī quid exspatiātur nōnnumquam rhētorum amplificātiōnibus, nihilōminus vulgō tam adstrictā vēritāte sē compescit, quam solūtā sermōnis lībertāte discurrit.</p>
+      </div>
+      <div type="section" n="Ded.3" xml:id="Ded.3">
+        <p>Et ut fideī, sub religiōne suā peccāre veritæ, specimen capiās in ipsā statim opusculī fronte, sēpōne, quæsō, tantisper, Jōachīme, Palātīnās cūrās et agnōsce, quæ tibi scrībō. Vidēbis etiam procul Apolline mē Delphica tamen ac certa fārī, dum accessūs ad tē meī causās ac merita tua dēlībō.</p>
+      </div>
+      <div type="section" n="Ded.4" xml:id="Ded.4">
+        <p>Tū nostræ Societātī jam inde propemodum ā puerō studuistī, nōn litterīs tantum et disciplīnārum haustū, sed adfectūs cujusdam interiōris penitusque combibitī sūcō, quī frequenter (namque meminī) familiāribus etiam conloquiīs exundāns amīcissimē sē profunderet ac sapōre quōdam efficācī etiam audientēs imbueret. Tū ejusdem īnstitūtī collēgiīs aliquot fortūnīsque domesticīs sollertī Themide prōmovendīs prūdentis jūstitiæ tuæ sīc rudīmenta exercuistī, ut jam tunc ēmeritō veterānōque Labeōnī<note place="foot" n="2">Jūriscōnsultus Rōmānus, obiit circā annum 10.</note> pār essēs.</p>
+      </div>
+      <div type="section" n="Ded.5" xml:id="Ded.5">
+        <p>Tuæ tunc doctrīnæ dexteritās etiam Cæsareās aurēs ac mox Viennæ oculōs implēvit. Quārē Majestātis, quæ in forō terrārum summa est, cōnsiliīs admōtus et Austriacōrum regiminum dīversīs immissus cūrīs, sīc ērudītiōnem et occupātiōnēs mōribus immiscuistī, ut pietātis interim ac cælī recordārēris et mortālēs dē jūris prūdentiā male sentientēs crēdere cōgerēs in hominis jūre cōnsultī sacrāriō Astræam hodiē nōn fābulam esse, sed vēritātem. Ideō neque nunc Viennæ nec ōlim Linziī, quamdiū illīc erās, prætermittēbās sacrīs ac religiōnibus et inter hās Societātī bene impēnsēque velle.</p>
+      </div>
+      <div type="section" n="Ded.6" xml:id="Ded.6">
+        <p>Quæ mihi sī vel sōla darētur, colendī tuī causa grandis offerrētur atque ponderōsa: ab homine Societātis virum religiōnis hujus eximium amātōrem impēnsius honōrārī.</p>
+      </div>
+      <div type="section" n="Ded.7" xml:id="Ded.7">
+        <p>Prīvātī vērō titulī ad tē (etiam ē longinquō) observandum longē plūrēs et in cumulum nūllō numerō castīgandum excursūrī, nisi meminissem epistulam dēbēre mē, nōn librum ante libellum scrībere.</p>
+      </div>
+      <div type="section" n="Ded.8" xml:id="Ded.8">
+        <p>Quotiēns equidem tuōrum decorum recordātiōne (quod sæpe fit) mulceor, semper fortūnæ tuæ, magis tamen indolī grātulor, quā nōn tibi sōlī prælūsistī, sed mihi quoque prōfuistī. Vetus et ab unguiculīs adhūc cēreīs repetīta nōtitia, tum patriæ commūnis aura, convīctūs atque contuberniī societās indīvulsa, studiōrum propemodum frāterna (et hōc ipsō dulcior) æquālitās, ōtiōrum perinde ac negōtiōrum familiāris mixtūra, majorque quam inter Pyladem Orestemque arcānōrum fidēs, dēnique vītæ tōtīus prōrsus Acadēmicum cōnsortium vix mē quidquam ōrnāmentōrum tuōrum ignōrāre sinunt. Iīsdem diū in hortīs eāsdem spīnās, eandem rosam tractāvimus. Intervēnērunt hīs tua<note place="foot" n="3">Ed. 1637: tuæ.</note> tuōrumque in mē ac meōs beneficia, dignissima vel Olympicīs ārīs<note place="foot" n="4">In summō Olympō scrīpta in cinere trāduntur annōs mānsisse.</note>, nisi super illās etiam in pulvere scrīberētur. Quōrum omnium tamen meritōrum semper apud mē prīnceps pūnctum tulit tua vīta, quæ adulēscentiæ meæ lūbricum (fortassis aliōquin in præceps itūrum) salūberrimīs exemplīs et vīvō virtūtum retināculō validē coercuit, dōnec ita nūmine placidum dispōnente, tē Jūstīniānus<note place="foot" n="5">Jūris studium.</note> ac post hæc Cūria, mē S. Ignātius (tē ipsō currentem stimulante) ad sē pertrāxit, in superīs ōlim, quod spērō, recompōnendōs. Ac nē post ista quidem epistulārum innocēns ac sincēra inter nōs alternātiō quiēvit, cum tū tantōrum ā tribūnālium diphtherīs nōn gravārēris ad cōdicillōrum meōrum vīlitātem dēscendere, cum nēminem hinc ad vōs euntium temere prætermitterēs, cui nōn rērum meārum dēsīderium sollicitā indāgātiōne testātum relinquerēs.</p>
+      </div>
+      <div type="section" n="Ded.9" xml:id="Ded.9">
+        <p>Vidē proinde, Jōachīme, quot nōdīs Gordiō intrīcātiōribus obstrictus tibi, quot nōminibus domī nātīs peregrīnæ gentis Īcariam<note place="foot" n="6">Palātīnātus Superior (hodiē Oberpfalz).</note> meam tibi dēbeam. Genus scrīptī fortassis nec grātum omnibus ideōque patrōnō fulciendum, nec omnibus ingrātum propter hūmānī geniī cūriōsitātem, quæ sæpe nebulās aliquās māvult quam merīdiem et errāre nōn fastīdit, dummodo dīvīnandī campum per vōcum ignōtārum ambāgēs occupet. Nōn semel inter nōs per sollemnēs Jūliī mēnsis Vacūnās<note place="foot" n="7">Vacūna, dea ōtiī; hīc fēriæ.</note> (nam probē recordor) istum clāvis indigum ac pæne mysticum scrībendī rītum agitābāmus. Is ergō nunc dēmum ex adytīs suīs, sed timidē fortasseque nōn ad vōtum, prōcēdit. Quantuluscumque tamen labor ad alium nōn dēbuit ab auctōre quam ad tē ipsum rēctō dēdicātiōnis trāmite proficīscī, ut prīmōs stilī frūctūs ille præcerperet, quī pæne rādīcem illī vītamque et (sī quis esset) sūcum dictāsset.</p>
+      </div>
+      <div type="section" n="Ded.10" xml:id="Ded.10">
+        <p>Admittēs proinde fronte nōn āversā pudīcam neque sine verēcundō vēlō appārēre audentem Īcariam. Numquam tū nec ab istīs quidem Mūsīs aliēnum supercilium portāstī. Et quid aliēnum dīcō? Etiam in penetrālia quondam intrāstī, nec Latiō tantum, sed etiam Hellade cōnspicuus, Marōnis Hippocrēnēn et Tulliī fluenta usque ad corōnam et laurum bibistī. Quis scit, an nōn etiamnum ā Trajānō tuō dīgredientem tē, secundum et alterum Plīnium, possint subinde pugillārēs et silvæ nostræ redivīvā voluptāte vellicāre, ut sānctum cēnseās fūrtum aliquid interdum negōtiīs ēreptum bonīs litterīs dare, quod mox fortiōre nervō Cūriæ restituās? Certē quidem vel ideō nōmen tuum Īcariæ vestibulō præfīxī, ut scīrent intrantēs ista gestōrum breviāria doctīs potissimum et occupārī suētīs lēctōribus, id est tibi tuīque similibus, esse scrīpta, quippe quī nōssent intellegere plūra quam legere. Ilibessum<note place="foot" n="8">Nōmen auctōris litterīs trānspositīs: BISSELIVM.</note> igitur tuum, sī volvere vacābit, cognōsce; sī nōn vacābit, saltem nē oblīvīscere. Satis tibi lēctus erō, sī animō vetere commendātus ac dīlēctus. Valē.</p>
+        <p>Ingolstadiī, Kalend. Majīs, annō M DC XXXVII.</p>
+      </div>
+    </div>
+  </body></text>
+</TEI>

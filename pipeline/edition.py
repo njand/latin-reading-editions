@@ -2,7 +2,7 @@
 the divisions in works/<work>/text/, so a build never holds a draft or an unedited printed text.
 
 A division's inline content is a list of parts: ("text", s), ("foreign", lang, s), ("quote", parts),
-("ref", target, s) and ("note", n, parts)."""
+("ref", target, s) and ("note", n, parts). A paragraph that is verse is the one part ("verse", [parts of a line])."""
 
 import re
 import xml.etree.ElementTree as ET
@@ -19,6 +19,7 @@ LICENCE_URL = "https://creativecommons.org/licenses/by-sa/4.0/"
 class Section:
     id: str
     paragraphs: list            # [parts]
+    head: list = field(default_factory=list)            # parts of the section's own heading; [] without one
 
     @property
     def number(self):
@@ -31,6 +32,7 @@ class Division:
     name: str                   # "Liber Prīmus", from work.tsv
     head: str                   # the heading as the master has it
     sections: list = field(default_factory=list)
+    plain: bool = False         # its sections are cited by their number alone
 
 
 def parts(el):
@@ -58,15 +60,31 @@ def parts(el):
     return out
 
 
+def verse(lg):
+    return [("verse", [parts(line) for line in lg])]
+
+
+def is_verse(paragraph):
+    return bool(paragraph) and paragraph[0][0] == "verse"
+
+
+def runs_on(paragraphs, j):
+    """Does paragraph j carry on the sentence that verse before it broke into? It begins with a small letter."""
+    first = paragraphs[j][0] if paragraphs[j] else ("",)
+    return j > 0 and is_verse(paragraphs[j - 1]) and first[0] == "text" and first[1].lstrip("“‘(…— ")[:1].islower()
+
+
 def division(xml, name=""):
     div = ET.fromstring(xml).find(f".//{tei.NS}div")
     head = div.find(f"{tei.NS}head")
     out = Division(div.get("n"), name or div.get("n"), " ".join("".join(head.itertext()).split()) if head is not None else "")
     for section in div.findall(f"{tei.NS}div"):
-        strange = [tei.local(c.tag) for c in section if tei.local(c.tag) != "p"]
+        title = section.find(f"{tei.NS}head")
+        body = [c for c in section if c is not title]
+        strange = [tei.local(c.tag) for c in body if tei.local(c.tag) not in ("p", "lg")]
         if strange:
             raise SystemExit(f"{section.get('n')}: <{strange[0]}> in a section: the builders do not set it yet")
-        out.sections.append(Section(section.get("n"), [parts(p) for p in section]))
+        out.sections.append(Section(section.get("n"), [verse(p) if tei.local(p.tag) == "lg" else parts(p) for p in body], [] if title is None else parts(title)))
     return out
 
 
@@ -81,21 +99,24 @@ def load(name):
             if problems:
                 raise SystemExit(f"{path}: {problems[0]}")
             out.append(division(xml, label))
+            out[-1].plain = key in work.plain
     if not out:
         raise SystemExit(f"{name}: no settled division in {paths.text(name)}")
     return work, out
 
 
 def maps(name, key):
-    """The maps that stand before a division, in the order of works/<work>/maps/maps.tsv (map, before, title). Each has
+    """The maps that stand before a division, in the order of works/<work>/maps/maps.tsv (map, before, title, caption).
+    A map without a .pdf is a plate: the one image <map>-map.png, upright on its page over its caption. Any other has
     <map>-map.pdf (two landscape pages of the book's size, for the PDF), and for the EPUB <map>-map.png, its close-ups
     <map>-insets*.png and the key as text, <map>-map.tsv."""
     folder = paths.work(name) / "maps"
     if not (folder / "maps.tsv").exists():
         return []
-    return [{"id": row["map"], "title": row["title"], "pdf": folder / f"{row['map']}-map.pdf",
+    return [{"id": row["map"], "title": row["title"], "caption": row.get("caption", ""),
+             "plate": not (folder / f"{row['map']}-map.pdf").exists(), "pdf": folder / f"{row['map']}-map.pdf",
              "map": folder / f"{row['map']}-map.png", "insets": sorted(folder.glob(f"{row['map']}-insets*.png")),
-             "key": tsv.read(folder / f"{row['map']}-map.tsv")}
+             "key": tsv.read(places) if (places := folder / f"{row['map']}-map.tsv").exists() else []}
             for row in tsv.read(folder / "maps.tsv") if row["before"] == key]
 
 
@@ -106,9 +127,12 @@ def map_label(found, division=None):
     return "Tabula geōgraphica" + ("" if alone else f": {found['title']}")
 
 
-def cite(section):
-    """A section id as readers see it: L1.12 → 1.12, Ded.1 → Ded. 1 (works/maffei/HUMAN.md decided 3)."""
+def cite(section, plain=False):
+    """A section id as readers see it: L1.12 → 1.12, Ded.1 → Ded. 1 (works/maffei/HUMAN.md decided 3); the number
+    alone in a `plain` division, Ic.82 → 82 (works/icaria/HUMAN.md decided 3)."""
     division, number = section.rsplit(".", 1)
+    if plain:
+        return number
     return f"{division[1:]}.{number}" if re.fullmatch(r"L\d+", division) else f"{division}. {number}"
 
 
@@ -123,7 +147,10 @@ def notes(division):
                 yield part[1], part[2]
             elif part[0] == "quote":
                 yield from walk(part[1])
-    return [n for s in division.sections for p in s.paragraphs for n in walk(p)]
+            elif part[0] == "verse":
+                for line in part[1]:
+                    yield from walk(line)
+    return [n for s in division.sections for p in (s.head, *s.paragraphs) for n in walk(p)]
 
 
 def title_lines(work):
@@ -135,10 +162,19 @@ def title_lines(work):
 def head_lines(division):
     """A heading broken for display after its comma and before the division's name, its words unchanged; the full
     stop at its end is left out."""
-    head = division.head.removesuffix(".")
+    head = division.head if re.search(r"\b\w\.$", division.head) else division.head.removesuffix(".")    # s. d. keeps its stop
     if head.endswith(" " + division.name):
         head = head.removesuffix(division.name).rstrip() + "\n" + division.name
-    return head.replace(", ", ",\n").split("\n")
+    lines = head.replace(", ", ",\n").split("\n")
+    if len(lines) > 5:                              # a long dedication: its short pieces share lines
+        out = lines[:2]
+        for line in lines[2:]:
+            if len(out) > 2 and len(out[-1]) + len(line) < 45:
+                out[-1] += " " + line
+            else:
+                out.append(line)
+        lines = out
+    return lines
 
 
 def complete(work, divisions):
@@ -158,13 +194,35 @@ def contents_line(work, divisions):
     return names[0] if len(names) == 1 else f"{names[0]} – {names[-1]}"
 
 
+def preface(work):
+    """(title, [paragraph]) of the editor's preface, or None. ⟨…⟩ stands round words in italics."""
+    if not work.preface:
+        return None
+    title, *paragraphs = (paths.work(work.name) / work.preface).read_text(encoding="utf-8").strip().split("\n\n")
+    return title, [" ".join(p.split()) for p in paragraphs]
+
+
+def italics(text):
+    """[(text, italic?)] of a line with ⟨…⟩ round its italics."""
+    return [(piece, k % 2 == 1) for k, piece in enumerate(re.split("[⟨⟩]", text)) if piece]
+
+
+def name_key(work):
+    """(title, [(name, key)]) of the author's key to his names, or None."""
+    if not work.key:
+        return None
+    return work.key[1], [(row["name"], row["key"]) for row in tsv.read(paths.work(work.name) / work.key[0])]
+
+
 def colophon(work, divisions, mapped=False):
     """[(text, url or None)]: the last page of every format."""
     return [
         (f"Ēdidit {EDITOR}.", None),
-        ("Textus ex ēditiōne prīmā (Flōrentiæ, apud Philippum Jūnctam, 1588) sūmptus est; orthographia, "
+        (work.textus or
+         "Textus ex ēditiōne prīmā (Flōrentiæ, apud Philippum Jūnctam, 1588) sūmptus est; orthographia, "
          "interpūnctiō, vōcālium longārum notæ, sectiōnum numerī et adnotātiōnēs ab ēditōre additæ sunt.", None),
-        ("Imāginēs ēditiōnis prīmæ præbuit Internet Archive:", f"https://archive.org/details/{work.base.volume}"),
+        *(work.credits or
+          [("Imāginēs ēditiōnis prīmæ præbuit Internet Archive:", f"https://archive.org/details/{work.base.volume}")]),
         *([("Lītora in tabulīs geōgraphicīs ex Natural Earth sūmpta sunt:", "https://www.naturalearthdata.com/"),
            ("Īnsulārum quārundam lītora in tabulā Indiæ Occidentālis: © OpenStreetMap contributors.",
             "https://www.openstreetmap.org/copyright")] if mapped else []),

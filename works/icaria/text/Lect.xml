@@ -1,0 +1,60 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Lēctōrī salūtem et lūcem! (reading text, draft)</title></titleStmt>
+      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <sourceDesc><bibl>Ingolstadt: Gregor Haenlin, 1637.</bibl></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text><body>
+    <div type="division" n="Lect">
+      <head>Lēctōrī salūtem et lūcem!</head>
+      <div type="section" n="Lect.1" xml:id="Lect.1">
+        <p>Jam ante præmoneō fore nōn paucōs, quī ad prīmum hujus operis aspectum exclāmātūrī sint satyram esse vel acerbum dentem, et Lusiniam<note place="foot" n="1">Patria Euphormiōnis, quī in Satyricō Jōannis Barclaii nārrat.</note> trāns mare Britannicum volantem in Īcariam commigrāsse.</p>
+      </div>
+      <div type="section" n="Lect.2" xml:id="Lect.2">
+        <p>Quibus equidem diffitērī nōlim subinde mē scelerātum in sæculum stomachārī novīsque sub nōminibus veterem Cēnsōrīnum intrōdūcere. Negō tamen et ad rāvim usque dējerō Satyricon auctōrī umquam in mentem vēnisse. Hodœporicum, nec aliud, scrībēbam; quod quī Rutiliō<note place="foot" n="2">Rutilius Namatiānus, quī sæculō quīntō iter suum in Galliam versibus nārrāvit.</note> prīscō, quī Jodocō Syncērō<note place="foot" n="3">Jūstus Zinzerling, cujus Itinerārium Galliæ annō 1616 ēditum est.</note> cēterīsque recentibus licuisse patienter fert, īdem et nostra ferat. Quod certē faciet, sī cōnsiliī nostrī causās audierit.</p>
+      </div>
+      <div type="section" n="Lect.3" xml:id="Lect.3">
+        <p>Fuit ante quīnquennium inter amīcōs quīdam, quem Versium<note place="foot" n="4">Vēlum: Servius.</note> conturbātīs lēgitimī nōminis elementīs tōtō librō nuncupō. Is exāctiōne multiplicī, tunc maximē calamō intentum, rogāvit, ut iter, quodcumque memoriæ īnsēdisset, Rōmānō stilō retractārem, quod mediō inter plēnam historiam et strictōs commentāriōs incessū specimen ōtiōsīs daret, quidnam exāctā viā longiōre, per compendium in memorēs cērās referrent. Pāruī tandem multās inter occupātiōnēs et quantulum hōræ subsicīvæ permīsērunt, obsecūtus sum, nōn tam rērum necessitātī quam amīcitiæ cotīdiē aurēs obtundentī, ac proximum, quod suscēperam, iter cōnsignandum arripuī, magis Versiī vōtum quam jūdicium meum adsecūtus, cui plūra procul dubiō polītiōraque dēbēbantur. Intrā nōminum quidem tenebrās, sed nihil extrā vēritātem incessī.</p>
+      </div>
+      <div type="section" n="Lect.4" xml:id="Lect.4">
+        <p>Quārē dēsinant suspicācēs interrogāre, fictōremne potius an historicum profitear. Quod vīdimus, quod audīvimus, oculātī aurītīque testēs prōdūximus. Et leguntur in hōc libellō nōn paucī præter Polaltum<note place="foot" n="5">Vēlum: Th. Pallotus.</note> et Theangelum<note place="foot" n="6">Vēlum: Ph. Marius.</note> superstitēs, quī mē ad scrūpulum usque vērācem cōnfitēbuntur. Vindicāre mē quoque ā figmentōrum notā possunt quædam hinc inde vīlia prōtrītaque ac vix nārrātiōnis molestiam prōmerentia. Quæ tamen ideō nōn fastīdīvī, quoniam sīc nec aliter gesta vēritātem, sī neglegerentur, jam aliquō fulcrō dēstitūtam relīquissent.</p>
+      </div>
+      <div type="section" n="Lect.5" xml:id="Lect.5">
+        <p>Nōlim tamen usque adeō hæc ipsa vīlia quisquam æstimet, ut nōn abjectiōra magisque prōterenda fateātur Hypogææ antra, Anemonis adulterantem uxōrem, scabiōsissimī Alitophilī<note place="foot" n="7">Sub hōc nōmine continuātiō Satyricī Barclaii annō 1624 ēdita est.</note> Tamiam et Amaryllidem, ac sī quid aliud maris ē spūmā nātum nunc aut ōlim omnī algā prōjectius sordēscit. Libīdinum enim argūmentīs ut nihil vulgātius, ita nihil conculcātius esse potest.</p>
+      </div>
+      <div type="section" n="Lect.6" xml:id="Lect.6">
+        <p>Vidēris, antequam lēctiōnem ōrdiāris, ā mē clāvem poscere ad Īcariæ pandendās forēs. Ignōsce mihi, lēctor: nōn habeō, nōn possum dare. Cum Bennōne<note place="foot" n="8">Episcopus Misnēnsis, quī fertur clāvēs templī in Albim jacī jussisse.</note> in undās prōjēcī; ac sī rogēs: “In quāsnam illās?”, in Īcariās, quæ omnibus thalassographīs sunt nōtissimæ.</p>
+      </div>
+      <div type="section" n="Lect.7" xml:id="Lect.7">
+        <p>Superest ūnicum, quō tē juvem, Īcariæ scīlicet chōrographica tabula, quam etiam adjiciō, līmitibus, urbibus, flūminibus atque ipsīs adeō gradibus distīnctissimam. Ūnicæ urbis aut amnis ūnicī propriō dēprehēnsō nōmine, sī deinceps situm situī locumque locō contuleris, jam tōtam prōvinciam occupāveris. Quīn, sī geōgraphiam vel ēminus salūtāstī, globum accēdis terrestrem et intrā gradum 49 et 50 indāgās, quæ terrārum huic Īcariæ respondeat? Ego prō tē Homērī pēdiculōs<note place="foot" n="9">Fertur Homērus ænigma dē pēdiculīs nōn solvisse et mærōre periisse.</note> et Aristotelis Eurīpum<note place="foot" n="10">Fertur Aristotelēs, cum Eurīpī æstum explicāre nōn posset, in eum sē jēcisse.</note> dēpacīscor, nisi difficultātis nōdum adhūc ante noctem extrīcēs. Ergō tabulæ fēlīx est adsecūtiō.</p>
+      </div>
+      <div type="section" n="Lect.8" xml:id="Lect.8">
+        <p>Sunt alia quædam locōrum persōnārumque extrā chōrographiam nōmina, quæ pæne vix ipse satis teneō. Vereor, nē effluant.</p>
+      </div>
+      <div type="section" n="Lect.9" xml:id="Lect.9">
+        <p>In hīs nōnnūlla commūtātīs dumtaxat litterulīs disturbāta dēprehendī possunt, sī scrūtāberis. Ejusmodī sunt Versius, Polaltus, Ilibessus, Arcondus, Alcorus, Therulānus, Lūciānus, Histor, Pilsia, Brigenorma<note place="foot" n="11">Vēlum: Alcorus est Carolus, Therulānī Lutherānī, Lūciānus Calvīnus, Histor Belgicus, Brigenorma Norimberga.</note>. Quid vetat Pilsiam tibi fierī Līpsiam, Arcondum Conradum, alia aliter reperīrī?</p>
+      </div>
+      <div type="section" n="Lect.10" xml:id="Lect.10">
+        <p>Sunt quædam mediæ cujusdam molestiæ: puta Synandrōn, quem virōrum sacram congregātiōnem licet interpretēris. Sīc Lithōdia Saxonia, Tripolis Praga, Laura Carthusia, Athēnāis Ingolstadium, Pelicānī Lycēum Dilinga tibi fīant.</p>
+      </div>
+      <div type="section" n="Lect.11" xml:id="Lect.11">
+        <p>Ultimæ mōlis et operis sunt cētera, in quibus suādeō conjectūrīs ūtāris et dīvīnātōrem agās. Sedē et unguem rōde, cumque omnia dispexeris, sīc in pāgellā sēparātā, sī placet, scrībe:</p>
+      </div>
+      <div type="section" n="Lect.12" xml:id="Lect.12">
+        <p>Hannibal Aquilōnāris. Quid sī rēx Suecus? Aut fortasse dux Vinariēnsis? Aut alius?</p>
+        <p>Alarīcus. Quid sī Gustavus Sudermannus? Aut alius ex posterīs Alarīcī?</p>
+        <p>Leontarchus. Quid sī rēx Bohēmiæ propter albī leōnis īnsignia? Aut comes Lovenstainius? Aut quīvīs alius?</p>
+        <p>Neachillēs. Quid sī invictissimus dux Tillius? Aut Pappenhemius? Aut Tampierius<note place="foot" n="12">Henrīcus Duval, comes Dampierre, obiit 1620.</note>? Aut alius?</p>
+        <p>Essæus. Fortasse monachus aut religiōsus alius.</p>
+        <p>Essæarchus. Forsitan religiōsōrum gubernātor.</p>
+        <p>Druida. Fortassis canonicus. Aut sacerdōs nōn rēgulāris.</p>
+        <p>Sīc in cēterīs.</p>
+      </div>
+      <div type="section" n="Lect.13" xml:id="Lect.13">
+        <p>Jamque valē, benevole lēctor, et meō in hīs labōre tuōque intellēctū fēlīx perfruere.</p>
+      </div>
+    </div>
+  </body></text>
+</TEI>

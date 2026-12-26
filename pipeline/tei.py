@@ -1,5 +1,5 @@
 """The TEI subset's check (docs/tei.md, approved as HUMAN.md decided 7): only the listed elements and
-attributes, and the six structural rules. Standard library only: ElementTree parses, this module checks."""
+attributes, and the seven structural rules. Standard library only: ElementTree parses, this module checks."""
 
 import re
 import xml.etree.ElementTree as ET
@@ -62,6 +62,13 @@ def check(xml, layer, division=None):
     div = divisions[0]
     if division is not None and div.get("n") != division:
         problems.append(f'the division is n="{div.get("n")}", not {division}')
+    titled = [div] if layer == "orig" else [div, *(c for c in div if c.tag == NS + "div")]
+    for parent in root.iter():                                                                      # rule 7
+        heads = [k for k, c in enumerate(parent) if c.tag == NS + "head"]
+        if heads and not any(parent is t for t in titled):
+            problems.append(f"<head> in a <{local(parent.tag)}>: only a division or a reading-text section has one")
+        elif parent is not div and heads and heads != [0]:
+            problems.append(f'{parent.get("n")}: a section has at most one <head>, before its paragraphs')
     if layer == "orig":
         marks = [m for m in div.iter(NS + "milestone") if m.get("unit") == "section"]
         problems += _numbers(marks, division or div.get("n"))                                     # rule 2

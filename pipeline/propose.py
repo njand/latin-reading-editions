@@ -41,7 +41,7 @@ from xml.sax.saxutils import escape, quoteattr
 from pipeline import lexicon, macrons, orig, paths, review, spelling, status, tei, tsv
 
 NS = tei.NS
-WORD = re.compile(r"[^\W\d_]+")
+WORD = re.compile(r"[^\W\d_]+(?:\u0301[^\W\d_]+)*")       # an accent may stand on a consonant (Icaria's q́ue)
 ITEM_WORDS = 600
 CHUNK_WORDS = 8
 ABL_PREP = {"a", "ab", "abs", "de", "e", "ex", "pro", "prae", "sine", "coram"}
@@ -68,9 +68,10 @@ class Section:
     number: int
     sid: str
     paras: list = field(default_factory=list)        # [[token]]: ("w", Word) | ("s", text) | ("f", lang, text)
+    title: list = field(default_factory=list)        # tokens of the section's own heading (load_titles); [] without one
 
     def words(self):
-        return [t[1] for p in self.paras for t in p if t[0] == "w"]
+        return [t[1] for p in [self.title, *self.paras] for t in p if t[0] == "w"]
 
 
 # ---------------------------------------------------------------- the printed text
@@ -114,6 +115,13 @@ def _add(pieces, event):
             pieces.append(("f", event[1], event[2]))
 
 
+def _run_on(head):
+    """A heading's word that the page breaks with a hyphen (AU- / STRIÆ), joined; a printed text built before orig
+    marked such breaks has them as a hyphen and a space."""
+    return [(kind, re.sub(r"(?<=[^\W\d_])- (?=[a-zæœ])", "", rest[0]), *rest[1:]) if kind == "t" else (kind, *rest)
+            for kind, *rest in head]
+
+
 def read(xml):
     """(heading pieces, [Section]) from a printed text's TEI; margin notes counted, not kept."""
     root = ET.fromstring(xml)
@@ -140,7 +148,29 @@ def read(xml):
     for s in sections:
         s.paras = [tokens(p) for p in s.paras]
         s.paras = [p for p in s.paras if p]
-    return tokens(head), sections, notes
+        unnumbered(s)
+    return tokens(_run_on(head)), sections, notes
+
+
+def unnumbered(section):
+    """Drop the section's own number where the page prints it at the section's start (Icaria: `2. Quærentibus`, and
+    `I.` for 1): the reading text's sections are numbered by their ids."""
+    first = section.paras[0] if section.paras else []
+    if first and first[0][0] == "s" and (m := re.match(rf"{section.number}\.\s*", first[0][1])):
+        rest = first[0][1][m.end():]
+        first[:1] = [("s", rest)] if rest else []
+    elif len(first) > 1 and section.number == 1 and first[0][0] == "w" and first[0][1].printed == "I" \
+            and first[1] == ("s", ". "):
+        del first[:2]
+
+
+def load_titles(work, division):
+    """{section number: title} where work.tsv has `titles <division> <file>` (Icaria decided 10): the author's titles
+    as printed, from a table with the columns section and title. In the forms, layout and notes files a title's id is
+    its section's with a t: Ic.5t."""
+    if division not in work.titles:
+        return {}
+    return {int(row["section"]): row["title"] for row in tsv.read(paths.work(work.name) / work.titles[division])}
 
 
 def tokens(pieces):
@@ -263,7 +293,9 @@ def analyse(head, sections, rules, forms, look, used=None, stems=()):
     for k, t in enumerate(head[:-1]):                   # LIB. NONVS.: the abbreviation written out, its stop dropped
         if t[0] == "w" and t[1].printed.upper() == "LIB" and head[k + 1][0] == "s" and head[k + 1][1].startswith("."):
             head[k + 1] = ("s", head[k + 1][1], " ")
-    groups = [(heading, [head])] + [(s.sid, s.paras) for s in sections]
+    groups = [(heading, [head])]
+    for s in sections:
+        groups += ([(s.sid + "t", [s.title])] if s.title else []) + [(s.sid, s.paras)]
     all_words = []                                     # [(section id, the word before, Word)]
     for sid, paras in groups:
         for para in paras:
@@ -372,6 +404,7 @@ def analyse(head, sections, rules, forms, look, used=None, stems=()):
                 form, note = forms[decided]
                 w.new = macrons.finish(_letters(form), macrons.long_vowels(lexicon.unligature(form)), capital,
                                        "ë" in form)      # a decided ë: two vowels, no ligature (Aroezius)
+                w.new = keep_decided_j(form, w.new)
                 if len(form) > 1 and form.isupper():      # a numeral printed small, viii. (Maffei 8.61)
                     w.new = form
                 w.how, w.reason = "decided", note or "data/decisions"
@@ -407,6 +440,14 @@ def apply_stems(word, stems, decided=False):
 def _letters(form):
     """A decided form's plain letters with j written i again (finish puts j back by rule)."""
     return lexicon.unligature(lexicon.plain(form)).replace("j", "i")
+
+
+def keep_decided_j(form, word):
+    """`word` with a decided form's own j where the rule leaves i (Majānum, jentāculō: a Greek pattern, Greek
+    names in ion-)."""
+    if len(form) != len(word):
+        return word
+    return "".join(f if f in "jJ" and w in "iI" else w for f, w in zip(form, word))
 
 
 def mark_word(w, sub, capital, previous, entry_of, lex):
@@ -461,10 +502,10 @@ def text_of(tokens_, side):
     out = []
     for t in tokens_:
         if t[0] == "w":
-            out.append(escape(t[1].printed if side == "old" else t[1].new))
+            out.append(escape(t[1].printed) if side == "old" else verse(escape(t[1].new)))
         elif t[0] == "s":                                # ("s", printed) or ("s", printed, as the layout row sets it)
             s = escape(t[2] if side == "new" and len(t) > 2 else t[1])
-            out.append(s.replace("⟨", "<quote>").replace("⟩", "</quote>") if side == "new" else s)
+            out.append(verse(s.replace("⟨", "<quote>").replace("⟩", "</quote>")) if side == "new" else s)
         elif t[0] == "p":                                # a paragraph break the layout row adds inside a section
             out.append("" if side == "old" else PARAGRAPH_BREAK)
         elif t[0] == "n":                                # ("n", text, number): a footnote from the notes file
@@ -477,7 +518,22 @@ def text_of(tokens_, side):
 # ---------------------------------------------------------------- layout and punctuation (series-fixes item 11)
 
 PARAGRAPH_BREAK = "</p>\n        <p>"
-WORD = re.compile(r"[^\W\d_]+")
+LINE = "\n          <l>"
+
+
+def verse(text):
+    """A layout row's verse marks as TEI: ⟦ … ⟧ round verse, / (a space on each side) between its lines, // between stanzas. The verse
+    stands outside the paragraphs, which end before it and start again after it."""
+    text = re.sub(r"\s*//\s*", f"</l>\n        </lg>\n        <lg>{LINE}", text)
+    text = re.sub(r"\s+/\s+", f"</l>{LINE}", text)
+    text = re.sub(r"\s*⟦\s*", f"</p>\n        <lg>{LINE}", text)
+    return re.sub(r"\s*⟧\s*", "</l>\n        </lg>\n        <p>", text)
+
+
+def blocks(section):
+    """The section's paragraphs and verse as they stand in the draft."""
+    xml = "\n".join(f"        <p>{text_of(p, 'new')}</p>" for p in section.paras) + "\n"
+    return re.sub(r" *<p>\s*</p>\n", "", xml)              # none before verse that opens the section, or after its last
 
 
 def layout_path(work):
@@ -486,8 +542,8 @@ def layout_path(work):
 
 def load_layout(work):
     """{section id: (text, note)} from data/decisions/<work>.layout.tsv: each section's reading text without
-    macrons, with its punctuation, capitals, quotation marks, ¶ for a paragraph break and ⟨…⟩ round a quotation
-    of another author, set in italics (docs/style-rules.md)."""
+    macrons, with its punctuation, capitals, quotation marks, ¶ for a paragraph break, ⟨…⟩ round a quotation
+    of another author, set in italics, and ⟦ … / … ⟧ round verse (docs/style-rules.md)."""
     path = layout_path(work)
     if not path.exists():
         return {}
@@ -576,9 +632,9 @@ def apply_notes(sections, notes):
     """Put each note right after its word (before the punctuation that follows), numbered 1, 2, 3 … through the
     division. Returns the keys used; a row whose copy is not there, or whose word is not the draft's, is refused."""
     used, number = set(), 0
-    for s in sections:
+    for sid, paras in [x for s in sections for x in ((s.sid + "t", [s.title]), (s.sid, s.paras))]:
         copies = collections.Counter()
-        for p in s.paras:
+        for p in paras:
             out = []
             for t in p:
                 out.append(t)
@@ -586,13 +642,13 @@ def apply_notes(sections, notes):
                     continue
                 k = lexicon.key(t[1].new)
                 copies[k] += 1
-                hit = notes.get((s.sid, k, copies[k]))
+                hit = notes.get((sid, k, copies[k]))
                 if hit:
                     if hit[0] != t[1].new:
-                        raise SystemExit(f"notes {s.sid}#{copies[k]}: the row's word {hit[0]!r} is not the draft's "
+                        raise SystemExit(f"notes {sid}#{copies[k]}: the row's word {hit[0]!r} is not the draft's "
                                          f"{t[1].new!r}")
                     number += 1
-                    used.add((s.sid, k, copies[k]))
+                    used.add((sid, k, copies[k]))
                     out.append(("n", hit[1], number))
             p[:] = out
     return used
@@ -619,8 +675,9 @@ def draft(work, division, head, sections):
         out.append(f"      <head>{head_xml}</head>\n")
     for s in sections:
         out.append(f'      <div type="section" n="{s.sid}" xml:id="{s.sid}">\n')
-        for p in s.paras:
-            out.append(f"        <p>{text_of(p, 'new')}</p>\n")
+        if s.title:
+            out.append(f"        <head>{text_of(s.title, 'new')}</head>\n")
+        out.append(blocks(s))
         out.append("      </div>\n")
     out.append("    </div>\n  </body></text>\n</TEI>\n")
     return "".join(out)
@@ -640,9 +697,11 @@ def chunks(paragraph):
     return [(text_of(c, "old"), text_of(c, "new")) for c in out]
 
 
-def apply_lines(xml, sid, paragraphs):
+def apply_lines(xml, sid, paragraphs, whole=None):
     """[(old, new)] for a section, each new found once in the draft's section and its old not at all (merging
-    neighbouring chunks until they are), unchanged chunks left out."""
+    neighbouring chunks until they are), unchanged chunks left out. A section with verse is one line, `whole`."""
+    if whole:
+        return [(" ".join(text_of(p, "old") for p in paragraphs), " ".join(whole.split()))]
     span = review.section_span(xml, sid, "text")
     text = xml[span[0]:span[1]]
     lines = []
@@ -758,6 +817,11 @@ def run(work, division, look=None, force=False, today=None):
     if not source.exists():
         raise SystemExit(f"propose: {source} not found (the printed text is approved first)")
     head, sections, notes = read(source.read_text(encoding="utf-8"))
+    titles = load_titles(work, division)
+    if titles and list(titles) != [s.number for s in sections]:
+        raise SystemExit(f"propose: {work.titles[division]} does not have one title for each section")
+    for s in sections:
+        s.title = tokens([("t", titles[s.number])]) if titles else []
     rules = spelling.load(name)
     forms = load_forms(name)
     used = set()
@@ -768,10 +832,19 @@ def run(work, division, look=None, force=False, today=None):
         raise SystemExit("propose: forms lines that match no word (the word as printed or as respelled, "
                          "the n-th copy in its section):\n  " + "\n  ".join(stray))
     layout = load_layout(name)
-    stray = sorted(sid for sid in layout if sid.split(".")[0] == division and sid not in {s.sid for s in sections})
+    stray = sorted(sid for sid in layout if sid.split(".")[0] == division
+                   and sid not in {f"{division}.0", *(s.sid for s in sections), *(s.sid + "t" for s in sections if s.title)})
     if stray:
         raise SystemExit("propose: layout rows for no section: " + ", ".join(stray))
+    if f"{division}.0" in layout:                        # the heading
+        title = Section(0, f"{division}.0", [head])
+        apply_layout(title, layout[title.sid][0])
+        head = title.paras[0]
     for s in sections:
+        if s.sid + "t" in layout:
+            title = Section(0, s.sid + "t", [s.title])
+            apply_layout(title, layout[title.sid][0])
+            s.title = title.paras[0]
         if s.sid in layout:
             apply_layout(s, layout[s.sid][0])
     notes_ = {k: v for k, v in load_notes(name).items() if k[0].split(".")[0] == division}
@@ -818,7 +891,10 @@ def run(work, division, look=None, force=False, today=None):
                               [(text_of(head, "old"), text_of(head, "new"))]
                               if text_of(head, "old") != text_of(head, "new") else [], first_unknown))
         for s in group:
-            items.append(item(name, s.number, s.sid, s.words(), apply_lines(xml, s.sid, s.paras), first_unknown))
+            whole = blocks(s) if "⟦" in layout.get(s.sid, ("",))[0] else None
+            lines = apply_lines(xml, s.sid, [s.title], None) if s.title else []
+            items.append(item(name, s.number, s.sid, s.words(), lines + apply_lines(xml, s.sid, s.paras, whole),
+                              first_unknown))
         title = f"{first}–{last}" if first != last else first
         body = [f"# {work.short} {division} ({title}): spelling and macrons proposed", "",
                 f"Made by `python -m pipeline propose {name} {division}` on {today} from `text/orig/{division}.xml`. "

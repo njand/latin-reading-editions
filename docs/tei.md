@@ -39,10 +39,10 @@ its id, which is the id of the printed text's milestone. That way the page refer
 |---|---|
 | `TEI`, `teiHeader`, `fileDesc`, `titleStmt`, `title`, `publicationStmt`, `p`, `sourceDesc`, `bibl`, `text`, `body` | The frame. The header is short: the work and division in `title`, "not yet published" in `publicationStmt`, the base edition and the scan in `sourceDesc/bibl`. The colophon's full credits are built from `editions.md` (`HUMAN.md` S4), not the header. |
 | `div type="division" n="L1"` | The division (a book; the dedication). One per file, directly in `body`. |
-| `head` | The author's heading of a division (*Liber primus*; *Philippo Regi Catholico*). The printer's running heads are not recorded. |
+| `head` | The author's heading of a division (*Liber primus*; *Philippo Regi Catholico*). The printer's running heads are not recorded. In the reading text a section may also begin with one `head`, the author's title for it (*Icaria*, from the printed index; `works/icaria/HUMAN.md` decided 10). |
 | `p` | A paragraph: the printer's in the printed text, a modern one in the reading text. |
 | `foreign xml:lang="…"` | A word or phrase in another language (Portuguese `pt`, Greek `grc`, Arabic `ar`, Malay `ms` …), as `brief.md` says. Latinized forms inflected as Latin are not marked. In the read lines it is written `{code:…}` (Maffei decided 4; `pipeline/orig.py`). |
-| `lg`, `l` | Verse quoted in prose. |
+| `lg`, `l` | Verse, the author's own or quoted. In the reading text it stands between the paragraphs of its section, a stanza to each `lg`. The printed text keeps its lines as `lb` (*Icaria*). |
 | `quote` | A quotation of another author (set in italics); its source goes in a note only where the reader needs it. |
 
 Direct speech is **not** marked with an element: its quotation marks are characters in the reading text (“…”, ‘…’),
@@ -82,6 +82,8 @@ the text itself (`brief.md`, Names). Each rule above is in `brief.md`, and this 
 5. In the printed text, every `pb` has a `facs`, and `pb`, `lb` and `milestone` appear only where the elements
    above allow them.
 6. Only the elements and attributes listed here are allowed. Anything else fails the check.
+7. A `head` stands directly in the division or, in the reading text only, in a section: at most one there, before its
+   paragraphs.
 
 ## A worked example: the dedication's opening
 

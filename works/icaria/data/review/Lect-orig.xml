@@ -1,0 +1,128 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Jōannēs Bisselius, Īcaria: Lectori (printed text)</title></titleStmt>
+      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <sourceDesc><bibl>Ingolstadt: Gregor Haenlin, 1637. Scan: mdz bsb10608814.</bibl></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text><body>
+    <div type="division" n="Lect">
+      <head>LECTORI<lb/>SALVTEM, et, LVCEM!</head>
+      <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00022/full/1000,/0/default.jpg"/><milestone unit="section" n="Lect.1" xml:id="Lect.1"/>
+      <p><lb/>Iam antè pręmo<lb break="no" rend="hyphen"/>neo; Fore non
+      <lb/>paucos, qui ad
+      <lb/>primum hujus O<lb break="no" rend="hyphen"/>peris aspectum, exclama<lb break="no" rend="hyphen"/>turi sint; SATYRAM esse,
+      <lb/>vel, acerbum DENTEM! et;
+      <lb/>LVSINIAM, trans mare Bri<lb break="no" rend="hyphen"/>tannicum volantem, in I<lb break="no" rend="hyphen"/>CARIAM commigrâsse.</p>
+      <milestone unit="section" n="Lect.2" xml:id="Lect.2"/>
+      <p><lb/>Quibus equidem diffi<lb break="no" rend="hyphen"/>teri nolim; subinde me sce<lb break="no" rend="hyphen"/>leratum in sęculum stoma<lb break="no" rend="hyphen"/>chari: Novísque sub nomi<lb break="no" rend="hyphen"/>nibus, Veterem Censori<lb break="no" rend="hyphen"/>num introducere. Nego
+      <lb/>tamen, et ad ravim usque
+      <lb/>dejero; SATYRICON Auctori
+      <lb/>unquam in mentem venis<lb break="no" rend="hyphen"/>se. HODOEPORICVM, nec<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00023/full/1000,/0/default.jpg"/>
+      <lb/>aliud, scribebam: quod, qui
+      <lb/>Rutilio prisco, qui Iodoco
+      <lb/>Syncero, cęterísque recenti<lb break="no" rend="hyphen"/>bus, licuisse patienter fert;
+      <lb/>idem et Nostra ferat. quod
+      <lb/>certè faciet, si Consilij no<lb break="no" rend="hyphen"/>stri caussas audierit.</p>
+      <milestone unit="section" n="Lect.3" xml:id="Lect.3"/>
+      <p><lb/>Fuit ante quinquenni<lb break="no" rend="hyphen"/>um inter amicos quidam,
+      <lb/>quem VERSIVM, contur<lb break="no" rend="hyphen"/>batîs legitimi Nominis ele<lb break="no" rend="hyphen"/>mentîs, toto libro nuncu<lb break="no" rend="hyphen"/>po. Is, exactione multipli<lb break="no" rend="hyphen"/>ci, tunc maximè calamo
+      <lb/>intentum, rogavit: ut ITER,
+      <lb/>quodcunque memoriæ inse<lb break="no" rend="hyphen"/>disset, Romano stylo retra<lb break="no" rend="hyphen"/>ctarem; quod, mediô inter
+      <lb/>plenam Historiam, et stri<lb break="no" rend="hyphen"/>ctos Commentarios inces<lb break="no" rend="hyphen"/>su, specimen otiosis daret;
+      <lb/>quidnam, exactâ viâ longiore,<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00024/full/1000,/0/default.jpg"/>
+      <lb/>per compendium in memo<lb break="no" rend="hyphen"/>res ceras referrent. Parui
+      <lb/>tandem, multas inter occu<lb break="no" rend="hyphen"/>pationes: et, quantulum
+      <lb/>horæ subsecivæ permise<lb break="no" rend="hyphen"/>runt, obsecutus sum; non
+      <lb/>tam rerum necessitati, quàm
+      <lb/>Amicitiæ, quotidie aures
+      <lb/>obtundenti: ac proximum,
+      <lb/>quod susceperam, ITER
+      <lb/>consignandum arripui; ma<lb break="no" rend="hyphen"/>gìs VERSII votum, quàm
+      <lb/>Iudicium meum, assecu<lb break="no" rend="hyphen"/>tus: cuj plura procul du<lb break="no" rend="hyphen"/>bio, politioráque debeban<lb break="no" rend="hyphen"/>tur. Intrà Nominum qui<lb break="no" rend="hyphen"/>dem Tenebras, sed nihil
+      <lb/>extra Veritatem, incessi.</p>
+      <milestone unit="section" n="Lect.4" xml:id="Lect.4"/>
+      <p><lb/>Quare desinant suspica<lb break="no" rend="hyphen"/>ces interrogare; Fictorém<lb break="no" rend="hyphen"/>ne potiùs, an Historicum,
+      <lb/>profitear? QVOD VIDIMVS,<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00025/full/1000,/0/default.jpg"/>
+      <lb/>QVOD AVDIVIMVS, oculati
+      <lb/>auritíque testes produximus.
+      <lb/>Et leguntur in hoc Libello
+      <lb/>non pauci, præter POLAL<lb break="no" rend="hyphen"/>TVM et THEANGELVM su<lb break="no" rend="hyphen"/>perstites; qui me, ad Scru<lb break="no" rend="hyphen"/>pulum usque Veracem, con<lb break="no" rend="hyphen"/>fitebuntur. Vindicare me
+      <lb/>quoque, à figmentorum nota,
+      <lb/>possunt quædam hinc in<lb break="no" rend="hyphen"/>dè Vilia, protritáque, ac vix
+      <lb/>Narrationis molestiam pro<lb break="no" rend="hyphen"/>merentia. Quæ tamen i<lb break="no" rend="hyphen"/>deo non fastidivi: quoni<lb break="no" rend="hyphen"/>am SIC, nec aliter, gesta;
+      <lb/>Veritatem, si negligeren<lb break="no" rend="hyphen"/>tur, jam aliquo fulcro de<lb break="no" rend="hyphen"/>stitutam reliquissent.</p>
+      <milestone unit="section" n="Lect.5" xml:id="Lect.5"/>
+      <p><lb/>Nolim tamen usque a<lb break="no" rend="hyphen"/>deò hæc ipsa Vilia quisquam
+      <lb/>æstimet; ut non abjectio<lb break="no" rend="hyphen"/>ra, magísque proterenda fa<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00026/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>teatur, Hypogææ antra, A<lb break="no" rend="hyphen"/>nemonis adulterantem V<lb break="no" rend="hyphen"/>xorem, scabiosissimi Ali<lb break="no" rend="hyphen"/>tophili Tamiam et Ama<lb break="no" rend="hyphen"/>ryllidem, ac siquid aliud,
+      <lb/>Maris è spuma natum, nunc
+      <lb/>aut olim, omni algâ pro<lb break="no" rend="hyphen"/>jectiùs sordescit. Libidi<lb break="no" rend="hyphen"/>num enim argumentîs, ut
+      <lb/>nihil vulgatius, ità nihil
+      <lb/>conculcatius, esse potest.</p>
+      <milestone unit="section" n="Lect.6" xml:id="Lect.6"/>
+      <p><lb/>Vidéris, antequam Le<lb break="no" rend="hyphen"/>ctionem ordiaris, à me
+      <lb/>CLAVEM poscere, ad I<lb break="no" rend="hyphen"/>CARIAE pandendas Fores.
+      <lb/>Ignosce mihi, Lector: non
+      <lb/>habeo, non possum dare.
+      <lb/>cum BENNONE, in vndas
+      <lb/>projeci: ac, si roges, In
+      <lb/>quásnam illas? In ICARIAS;
+      <lb/>quę omnibus Thalassogra<lb break="no" rend="hyphen"/>phis sunt notissimæ.<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00027/full/1000,/0/default.jpg"/></p>
+      <milestone unit="section" n="Lect.7" xml:id="Lect.7"/>
+      <p><lb/>Superest unicum, quô
+      <lb/>te juvem: ICARIAE scili<lb break="no" rend="hyphen"/>cet chorographica Tabula;
+      <lb/>quam etiam adijcio, limi<lb break="no" rend="hyphen"/>tibus, urbibus, flumini<lb break="no" rend="hyphen"/>bus, atque ipsîs adeò Gradi<lb break="no" rend="hyphen"/>bus, distinctissimam. Vnicæ
+      <lb/>Vrbis, aut Amnis unici pro<lb break="no" rend="hyphen"/>priô deprehensô nomine,
+      <lb/>si deinceps situm situi, lo<lb break="no" rend="hyphen"/>cúmque loco contuleris; jam
+      <lb/>totam Provinciam occupa<lb break="no" rend="hyphen"/>veris. Quin, si Geographiam
+      <lb/>vel eminus salutâsti, Glo<lb break="no" rend="hyphen"/>bum accedis terrestrem? et
+      <lb/>intrà Gradum 49. et 50. in<lb break="no" rend="hyphen"/>dagas, quæ Terrarum hujc
+      <lb/>ICARIAE respondeat? Ego
+      <lb/>pro te Homeri Pediculos, et
+      <lb/>Aristotelis Euripum, depa<lb break="no" rend="hyphen"/>ciscor; nisi difficultatis no<lb break="no" rend="hyphen"/>dum, adhuc ante Noctem,<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00028/full/1000,/0/default.jpg"/>
+      <lb/>extríces. Ergò Tabulæ fe<lb break="no" rend="hyphen"/>lix est assecutio.</p>
+      <milestone unit="section" n="Lect.8" xml:id="Lect.8"/>
+      <p><lb/>Sunt alia quædam, Lo<lb break="no" rend="hyphen"/>corum Personarúmque, ex<lb break="no" rend="hyphen"/>tra Chorographiam, nomi<lb break="no" rend="hyphen"/>na; quæ pæne vix ipse sa<lb break="no" rend="hyphen"/>tìs teneo. vereor, ne efflu<lb break="no" rend="hyphen"/>ant!</p>
+      <milestone unit="section" n="Lect.9" xml:id="Lect.9"/>
+      <p><lb/>In his nonnulla, com<lb break="no" rend="hyphen"/>mutatìs duntaxat litteru<lb break="no" rend="hyphen"/>lìs disturbata, deprehendi
+      <lb/>possunt; si scrutaberis. E<lb break="no" rend="hyphen"/>jusmodi sunt, Versius, Pol<lb break="no" rend="hyphen"/>altus, Ilibessus, Arcondus, Al<lb break="no" rend="hyphen"/>corus, Therulanus, Lucianus,
+      <lb/>Histor, Pilsia, Brigenorma.
+      <lb/>Quid vetat, Pilsiam, tibi
+      <lb/>fieri Lipsiam? Arcondum,
+      <lb/>Conradum? alia aliter re<lb break="no" rend="hyphen"/>periri?</p>
+      <milestone unit="section" n="Lect.10" xml:id="Lect.10"/>
+      <p><lb/>Sunt quædam, mediæ cu<lb break="no" rend="hyphen"/>jusdam molestiæ; Puta, Syn<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00029/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>andron; quem, Virorum sa<lb break="no" rend="hyphen"/>cram congregationem, licet
+      <lb/>interpreteris. Sic Lithodia,
+      <lb/>Saxonia: Tripolis, Praga:
+      <lb/>Laura, Carthusia: Athenáis,
+      <lb/>Ingolstadium: Pelicani Ly<lb break="no" rend="hyphen"/>ceum, Dilinga, tibi fiant.</p>
+      <milestone unit="section" n="Lect.11" xml:id="Lect.11"/>
+      <p><lb/>Vltimæ molis et operis
+      <lb/>sunt cætera: in quibus sua<lb break="no" rend="hyphen"/>deo, Conjecturîs utaris; et
+      <lb/>Divinatorem agas. Sede,
+      <lb/>et unguem rode: cúmque
+      <lb/>omnia dispexeris; sic in Pa<lb break="no" rend="hyphen"/>gella separata, si placet,
+      <lb/>scribe.</p>
+      <milestone unit="section" n="Lect.12" xml:id="Lect.12"/>
+      <p><lb/>Annibal Aquilonaris. Quid
+      <lb/>si, Rex Svecus? aut for<lb break="no" rend="hyphen"/>tasse Dux Vinariensis?
+      <lb/>aut alius?</p>
+      <p><lb/>Alaricus. Quid si, Gusta<lb break="no" rend="hyphen"/>vus Sudermannus? aut<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00030/full/1000,/0/default.jpg"/>
+      <lb/>alius ex posteris Alarici?</p>
+      <p><lb/>Leontarchus. Quid si, Rex
+      <lb/>Bohemiæ, propter Albi
+      <lb/>Leonis Insignia? aut Co<lb break="no" rend="hyphen"/>mes Lövvenstainius?
+      <lb/>aut quivis alius?</p>
+      <p><lb/>Neachilles. Quid si, Invictis<lb break="no" rend="hyphen"/>simus Dux Tillius? aut
+      <lb/>Pappenhemius? aut Tam<lb break="no" rend="hyphen"/>pierius? aut alius?</p>
+      <p><lb/>Essæus. Fortasse, Monachus,
+      <lb/>aut Religiosus alius.</p>
+      <p><lb/>Essæarchus. Forsitan Reli<lb break="no" rend="hyphen"/>giosorum gubernator.</p>
+      <p><lb/>Druida. Fortassis Canoni<lb break="no" rend="hyphen"/>cus. aut Sacerdos, non<lb break="no" rend="hyphen"/>regularis. Sic in cæteris.</p>
+      <milestone unit="section" n="Lect.13" xml:id="Lect.13"/>
+      <p><lb/>Iámque vale, benevole Le<lb break="no" rend="hyphen"/>ctor; et meô in his Labo<lb break="no" rend="hyphen"/>re, tuóque Intellectu,
+      <lb/>felix perfrúere!</p>
+    </div>
+  </body></text>
+</TEI>

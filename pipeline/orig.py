@@ -95,7 +95,7 @@ def build(work, division, rows):
     used = [others[leaf] for leaf in sorted({int(row["leaf"]) for row in rows} & set(others))]
     out = [header(work, note, used), f'  <text><body>\n    <div type="division" n="{division}">\n']
     head, body, section = [], [], 0
-    in_p, pending, last_leaf, join = False, [], None, None
+    in_p, pending, last_leaf, join, head_join = False, [], None, None, False
     for row in rows:
         kind, text, leaf = row["kind"], row.get("text", ""), int(row["leaf"])
         marks = set(row.get("mark", "").split())
@@ -109,7 +109,10 @@ def build(work, division, rows):
         if kind == "page":
             raise ValueError(f"leaf {leaf}: a page row must be the leaf's first")
         if kind == "title":
-            head.append(("<lb/>" if head and not head[-1].startswith("<pb") else "") + markup(text, f"leaf {leaf}"))
+            broken = head_join and '<lb break="no" rend="hyphen"/>'         # AU- / STRIÆ: a word run over the line
+            head_join = text.endswith("-")
+            head.append((broken or ("<lb/>" if head and not head[-1].startswith("<pb") else ""))
+                        + markup(text.removesuffix("-"), f"leaf {leaf}"))
             continue
         if kind == "letter":
             pending.append(f'<milestone unit="letter" n={quoteattr(text)}/>')

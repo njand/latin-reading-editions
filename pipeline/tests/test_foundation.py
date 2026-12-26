@@ -49,6 +49,10 @@ class WorkConfig(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 works.parse("maffei", rows)
 
+    def test_heads(self):
+        self.assertEqual(works.parse("maffei", ROWS).heads, [])
+        self.assertEqual(works.parse("maffei", ROWS + [{"field": "head", "value": "ICARIA"}]).heads, ["ICARIA"])
+
     def test_maffei_config_loads(self):
         work = works.load("maffei")
         self.assertEqual(work.base.key, "florence-1588")

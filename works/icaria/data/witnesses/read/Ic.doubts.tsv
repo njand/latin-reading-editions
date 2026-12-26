@@ -1,0 +1,2240 @@
+leaf	line	kind	note
+33	13	abbrev	neq; = neque
+34	18	abbrev	intrepidíq; = intrepidíque
+37	7	abbrev	Auróq; = Auróque
+37	12	abbrev	Atq; = Atque
+37	15	abbrev	cõ = com
+37	18	abbrev	hucusq; = hucusque
+37	22	abbrev	Didrachmã = Didrachmam
+38	7	abbrev	itinerúmq; = itinerúmque
+38	21	abbrev	plurimâq; = plurimâque
+40	7	abbrev	cõfestim = confestim
+40	9	abbrev	meã = meam
+40	14	abbrev	Cúmq; = Cúmque
+40	15	abbrev	atq; = atque
+41	10	abbrev	utrimq; = utrimque
+41	10	abbrev	mõtibus = montibus
+41	17	wording	no stop is printed after absorbens in either copy, at a paragraph's end
+44	9	abbrev	junctáq; = junctáque
+45	13	abbrev	armentáq; = armentáque
+46	2	wording	in both copies a thin level stroke stands above the second a of indignatio-, higher than a tilde; taken as a stray mark of the type, not an abbreviation
+46	16	abbrev	im̃ane = immane
+47	17	abbrev	imbutũ = imbutum
+47	24	abbrev	ignorãtem = ignorantem
+48	20	abbrev	strenuéq; = strenuéque
+48	20	abbrev	neq; = neque
+49	17	abbrev	uterq; = uterque
+49	19	abbrev	toríq; = toríque
+50	16	abbrev	ignorantiæq́; = ignorantiæq́ue
+52	16	abbrev	absq; = absque
+52	21	wording	no stop is printed after conferre in either copy, though a wide space and a capital follow
+53	16	abbrev	matrésq; = matrésque
+54	24	abbrev	circumquaq; = circumquaque
+55	9	copies	the base copy prints ìllico, with a grave on the first i; archive.org's copy has an ordinary dot, illico. accepted at gate 1, 2026-12-25: illico (the grave taken for ink)
+55	24	abbrev	plerumq, = plerumque
+55	24	wording	plerumq, is printed with a comma, not a semicolon, after the q in both copies; taken as the sign for -que
+56	4	unclear	assvescant: the hook of the second s is broken off in both copies, so that ss looks like si
+57	6	abbrev	patrũ = patrum
+57	12	abbrev	Itaq; = Itaque
+58	4	abbrev	precandíq; = precandíque
+58	12	abbrev	ꝗd = quid
+58	13	abbrev	quoq; = quoque
+58	24	abbrev	Symbolóq; = Symbolóque
+59	2	abbrev	éadẽ = éadem
+59	2	wording	éadẽ (= eadem) with an acute on the first e in both copies; the mark on the last e is flatter, read as a tilde
+59	6	abbrev	vitæq́; = vitæq́ue
+59	20	abbrev	pactúmq; = pactúmque
+60	15	abbrev	usq; = usque
+61	2	abbrev	etiã = etiam
+61	15	abbrev	dũ = dum
+61	19	typeface	Quid nõ Empyrei faber theatri,
+61	19	abbrev	nõ = non
+61	20	typeface	Terrarúmq;, Salíq; machinator,
+61	20	abbrev	Terrarúmq; = Terrarúmque
+61	20	abbrev	Salíq; = Salíque
+61	21	typeface	Quid non terrigenis, suos in usus,
+61	22	typeface	Omnî crescere jussit in novali?
+61	23	typeface	Multos Gleba inarata nutrit.
+61	23	wording	nutrit. with a full point in both copies, though the verse runs on (Annos)
+61	24	typeface	Annos
+61	24	other	turned-over end of the verse above, not a verse of its own
+62	2	abbrev	seniũ = senium
+62	2	other	the whole page is italic verse; the short centred lines (erunt, runt, rit, nas, escit, plet, retum, addam, rem vocabo) are turned-over ends of the verse above
+62	3	abbrev	Cererémq; = Cererémque
+62	5	abbrev	segetémq; = segetémque
+62	12	abbrev	Sylvarúmq; = Sylvarúmque
+62	17	abbrev	famẽti = famenti
+63	2	typeface	Vitalẽ medicámq;, Medicámq;.
+63	2	abbrev	Vitalẽ = Vitalem
+63	2	abbrev	medicámq; = medicámque
+63	2	abbrev	Medicámq; = Medicámque
+63	4	abbrev	deniq; = denique
+63	9	abbrev	deniq; = denique
+63	10	abbrev	mõ = mon
+63	21	abbrev	cũ = cum
+64	10	abbrev	vultúq; = vultúque
+64	11	abbrev	liaritatéq; = liaritatéque
+64	17	abbrev	quoq; = quoque
+66	2	abbrev	superæq́; = superæq́ue
+66	7	abbrev	erinaceósq; = erinaceósque
+66	13	abbrev	utriusq; = utriusque
+67	16	abbrev	culinã = culinam
+68	4	abbrev	oppressurũ = oppressurum
+68	12	abbrev	expergefactũ = expergefactum
+68	16	abbrev	laxatisq; = laxatisque
+69	3	abbrev	riáq; = riáque
+69	8	abbrev	regníq; = regníque
+69	21	abbrev	narratiũculîs = narratiunculîs
+69	22	abbrev	diémq; = diémque
+70	5	abbrev	utiq; = utique
+70	22	abbrev	com̃entationem = commentationem
+71	2	abbrev	arcémq́; = arcémq́ue
+71	2	wording	arcémq́; printed with two acutes, on é and on q, in both copies
+71	22	abbrev	quantamcunq; = quantamcunque
+72	23	abbrev	cærulaq́; = cærulaq́ue
+73	5	abbrev	deniq; = denique
+73	12	abbrev	quantũ = quantum
+74	3	abbrev	quemq; = quemque
+74	23	abbrev	Canẽ = Canem
+74	24	abbrev	cõviva = conviva
+75	3	abbrev	itaq; = itaque
+75	13	abbrev	tricliniũ = triclinium
+75	14	abbrev	carnificéq; = carnificéque
+75	19	abbrev	quanquã = quanquam
+76	2	abbrev	stratóq; = stratóque
+76	18	abbrev	adipéq; = adipéque
+76	24	abbrev	solióq; = solióque
+77	4	abbrev	ringẽ = ringen
+77	4	wording	cpportunitatem in both copies, for opportunitatem (wrong or broken letter)
+77	6	abbrev	vasculũ = vasculum
+77	6	unclear	the l and u of vasculũ are broken type in both copies
+77	17	abbrev	ullũ = ullum
+77	19	abbrev	narrantẽ = narrantem
+78	10	abbrev	eandemq; = eandemque
+78	12	abbrev	quadrã = quadram
+78	21	abbrev	deniq; = denique
+79	5	abbrev	plerisq; = plerisque
+79	7	abbrev	præcõ = præcon
+79	8	wording	præcõdíta with an acute on the i in both copies
+79	14	abbrev	Oceanũ = Oceanum
+79	16	abbrev	multúmq; = multúmque
+79	22	abbrev	modóq; = modóque
+80	11	abbrev	Quã = Quan
+80	13	abbrev	gmẽta = gmenta
+80	24	abbrev	quanquã = quanquam
+81	22	abbrev	oráq; = oráque
+82	20	abbrev	damnã = damnan
+83	3	abbrev	extremũ = extremum
+83	7	abbrev	ratũ = ratum
+84	16	abbrev	intervertebãt = intervertebant
+84	21	abbrev	pérq; = pérque
+85	16	abbrev	tamẽ = tamen
+85	17	abbrev	quodcunq; = quodcunque
+85	22	abbrev	Atq; = Atque
+85	24	abbrev	tẽta = tenta
+86	2	abbrev	idẽtidem = identidem
+86	3	abbrev	lucẽ = lucem
+86	4	abbrev	atq; = atque
+86	8	abbrev	tũ = tum
+86	14	wording	cænarúmque with æ in both copies, for cœnarúmque (p. 51 cœnam)
+87	6	abbrev	nõ = non
+87	12	abbrev	superæq́; = superæq́ue
+87	16	abbrev	relictáq; = relictáque
+87	25	abbrev	atq; = atque
+88	3	abbrev	vadóq; = vadóque
+88	9	abbrev	signísq; = signísque
+88	16	abbrev	jámq; = jámque
+89	7	abbrev	cũ = cum
+89	8	abbrev	mẽ = men
+89	15	abbrev	interminãtur = interminantur
+89	25	wording	a comma in both copies at the end of the paragraph, before §24 (a full stop expected)
+90	6	abbrev	quódq; = quódque
+90	18	abbrev	defecerãt = defecerant
+90	19	abbrev	dudũ = dudum
+91	13	abbrev	prædatorũ = prædatorum
+91	17	abbrev	turmarũ = turmarum
+91	19	abbrev	násq; = násque
+91	19	abbrev	vaginã = vaginam
+91	21	abbrev	transitũ = transitum
+92	7	abbrev	Præfectũ = Præfectum
+92	14	abbrev	Polaltúsq; = Polaltúsque
+92	16	abbrev	flam̃am = flammam
+92	17	abbrev	cõspicimus = conspicimus
+93	9	abbrev	disjunctã = disjunctam
+93	14	abbrev	sollicitaverãt = sollicitaverant
+93	22	abbrev	annonã = annonam
+94	5	abbrev	ceptíq; = ceptíque
+95	17	abbrev	nudatã = nudatam
+95	24	abbrev	laciniarũ = laciniarum
+95	24	abbrev	ꝑ = per
+95	25	unclear	the stop looks like a comma in both copies (blotted), at the end of the section; a full stop expected
+96	5	copies	left has a thin stroke over the o of domo (domó); not in the right copy, so read as a fleck
+96	8	abbrev	lachrymarũ = lachrymarum
+97	12	abbrev	quã = quan
+97	25	abbrev	solertiáq; = solertiáque
+98	8	abbrev	pleraq; = pleraque
+98	9	abbrev	jã = jam
+98	19	abbrev	atq; = atque
+98	23	abbrev	paternæq́; = paternæq́ue
+99	17	abbrev	gremiũ = gremium
+99	20	abbrev	virilẽ = virilem
+99	22	abbrev	ꝗppe = quippe
+99	22	abbrev	trãsgredi = transgredi
+100	10	abbrev	parẽtabamus = parentabamus
+100	13	abbrev	Atq; = Atque
+100	15	abbrev	silẽtio = silentio
+100	17	abbrev	siderũ = siderum
+101	9	abbrev	fidẽ = fidem
+101	15	abbrev	quidẽ = quidem
+102	14	abbrev	usq; = usque
+102	21	abbrev	tãtum = tantum
+103	5	abbrev	omniũ = omnium
+103	16	abbrev	Superbiã = Superbiam
+103	18	abbrev	sapiẽte = sapiente
+103	23	typeface	TERRA quid est, nisi fæx?
+103	24	typeface	nisi [magn9=magnus] Carcer? & amplæ
+103	24	abbrev	magn9 = magnus
+104	2	typeface	Fabrica sentinæ? spissatáque
+104	3	typeface	sorde vorago?
+104	4	typeface	Tædet, in hanc oculos deflectere;
+104	5	typeface	tædet, acerbos
+104	6	typeface	Inficere obtutus: atque hôc tibi
+104	7	typeface	nomine grates,
+104	8	typeface	Nox, ago, quòd lucem rebus sub-
+104	9	typeface	traxeris, unâ
+104	10	typeface	Involvens umbrâ species, for-
+104	11	typeface	mámq;, colorémq;;
+104	11	abbrev	mámq; = mámque
+104	11	abbrev	colorémq; = colorémque
+104	12	typeface	Et (quantùm nocturna licet per
+104	13	typeface	sidera) cæcô
+104	14	typeface	Omnia confundens, indiscretóq;
+104	14	abbrev	indiscretóq; = indiscretóque
+104	15	typeface	theatrô.
+104	16	typeface	Quantùm non video, tantùm
+104	17	typeface	mihi gratulor! Vsus
+104	18	typeface	Ipse voluptatis dolor esset (si-
+104	19	typeface	qua voluptas
+104	20	typeface	Est solida, Aspicere, & nudô
+104	21	typeface	fulgore moveri)
+104	22	typeface	Nec tamen hoc rerum est vi-
+104	23	typeface	tiũ, quod lividus odit
+104	23	abbrev	tiũ = tium
+104	24	typeface	Fastidítq; Oculus. pulcra est,
+104	24	abbrev	Fastidítq; = Fastidítque
+104	25	typeface	& digna videri,
+105	2	typeface	Simpliciter splendens Natura,
+105	3	typeface	nec óblita fucîs.
+105	4	typeface	HANC tamen, in se formosam,
+105	5	typeface	comitatus opacat
+105	6	typeface	Tot scelerum, invidiáq; gravat.
+105	6	abbrev	invidiáq; = invidiáque
+105	7	typeface	fit crimen herile,
+105	8	typeface	Quod famulæ faciunt. Naturã
+105	8	abbrev	Naturã = Naturam
+105	9	typeface	infamat, & in jus
+105	10	typeface	Ducit, obæratus Vitiorum ac sor-
+105	11	typeface	didus ordo,
+105	12	typeface	Qui dominam stipat: pro queîs
+105	13	typeface	malè plectitur illa,
+105	14	typeface	Cujus tota fuit, Culpas non pel-
+105	15	typeface	lere, culpa.
+105	16	typeface	OMNIS ab ascito macula est;
+105	17	typeface	cùm, nobilis in se,
+105	18	typeface	Forma trahit nævos: primáque
+105	19	typeface	ab origine rectum
+105	20	typeface	Quod fuit, ex vitio curvatur; &
+105	21	typeface	errat ab ipsis,
+105	22	typeface	Quos capit excrescens, annîs.
+105	23	typeface	Nil protulit in se
+105	24	typeface	Distortum, aut pravum, tot re-
+105	25	typeface	rum dædalus auctor.
+106	2	typeface	Laudo Elementorum genium,
+106	3	typeface	confusáque mixtô
+106	4	typeface	Corpora; laudo Auras, Ignémq;,
+106	4	abbrev	Ignémq; = Ignémque
+106	5	typeface	& spumea fluctu
+106	6	typeface	Aequora, & excoctô pretiosas
+106	7	typeface	littore conchas,
+106	8	typeface	Gemmiferíque vadum Gangis;
+106	9	typeface	medicóq; virentes
+106	9	abbrev	medicóq; = medicóque
+106	10	typeface	Gramine riparũ, platanîs um-
+106	10	abbrev	riparũ = riparum
+106	11	typeface	brantibus, oras.
+106	12	typeface	Laudo decus nemorũ, sylvásq;,
+106	12	abbrev	nemorũ = nemorum
+106	12	abbrev	sylvásq; = sylvásque
+106	13	typeface	& læta recentî
+106	14	typeface	Rura satô, ac primâ fœtos Ze-
+106	15	typeface	phyritide campos:
+106	16	typeface	Et, siquid minus est, majúsque,
+106	17	typeface	quod ubere fundat
+106	18	typeface	Delicias cornû: quidquid vel
+106	19	typeface	pisce natatur,
+106	20	typeface	Vel pedibus teritur, vel remige
+106	21	typeface	finditur alâ,
+106	22	typeface	Cuncta probo; placet ipse orbis,
+106	23	typeface	placet (arbiter Orbis
+106	24	typeface	Alter) Homo, parvus tam ma-
+106	25	typeface	gni Villicus Arvi.
+107	2	typeface	Displicet improbitas, &
+107	3	typeface	iniquîs præmia factîs
+107	4	typeface	Vel data vel pacta; ac Virtus,
+107	5	typeface	quasi legibus, exul.
+107	6	typeface	Quæ domus (oro) satìs tegitur
+107	7	typeface	bonitate? quod antrũ
+107	7	abbrev	antrũ = antrum
+107	8	typeface	Sanctè inspiratur? quæ Curia
+107	9	typeface	respicit Aequum
+107	10	typeface	Tam vegetîs oculîs, quàm num-
+107	11	typeface	mos? cujus in aula
+107	12	typeface	Assentator, idem est, quod, la-
+107	13	typeface	tro publicus? aut quæ
+107	14	typeface	Non regit, aut regitur vitiîs
+107	15	typeface	Respublica, pulcri
+107	16	typeface	Nomine vestitîs? Quanquam
+107	17	typeface	Capita ipsa, fatemur
+107	18	typeface	Innocua, & soliô dignissima.
+107	19	typeface	Sed, nihil obstat
+107	20	typeface	Exitio sani Capitis reverentia;
+107	21	typeface	tetram
+107	22	typeface	Cùm semel imbiberint membra
+107	23	typeface	emorientia tabem.
+107	24	typeface	Tu quoq; (parce pijs cum li-
+107	24	abbrev	quoq; = quoque
+107	25	typeface	bertate querelis!)
+108	2	typeface	Tu Divûm stirps, Relligio, quæ
+108	3	typeface	sidera monstras
+108	4	typeface	Eminus, & portam reseras, atq;
+108	4	abbrev	atq; = atque
+108	5	typeface	atria pandis:
+108	6	typeface	Parvô hodie numerô, cœli ad
+108	7	typeface	penetralia ducis;
+108	8	typeface	Nã malè tractaris. Minima est
+108	8	abbrev	Nã = Nam
+108	9	typeface	propè Cura Sacrorum,
+108	10	typeface	Prima profanorum. Te jam non
+108	11	typeface	ultima tantùm
+108	12	typeface	Pellit barbaries: Etiam illi (ah!)
+108	13	typeface	mystica calcant,
+108	14	typeface	Quorum debueras in dextra, &
+108	15	typeface	vertice, ferri.
+108	16	typeface	Cætera quis memoret, plebeja
+108	17	typeface	& trita, sed umbrîs
+108	18	typeface	Involvenda suîs, tenebrosa op-
+108	19	typeface	probria noctis?
+108	20	typeface	Infinita seges Vitiorũ, & stu-
+108	20	abbrev	Vitiorũ = Vitiorum
+108	21	typeface	pra, vel ipso
+108	22	typeface	Fœda sonô, castã cogunt trans-
+108	22	abbrev	castã = castam
+108	23	typeface	currere Musam.
+108	24	typeface	Sint intacta mihi! sint irrepre-
+108	25	typeface	hensa, suísmet
+109	2	typeface	Confossa à probris! Satìs est,
+109	3	typeface	scelera esse, pudicîs
+109	4	typeface	E Satyris etiam, atq; è liberio-
+109	4	abbrev	atq; = atque
+109	5	typeface	re querelâ,
+109	6	typeface	Proscripta. Ergò ori digitum
+109	7	typeface	opponamus----
+109	8	typeface	Interea emigrare libet, libet
+109	9	typeface	ire (relictô
+109	10	typeface	Zodiacô & terrîs mediocrî So-
+109	11	typeface	le recoctîs)
+109	12	typeface	Vltrà Aequatorem Libycum,
+109	13	typeface	supráq; sepultas
+109	13	abbrev	supráq; = supráque
+109	14	typeface	Antarctô ignotâ gentes; ubi
+109	15	typeface	nulla supersunt
+109	16	typeface	Nomina sideribus, quáq; in se
+109	16	abbrev	quáq; = quáque
+109	17	typeface	prona recumbit
+109	18	typeface	Declivî Natura situ, dubiúmq;
+109	18	abbrev	dubiúmq; = dubiúmque
+109	19	typeface	relinquit,
+109	20	typeface	Terra sit an Pelagus? quà se
+109	21	typeface	infans explicat Auster.
+109	22	typeface	Illîs sanè abdar populîs, a-
+109	23	typeface	lienáq; tutus
+109	23	abbrev	lienáq; = lienáque
+109	24	typeface	Tecta colam: Quoniam patrij
+109	25	typeface	pomœria juris
+110	2	typeface	Non vires, non arma virûm, non
+110	3	typeface	ipse tuetur,
+110	4	typeface	Tot formidatus palmîs victrici-
+110	5	typeface	bus Heros,
+110	6	typeface	Ille triumphator populorum, il-
+110	7	typeface	le unicus horror
+110	8	typeface	Hosticus, & Domitor bellantis
+110	9	typeface	in astra Typhœi.
+110	10	typeface	Ille quidem vellet, magnúm-
+110	11	typeface	que in pectore fortî
+110	12	typeface	Spirat opus: sed, nempe ruit,
+110	13	typeface	quodcunq; columnîs
+110	13	abbrev	quodcunq; = quodcunque
+110	14	typeface	Nititur humanîs. Opus est hîc
+110	15	typeface	cœlite fulcrô,
+110	16	typeface	Divináq; manu: quæ, dum sua
+110	16	abbrev	Divináq; = Divináque
+110	17	typeface	robora nobis
+110	18	typeface	Aut negat aut differt, Succũ-
+110	18	abbrev	Succũ = Succum
+110	19	typeface	bimus! & furit, intrà
+110	20	typeface	Viscera regnorum, mors Balti-
+110	21	typeface	ca; serpit Erinnys
+110	22	typeface	Cimbrica, cum cancro Thetidis
+110	23	typeface	glacialis: & urunt
+110	24	typeface	Vltimum in exitium, Borealis
+110	25	typeface	robora flammæ.
+111	2	typeface	Quid? dubitem iratos Di-
+111	3	typeface	vos? irata Tonantis
+111	4	typeface	Fulgura cum Furijs capiti im-
+111	5	typeface	pendére? Sit ullus
+111	6	typeface	Vsque adeò in clades cæcus, vel
+111	7	typeface	in omina, vates;
+111	8	typeface	Vt conjuratos, in pœnam & ver-
+111	9	typeface	bera nostra,
+111	10	typeface	Cœlicolas omnes nondum ipsâ
+111	11	typeface	palpet in umbrâ?
+111	12	typeface	Si tenebris Lunam, si
+111	13	typeface	Lunæ sidera, (fixum
+111	14	typeface	Lege satellitium) si mundo, ho-
+111	15	typeface	rísq; diurnis,
+111	15	abbrev	rísq; = rísque
+111	16	typeface	Titanis radios & amœni lam-
+111	17	typeface	pada Solis,
+111	18	typeface	Subtraheret scelere offensus do-
+111	18	unclear	scelere has a dot over the last e in both copies; not a clear accent, typed without one
+111	19	typeface	minator Olympi:
+111	20	typeface	Si vivis animantem auram, si
+111	21	typeface	pabula mensis,
+111	22	typeface	Si sua Corporibus fomẽta: quis
+111	22	abbrev	fomẽta = fomenta
+111	23	typeface	esse negaret
+111	24	typeface	Projectum à Cœlo, consecratúm-
+111	25	typeface	que ruinîs
+112	2	typeface	Omne Hominũ genus? Excidiũ,
+112	2	abbrev	Hominũ = Hominum
+112	2	abbrev	Excidiũ = Excidium
+112	3	typeface	(quod nemo futurum
+112	4	typeface	Ambigeret, nemo effugeret)
+112	5	typeface	quis flere vetaret?
+112	6	typeface	Nunc aliquid majus mortali-
+112	7	typeface	bus abstulit Ira
+112	8	typeface	Numinis: Ereptum est, mise-
+112	9	typeface	randi funere fati,
+112	10	typeface	Imperij, heu! columen. Ruit (ah)
+112	11	typeface	ruit illa columna,
+112	12	typeface	Cuj superincubuit Respublica
+112	13	typeface	sanctior. Vno
+112	14	typeface	In casu, jacet omne decus; jacet
+112	15	typeface	acre LIGATAE
+112	16	typeface	MILITIAE robur, fulménque,
+112	17	typeface	& gloria Martis;
+112	18	typeface	Dum Lycij occũbit, NE ACHIL-
+112	18	abbrev	occũbit = occumbit
+112	19	typeface	LES vulnere teli.
+112	20	typeface	Et nondum in lacrymas, non-
+112	21	typeface	dum in vicina fluenta
+112	22	typeface	Liquimur, ad quorum cœperũt
+112	22	abbrev	cœperũt = cœperunt
+112	23	typeface	Funera ripas?
+112	24	typeface	Aut certè, dubitemus adhuc
+112	25	typeface	(post fracta salutis
+113	2	typeface	Carpenta) ire aliò, & Lacry-
+113	3	typeface	marũ excedere Valle?
+113	3	abbrev	marũ = marum
+113	4	typeface	SI Patria est, ubicũq; bene est;
+113	4	abbrev	ubicũq; = ubicunque
+113	5	typeface	moriamur! & illuc,
+113	6	typeface	Quò nos astra vocant, propere-
+113	7	typeface	mus! ubi inclytus armîs
+113	8	typeface	Iosua, & in voto Iephtes, & in
+113	9	typeface	igne lagenæ
+113	10	typeface	Terribilis Gedeon, cæcóque in
+113	11	typeface	funere Sampson
+113	12	typeface	Clarus adhuc ultor, Machabæá-
+113	13	typeface	que robora, fulgent.
+113	14	typeface	His Ducibus Lux accedat NE-
+113	15	typeface	ACHILLIS; & Ipse
+113	16	typeface	(Siquà opùs est) pro Sole micet,
+113	17	typeface	Nobísque coruscus
+113	18	typeface	Affluat, & lætus! contrà Hosti,
+113	19	typeface	sævus & asper,
+113	20	typeface	Funereùm rutilet; fiatq́;, à mor-
+113	20	abbrev	fiatq́; = fiatq́ue
+113	21	typeface	te, COMETES!
+114	2	abbrev	tiáq; = tiáque
+114	12	abbrev	com̃erciô = commerciô
+114	23	abbrev	nõ = non
+115	7	wording	parent abít printed as two words with an acute on the i, in both copies; for parentabit
+115	24	abbrev	amœnitatẽ = amœnitatem
+116	16	abbrev	quẽ = quem
+117	2	abbrev	cũ = cum
+117	6	abbrev	iterúmq; = iterúmque
+118	5	abbrev	vindictã = vindictam
+118	9	abbrev	Bellonã = Bellonam
+118	9	abbrev	suã = suam
+118	13	abbrev	Quiritiũ = Quiritium
+119	4	abbrev	simiũ = simium
+119	9	abbrev	tandẽ = tandem
+119	11	abbrev	irascũtur = irascuntur
+120	25	unclear	ami- the hyphen shows as a round point in both copies (catchword cô: amicô)
+121	3	abbrev	milviũ = milvium
+121	23	abbrev	scom̃a = scomma
+121	23	abbrev	symmachũ = symmachum
+121	23	abbrev	pleriq; = plerique
+121	25	abbrev	démq = démque
+121	25	wording	démq printed with a bare q, no mark after it, in both copies
+122	3	abbrev	percutiẽtis = percutientis
+122	6	abbrev	excutiebãt = excutiebant
+122	15	abbrev	culatóq; = culatóque
+122	16	abbrev	inamœnũ = inamœnum
+122	24	abbrev	exigebãt = exigebant
+122	24	abbrev	erátq; = erátque
+123	6	abbrev	onerariã = onerariam
+123	11	abbrev	tandẽ = tandem
+123	12	abbrev	atq; = atque
+123	12	abbrev	cõmea = commea
+123	17	abbrev	cõ = com
+123	22	abbrev	beneficiũ = beneficium
+123	25	abbrev	minúsq; = minúsque
+123	25	abbrev	cõperta = comperta
+124	4	abbrev	cõspiceremur = conspiceremur
+124	6	abbrev	Icariã = Icariam
+124	20	abbrev	incogitã = incogitan
+125	3	abbrev	quorũdam = quorundam
+125	3	abbrev	raucóq; = raucóque
+125	16	abbrev	scabiosóq; = scabiosóque
+126	2	abbrev	atq; = atque
+126	2	abbrev	caperatũ = caperatum
+126	4	abbrev	tandẽ = tandem
+126	4	unclear	the mark over tandẽ is two dots (tandë) in both copies; typed as a tilde with a gap in it
+126	6	abbrev	cõ = con
+126	9	abbrev	cõtentus = contentus
+126	23	abbrev	cõmentatio = commentatio
+127	13	abbrev	quẽ = quem
+128	4	abbrev	cõgressu = congressu
+128	7	abbrev	Nã = Nam
+128	11	abbrev	culũ = culum
+128	21	abbrev	quoniã = quoniam
+129	7	abbrev	pinquiorẽ = pinquiorem
+129	7	abbrev	deprehẽdimus = deprehendimus
+129	24	abbrev	frequentésq; = frequentésque
+130	10	abbrev	cõmoditatem = commoditatem
+130	12	abbrev	sum̃œnianam = summœnianam
+130	23	abbrev	nominãt = nominant
+131	4	abbrev	nihílq; = nihílque
+131	17	abbrev	diligẽ = diligen
+131	17	wording	Vitruvíanæ with an acute on the second i in the base copy (faint in archive.org's)
+131	18	abbrev	gẽma = gemma
+131	20	abbrev	etiã = etiam
+131	24	abbrev	pridianã = pridianam
+132	19	abbrev	mediũ = medium
+133	3	abbrev	nõ = non
+133	23	unclear	the stop after Pacem is blotted in both copies; read as a full stop
+134	18	abbrev	Nunquã = Nunquam
+134	24	abbrev	Am̃ontiô = Ammontiô
+135	4	abbrev	lenitérq; = lenitérque
+135	12	wording	fiammîs with the fi ligature in both copies, for flammîs
+135	13	abbrev	undíq; = undíque
+135	19	wording	cclonîs in both copies, for colonîs (wrong or broken letter)
+135	21	abbrev	cõsilium = consilium
+135	25	abbrev	tã = tam
+136	3	abbrev	salutationib9 = salutationibus
+136	3	abbrev	tremísq; = tremísque
+136	12	abbrev	pluviásq; = pluviásque
+136	17	abbrev	Neq; = Neque
+137	6	abbrev	uterq; = uterque
+137	8	unclear	the stop after ego is only a faint mark in both copies; read as a full point
+137	9	abbrev	tumcunq; = tumcunque
+137	10	abbrev	colorẽ = colorem
+137	16	abbrev	oráq; = oráque
+137	21	abbrev	fugã = fugam
+137	24	abbrev	autẽ = autem
+137	24	copies	the full point after duxit shows only in archive.org's copy; in the base copy it did not take the ink
+138	11	abbrev	colloquiorũ = colloquiorum
+138	15	abbrev	metũ = metum
+138	25	abbrev	suspẽdi = suspendi
+139	6	abbrev	atq; = atque
+139	7	abbrev	periclitantẽ = periclitantem
+139	15	unclear	the stop after intremisco is faint; a second dot above the first in both copies, read as a colon
+140	15	abbrev	narrãdi = narrandi
+140	23	abbrev	excitabãt = excitabant
+141	4	abbrev	expãden = expanden
+141	12	abbrev	Iámq; = Iámque
+142	2	abbrev	namq; = namque
+142	3	abbrev	utiq; = utique
+142	11	abbrev	vigerẽ = vigerem
+142	21	abbrev	crassóq; = crassóque
+143	2	abbrev	nimiúmq; = nimiúmque
+143	8	abbrev	intendẽs = intendens
+143	18	abbrev	marginẽ = marginem
+144	3	abbrev	Lõgurio = Longurio
+144	5	abbrev	totóq; = totóque
+144	5	abbrev	oppositã = oppositam
+144	7	abbrev	crepidinẽ = crepidinem
+144	7	abbrev	quã = quam
+146	7	abbrev	tũ = tum
+146	8	abbrev	semipotúsq; = semipotúsque
+146	22	abbrev	demũ = demum
+146	24	abbrev	tẽpore = tempore
+147	4	abbrev	incredibilẽ = incredibilem
+147	4	abbrev	mixturã = mixturam
+147	6	abbrev	autẽ = autem
+147	12	typeface	Tunc ego Phœbeas ausim con-
+147	13	typeface	temnere chordas,
+147	14	typeface	Ausim Strymoniæ spernere
+147	15	typeface	plectra lyræ.
+147	16	typeface	Currite, Apollineos ad cantus,
+147	17	typeface	pascua regum!
+147	18	typeface	Currite ad Orphéos, conci-
+147	19	typeface	ta saxa, choros!
+147	20	typeface	Non herclè invideo. Salicis cœ-
+147	21	typeface	lestior oda est:
+147	22	typeface	Illi rura trahunt; Ruris at
+147	23	typeface	ista Deos.
+148	2	typeface	Deniq;, figmentum saltem hîc
+148	2	abbrev	Deniq; = Denique
+148	3	typeface	& fabula nulla est:
+148	4	typeface	Mentiri nescit rustica Sim-
+148	5	typeface	plicitas.
+148	16	abbrev	atq; = atque
+149	3	abbrev	quernũ = quernum
+149	17	abbrev	dũ = dum
+150	12	wording	ínitiò with a slanting mark, like an acute, on the first i in both copies
+151	7	abbrev	chorũ = chorum
+151	12	abbrev	spatiũ = spatium
+151	13	abbrev	liquũ = liquum
+151	16	unclear	the second n and first a of destinatam are broken type in both copies
+151	25	unclear	the stop after prætenditur is blurred in both copies; read as a comma
+152	4	copies	the base copy has a small fleck over the comma after Sebastus, Bellonæ and mœnia, like a semicolon; archive.org's copy has plain commas, followed here
+152	19	abbrev	nubib9 = nubibus
+152	20	abbrev	incipiũt = incipiunt
+152	23	abbrev	molestiã = molestiam
+153	10	abbrev	religionẽ = religionem
+153	11	abbrev	quã = quam
+153	14	abbrev	destinatũ = destinatum
+154	3	abbrev	dãt = dant
+154	6	abbrev	vultúq; = vultúque
+154	12	abbrev	tã = tam
+154	14	abbrev	tũ = tum
+155	4	abbrev	conspectúq; = conspectúque
+156	19	abbrev	cũ = cum
+156	23	abbrev	Spartã = Spartam
+156	23	abbrev	illã = illam
+157	17	abbrev	malũ = malum
+157	23	abbrev	adgress9 = adgressus
+157	23	abbrev	munitissimũ = munitissimum
+158	17	abbrev	tubísq; = tubísque
+159	8	abbrev	nõ = non
+159	9	abbrev	quoddã = quoddam
+159	12	abbrev	ꝓpugnaculis = propugnaculis
+159	14	abbrev	Athenaidẽ = Athenaiden
+159	19	abbrev	Alaricũ = Alaricum
+159	25	abbrev	cõvasatîs = convasatîs
+160	8	abbrev	Athenaidẽ = Athenaidem
+160	12	abbrev	mináxq; = mináxque
+161	2	wording	QuOD, printed with a lowercase u between capital Q and small capitals OD, in both copies
+161	22	abbrev	cõ = con
+162	10	abbrev	circũducimus = circumducimus
+162	20	abbrev	atq; = atque
+162	22	abbrev	vehemẽtior = vehementior
+162	23	abbrev	cũ = cum
+163	15	abbrev	atq; = atque
+163	16	abbrev	im̃o = immo
+163	16	wording	im̃o in both copies, a tilde over the m, though the sense is imo
+163	17	abbrev	sum̃um = summum
+164	9	abbrev	nã = nam
+164	15	abbrev	scel9 = scelus
+164	22	abbrev	cõtingit = contingit
+165	4	abbrev	spectáq; = spectáque
+165	8	abbrev	eôq; = eôque
+165	15	abbrev	cũ = cum
+165	18	abbrev	cũ = cum
+166	5	abbrev	digredientẽ = digredientem
+166	8	abbrev	exprobrãs = exprobrans
+166	9	abbrev	quidã = quidam
+166	10	abbrev	Tanquã = Tanquam
+166	13	abbrev	xiorib9 = xioribus
+166	18	typeface	Quæ modò munificæ sub liber-
+166	19	typeface	tate fuerunt,
+166	20	typeface	Et laxæ, Hospitij sedulitate,
+166	21	typeface	Manus;
+166	22	typeface	Has rigidô domitas ferrô, famu-
+166	23	typeface	lísque catenîs,
+167	2	typeface	Hostica Noriciô deteret ira
+167	3	typeface	jugô.
+167	4	typeface	Scilicet, hoc Pietas, (ubi jus dãt
+167	4	abbrev	dãt = dant
+167	5	typeface	arma) meretur!
+167	6	typeface	Ne scelera aspiciat; Carcere
+167	7	typeface	clausa, latet.
+167	15	abbrev	accom̃odatissimô = accommodatissimô
+167	22	abbrev	limpidũ = limpidum
+167	24	wording	emensi. with a full point (a thick blot) in both copies, though the sentence runs on (quandam); a comma expected
+168	4	abbrev	camporũ = camporum
+169	2	abbrev	tãtum = tantum
+169	3	abbrev	támq; = támque
+169	5	abbrev	tormẽta = tormenta
+169	8	abbrev	ballistã = ballistam
+170	2	abbrev	potẽtissimã = potentissimam
+170	2	abbrev	altissimámq; = altissimámque
+170	11	wording	PRO NOS and CONDERA VOBIS so in both copies; an inscription, two centred lines, apparently misspelt on purpose
+171	6	abbrev	intentóq; = intentóque
+171	9	abbrev	ꝓnuper = pronuper
+171	14	other	an inscription in capitals, eleven centred lines on this page and five on the next
+173	3	abbrev	sum̃ô = summô
+173	3	abbrev	majorúmq; = majorúmque
+173	10	abbrev	dũ = dum
+173	13	abbrev	quoniã = quoniam
+173	14	abbrev	omiserã = omiseram
+173	20	abbrev	incolarũ = incolarum
+173	21	abbrev	recẽ = recen
+174	25	abbrev	Lacũ = Lacum
+175	3	abbrev	impẽdentis = impendentis
+175	8	abbrev	etiã = etiam
+175	8	abbrev	lacustrẽ = lacustrem
+175	9	abbrev	uterq; = uterque
+175	12	abbrev	omniũ = omnium
+175	14	abbrev	Leuctricã = Leuctricam
+175	18	abbrev	jacturã = jacturam
+176	10	abbrev	genistarúmq; = genistarúmque
+176	20	abbrev	tũc = tunc
+176	22	abbrev	Historẽ = Historem
+176	25	abbrev	legebãt = legebant
+177	6	abbrev	cõsurgit = consurgit
+177	22	abbrev	mutuísq; = mutuísque
+178	19	abbrev	appellarẽ = appellarem
+179	8	abbrev	pleræq; = pleræque
+179	9	abbrev	incendiorũ = incendiorum
+179	20	abbrev	cõversus = conversus
+179	21	abbrev	inꝗt = inquit
+180	16	abbrev	huj9 = hujus
+180	20	abbrev	quoq; = quoque
+180	22	abbrev	loquẽ = loquen
+180	25	abbrev	emaculatũ = emaculatum
+181	3	abbrev	Nunquã = Nunquam
+181	5	abbrev	mosi9 = mosius
+181	6	abbrev	mẽtis = mentis
+181	6	abbrev	Quódq; = Quódque
+181	9	abbrev	suáq; = suáque
+181	14	abbrev	im̃ortali = immortali
+181	18	abbrev	cõperimus = comperimus
+181	19	abbrev	silicã = silicam
+181	21	wording	urtimque (for utrimque) in the left copy; in the right the letters rt are written over by hand
+182	5	abbrev	exedrarũ = exedrarum
+182	5	abbrev	atq; = atque
+182	6	abbrev	ꝗ = qui
+182	8	abbrev	palmariũ = palmarium
+182	9	abbrev	ornamẽto = ornamento
+182	13	abbrev	etiã = etiam
+182	22	abbrev	decept9 = deceptus
+182	24	abbrev	usq; = usque
+182	25	abbrev	colorũ = colorum
+183	3	abbrev	ultimũ = ultimum
+183	7	abbrev	cochleã = cochleam
+183	9	abbrev	magnificúmq; = magnificúmque
+183	11	abbrev	namq; = namque
+183	15	abbrev	hymnũ = hymnum
+183	15	abbrev	admodulandũ = admodulandum
+183	16	abbrev	cõminiscor = comminiscor
+183	18	abbrev	ꝗescere = quiescere
+183	19	abbrev	atq; = atque
+183	20	abbrev	diorũ = diorum
+183	20	abbrev	irritamẽta = irritamenta
+183	25	abbrev	aperiã = aperiam
+184	7	abbrev	Delphinũ = Delphinum
+184	8	abbrev	animã = animam
+184	9	abbrev	Hymnodiã = Hymnodiam
+184	15	abbrev	Odeũ = Odeum
+184	17	abbrev	approbãtis = approbantis
+184	17	abbrev	testimoniũ = testimonium
+184	18	abbrev	meã = meam
+184	19	other	a stroke in ink by hand above qua- in the left copy; not in the right
+184	20	abbrev	spõ = spon
+184	24	abbrev	illorũ = illorum
+185	2	abbrev	Ilibess9 = Ilibessus
+185	7	abbrev	propemodũ = propemodum
+185	9	abbrev	cõ = con
+185	10	abbrev	Epigram̃ate = Epigrammate
+185	14	abbrev	exiliũ = exilium
+185	16	abbrev	quoq; = quoque
+185	18	other	these three lines are an inscription, set in larger type and centred
+186	3	abbrev	flãmaverat = flammaverat
+186	5	abbrev	ꝑquam = perquam
+186	7	abbrev	ramorũ = ramorum
+186	8	abbrev	cõvalle = convalle
+186	13	abbrev	ostẽdit = ostendit
+186	25	abbrev	gẽte = gente
+187	2	abbrev	quantũ = quantum
+187	3	abbrev	Dari9 = Darius
+187	5	abbrev	præcõsumpse = præconsumpse
+187	8	abbrev	exemplũ = exemplum
+187	9	abbrev	tẽs = tens
+187	19	abbrev	linóq; = linóque
+187	20	abbrev	cõstanti = constanti
+188	2	abbrev	quoq; = quoque
+188	6	abbrev	furẽtium = furentium
+188	10	abbrev	tiúmq; = tiúmque
+188	14	abbrev	foráq; = foráque
+188	16	abbrev	tã = tam
+188	22	abbrev	formicarũ = formicarum
+188	25	abbrev	minũ = minum
+189	2	typeface	Talis erat placidî,
+189	3	typeface	sub Cæsare, vultus
+189	4	typeface	Imperij: cùm, longa patrum Pax
+189	5	typeface	parta labore,
+189	6	typeface	Intrepidos Latiâ tegeret sub se-
+189	7	typeface	de, nepotes:
+189	8	typeface	Cùm populis Arx Roma foret;
+189	9	typeface	cùm mœnia, Cœlum:
+189	10	typeface	Vna fides, unúsque Deus, Caput
+189	11	typeface	omnibus unum;
+189	12	typeface	Quamvis sparsa domus, quam-
+189	13	typeface	vis distincta colonîs
+189	14	typeface	Iugera, regnorúmque, suô sub si-
+189	15	typeface	dere, fines.
+189	16	typeface	Aurea vel nunquã, vel tunc,
+189	16	abbrev	nunquã = nunquam
+189	17	typeface	cum Sole, micabant
+189	18	typeface	Sæcula, synceríque dies, & Nu-
+189	19	typeface	minis anni
+189	20	typeface	Innubes; nullóque tremens Res-
+189	21	typeface	publica fulcrô.
+189	22	typeface	Alta Quies facta est oneri si-
+189	23	typeface	bi! Venit (ab Arcto
+189	24	typeface	Omne malum) ferus Islebides;
+189	24	other	a small ring stands above the m of malum in the left copy only; taken as ink, not print
+189	25	typeface	superbè
+190	2	typeface	Nixus arundineô præfracti Prin-
+190	3	typeface	cipis, almam
+190	4	typeface	Disijecit strepitu pacem: gladió-
+190	5	typeface	que rebellî
+190	6	typeface	Miscuit humanis divina, pro-
+190	7	typeface	fana sacratis,
+190	8	typeface	Sceptráq; vomeribus. Trifidîs
+190	8	abbrev	Sceptráq; = Sceptráque
+190	9	typeface	Alemania sectîs
+190	10	typeface	Ex illo divisa die, non Templa
+190	11	typeface	retentat,
+190	12	typeface	Non Superos: Veterî cum Relli-
+190	13	typeface	gione, sorores
+190	14	typeface	Lex, Pietásque jacent, & scissô
+190	15	typeface	Fœdera nexu.
+190	16	typeface	Migratur, quò quémq; suus
+190	16	abbrev	quémq; = quémque
+190	17	typeface	fert impetus; Ordo
+190	18	typeface	Tam nullus, quàm nulla fides.
+190	19	typeface	minimúmq; malorũ est,
+190	19	abbrev	minimúmq; = minimúmque
+190	19	abbrev	malorũ = malorum
+190	20	typeface	Quòd rapiantur opes; nisi diri-
+190	21	typeface	peretur Olympus!
+190	22	typeface	Nam Cœlum sibi quisq; novum,
+190	22	abbrev	quisq; = quisque
+190	23	typeface	nova fabricat Astra:
+190	24	typeface	Quæ mox, in totidẽ Rhadaman-
+190	24	abbrev	totidẽ = totidem
+190	25	typeface	thus Tartara vertet.
+191	5	abbrev	illiúsq; = illiúsque
+191	12	abbrev	stallóq; = stallóque
+191	19	abbrev	meũ = meum
+191	20	abbrev	cõversus = conversus
+191	21	abbrev	Animaliũ = Animalium
+193	10	abbrev	foliísq; = foliísque
+193	13	abbrev	formã = formam
+193	23	abbrev	sum̃ô = summô
+193	23	wording	collîs, a circumflex on a genitive singular; clear in both copies
+193	25	abbrev	Crucẽ = Crucem
+193	25	abbrev	fictã = fictam
+194	9	abbrev	absq; = absque
+194	23	abbrev	invit9 = invitus
+194	24	abbrev	modestã = modestam
+195	4	abbrev	usq; = usque
+195	5	abbrev	quoq; = quoque
+195	7	abbrev	timerẽt = timerent
+195	8	abbrev	suꝑvacuâ = supervacuâ
+195	20	abbrev	gnãtibus = gnantibus
+196	4	abbrev	vocémq; = vocémque
+196	7	abbrev	Gynęcéũ = Gynęcéum
+196	8	abbrev	virginésq; = virginésque
+196	14	abbrev	atq; = atque
+196	17	abbrev	cõ = con
+196	19	abbrev	precãtur = precantur
+197	3	wording	netricîs, a circumflex on a genitive singular; clear in both copies
+197	5	abbrev	cturã = cturam
+197	13	wording	Palæstinî, a circumflex on a genitive singular (with idiomatis); clear
+197	15	unclear	Educimur, an ordinary dot with a speck beside it in both copies; hardly an acute (Educímur)
+198	6	abbrev	cuj9 = cujus
+198	6	abbrev	perpendiculũ = perpendiculum
+198	7	abbrev	tamẽ = tamen
+198	8	abbrev	sinistráq; = sinistráque
+198	9	abbrev	serpẽtis = serpentis
+198	11	abbrev	Iudæ9 = Iudæus
+198	14	abbrev	extremũ = extremum
+198	15	abbrev	tateuchũ = tateuchum
+199	4	unclear	nobîs, the mark over the i is damaged in both copies; read as a circumflex, like invitîs
+199	6	abbrev	usq; = usque
+199	7	abbrev	stylũ = stylum
+199	17	abbrev	cõijciebamus = conijciebamus
+199	20	abbrev	arũdinis = arundinis
+200	21	abbrev	veniã = veniam
+200	25	abbrev	legéq; = legéque
+201	11	abbrev	atq; = atque
+201	13	abbrev	eadémq; = eadémque
+201	19	abbrev	concussóq; = concussóque
+201	23	abbrev	tegumẽtum = tegumentum
+202	9	abbrev	dum̃odo = dummodo
+202	11	abbrev	mõstro = monstro
+202	20	abbrev	matronarũ = matronarum
+203	4	abbrev	quæstionũ = quæstionum
+203	5	abbrev	occasionẽ = occasionem
+203	7	abbrev	censerẽtur = censerentur
+203	9	abbrev	Im̃ò = Immò
+203	11	abbrev	nõ = non
+203	12	abbrev	utiq; = utique
+204	13	abbrev	nõ = non
+204	22	abbrev	recensentẽ = recensentem
+205	5	abbrev	tanquã = tanquam
+205	5	abbrev	sacramẽtô = sacramentô
+205	7	abbrev	absq; = absque
+205	23	wording	atten-/tentissimi, the syllable printed twice (attentissimi)
+206	2	abbrev	cũcisam = cumcisam
+206	4	abbrev	aliquãdo = aliquando
+206	6	typeface	Bísq; die Numerant ambo pe-
+206	6	abbrev	Bísq; = Bísque
+206	7	typeface	cus; alter & hœdos.
+206	8	abbrev	Indignabund9 = Indignabundus
+206	16	abbrev	longũ = longum
+206	17	abbrev	oppidũ = oppidum
+206	23	abbrev	Plateã = Plateam
+208	3	abbrev	tubũ = tubum
+208	3	abbrev	opticũ = opticum
+208	10	abbrev	atq; = atque
+208	21	abbrev	argumẽtum = argumentum
+209	4	abbrev	nostrũ = nostrum
+209	6	typeface	Cur in theatrum, Cato severe,
+209	7	typeface	venisti?
+209	8	typeface	An ideo tantùm Veneras, ut
+209	9	typeface	Exires?
+209	11	abbrev	jã = jam
+209	22	abbrev	garruláq; = garruláque
+210	4	abbrev	quẽ = quem
+211	7	abbrev	spirã = spiram
+211	25	abbrev	pellémq; = pellémque
+212	2	abbrev	suũ = suum
+212	3	abbrev	creberriméq; = creberriméque
+212	23	abbrev	aliquãtulô = aliquantulô
+212	24	abbrev	atq; = atque
+213	5	abbrev	atq; = atque
+213	10	abbrev	atq; = atque
+213	20	abbrev	cũ = cum
+213	24	abbrev	cachinnãtium = cachinnantium
+214	2	abbrev	natantémq; = natantémque
+214	2	unclear	in: a mark like a roof over the i, both copies; the n is inked too, so taken as a smeared dot
+214	3	abbrev	cruẽtata = cruentata
+214	8	abbrev	utcunq; = utcunque
+214	22	abbrev	Versi9 = Versius
+215	5	abbrev	oculorũ = oculorum
+215	9	abbrev	collectã = collectam
+215	11	abbrev	aperirẽt = aperirent
+215	12	abbrev	cõspi = conspi
+215	14	abbrev	terrarũ = terrarum
+215	22	abbrev	omniũ = omnium
+215	24	abbrev	extẽdo = extendo
+215	25	abbrev	campósq; = campósque
+216	9	abbrev	nemoráq; = nemoráque
+216	11	abbrev	frequẽtium = frequentium
+216	14	abbrev	Hesperidũ = Hesperidum
+216	19	abbrev	excitãte = excitante
+216	22	abbrev	quædã = quædam
+216	23	abbrev	spicuíq; = spicuíque
+216	25	abbrev	p̃sertim = præsertim
+216	25	abbrev	tã = tam
+217	6	abbrev	mortaliũ = mortalium
+217	13	typeface	Quid, verberatus remi-
+217	14	typeface	gum tyrannide,
+217	15	typeface	Cãpus quotannis frangitur Ne-
+217	15	abbrev	Cãpus = Campus
+217	16	typeface	ptunius?
+217	17	typeface	Vt barbari spolium vehatur lit-
+217	18	typeface	toris,
+217	19	typeface	Eoa gemma, parva merx, ma-
+217	20	typeface	gnum malum?
+217	21	typeface	Cujus venustas tota fit, Crebrò
+217	21	unclear	Cujus (twice here, and Hujus p. 187): the italic j carries two dots, one stroke only; typed j, not ij
+217	22	typeface	aspici:
+217	23	typeface	Cujus honor iste solus est, Ab
+217	24	typeface	aurium
+218	2	typeface	Immâ revinctam fluere carti-
+218	3	typeface	lagine.
+218	4	typeface	Tanti emitur ergò unius (&
+218	5	typeface	quidem exulis
+218	6	typeface	Ac barbari) lapilli iners sus-
+218	7	typeface	pendium?
+218	8	typeface	Quod dedecus? quæ cæca nox
+218	9	typeface	oculos nigrat?
+218	10	typeface	Aut quæ phrenésis miscet in ve-
+218	11	typeface	ro dolum,
+218	12	typeface	Vt vana malit animus, & soli-
+218	13	typeface	da abnuat?
+218	14	typeface	Si, succini Formica vincta
+218	15	typeface	carcere:
+218	16	typeface	Si, electrinô Lacerta clausa er-
+218	17	typeface	gastulô:
+218	18	typeface	Si Mundus, Archimedis in-
+218	19	typeface	trusus vitro:
+218	20	typeface	Si, Pyrrhi Achate tota Musa-
+218	21	typeface	rum cohors
+218	22	typeface	Collecta, placet: & Artis, aut
+218	23	typeface	Casûs, tria
+218	24	typeface	Prodigia gemmas admovent o-
+218	25	typeface	mnes polo,
+219	2	typeface	Atque in Tonantis aureum di-
+219	3	typeface	gitum inserunt:
+219	4	typeface	Illa inseratur, illa potiùs unica,
+219	5	typeface	Diaphana, rutila, picta, solida,
+219	6	typeface	nobilis,
+219	7	typeface	Cœlestium SPHAERA ORBI-
+219	8	typeface	VM sapphirina!
+219	9	typeface	Hæc vera Gemma est, Gem-
+219	10	typeface	ma mundô comptior:
+219	11	typeface	Hæc margarita grandis, ingens
+219	12	typeface	Vnio.
+219	13	typeface	Hujus Adamantis excavatô in
+219	14	typeface	ambitu
+219	15	typeface	(Cingente, quidquid dextra
+219	16	typeface	finxit Numinis)
+219	17	typeface	Solis pyropum, Cynthiæq́; topa-
+219	17	abbrev	Cynthiæq́; = Cynthiæq́ue
+219	18	typeface	zion,
+219	19	typeface	Tenebrîs lacessitum, ignicare
+219	20	typeface	senties.
+219	21	typeface	Cernes per umbram stelleos car-
+219	22	typeface	bunculos.
+219	23	typeface	Quid Imber? an non Succi-
+219	24	typeface	num est Olympicum?
+219	25	typeface	Electriférq;, nube [deduct9=deductus], [Pad9=Padus]?
+219	25	abbrev	deduct9 = deductus
+219	25	abbrev	Pad9 = Padus
+219	25	abbrev	Electriférq; = Electriférque
+220	2	typeface	Heliadas ánne flere mâlis, quàm
+220	3	typeface	Iovem?
+220	4	typeface	Fons laticis albi, illustris, &
+220	5	typeface	tralucidi,
+220	6	typeface	Quid est? Aquea Crystallus, aut
+220	7	typeface	crystallina
+220	8	typeface	Aqua. Lége eádem, dic Lacus
+220	8	unclear	Lége: the mark over the first e is upright, close under crystallina; taken as an acute (cf. eádem)
+220	9	typeface	Smaragdinos,
+220	10	typeface	(Propter virorem) vel Lacu-
+220	11	typeface	stres, si placet,
+220	12	typeface	Voca Smaragdos. Gemma erit,
+220	13	typeface	quidquid vides.
+220	14	typeface	Cyanea cernes Flumina: Mare,
+220	15	typeface	Punicô
+220	16	typeface	Cùm Sole purpurabit, amethy-
+220	17	typeface	stum putes:
+220	18	typeface	Cùm stabit, amplũ Marmor: at,
+220	18	abbrev	amplũ = amplum
+220	19	typeface	cùm fluctuat,
+220	20	typeface	Crispante Zephyrô, Iaspides pe-
+220	21	typeface	lagô trement.
+220	22	typeface	Ipsi arborum fœtus, parúmne
+220	23	typeface	Gemmei?
+220	24	typeface	Parúmne merx tibi transmari-
+220	25	typeface	na & Eoa sunt,
+221	2	typeface	Tot axis utriusq; cocta Solibus?
+221	2	abbrev	utriusq; = utriusque
+221	3	typeface	Cerasa, calentis picta miniô
+221	4	typeface	Iulij,
+221	5	typeface	Quidni Corallia dixerim nemo-
+221	6	typeface	ralia?
+221	7	typeface	Aut, Margaritas fructuosas, re-
+221	8	typeface	ptilem
+221	9	typeface	Fragi rubentis copiam? Si
+221	10	typeface	exploseris;
+221	11	typeface	Dicam Vniones guttulatos (par-
+221	12	typeface	cite!
+221	13	typeface	Non erubesco) Quid? fameli-
+221	14	typeface	cus, Attali
+221	15	typeface	Malim edere gazas pallidas,
+221	16	typeface	glebarum opes;
+221	17	typeface	Quàm Mála citrea? sive poma
+221	18	typeface	Punica?
+221	19	typeface	Aut Assyria? Cydoniásve sphæ-
+221	20	typeface	rulas?
+221	21	typeface	Hoc, hoc, Avari, verum, ama-
+221	22	typeface	bile, sapidum est,
+221	23	typeface	Horti metallum vescum, & au-
+221	24	typeface	rum pransile
+222	2	typeface	(Quid rursus erubescis, ad vo-
+222	3	typeface	cem, ô Metrum,
+222	4	typeface	Ceu non Latinam? potiùs, ad
+222	5	typeface	vitium suum
+222	6	typeface	Avarus orbis, in ruborem se in-
+222	7	typeface	duat!
+222	8	typeface	Nos loquimur, ille & patrat,
+222	9	typeface	infandos logos)
+222	10	typeface	Quid multa? Gẽma Mun-
+222	10	abbrev	Gẽma = Gemma
+222	11	typeface	dus est, thesaurus est;
+222	12	typeface	Modò nôris usum. Gemma va-
+222	13	typeface	sta est totus hic
+222	14	typeface	Cœli globus, tot asteriscîs ful-
+222	15	typeface	gurans.
+222	16	typeface	Immanis Annulus, Annus ex
+222	17	typeface	quo volvitur.
+222	18	typeface	GEMMAM hanc, & Orbis
+222	19	typeface	Annulũ augustissimũ,
+222	19	abbrev	Annulũ = Annulum
+222	19	abbrev	augustissimũ = augustissimum
+222	20	typeface	Appẽdit è Digitis tribus, Mun-
+222	20	abbrev	Appẽdit = Appendit
+222	21	typeface	di artifex.
+222	22	wording	cæli with æ, clear in both copies (elsewhere cœli)
+222	23	abbrev	mecũ = mecum
+222	24	abbrev	excitatúmq; = excitatúmque
+223	15	abbrev	colorũ = colorum
+223	15	abbrev	temperamẽto = temperamento
+223	18	abbrev	suũ = suum
+223	24	abbrev	Versi9 = Versius
+223	25	abbrev	p̃ter = præter
+224	3	abbrev	eũ = eum
+224	8	abbrev	electissimã = electissimam
+224	12	abbrev	narrãtis = narrantis
+224	15	abbrev	pereãt = pereant
+224	16	abbrev	tædiũ = tædium
+224	20	abbrev	honorificũ = honorificum
+224	25	abbrev	Ottomãnici = Ottomannici
+225	2	abbrev	quidẽ = quidem
+225	5	abbrev	Propontidẽ = Propontidem
+225	8	abbrev	tãdem = tandem
+225	12	abbrev	cõtaminatîs = contaminatîs
+225	14	wording	fiagitiosus, the fi ligature for fl in both copies (cf. flagitia p. 195)
+225	17	unclear	cultûs: the accent has a long left leg and only a stub of the right, taken as a broken circumflex
+225	18	abbrev	atq; = atque
+226	17	abbrev	discoloríq; = discoloríque
+226	22	abbrev	sacrilegũ = sacrilegum
+226	23	abbrev	Neq; = Neque
+226	24	abbrev	sum̃a = summa
+227	7	abbrev	referã = referam
+227	8	abbrev	ꝗd = quid
+227	9	abbrev	natantẽ = natantem
+227	22	abbrev	omniũ = omnium
+228	4	unclear	Iâmque: a narrow roof in the left copy, almost an acute in the right; an acute is what the word wants. accepted at gate 1, 2026-12-25: Iámque, as in the right copy
+228	5	abbrev	sublatísq; = sublatísque
+228	10	abbrev	volantéq; = volantéque
+228	14	abbrev	nomẽ = nomen
+228	24	abbrev	matronarúmq; = matronarúmque
+229	3	abbrev	tunitatẽ = tunitatem
+229	12	abbrev	atq; = atque
+229	18	abbrev	formã = formam
+229	19	abbrev	virt9 = virtus
+230	19	abbrev	Fidésq; = Fidésque
+231	3	abbrev	imperatoriũ = imperatorium
+231	7	abbrev	dicã = dicam
+231	12	abbrev	thalam9 = thalamus
+231	17	abbrev	uterq; = uterque
+232	4	abbrev	proc9 = procus
+232	5	abbrev	cõ = con
+232	11	abbrev	captivæq́; = captivæq́ue
+232	11	abbrev	Virgũculæ = Virgunculæ
+232	14	abbrev	invidiámq; = invidiámque
+232	15	abbrev	tilandã = tilandam
+232	15	abbrev	mentiũ = mentium
+232	16	abbrev	Castrorũ = Castrorum
+232	16	abbrev	ꝑ = per
+232	16	abbrev	jã = jam
+232	21	abbrev	expeditionib9 = expeditionibus
+233	4	abbrev	com̃entitius = commentitius
+233	10	abbrev	tẽ = tem
+233	15	abbrev	vagũ = vagum
+234	5	abbrev	ej9 = ejus
+234	7	abbrev	aurib9 = auribus
+234	7	abbrev	semꝑq́; = semperq́ue
+235	12	abbrev	sidẽdi = sidendi
+235	16	abbrev	jã = jam
+235	18	abbrev	confidentiã = confidentiam
+235	25	abbrev	semꝑ = semper
+235	25	abbrev	quidꝗd = quidquid
+236	2	abbrev	Oriẽtalia = Orientalia
+236	3	abbrev	sanctúmq; = sanctúmque
+236	14	abbrev	mutatã = mutatam
+237	5	abbrev	tẽ = tem
+238	2	abbrev	regiarũ = regiarum
+238	7	abbrev	puellã = puellam
+238	7	abbrev	atq; = atque
+238	18	abbrev	pallidámq; = pallidámque
+238	20	abbrev	Oriẽtalium = Orientalium
+239	25	abbrev	furorẽ = furorem
+240	3	abbrev	apicularũ = apicularum
+240	15	abbrev	niámq; = niámque
+241	2	copies	the base copy has a roof over the a (quâm, the right leg short), archive.org's copy a grave (quàm); the word wants the grave. accepted at gate 1, 2026-12-25: quàm, as in archive.org's copy
+241	5	abbrev	Cõmuni = Communi
+241	5	abbrev	legatũ = legatum
+241	7	abbrev	ꝓlixius = prolixius
+241	8	abbrev	Omniũ = Omnium
+241	8	abbrev	locutũ = locutum
+241	20	abbrev	cũ = cum
+242	2	abbrev	jugũ = jugum
+242	4	abbrev	Omniũ = Omnium
+242	11	abbrev	frequẽtes = frequentes
+242	16	abbrev	nõ = non
+242	17	abbrev	tertiũ = tertium
+242	23	abbrev	monẽtis = monentis
+242	25	abbrev	quidẽ = quidem
+243	3	abbrev	jacturã = jacturam
+243	8	abbrev	lubric9 = lubricus
+243	10	wording	ætatèm with a grave on the e, clear in both copies (the adverb ætatem)
+243	13	abbrev	tædebátq; = tædebátque
+243	17	abbrev	voluptásq; = voluptásque
+244	3	abbrev	nomẽ = nomen
+244	5	abbrev	puellã = puellam
+244	18	abbrev	magisterióq; = magisterióque
+244	23	wording	no hyphen is printed after relin in either copy
+245	12	abbrev	biduũ = biduum
+245	21	abbrev	jã = jam
+246	5	abbrev	convestitũ = convestitum
+246	8	abbrev	festóq; = festóque
+246	11	abbrev	Ottomãnidæ = Ottomannidæ
+246	11	abbrev	agnoverũt = agnoverunt
+246	12	abbrev	languescẽte = languescente
+246	16	abbrev	arrogantiã = arrogantiam
+246	18	unclear	a mark like an acute stands above the I in both copies (Í-/rene; cf. Iréne p. 212); the whole page has such flecks over its letters, so taken as a slur, not an accent
+247	2	typeface	Nymphe, ligustris albior Ligusti-
+247	3	typeface	cis:
+247	4	typeface	Recentis ore Cynthiæ cõspectior:
+247	4	abbrev	cõspectior = conspectior
+247	5	typeface	Puella, lux nitentiorum virginũ:
+247	5	abbrev	virginũ = virginum
+247	6	typeface	Stellante nictu; fronte, marmo-
+247	7	typeface	ris æmulâ.
+247	8	typeface	Lactente malâ: purpurascentî
+247	9	typeface	labrô.
+247	10	typeface	Baccata collum instrinxerant
+247	11	typeface	monilia.
+247	12	typeface	Humilésque Mitylenæa sanda-
+247	13	typeface	lia pedes,
+247	14	typeface	Cœlo admovebant, ac spei, nimis
+247	15	typeface	arduæ.
+247	16	typeface	Iam tunc seipsam excesserat.
+247	17	typeface	Quid jam loquar
+247	18	typeface	Aurô rigentem synthesin? quid
+247	19	typeface	cingula?
+247	20	typeface	Quid décora cultûs alia? quid,
+247	21	typeface	viscum efficax,
+247	22	typeface	Oculos vibrante lubricos nictu?
+247	23	typeface	Sat est.
+247	24	typeface	Puella tota quanta, nil
+247	25	typeface	erat aliud,
+248	2	typeface	Quàm Illecebra picta, delicatus
+248	3	typeface	harpago,
+248	4	typeface	Flexanima Furia, viva mors,
+248	5	typeface	valens lues,
+248	6	typeface	Pretiosa pestis, linteatum In-
+248	7	typeface	cendium!
+248	8	other	a small printed star, centred on a line of its own, closes the verse
+248	9	abbrev	támq; = támque
+248	9	abbrev	cõpositâ = compositâ
+248	9	abbrev	cõspe = conspe
+248	10	abbrev	aliũde = aliunde
+248	11	abbrev	triã = triam
+248	12	abbrev	fectuũ = fectuum
+248	12	abbrev	tanquã = tanquam
+248	15	abbrev	dissimulârũt = dissimulârunt
+248	19	abbrev	hãc = hanc
+249	6	copies	the base copy has a thin stroke like an acute over the a of vam (vám); archive.org's copy has none, so taken as a fleck (the page has many)
+249	18	abbrev	respõ = respon
+249	20	abbrev	mallẽ = mallem
+249	20	abbrev	Luporũ = Luporum
+249	23	abbrev	ultionẽ = ultionem
+250	8	abbrev	tritóq; = tritóque
+250	15	abbrev	plerosq; = plerosque
+250	25	abbrev	Gortyni9 = Gortynius
+251	24	abbrev	modúmq; = modúmque
+252	2	abbrev	ꝓbatis = probatis
+252	2	abbrev	morũ = morum
+252	12	abbrev	tantum̃odo = tantummodo
+253	13	abbrev	exemplũ = exemplum
+254	4	abbrev	Argolicorũ = Argolicorum
+254	11	abbrev	Agamemnonẽ = Agamemnonem
+254	16	abbrev	pleraq: = pleraque
+254	16	wording	pleraq: is printed with a colon, not a semicolon, after the q in both copies; taken as the sign for -que
+254	19	abbrev	semideorúmq; = semideorúmque
+254	19	abbrev	utiq; = utique
+254	21	abbrev	cũ = cum
+254	22	abbrev	cælibéq; = cælibéque
+255	7	abbrev	ꝓvect9 = provectus
+255	10	abbrev	ꝓbatur = probatur
+255	11	abbrev	ridétq; = ridétque
+255	25	abbrev	lethũ = lethum
+256	7	abbrev	tũc = tunc
+256	7	abbrev	faciã = faciam
+256	10	abbrev	vocãt = vocant
+256	24	abbrev	gratulãtibus = gratulantibus
+256	25	abbrev	cõtroversiæ = controversiæ
+257	10	abbrev	exercitũ = exercitum
+257	13	abbrev	suã = suam
+257	14	abbrev	sum̃o = summo
+257	17	abbrev	cõjugis = conjugis
+257	21	abbrev	cõmendatiores = commendatiores
+257	22	abbrev	illi9 = illius
+258	2	other	a short stroke above the colon after videbantur in both copies, taken as a stray mark of the type
+258	4	abbrev	pressiúsq; = pressiúsque
+258	4	abbrev	capillorũ = capillorum
+258	10	abbrev	principẽ = principem
+259	7	abbrev	atq; = atque
+259	15	abbrev	cervicéq; = cervicéque
+259	18	abbrev	im̃a = imma
+259	19	abbrev	nitatẽ = nitatem
+259	19	abbrev	provisã = provisam
+259	21	abbrev	cõ = con
+259	23	abbrev	ꝓturbat = proturbat
+260	15	abbrev	strũ = strum
+260	17	abbrev	loquatúrq; = loquatúrque
+260	20	abbrev	invalescẽ = invalescen
+261	17	abbrev	consciẽtiam = conscientiam
+261	20	abbrev	barbaricísq; = barbaricísque
+262	4	abbrev	cúmq; = cúmque
+262	7	abbrev	lantiũ = lantium
+262	8	abbrev	atq; = atque
+262	21	abbrev	motúq; = motúque
+263	2	abbrev	pudicitiã = pudicitiam
+263	3	abbrev	stãtes = stantes
+263	5	wording	Anni-nibal as printed, for Annibal
+263	10	abbrev	emolumentũ = emolumentum
+263	22	abbrev	formosarũ = formosarum
+263	23	abbrev	Nũc = Nunc
+263	23	abbrev	usq; = usque
+263	24	abbrev	quoq; = quoque
+264	15	abbrev	ꝗd = quid
+264	21	abbrev	templísq; = templísque
+264	23	abbrev	tamẽ = tamen
+264	25	abbrev	catillũ = catillum
+264	25	abbrev	peccatũ = peccatum
+264	25	abbrev	excusã = excusan
+265	6	abbrev	mẽtis = mentis
+265	16	abbrev	Nõ = Non
+265	16	abbrev	Græcã = Græcam
+265	16	abbrev	solã = solam
+265	17	abbrev	sævitũ = sævitum
+265	20	abbrev	ubiq; = ubique
+266	3	abbrev	ꝗsquis = quisquis
+266	3	abbrev	flagitiũ = flagitium
+266	5	abbrev	tũc = tunc
+266	6	abbrev	Pi9 = Pius
+266	6	wording	insidiarur as printed in both copies, for insidiatur
+266	8	abbrev	captivã = captivam
+266	9	abbrev	quã = quan
+266	12	abbrev	bonã = bonam
+266	15	abbrev	ꝓturbat = proturbat
+266	17	abbrev	natalib9 = natalibus
+266	25	abbrev	illã = illam
+267	12	abbrev	namq; = namque
+267	13	abbrev	incestã = incestam
+267	15	abbrev	thalam9 = thalamus
+267	15	abbrev	Itaq; = Itaque
+267	18	abbrev	nẽ = nem
+267	18	abbrev	Numinísq; = Numinísque
+267	21	abbrev	succẽsa = succensa
+267	23	abbrev	tristiorẽ = tristiorem
+267	24	abbrev	itaq; = itaque
+267	25	abbrev	liorẽ = liorem
+267	25	abbrev	frontẽ = frontem
+268	17	abbrev	grã = gran
+268	19	other	this line and the two after it are centred, the inscription in small capitals
+269	5	abbrev	nati9 = natius
+269	13	wording	boná with an acute in both copies, for bonâ
+269	16	abbrev	trãs = trans
+269	17	abbrev	montiũ = montium
+270	3	abbrev	saxorũ = saxorum
+270	5	abbrev	effundũt = effundunt
+270	6	abbrev	angulorũ = angulorum
+270	7	abbrev	aspexim9 = aspeximus
+270	7	abbrev	nõ = non
+270	8	abbrev	tamẽ = tamen
+270	8	abbrev	tãti = tanti
+270	11	abbrev	contẽ = contem
+270	15	abbrev	quẽter = quenter
+270	17	abbrev	saxũ = saxum
+270	22	abbrev	ignarũ = ignarum
+270	23	abbrev	gẽmâ = gemmâ
+270	24	abbrev	excãdescere = excandescere
+271	16	abbrev	Com̃entario = Commentario
+272	8	abbrev	utriusq; = utriusque
+272	15	abbrev	unũ = unum
+273	5	abbrev	illi9 = illius
+273	6	abbrev	Nã = Nam
+273	7	abbrev	cõ = con
+273	15	abbrev	ciborũ = ciborum
+274	2	abbrev	Cãtabricum = Cantabricum
+274	16	abbrev	tuíq; = tuíque
+274	17	abbrev	ubiq; = ubique
+274	18	abbrev	Druidarúmq; = Druidarúmque
+274	23	abbrev	atq; = atque
+275	7	abbrev	nẽpe = nempe
+275	18	abbrev	ædib9 = ædibus
+276	10	abbrev	vitrorũ = vitrorum
+276	12	abbrev	sum̃ô = summô
+276	18	abbrev	Occiduũ = Occiduum
+276	19	abbrev	tẽt = tent
+276	21	abbrev	celebrib9 = celebribus
+277	3	abbrev	ꝑam = peram
+277	5	abbrev	mentionẽ = mentionem
+277	6	abbrev	Versi9 = Versius
+277	7	abbrev	inꝗt = inquit
+277	8	abbrev	nõ = non
+277	14	abbrev	p̃sertim = præsertim
+277	23	abbrev	propemodũ = propemodum
+277	25	abbrev	hucusq; = hucusque
+278	4	abbrev	Iámq; = Iámque
+278	8	abbrev	dissitã = dissitam
+278	17	abbrev	frõte = fronte
+278	17	abbrev	mõ = mon
+278	19	abbrev	regulũ = regulum
+278	19	abbrev	amnanũ = amnanum
+278	21	abbrev	talentũ = talentum
+278	21	abbrev	Atticũ = Atticum
+278	25	abbrev	experimẽ = experimen
+279	3	abbrev	inhibem9 = inhibemus
+280	11	abbrev	Daturũ = Daturum
+280	19	abbrev	Versi9 = Versius
+280	19	abbrev	cõditiones = conditiones
+280	21	abbrev	acutéq; = acutéque
+281	4	abbrev	susceptã = susceptam
+281	6	abbrev	utcunq; = utcunque
+281	13	abbrev	Nã = Nam
+281	24	abbrev	laticẽ = laticem
+281	25	abbrev	tremulóq; = tremulóque
+282	3	abbrev	jugũ = jugum
+282	6	abbrev	utrimq; = utrimque
+282	9	abbrev	aquarũ = aquarum
+282	25	abbrev	Custodiã = Custodiam
+283	10	abbrev	duorũ = duorum
+283	12	abbrev	atq; = atque
+283	19	abbrev	suꝑve = superve
+283	20	abbrev	præcinct9 = præcinctus
+283	21	abbrev	tanquã = tanquam
+284	3	abbrev	nariũ = narium
+284	6	abbrev	suã = suam
+284	8	abbrev	im̃itteret = immitteret
+284	8	abbrev	quidẽ = quidem
+284	20	abbrev	inꝗt = inquit
+284	22	abbrev	tu9 = tuus
+284	22	abbrev	quantumcunq; = quantumcunque
+285	2	abbrev	imperiorũ = imperiorum
+285	4	abbrev	retractóq; = retractóque
+285	4	abbrev	iterúmq; = iterúmque
+285	5	abbrev	pass9 = passus
+285	6	abbrev	odorũ = odorum
+285	9	abbrev	tímq; = tímque
+285	11	abbrev	foliũ = folium
+285	14	abbrev	propemodũ = propemodum
+285	18	abbrev	giníq; = giníque
+285	19	abbrev	grad9 = gradus
+285	19	abbrev	Quẽ = Quem
+285	21	abbrev	insecut9 = insecutus
+285	21	abbrev	mõ = mon
+285	22	abbrev	stratóq; = stratóque
+286	6	abbrev	cõclamatô = conclamatô
+286	11	abbrev	Atq; = Atque
+286	12	abbrev	Florũ = Florum
+286	14	abbrev	planéq; = planéque
+286	18	abbrev	Marcomãniæ = Marcomanniæ
+287	7	abbrev	narrationib9 = narrationibus
+287	7	abbrev	accõmodatiorem = accommodatiorem
+287	14	abbrev	namq; = namque
+287	24	abbrev	respõsionis = responsionis
+288	2	wording	a flat stroke, set high, over the second e of Venẽ- in both copies (Venẽtias = Venentias); probably for Venetias. accepted at gate 1, 2026-12-25: Mimo-Venetias, the stroke taken for a misprint
+289	3	abbrev	respondẽ = responden
+289	4	abbrev	nõ = non
+289	12	typeface	Dũ petit infirmîs nimiùm sub-
+289	12	abbrev	Dũ = Dum
+289	13	typeface	limia pennîs
+289	14	typeface	ICARVS, Icarias nomine si-
+289	15	typeface	gnat Aquas.
+289	16	typeface	Dum petit infidîs nimis alta
+289	17	typeface	Palatia Signîs
+289	18	typeface	Regulus, ICARIAM ex o-
+289	19	typeface	mine fecit Humum.
+290	2	abbrev	Essæarchorũ = Essæarchorum
+290	5	abbrev	quandã = quandam
+290	20	abbrev	spatiũ = spatium
+290	21	abbrev	spectaculũ = spectaculum
+290	22	abbrev	ꝓcùl = procùl
+291	8	abbrev	litudinẽ = litudinem
+291	9	abbrev	jã = jam
+291	9	abbrev	utiq; = utique
+291	19	abbrev	diq; = dique
+291	19	abbrev	jactáq; = jactáque
+292	6	abbrev	utiq; = utique
+292	6	abbrev	tẽpore = tempore
+292	23	abbrev	supponã = supponam
+292	24	abbrev	cõ = con
+293	3	abbrev	ꝓ = pro
+293	12	abbrev	Symeonẽ = Symeonem
+293	14	abbrev	receptũ = receptum
+293	16	abbrev	Anastasiíq; = Anastasiíque
+293	20	abbrev	bamentũ = bamentum
+293	21	abbrev	nequaquã = nequaquam
+293	24	abbrev	p̃sagiô = præsagiô
+293	24	abbrev	Namq; = Namque
+294	14	wording	alie-|enas, the e printed twice, for alienas
+294	15	abbrev	cõ = con
+294	17	abbrev	crimẽ = crimen
+294	24	abbrev	cõ = con
+294	25	abbrev	nõ = non
+295	4	abbrev	historiã = historiam
+295	5	abbrev	utrimq; = utrimque
+295	7	typeface	Hæc facies Trojæ, cùm cape-
+295	7	other	the italic j has two dots here, as in jam (p. 275) and plebejô (p. 276): a sort of the fount, typed j
+295	8	typeface	retur, erat!
+295	11	abbrev	temp9 = tempus
+295	17	abbrev	cõ = com
+295	20	abbrev	ciferóq; = ciferóque
+296	3	abbrev	ridiésq; = ridiésque
+296	3	abbrev	Iã = Iam
+296	4	abbrev	quã = quam
+296	5	abbrev	Primã = Primam
+296	11	abbrev	fastidiúmq; = fastidiúmque
+296	16	abbrev	omniũ = omnium
+296	20	abbrev	pretiũ = pretium
+297	2	abbrev	pęnéq; = pęnéque
+297	5	abbrev	amicissim9 = amicissimus
+297	7	abbrev	Pẽmaturgus = Pemmaturgus
+297	9	abbrev	supervenerãt = supervenerant
+297	9	abbrev	exercebãt = exercebant
+297	10	abbrev	dũ = dum
+297	12	abbrev	tectorũ = tectorum
+297	16	abbrev	aurã = auram
+297	22	abbrev	Ascẽdo = Ascendo
+298	6	abbrev	atq; = atque
+298	7	abbrev	præliũ = prælium
+298	7	abbrev	aciémq; = aciémque
+298	12	abbrev	minacibúsq; = minacibúsque
+298	25	abbrev	opacissimã = opacissimam
+299	3	abbrev	pond9 = pondus
+299	23	abbrev	ꝓ = pro
+300	2	abbrev	ꝓ = pro
+300	8	abbrev	meteororũ = meteororum
+300	14	abbrev	planóq; = planóque
+300	15	abbrev	nonnunquã = nonnunquam
+301	3	abbrev	ventorũ = ventorum
+301	6	abbrev	circumjacentiũ = circumjacentium
+301	9	abbrev	foriúmq; = foriúmque
+301	14	abbrev	cœlũ = cœlum
+301	15	abbrev	undequaq; = undequaque
+301	21	abbrev	apodũ = apodum
+302	4	abbrev	omniũ = omnium
+302	13	abbrev	ꝓcellîs = procellîs
+302	19	abbrev	virtutũ = virtutum
+303	2	abbrev	cũ = cum
+303	13	abbrev	lectionẽ = lectionem
+303	15	abbrev	poëtã = poëtam
+303	21	abbrev	nõ = non
+303	21	wording	a circumflex (â) in both copies, for à
+303	22	abbrev	ædificióq; = ædificióque
+303	25	abbrev	precariũ = precarium
+304	8	abbrev	tumult9 = tumultus
+304	8	abbrev	aëri9 = aërius
+304	9	abbrev	quidẽ = quidem
+304	15	abbrev	veniũt = veniunt
+304	25	abbrev	hilaritudinẽ = hilaritudinem
+305	9	abbrev	gumentũ = gumentum
+305	9	abbrev	aptũ = aptum
+305	13	abbrev	mecũ = mecum
+305	16	abbrev	palimpsestũ = palimpsestum
+305	18	abbrev	hodiéq; = hodiéque
+305	20	abbrev	mosynõ = mosynon
+305	23	abbrev	etiã = etiam
+305	24	abbrev	rep̃sentabo = repræsentabo
+306	4	abbrev	dum̃odo = dummodo
+306	5	abbrev	tuũ = tuum
+306	12	abbrev	totã = totam
+306	16	abbrev	detonarẽt = detonarent
+306	18	abbrev	timoríq; = timoríque
+306	18	abbrev	cõgrueret = congrueret
+306	19	abbrev	retractãtibus = retractantibus
+306	23	typeface	Clangit adhuc vetus, atq; animũ
+306	23	abbrev	atq; = atque
+306	23	abbrev	animũ = animum
+306	24	typeface	sonus ille recentem
+307	2	typeface	Mugìtûs ferit Aeoliî, quô Dîa
+307	2	wording	Mugìtûs with a grave on the i in both copies
+307	3	typeface	Sionis
+307	4	typeface	Intremuêre juga, & pavidi tri-
+307	5	typeface	clinia cœtûs.
+307	6	typeface	Non equidẽ ad Catadupa fui;
+307	6	abbrev	equidẽ = equidem
+307	7	typeface	neque, gurgite Nilus
+307	8	typeface	Vndisonante ferox, in me coë-
+307	9	typeface	untia junxit
+307	10	typeface	Murmura: captivas sonitus ta-
+307	11	typeface	men occupat aures,
+307	12	typeface	Horrorum memores, & ab au-
+307	13	typeface	ribus influit ora.
+307	14	typeface	Ante oculos volitant flammæ
+307	15	typeface	quoque, lucidáq; igne
+307	15	abbrev	lucidáq; = lucidáque
+307	16	typeface	Occursant capita, & bifidæ mi-
+307	17	typeface	racula linguæ:
+307	18	typeface	Enthéaq; ipsa Virûm me vis ra-
+307	18	abbrev	Enthéaq; = Enthéaque
+307	19	typeface	pit. Ecce, frequenti
+307	20	typeface	Mistus concilio, ac Duodenî par-
+307	21	typeface	va Senatûs
+307	22	typeface	Pars videor! nec jam esse meus.
+307	23	typeface	Quis flammea fulgor
+307	24	typeface	Ora ferit? quæ fax oculos nova?
+307	25	typeface	purpura vultum?
+308	2	typeface	Corpora quænam agiles levitas
+308	3	typeface	matura sub auras
+308	4	typeface	Erigit, ac cœli propioribus ad-
+308	5	typeface	movet aulîs?
+308	6	typeface	I, procùl hinc, Natura! pro-
+308	7	typeface	cùl dementia Phœbi
+308	8	typeface	Delphica, & effusô bacchatæ
+308	9	typeface	Mænades ore!
+308	10	typeface	Nil hîc vel thyrsus, vel habet
+308	11	typeface	cortina. Tumescunt
+308	12	typeface	Hæc, meliore Deô, præcordia.
+308	13	typeface	Cernitis, ecce,
+308	14	typeface	Ingentes animos! inflatáq; Nu-
+308	14	abbrev	inflatáq; = inflatáque
+308	15	typeface	mine corda,
+308	16	typeface	Plusquã plebejô! Tonitru, quod
+308	16	abbrev	Plusquã = Plusquam
+308	17	typeface	ab Aethere lapsum est,
+308	18	typeface	Nunc clausum intus habent; ac
+308	19	typeface	mox in Verba refundẽt,
+308	19	abbrev	refundẽt = refundent
+308	20	typeface	Fulmineas ductura faces, domi-
+308	21	typeface	turáq; Cedros.
+308	21	abbrev	turáq; = turáque
+308	22	typeface	Sic olim abstrahitur, diversa
+308	23	typeface	in nubila, cœlum,
+308	24	typeface	Cùm mistæ impellunt nebulæ:
+308	24	unclear	the final letter of mistæ and of nebulæ is blotted in both copies (æ or a); æ by its shape and the sense
+308	25	typeface	tum Eous in Austrum
+309	2	typeface	Assurgit fragor; Hesperiũ qua-
+309	2	abbrev	Hesperiũ = Hesperium
+309	3	typeface	tit Arcticus Axem:
+309	4	typeface	Consensu latè boat æther. Al-
+309	5	typeface	tius unum
+309	6	typeface	Murmur in his furit, atque irâ
+309	7	typeface	supereminet. Vnum est,
+309	8	typeface	Quod strepitu Solem suspendit,
+309	9	typeface	& ardua torquet
+309	10	typeface	Sidera, mortalésq; arctat for-
+309	10	abbrev	mortalésq; = mortalésque
+309	11	typeface	midine Mentes.
+310	9	abbrev	terribilésq; = terribilésque
+310	12	abbrev	rabiẽ = rabiem
+310	15	abbrev	Theangel9 = Theangelus
+310	20	abbrev	quidẽ = quidem
+310	21	abbrev	nostrũ = nostrum
+310	22	abbrev	Nõ = Non
+311	2	abbrev	stylũ = stylum
+311	3	abbrev	incertũ = incertum
+311	5	abbrev	terrorésq; = terrorésque
+311	8	abbrev	saltẽ = saltem
+311	11	abbrev	chartã = chartam
+311	12	abbrev	iterũ = iterum
+311	14	abbrev	manũ = manum
+311	14	abbrev	ꝑductîs = perductîs
+311	16	abbrev	b9 = bus
+311	24	abbrev	verborũ = verborum
+312	2	abbrev	novũ = novum
+312	11	abbrev	quantũ = quantum
+312	12	abbrev	támq; = támque
+312	19	abbrev	ꝓrsus = prorsus
+313	2	abbrev	tuã = tuam
+313	4	abbrev	nõ = non
+313	19	abbrev	Marianéũ = Marianéum
+313	21	abbrev	conclamationib9 = conclamationibus
+313	22	abbrev	plateæq́; = plateæq́ue
+313	23	abbrev	cũ = cum
+314	7	abbrev	sibíq; = sibíque
+314	15	abbrev	ꝑsimilis = persimilis
+314	15	abbrev	ingẽs = ingens
+315	10	abbrev	colorésq; = colorésque
+315	13	abbrev	circumquaq; = circumquaque
+315	17	abbrev	tã = tam
+315	18	abbrev	capitibúsq; = capitibúsque
+315	21	abbrev	cert9 = certus
+315	21	abbrev	etiã = etiam
+316	11	abbrev	insecut9 = insecutus
+316	12	abbrev	Theangel9 = Theangelus
+316	13	abbrev	certũ = certum
+316	15	abbrev	ꝗd = quid
+316	15	abbrev	invitúmq; = invitúmque
+316	18	abbrev	etiamnũ = etiamnum
+316	20	abbrev	ræq; = ræque
+316	21	abbrev	quã = quan
+316	25	abbrev	ꝗ = qui
+317	3	abbrev	trabiúmq; = trabiúmque
+317	7	abbrev	Theangel9 = Theangelus
+317	15	abbrev	fulmẽ = fulmen
+317	17	abbrev	ruinã = ruinam
+317	21	abbrev	obviãtes = obviantes
+317	25	abbrev	Iámq; = Iámque
+318	3	abbrev	hypogæ9 = hypogæus
+318	5	abbrev	tandémq; = tandémque
+318	6	abbrev	tandẽ = tandem
+318	7	abbrev	ali9 = alius
+318	7	abbrev	jã = jam
+318	8	abbrev	sonit9 = sonitus
+318	9	abbrev	tẽplis = templis
+318	13	abbrev	erũpimus = erumpimus
+318	15	abbrev	deniq; = denique
+318	25	abbrev	utroq; = utroque
+319	11	abbrev	Iámq; = Iámque
+319	15	abbrev	deprehendim9 = deprehendimus
+319	15	unclear	sexûs: the accent has a long left leg and only a stub of the right in both copies, taken as a broken circumflex
+319	18	abbrev	exanimẽ = exanimem
+319	20	abbrev	interrogabãt = interrogabant
+319	25	abbrev	nã = nam
+319	25	abbrev	januã = januam
+320	8	abbrev	stratúmq; = stratúmque
+320	8	abbrev	solatiũ = solatium
+320	17	abbrev	grandésq; = grandésque
+320	23	abbrev	tormẽti = tormenti
+320	24	abbrev	stigiũ = stigium
+320	24	abbrev	Foramẽ = Foramen
+320	25	abbrev	etiã = etiam
+321	7	copies	the base copy has a small dot above the comma (fluens;), archive.org's copy a plain comma; taken as a fleck
+321	8	abbrev	cũ = cum
+321	11	abbrev	nõdum = nondum
+321	21	abbrev	inquã = inquam
+322	4	abbrev	tũ = tum
+322	7	abbrev	juncturísq; = juncturísque
+322	10	abbrev	ingẽs = ingens
+322	15	abbrev	ingẽs = ingens
+323	7	abbrev	cõpertius = compertius
+324	24	wording	Virgi-/nês, a circumflex on the nominative plural, clear in both copies
+325	10	abbrev	capitéq; = capitéque
+325	15	abbrev	cõsum = consum
+325	17	abbrev	ræq́; = ræq́ue
+325	21	abbrev	illabẽtis = illabentis
+326	2	abbrev	incert9 = incertus
+326	6	abbrev	Iã = Iam
+326	7	abbrev	alterũ = alterum
+326	13	abbrev	etiã = etiam
+326	16	abbrev	nõ = non
+327	14	copies	the upper dot of the semicolon is clear in archive.org's copy, only a faint trace in the base copy
+327	17	abbrev	rectéq; = rectéque
+327	18	abbrev	procœtidẽ = procœtidem
+327	22	abbrev	tibíq; = tibíque
+328	10	abbrev	atq; = atque
+328	21	abbrev	nullíq; = nullíque
+328	23	abbrev	Etiã = Etiam
+329	8	abbrev	debitæq́; = debitæq́ue
+329	12	abbrev	tãtâ = tantâ
+329	18	abbrev	ꝓ- = pro-
+329	20	abbrev	corbib9 = corbibus
+329	21	abbrev	atq; = atque
+330	3	abbrev	deniq; = denique
+330	5	abbrev	sibúsq; = sibúsque
+330	8	abbrev	torúmq; = torúmque
+330	17	abbrev	crederem9 = crederemus
+330	19	abbrev	cõ = com
+330	22	abbrev	ptímq; = ptímque
+330	25	abbrev	quã = quan
+331	9	abbrev	lucẽ = lucem
+332	7	abbrev	cõtendimus = contendimus
+332	14	abbrev	usq; = usque
+332	14	abbrev	deprehensã = deprehensam
+332	18	abbrev	vestiũ = vestium
+332	19	abbrev	ꝑ = per
+332	22	abbrev	nõ = non
+334	21	abbrev	Vterq; = Vterque
+335	4	abbrev	novósq; = novósque
+335	9	abbrev	Trebati9 = Trebatius
+335	9	abbrev	ubinã = ubinam
+335	17	abbrev	cõpen = compen
+335	18	abbrev	quæcunq; = quæcunque
+335	22	abbrev	verũ = verum
+335	23	abbrev	portam9 = portamus
+336	5	abbrev	p̃- = præ-
+336	18	abbrev	Iámq; = Iámque
+336	22	abbrev	unquã = unquam
+336	24	abbrev	mõstra = monstra
+337	10	abbrev	atq; = atque
+337	11	abbrev	cunq; = cunque
+337	11	abbrev	adjacẽt = adjacent
+337	16	abbrev	eminúsq; = eminúsque
+337	19	abbrev	cõsortium = consortium
+337	23	abbrev	im̃utatos = immutatos
+338	2	typeface	-Vbi disjectas moles, avulsá-
+338	3	typeface	que saxîs
+338	4	typeface	Saxa vides, mistóque undantem
+338	5	typeface	pulvere fumum;
+338	6	typeface	Tempestas muros, flammísque
+338	7	typeface	emota trisulcîs
+338	8	typeface	Fundamenta quatit, TiberIque,
+338	8	wording	TiberIque with a capital I inside the word and no accent, clear in both copies (for Tiberíque)
+338	9	typeface	à sedibus, Vrbem
+338	10	typeface	Eruit -
+339	12	abbrev	hilomin9 = hilominus
+339	21	abbrev	humentib9 = humentibus
+339	24	abbrev	vixdũ = vixdum
+340	4	abbrev	consederã = consederam
+340	6	copies	the base copy has a faint left leg beside the grave (cûm), archive.org's copy only specks there; taken as a grave
+340	7	abbrev	nubiũ = nubium
+340	8	abbrev	Vitruviũ = Vitruvium
+340	8	abbrev	hũc = hunc
+341	18	abbrev	incẽ = incen
+341	21	abbrev	van9 = vanus
+341	21	abbrev	dũ = dum
+341	22	abbrev	cupparũ = cupparum
+341	23	abbrev	grandẽ = grandem
+341	25	abbrev	hostilitatẽ = hostilitatem
+342	2	unclear	the stop after præparaverant has a hollow ring for its upper dot and a fleck above it in both copies; taken as a colon, hardly a question mark
+342	3	abbrev	Quódq; = Quódque
+342	3	abbrev	neq; = neque
+342	4	abbrev	ꝓfundis = profundis
+342	5	abbrev	támq; = támque
+342	6	abbrev	etiã = etiam
+342	7	abbrev	quantũvis = quantumvis
+342	9	abbrev	ꝗ = qui
+342	9	abbrev	alitẽ = alitem
+342	10	abbrev	Tonantẽ = Tonantem
+342	12	abbrev	hãc = hanc
+342	14	abbrev	dísq; = dísque
+342	14	abbrev	dũ = dum
+342	18	abbrev	viã = viam
+342	19	abbrev	repẽtinô = repentinô
+342	24	wording	Napthophylácium without the first h, clear in both copies (Naphthophylácion p. 309)
+342	25	abbrev	longéq; = longéque
+342	25	unclear	ruit is blotted in both copies, and the stop after it could be a colon or a semicolon
+343	4	abbrev	discurrẽ = discurren
+343	7	abbrev	profundiorib9 = profundioribus
+343	9	abbrev	riosóq; = riosóque
+343	13	abbrev	spicientib9 = spicientibus
+343	13	abbrev	cõ = con
+343	14	abbrev	succlamantib9 = succlamantibus
+343	21	abbrev	nõ = non
+343	21	abbrev	pẽdens = pendens
+343	22	abbrev	Pyrobol9 = Pyrobolus
+343	22	abbrev	im̃anis = immanis
+343	23	abbrev	solit9 = solitus
+343	24	abbrev	cũ = cum
+344	2	abbrev	im̃aniore = immaniore
+344	3	abbrev	circumquaq; = circumquaque
+344	7	abbrev	flam̃an- = flamman-
+344	8	abbrev	tib9 = tibus
+344	11	abbrev	cæmẽta = cæmenta
+344	13	abbrev	atq; = atque
+344	17	abbrev	calamitosũ = calamitosum
+344	21	abbrev	quidẽ = quidem
+345	3	abbrev	paucorũ = paucorum
+345	4	abbrev	Quódq; = Quódque
+345	9	abbrev	tantúmq; = tantúmque
+345	10	abbrev	vestigiáq; = vestigiáque
+345	25	abbrev	etiã = etiam
+345	25	abbrev	Vestaliũ = Vestalium
+347	14	abbrev	cussionẽ = cussionem
+347	15	abbrev	pleraq; = pleraque
+347	18	abbrev	súsq; = súsque
+347	20	abbrev	cellísq; = cellísque
+347	23	abbrev	Numinísq; = Numinísque
+347	23	abbrev	nõ = non
+348	7	abbrev	cũ = cum
+348	7	wording	niá with what looks an acute in both copies, for tæniâ; perhaps a circumflex whose left leg is lost
+348	10	abbrev	p̃sen- = præsen-
+348	13	abbrev	cũ = cum
+348	14	abbrev	ꝓ- = pro-
+349	3	abbrev	sorderẽt = sorderent
+349	13	abbrev	retrorsúmq; = retrorsúmque
+349	14	abbrev	orsúmq; = orsúmque
+349	23	wording	a semicolon after the full -que in both copies
+349	24	abbrev	usq; = usque
+349	25	abbrev	atq; = atque
+350	4	abbrev	quacunq; = quacunque
+350	6	abbrev	nísq; = nísque
+350	7	abbrev	atq; = atque
+350	13	abbrev	propulsorũ = propulsorum
+350	24	abbrev	Saxũ = Saxum
+350	25	unclear	a small mark low between vestrô and non, in both copies, below where a comma sits; taken as a risen space, not a comma
+351	5	abbrev	ultráq; = ultráque
+351	20	abbrev	quoq; = quoque
+352	14	abbrev	pomeridianã = pomeridianam
+352	16	abbrev	puerũ = puerum
+352	17	abbrev	atq; = atque
+353	3	abbrev	gmẽ = gmen
+353	5	abbrev	curvitatẽ = curvitatem
+353	12	abbrev	miserã = miseram
+353	13	abbrev	Translatóq; = Translatóque
+354	2	abbrev	fragmẽta = fragmenta
+354	3	abbrev	postquã = postquam
+354	8	abbrev	Sophroniũ = Sophronium
+354	8	abbrev	Essæarchũ = Essæarchum
+355	6	abbrev	cõciperent = conciperent
+355	7	abbrev	rósq; = rósque
+355	10	abbrev	ꝗsq; = quisque
+355	11	abbrev	ambustũ = ambustum
+355	14	abbrev	etiã = etiam
+355	16	abbrev	defluẽtes = defluentes
+355	16	abbrev	magísq; = magísque
+355	21	typeface	-Diræ facies, inimicáq;
+355	21	abbrev	inimicáq; = inimicáque
+355	22	typeface	Trojæ
+355	23	typeface	Numina magna Deûm-
+356	2	typeface	Tunc demum, omne mihi visum
+356	3	typeface	consídere in Ignes
+356	4	typeface	Ilium; &, ex imo, Tiberina Co-
+356	4	unclear	the T of Tiberina is a worn letter that looks like a small I, in both copies
+356	5	typeface	lonia verti.
+356	8	abbrev	posteróq; = posteróque
+356	10	abbrev	Historiã = Historiam
+356	14	abbrev	ꝓvidâ = providâ
+356	14	abbrev	dẽs = dens
+356	17	abbrev	númq; = númque
+356	17	abbrev	usq; = usque
+356	18	abbrev	atq; = atque
+356	20	abbrev	ꝗs = quis
+357	9	abbrev	insidẽtis = insidentis
+357	11	abbrev	notatur9 = notaturus
+357	12	typeface	Clara Tiberiados semper
+357	13	typeface	fuit Arcis, & ampla
+357	14	typeface	In Cœlum pietas! Vix est, quæ
+357	15	typeface	plura sub axem
+357	16	typeface	Subrigeret seu templa Deo, seu
+357	17	typeface	Limina Divis.
+357	18	typeface	Ter cẽtena docent Superûm hoc
+357	18	abbrev	cẽtena = centena
+357	19	typeface	penetralia. Lævùm
+357	20	typeface	Vidit, & invidit, veteri Rex In-
+357	21	typeface	ferus Vrbi;
+357	22	typeface	Non jam, quô cœptum est, proce-
+357	23	typeface	dere tramite cives
+358	2	typeface	Passus, &, emeritâ nubes tran-
+358	3	typeface	scendere famâ.
+358	4	typeface	Quid memorẽ? quod Saxa sa-
+358	4	abbrev	memorẽ = memorem
+358	5	typeface	tìs, tumulíq; loquũtur;
+358	5	abbrev	tumulíq; = tumulíque
+358	5	abbrev	loquũtur = loquuntur
+358	6	typeface	Tunc, cùm Bunadij flueret sinè
+358	7	typeface	fornice cursus,
+358	8	typeface	(Flumen adhuc nudum, puræq́;,
+358	8	abbrev	puræq́; = puræq́ue
+358	9	typeface	& simplicis undæ)
+358	10	typeface	Non hôc Sacrorum ritu, non cul-
+358	11	typeface	tibus istîs,
+358	12	typeface	Non grege divisô, Pastores ar-
+358	13	typeface	va petîsse?
+358	14	typeface	Grex Vnus, Mens Vna fuit.
+358	15	typeface	Nunc, duplice Christô,
+358	16	typeface	Tenditur in varium. Quamvis,
+358	17	typeface	quid vulnera tangi
+358	18	typeface	Aegra juvat? cassóque ulcus
+358	19	typeface	monitore fricari?
+358	20	typeface	Hîc utinam, hîc saltem finem
+358	21	typeface	statuisset, Avernus!
+358	22	typeface	Semina nequitiæ, passim atrîs
+358	23	typeface	obruta glebis,
+358	24	typeface	Extulit in frugem, ac, maturũ
+358	24	abbrev	maturũ = maturum
+358	25	typeface	falcibus Annum,
+359	2	typeface	Lappásque spinásq; legens, vi-
+359	2	abbrev	spinásq; = spinásque
+359	3	typeface	ciámque strepentem.
+359	4	typeface	Far contrà, & similam, &
+359	5	typeface	melioris tritica culmî,
+359	5	wording	culmî, a circumflex on a genitive singular, clear in both copies
+359	6	typeface	Invasit populante Eurô, flam-
+359	7	typeface	máque triformî:
+359	8	typeface	Radices etiã conatus, &, urere
+359	8	abbrev	etiã = etiam
+359	9	typeface	fibras,
+359	10	typeface	Spes agri extremas. Odium Res
+359	11	typeface	ipsa loquatur!
+359	12	typeface	Vixdum etiam est mediô Sol
+359	13	typeface	aureus orbe peractus;
+359	14	typeface	Cùm, trepido ruptum cœlô, re-
+359	15	typeface	nuentibus altô
+359	16	typeface	Fulgure sideribus, calidúmque
+359	17	typeface	boantibus aurîs,
+359	18	typeface	Horrificos inter FVLMEN fu-
+359	19	typeface	riale tumultus
+359	20	typeface	Ivit: &, Australî quâ Mœnia
+359	21	typeface	fronte minantur,
+359	22	typeface	Calle datô, penitùs turrita sub
+359	23	typeface	antra cucurrit.
+359	24	typeface	Continuò, en, fremitus! qualẽ
+359	24	abbrev	qualẽ = qualem
+359	25	typeface	dat Teda, vel, usta
+360	2	typeface	Ventre cavô [Querc9=Quercus]; quam, flã-
+360	2	abbrev	Querc9 = Quercus
+360	2	abbrev	flã = flam
+360	3	typeface	mâ & funere victam,
+360	4	typeface	Pastores, agilî de montibus im-
+360	5	typeface	pete trudunt,
+360	6	typeface	Vicinóque lacu mergunt. To-
+360	7	typeface	nat intus, & undat
+360	8	typeface	Seditione Palus. fumat procùl
+360	9	typeface	ira paludis.
+360	10	typeface	Longè aliquid majus crepuit
+360	11	typeface	Globus Ignifer: Intrà
+360	12	typeface	Dum nitri coctura sagax, &
+360	13	typeface	missile Sulphur,
+360	14	typeface	Ac piceata lues, celerî flamma-
+360	15	typeface	ta fragore,
+360	16	typeface	Ignibus indomitîs iter eluctan-
+360	17	typeface	tur: & altam,
+360	18	typeface	Stirpitus evulsam (prô, Vis nus-
+360	19	typeface	quam ulla trisulcæ
+360	20	typeface	Par Furiæ!) impellunt, irata in
+360	21	typeface	nubila, Turrim.
+360	22	typeface	Illicet insequitur (quis non
+360	23	typeface	miserabile credat,
+360	24	typeface	Vel meminisse?) soli murmur,
+360	25	typeface	laterúmq; volantûm
+360	25	abbrev	laterúmq; = laterúmque
+361	2	typeface	Innumerata seges; sternuntur
+361	3	typeface	inania saxîs
+361	4	typeface	Atria; procumbunt postes; con-
+361	5	typeface	vulsa fatiscunt
+361	6	typeface	Pergama templorum. Ruit o-
+361	7	typeface	mnis, & omnis, ab omni
+361	8	typeface	Tegula conglomerata Notô: Ne-
+361	9	typeface	que culminis usquam
+361	10	typeface	Inviolata sedẽt, stabilî suggrun-
+361	10	abbrev	sedẽt = sedent
+361	11	typeface	dia fulcrô.
+361	12	typeface	Ipsa avidîs distracta volant gra-
+361	13	typeface	naria Caurîs.
+361	14	typeface	Non ità grando ruit, pugnan-
+361	15	typeface	tibus acta procellîs;
+361	16	typeface	Non ità Nix, densîs brumosô à
+361	17	typeface	turbine floccîs:
+361	18	typeface	Quàm spissus Silicum tunc nim-
+361	19	typeface	bus. Et, impete trusa
+361	20	typeface	Fulmineô, Vada Bunadij, scopuli
+361	21	typeface	horrida moles
+361	22	typeface	Contigit; ac, refugîs liquida in
+361	23	typeface	penetralia Nymphîs,
+361	24	typeface	Externavit Aquas: puppésq; &
+361	24	abbrev	puppésq; = puppésque
+361	25	typeface	robora mersit.
+362	2	typeface	Ipsæ etiam intremuêre Auræ,
+362	3	typeface	tot casibus ictæ.
+362	4	typeface	Nos, quibus ille dies supre-
+362	5	typeface	mùm effúlgere visus,
+362	6	typeface	Progredimur (siue illud erat,
+362	7	typeface	reptare per umbras)
+362	8	typeface	Progredimur; fractæq́; malîs, mi-
+362	8	abbrev	fractæq́; = fractæq́ue
+362	9	typeface	serescimus Vrbis.
+362	10	typeface	Occurrunt vivæ Mortes, &
+362	11	typeface	mortua Vita
+362	12	typeface	Pallentûm longîs plateîs. Color
+362	12	unclear	a thin upright mark between Pallentûm and longîs, in both copies, above and below the line; taken as a risen space, not a comma
+362	13	typeface	omnibus Vnus,
+362	14	typeface	Vox est Vna;
+362	15	typeface	excedimus Vrbe!
+362	16	typeface	Fit fuga, fit timidîs propera e-
+362	17	typeface	migratio tectîs:
+362	18	typeface	Vulgus & innumerum, mediîs
+362	19	typeface	in cladibus, audet
+362	20	typeface	Credere, se cladem & Mundi
+362	21	typeface	vitare ruinas.
+362	22	typeface	Vnica frondosô (nec e-
+362	23	typeface	nim meminisse pigebit)
+362	24	typeface	Incubat Infelix, sed cauta, Ci-
+362	25	typeface	conia, nidô.
+363	2	typeface	Sarmẽtis caput immergens, &,
+363	2	abbrev	Sarmẽtis = Sarmentis
+363	3	typeface	ab ictibus, almum
+363	4	typeface	Subducens collũ. Hanc circùm
+363	4	abbrev	collũ = collum
+363	5	typeface	volat improbus imber,
+363	6	typeface	Et lapidũ insultus. quem pen-
+363	6	abbrev	lapidũ = lapidum
+363	7	typeface	nîs excutit ales;
+363	8	typeface	Aut, quà frustra obstat, péni-
+363	9	typeface	tîs latet abdita gerrîs:
+363	10	typeface	Mutatura locum, si lux modò
+363	11	typeface	Postera detur.
+363	20	abbrev	notaverã = notaveram
+363	23	wording	utiqne, with n for u, in both copies (for utique)
+364	7	abbrev	deprehenderã = deprehenderam
+364	15	abbrev	brarúmq; = brarúmque
+364	16	abbrev	atq; = atque
+364	18	abbrev	p̃stiti = præstiti
+364	20	abbrev	atq; = atque
+365	3	wording	Superúm with an acute in both copies, for Superûm
+365	8	abbrev	postmodũ = postmodum
+365	16	abbrev	cõuersô = conuersô
+366	2	abbrev	pendénsq; = pendénsque
+366	10	abbrev	Anastasiũ = Anastasium
+366	11	abbrev	cõ = con
+366	21	abbrev	cõflagrare = conflagrare
+366	24	abbrev	Turcarũ = Turcarum
+366	25	abbrev	ꝓgenitum = progenitum
+367	2	abbrev	Circũ = Circum
+367	4	abbrev	flam̃a = flamma
+367	4	abbrev	plusꝗ̃ = plusquam
+367	5	abbrev	domiciliorũ = domiciliorum
+367	8	abbrev	verborũ = verborum
+367	15	abbrev	Mortuũ = Mortuum
+367	18	abbrev	siccãtur = siccantur
+367	18	abbrev	Iámq; = Iámque
+367	25	abbrev	Gomorrháq; = Gomorrháque
+368	8	abbrev	lõ = lon
+368	12	abbrev	stũ = stum
+368	12	abbrev	quoq; = quoque
+368	13	abbrev	ꝑ = per
+368	20	abbrev	ꝓdigiosum = prodigiosum
+368	21	abbrev	adlingebãt = adlingebant
+368	24	abbrev	tandẽ = tandem
+369	9	abbrev	respect9 = respectus
+369	13	abbrev	diluculũ = diluculum
+369	16	abbrev	com̃emini = commemini
+369	18	abbrev	fumũ = fumum
+369	20	typeface	naphthâ, & piceô
+369	21	typeface	fluebat imbre,
+369	22	typeface	Flammatô liquidũ furore Cœlũ:
+369	22	abbrev	liquidũ = liquidum
+369	22	abbrev	Cœlũ = Cœlum
+369	23	typeface	Iam, siccô priùs alligata centro,
+369	24	typeface	Tellus Empyriîs natabat undîs:
+370	2	typeface	Iam Sol, astráq;, nubilíq; tractus;
+370	2	abbrev	astráq; = astráque
+370	2	abbrev	nubilíq; = nubilíque
+370	3	typeface	Et, quidquid vagus occupavit
+370	4	typeface	Eurus,
+370	5	typeface	Et, quidquid Nabathæa fovit
+370	6	typeface	Aura,
+370	7	typeface	Vnum Sulphur erant, & Ignis
+370	8	typeface	unus.
+370	9	typeface	Ah! vernô [nitid9=nitidus] virore nuper
+370	9	abbrev	nitid9 = nitidus
+370	10	typeface	Campus, nec Cereris malignioris,
+370	11	typeface	Nec glebæ sibi conscius novercæ,
+370	12	typeface	Ah, nunc degenerî fatiscit alvô!
+370	13	typeface	Pro lætis Sodomæ libidinãtis
+370	13	abbrev	libidinãtis = libidinantis
+370	14	typeface	Bacchanalibus, Orgiísq;, vastô
+370	14	abbrev	Orgiísq; = Orgiísque
+370	15	typeface	Vulcanalia perstrepunt fragore.
+370	16	typeface	Pro tot vitiferísq; floridísque,
+370	16	abbrev	vitiferísq; = vitiferísque
+370	17	typeface	Per declivia, Vallibus, vel Hortîs
+370	18	typeface	(Hortîs, Hesperiô Dracone di-
+370	19	typeface	gnîs)
+370	20	typeface	Exustã Liparẽ, nigrámq; Thulẽ,
+370	20	abbrev	Exustã = Exustam
+370	20	abbrev	Liparẽ = Liparem
+370	20	abbrev	nigrámq; = nigrámque
+370	20	abbrev	Thulẽ = Thulem
+370	21	typeface	Dãt Flammæ, fluviîs rapaciores.
+370	21	abbrev	Dãt = Dant
+370	22	typeface	Inter tot Superi furoris
+370	23	typeface	æstus,
+370	24	typeface	Inter tot Cypridos flagrãtis ignes,
+370	24	abbrev	flagrãtis = flagrantis
+370	25	typeface	Non illuc oculos, & ora, vertat,
+371	2	typeface	Invitum unde pedem, fugámque
+371	3	typeface	traxit,
+371	4	typeface	Vxor nõ bona, tam boni mariti?
+371	4	abbrev	nõ = non
+371	5	typeface	Esto! cœlite divocata jussu,
+371	6	typeface	Esto! Numine demonẽte: nũ nõ
+371	6	abbrev	demonẽte = demonente
+371	6	abbrev	nũ = num
+371	6	abbrev	nõ = non
+371	7	typeface	Assueti videat Penatis urbem?
+371	8	typeface	Non respectet, adulterãte nictu?
+371	8	abbrev	adulterãte = adulterante
+371	9	typeface	Non vel nutibus ultimîs relibet,
+371	10	typeface	Quintô mœnia dissipanda bustô?
+371	11	typeface	Non cœli videat pluẽtis Aetnas?
+371	11	abbrev	pluẽtis = pluentis
+371	12	typeface	Non, sparsas creperô Faces tu-
+371	13	typeface	multu?
+371	14	typeface	Nõ, ruptas calidô fragore Portas?
+371	14	abbrev	Nõ = Non
+371	15	typeface	Non, jactas ab humo sub astra,
+371	16	typeface	moles?
+371	17	typeface	Non, Turres (iterũ ætheri cadu-
+371	17	abbrev	iterũ = iterum
+371	18	typeface	cas?)
+371	18	other	cas?) is printed on the line above, at the right of moles?, after a turn-over bracket: (cas?)
+371	19	typeface	Nõ, tot Saxa, suîs revulsa tectis?
+371	19	abbrev	Nõ = Non
+371	20	typeface	Non, tortô juga turbinata bõbo?
+371	20	abbrev	bõbo = bombo
+371	21	typeface	Nõ, atros Pice bulliente fluctus?
+371	21	abbrev	Nõ = Non
+371	22	typeface	Non, Mersos simul, & simul Cre-
+371	23	typeface	matos,
+371	24	typeface	Pœnarum dubiô tenore, Cives?
+371	25	typeface	Non, postliminiò suos miserta,
+371	26	typeface	Vnà lacrymet? intremiscat unà?
+372	2	typeface	Nõ par funus eat, comesq; bustũ?
+372	2	abbrev	Nõ = Non
+372	2	abbrev	comesq; = comesque
+372	2	abbrev	bustũ = bustum
+372	3	typeface	Res est Fœmina, Vana,
+372	4	typeface	Curiosa!
+372	5	typeface	facilî reflexa collô:
+372	6	typeface	Vnóq; est Sodomã remẽsa totam,
+372	6	abbrev	Vnóq; = Vnóque
+372	6	abbrev	Sodomã = Sodomam
+372	6	abbrev	remẽsa = remensa
+372	7	typeface	Nec longô, aut saturô, Virago, ni-
+372	8	typeface	ctu.
+372	9	typeface	Sensit non leve palpebræ vagãtis
+372	9	abbrev	vagãtis = vagantis
+372	10	typeface	De se supplicium, domíq; natum;
+372	10	abbrev	domíq; = domíque
+372	11	typeface	Ne quis nesciat,
+372	11	typeface	esse culpã.
+372	11	abbrev	culpã = culpam
+372	12	typeface	Nam, dũ stans queritur,
+372	12	abbrev	dũ = dum
+372	13	typeface	dolétque Lothis;
+372	14	typeface	Quòd tãtũ Aetherio liceret Igni:
+372	14	abbrev	tãtũ = tantum
+372	15	typeface	Dum voces meditatur, atque
+372	16	typeface	Murmur,
+372	17	typeface	(Fortasse in Superos, & Vltionẽ!)
+372	17	abbrev	Vltionẽ = Vltionem
+372	18	typeface	Strictæ diriguit Saliva linguæ:
+372	19	typeface	Quæ, pro spumifera loquacitate,
+372	20	typeface	Lẽtæ glomus aquæ, marísq; salsi
+372	20	abbrev	Lẽtæ = Lentæ
+372	20	abbrev	marísq; = marísque
+372	21	typeface	Sputavit laticem siticulosum.
+372	22	typeface	Tunc vulsura Comas, levârat
+372	23	typeface	altam
+372	24	typeface	In sublime manum, dolẽte gestu:
+372	24	abbrev	dolẽte = dolente
+372	25	typeface	Hem! pro cæsarie, rigente canîs,
+373	2	typeface	Hirtî pro Nive verticis, fluentes
+373	2	wording	Hirtî in both copies, but the catchword on p. 340 reads Hirtâ (its last letter blotted)
+373	3	typeface	Abrasit
+373	3	typeface	hĩc & indè, micas.
+373	3	abbrev	hĩc = hinc
+373	4	typeface	Iam, quidquid Mulier fuit,
+373	5	typeface	Columna est;
+373	6	typeface	Iam
+373	6	typeface	de pelagi gelatus undîs.
+373	6	unclear	the stop after undîs is a blot in both copies; read as a full point
+373	7	typeface	Nequis vel Tumulum, vel, ad
+373	8	typeface	Cadaver,
+373	9	typeface	Cippum ponere posteris laboret;
+373	10	typeface	En! ipsum sibi (sic volente pœnâ)
+373	11	typeface	Cippúsq; & Tumulus, Cadaver
+373	11	abbrev	Cippúsq; = Cippúsque
+373	12	typeface	astat!
+374	15	abbrev	aliã = aliam
+374	23	abbrev	quisꝗs = quisquis
+375	5	abbrev	quã = quan
+375	9	other	the last three lines are centred and taper; below them an asterisk and a woodcut tailpiece, no FINIS

@@ -38,6 +38,21 @@ td { vertical-align: top; padding: .15em .9em .15em 0; }
 """
 
 
+LISTS = """p.entry { text-indent: -1.4em; padding-left: 1.4em; text-align: left; }
+.preface p { margin: 0 0 .7em; text-indent: 0; }
+p.caption { text-indent: 0; text-align: center; font-style: italic; }
+"""
+
+
+HEADINGS = """h2.section { font-size: 1em; font-style: italic; text-align: center; margin: 1.6em 0 .5em; }
+"""
+
+
+VERSE = """div.verse { margin: .7em 0 .7em 1.8em; }
+div.verse p { text-indent: -1.4em; padding-left: 1.4em; text-align: left; }
+"""
+
+
 def xhtml(title, body):
     return f"""<?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE html>
@@ -87,11 +102,17 @@ def division_xhtml(division, known):
     lines = "<br/>".join(escape(line.upper()) for line in edition.head_lines(division))
     rows = [f"<h1>{lines}</h1>"]
     for k, section in enumerate(division.sections):
+        mark = f'<span class="at" id="{section.id}">{edition.cite(section.id, division.plain)}</span>'
+        if section.head:
+            rows.append(f'<h2 class="section">{mark}{inline(section.head, division, known)}</h2>')
         for j, parts in enumerate(section.paragraphs):
-            opening = ' class="opening"' if k == j == 0 else ""
-            at = ""
-            if j == 0:
-                at = f'<span class="at" id="{section.id}">{edition.cite(section.id)}</span>'
+            if edition.is_verse(parts):
+                at = mark if j == 0 and not section.head else ""
+                rows.append(f'<div class="verse">{at}' + "".join(f"<p>{inline(line, division, known)}</p>" for line in parts[0][1])
+                            + "</div>")
+                continue
+            opening = ' class="opening"' if j == 0 and (k == 0 or section.head) or edition.runs_on(section.paragraphs, j) else ""
+            at = mark if j == 0 and not section.head else ""
             rows.append(f"<p{opening}>{at}{inline(parts, division, known)}</p>")
     notes = edition.notes(division)
     if notes:
@@ -115,6 +136,10 @@ def map_xhtml(found, known):
             places.append(f'<tr><td>{link}</td><td><i>{escape(row["name"])}</i></td>'
                           f'<td>{escape(row["note"])}</td></tr>')
     title = escape(edition.map_label(found))
+    if found.get("plate"):
+        return xhtml(edition.map_label(found), f"""<h1>{title.upper()}</h1>
+<div class="map"><img src="{found['map'].name}" alt="{title}"/></div>
+<p class="caption">{escape(found["caption"]).replace(" / ", "<br/>")}</p>""")
     insets = "\n".join(f'<div class="map"><img src="{path.name}" alt="Partēs tabulæ amplius dēpictæ"/></div>'
                        for path in found["insets"])
     routes = f'<h2>Itinera adumbrāta</h2>\n<ul class="voyages">\n{chr(10).join(voyages)}\n</ul>\n' if voyages else ""
@@ -140,6 +165,19 @@ def title_xhtml(work, divisions, version):
 </div>""")
 
 
+def preface_xhtml(found):
+    title, paragraphs = found
+    slanted = lambda text: "".join(f"<i>{escape(t)}</i>" if italic else escape(t) for t, italic in edition.italics(text))
+    return xhtml(title, f'<div class="preface">\n<h1>{escape(title.upper())}</h1>\n'
+                 + "\n".join(f"<p>{slanted(p)}</p>" for p in paragraphs) + "\n</div>")
+
+
+def key_xhtml(found):
+    title, rows = found
+    return xhtml(title, f"<h1>{escape(title.upper())}</h1>\n"
+                 + "\n".join(f'<p class="entry">{escape(name)} <i>{escape(key)}</i></p>' for name, key in rows))
+
+
 def colophon_xhtml(work, divisions, mapped=False):
     rows = []
     for text, url in edition.colophon(work, divisions, mapped):
@@ -153,17 +191,24 @@ def write(name, path, version, stamp):
     known = {s.id: f"{d.id}.xhtml#{s.id}" for d in divisions for s in d.sections}
     uid = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, f"{edition.REPOSITORY}#{name}"))
     body = {"title.xhtml": ("Titulus", title_xhtml(work, divisions, version))}
+    if work.preface:
+        body["preface.xhtml"] = (edition.preface(work)[0], preface_xhtml(edition.preface(work)))
     images, under = {}, {}          # under: each map's page → the division it stands before
+    drawn = any(not found["plate"] for d in divisions for found in edition.maps(name, d.id))
     for d in divisions:
         for found in edition.maps(name, d.id):
             under[f"{found['id']}-map.xhtml"] = f"{d.id}.xhtml"
             body[f"{found['id']}-map.xhtml"] = (edition.map_label(found, d), map_xhtml(found, known))
             images |= {path.name: path for path in (found["map"], *found["insets"])}
         body[f"{d.id}.xhtml"] = (d.name, division_xhtml(d, known))
-    body["colophon.xhtml"] = ("Dē hāc ēditiōne", colophon_xhtml(work, divisions, bool(images)))
+    if work.key:
+        body["clavis.xhtml"] = (work.key[1], key_xhtml(edition.name_key(work)))
+    body["colophon.xhtml"] = ("Dē hāc ēditiōne", colophon_xhtml(work, divisions, drawn))
+    titled = {f"{d.id}.xhtml": [f'<li><a href="{d.id}.xhtml#{s.id}">{s.number}. {escape("".join(p[1] for p in s.head if p[0] == "text"))}</a></li>'
+                                for s in d.sections if s.head] for d in divisions if d.id in work.index}
     tree = [(f, [m for m in under if under[m] == f]) for f in body if f not in under]    # the contents, in two levels
     entry = lambda f, inside="": f'<li><a href="{f}">{escape(body[f][0])}</a>{inside}</li>'
-    items = "\n".join(entry(f, f"\n<ol>{''.join(map(entry, maps))}</ol>\n" if maps else "") for f, maps in tree)
+    items = "\n".join(entry(f, f"\n<ol>{''.join([*map(entry, maps), *titled.get(f, [])])}</ol>\n" if maps or f in titled else "") for f, maps in tree)
     nav = xhtml("Index", f'<nav epub:type="toc" id="toc">\n<h1>Index</h1>\n<ol>\n{items}\n</ol>\n</nav>\n'
                          f'<nav epub:type="landmarks" hidden="hidden"><ol>'
                          f'<li><a epub:type="titlepage" href="title.xhtml">Titulus</a></li>'
@@ -213,7 +258,9 @@ def write(name, path, version, stamp):
 <rootfiles><rootfile full-path="EPUB/content.opf" media-type="application/oebps-package+xml"/></rootfiles>
 </container>
 """,
-        "EPUB/content.opf": opf, "EPUB/nav.xhtml": nav, "EPUB/toc.ncx": ncx, "EPUB/style.css": CSS,
+        "EPUB/content.opf": opf, "EPUB/nav.xhtml": nav, "EPUB/toc.ncx": ncx, "EPUB/style.css": CSS + (HEADINGS if any(s.head for d in divisions for s in d.sections) else "")
+        + (VERSE if any(edition.is_verse(p) for d in divisions for s in d.sections for p in s.paragraphs) else "")
+        + (LISTS if work.preface or work.key or work.index else ""),
         **{f"EPUB/{f}": page for f, (_, page) in body.items()},
     }
     path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,136 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Jōannēs Bisselius, Īcaria: the dedication to Joachim Enzmiller (printed text)</title></titleStmt>
+      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <sourceDesc><bibl>Ingolstadt: Gregor Haenlin, 1637. Scan: mdz bsb10608814.</bibl></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text><body>
+    <div type="division" n="Ded">
+      <head>PRAENOBILI, AC STRENVO<lb/>Domino, Domino<lb/>IOACHIMO<lb/>ENZMILLERO,<lb/>De, et, In Kirperg,<lb/>WINDHANG, PRAGTALL,<lb/>ET SAXENEGG,<lb/>S. Cæs. M. Consiliario, et,<lb/>Regiminis Inferioris Au-<lb/>striæ Provinciarum,<lb/>Assessori etc.<lb/>IOANNES BISSELIVS,<lb/>è Societate IESV,<lb/>S. D.</head>
+      <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00011/full/1000,/0/default.jpg"/><milestone unit="section" n="Ded.1" xml:id="Ded.1"/>
+      <p><lb/>Libellus iste, qui Vi<lb break="no" rend="hyphen"/>ennam ad sinum
+      <lb/>Tuum (Prænobilis
+      <lb/>Domine) tanquam
+      <lb/>in Portum, abnavigat; si Poë<lb break="no" rend="hyphen"/>ta foret: Tecum multa fortas<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00012/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>se loqueretur; quibus Tu secu<lb break="no" rend="hyphen"/>râ credulitate nunquam insi<lb break="no" rend="hyphen"/>steres. Nam, quid vulgò, Va<lb break="no" rend="hyphen"/>tem inter, et Figulum, inter<lb break="no" rend="hyphen"/>est? quorum ab utroque, QVID<lb break="no" rend="hyphen"/>VIS EX QVOVIS, utcunque libue<lb break="no" rend="hyphen"/>rit, fingitur et diffingitur?</p>
+      <milestone unit="section" n="Ded.2" xml:id="Ded.2"/>
+      <p><lb/>Nunc meus hic Labor, Car<lb break="no" rend="hyphen"/>minum abstinentior, plerum<lb break="no" rend="hyphen"/>que Prosâ simplice stylum de<lb break="no" rend="hyphen"/>ducit: ac, siquid exspatiatur
+      <lb/>nonnunquam Rhetorum Am<lb break="no" rend="hyphen"/>plificationibus; nihilominus
+      <lb/>vulgò tam adstrictâ Veritate
+      <lb/>se compescit, quàm Solutâ ser<lb break="no" rend="hyphen"/>monis libertate discurrit.</p>
+      <milestone unit="section" n="Ded.3" xml:id="Ded.3"/>
+      <p><lb/>Et, ut Fidei, sub religione
+      <lb/>suâ peccare veritæ, specimen
+      <lb/>capias, in ipsa statim opuscu<lb break="no" rend="hyphen"/>li fronte: Sepone, quæso, tan<lb break="no" rend="hyphen"/>tisper, IOACHIME, Palati<lb break="no" rend="hyphen"/>nas curas: et agnosce, quæ Ti<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00013/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>bi scribo. Videbis; etiam pro<lb break="no" rend="hyphen"/>cul Apolline, me DELPHICA
+      <lb/>tamen, ac Certa, fari: dum ac<lb break="no" rend="hyphen"/>cessûs ad Te mei caussas, ac
+      <lb/>Merita Tua, delibo.</p>
+      <milestone unit="section" n="Ded.4" xml:id="Ded.4"/>
+      <p><lb/>TV nostræ SOCIETATI, iam
+      <lb/>indè propemodum à puero, stu<lb break="no" rend="hyphen"/>duisti; non litterîs tantùm et
+      <lb/>disciplinarum haustu: sed af<lb break="no" rend="hyphen"/>fectûs cuiusdam interioris, pe<lb break="no" rend="hyphen"/>nitúsque combibiti, Succô; qui
+      <lb/>frequenter (namque memini)
+      <lb/>familiaribus etiam colloquiîs
+      <lb/>exundans, amicissimè se pro<lb break="no" rend="hyphen"/>funderet, ac sapore quodam
+      <lb/>efficacî etiam audientes im<lb break="no" rend="hyphen"/>bueret. TV eiusdem Instituti
+      <lb/>Collegiîs aliquot, fortunísque
+      <lb/>domesticis, solertî Themide,
+      <lb/>promovendis; Prudentis Iusti<lb break="no" rend="hyphen"/>tiæ Tuæ sic Rudimenta exer<lb break="no" rend="hyphen"/>cuisti, ut iam tunc Emerito<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00014/full/1000,/0/default.jpg"/>
+      <lb/>veteranóque Labeoni par esses.</p>
+      <milestone unit="section" n="Ded.5" xml:id="Ded.5"/>
+      <p><lb/>Tuæ tunc Doctrinæ dexte<lb break="no" rend="hyphen"/>ritas, etiam CAESAREAS aures;
+      <lb/>ac mox VIENNAE oculos im<lb break="no" rend="hyphen"/>plevit. Quare Maiestatis, quæ
+      <lb/>in Forô Terrarum summa est,
+      <lb/>Consiliîs admotus; et Austria<lb break="no" rend="hyphen"/>corum Regiminum diversis im<lb break="no" rend="hyphen"/>missus Curis, sic Eruditionem
+      <lb/>et occupationes Moribus im<lb break="no" rend="hyphen"/>miscuisti; ut Pietatis interim
+      <lb/>ac Cœli recordareris: et mor<lb break="no" rend="hyphen"/>tales, de IVRIS-PRVDENTIA ma<lb break="no" rend="hyphen"/>lè sentientes, credere cogeres;
+      <lb/>In Hominis IVRE-CONSVLTI Sa<lb break="no" rend="hyphen"/>crario, ASTRAEAM hodie non
+      <lb/>Fabulam esse, sed Veritatem.
+      <lb/>Ideo, neque nunc VIENNAE, nec
+      <lb/>olim LINZII, quamdiu illic
+      <lb/>eras, prætermittebas; Sacris, ac
+      <lb/>Religionibus, et inter has, So<lb break="no" rend="hyphen"/>cietati, bene impenséque velle.<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00015/full/1000,/0/default.jpg"/></p>
+      <milestone unit="section" n="Ded.6" xml:id="Ded.6"/>
+      <p><lb/>Quæ mihi, si vel sola dare<lb break="no" rend="hyphen"/>tur; colendi Tui caussa gran<lb break="no" rend="hyphen"/>dis offerretur, atque pondero<lb break="no" rend="hyphen"/>sa; ab homine Societatis, Vi<lb break="no" rend="hyphen"/>rum, Religionis huius eximi<lb break="no" rend="hyphen"/>um amatorem, impensiùs ho<lb break="no" rend="hyphen"/>norari.</p>
+      <milestone unit="section" n="Ded.7" xml:id="Ded.7"/>
+      <p><lb/>Privati verò tituli ad Te,
+      <lb/>(etiam è longinquo) observan<lb break="no" rend="hyphen"/>dum, longè plures; et in cu<lb break="no" rend="hyphen"/>mulum, nullô numerô casti<lb break="no" rend="hyphen"/>gandum, excursuri: nisi me<lb break="no" rend="hyphen"/>minissem; Epistolam debere me,
+      <lb/>non, Librum ante Libellum,
+      <lb/>scribere.</p>
+      <milestone unit="section" n="Ded.8" xml:id="Ded.8"/>
+      <p><lb/>Quoties equidem Tuorum
+      <lb/>décorum recordatione (quod
+      <lb/>sæpe fit) mulceor: semper For<lb break="no" rend="hyphen"/>tunæ Tuæ, magìs tamen In<lb break="no" rend="hyphen"/>doli, gratulor: quâ non Tibi
+      <lb/>soli prælusisti, sed Mihi quoque
+      <lb/>profuisti. Vetus, et ab un<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00016/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>guiculis adhuc cereis, repetita
+      <lb/>notitia: tum, Patriæ com<lb break="no" rend="hyphen"/>munis aura: convictus atque
+      <lb/>contubernij societas indivulsa:
+      <lb/>Studiorum propemodum frater<lb break="no" rend="hyphen"/>na (et hôc ipso dulcior) æqua<lb break="no" rend="hyphen"/>litas: Otiorum perinde, ac neg<lb break="no" rend="hyphen"/>otiorum, familiaris mixtura:
+      <lb/>maiórque, quàm inter Pyladem
+      <lb/>Orestémque, Arcanorum fides:
+      <lb/>Denique, Vitæ totius prorsus A<lb break="no" rend="hyphen"/>cademicum consortium; vix me
+      <lb/>quidquam Ornamentorum Tuo<lb break="no" rend="hyphen"/>rum ignorare sinunt. Iisdem
+      <lb/>diu in Hortis, easdem Spinas,
+      <lb/>eandem Rosam, tractavimus.
+      <lb/>Intervenerunt his, Tuæ Tuo<lb break="no" rend="hyphen"/>rúmque in Me, ac meos, benefi<lb break="no" rend="hyphen"/>cia, dignissima vel Olympicîs
+      <lb/>Arîs; nisi super illas, etiam
+      <lb/>in Pulvere, scriberetur. Quo<lb break="no" rend="hyphen"/>rum omnium tamen Merito<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00017/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>rum, semper apud me princeps
+      <lb/>punctum tulit, Tua Vita: quæ
+      <lb/>Adolescentiæ meæ lubricum (for<lb break="no" rend="hyphen"/>tassis alioquin in præceps itu<lb break="no" rend="hyphen"/>rum) saluberrimis Exemplîs,
+      <lb/>et Vivo virtutum retinaculô,
+      <lb/>validè coërcuit. donec, ità
+      <lb/>Numine placidùm disponente,
+      <lb/>Te Iustinianus, ac post hæc,
+      <lb/>Curia: Me S. IGNATIVS, (Te<lb break="no" rend="hyphen"/>ipso currentem stimulante) ad
+      <lb/>se pertraxit: in Superis olim,
+      <lb/>quod spero, recomponendos. Ac
+      <lb/>ne post ista quidem, epistola<lb break="no" rend="hyphen"/>rum innocens ac syncera, in<lb break="no" rend="hyphen"/>ter Nos, alternatio quievit:
+      <lb/>cùm Tu, tantorum à Tribuna<lb break="no" rend="hyphen"/>lium diphtheris, non grava<lb break="no" rend="hyphen"/>reris, ad Codicillorum Meorum
+      <lb/>vilitatem descendere: cùm ne<lb break="no" rend="hyphen"/>minem hinc ad vos euntium,
+      <lb/>temerè prætermitteres, cui non<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00018/full/1000,/0/default.jpg"/>
+      <lb/>rerum mearum desiderium,
+      <lb/>sollicitâ indagatione, testa<lb break="no" rend="hyphen"/>tum relinqueres.</p>
+      <milestone unit="section" n="Ded.9" xml:id="Ded.9"/>
+      <p><lb/>Vide proinde, IOACHIME;
+      <lb/>quot nodîs, Gordiô intricatio<lb break="no" rend="hyphen"/>ribus, obstrictus TIBI; quot
+      <lb/>Nominibus, Domi natîs, Pere<lb break="no" rend="hyphen"/>grinæ gentis ICARIAM meam,
+      <lb/>Tibi debeam? Genus scripti,
+      <lb/>fortassis nec Gratum omni<lb break="no" rend="hyphen"/>bus, ideóque Patronô fulcien<lb break="no" rend="hyphen"/>dum: nec omnibus Ingratum,
+      <lb/>propter humani genij Curiosi<lb break="no" rend="hyphen"/>tatem; quæ sæpe Nebulas ali<lb break="no" rend="hyphen"/>quas mavult, quàm, Meridiem:
+      <lb/>et, Errare non fastidit, dum<lb break="no" rend="hyphen"/>modo Divinandi campum, per
+      <lb/>Vocum ignotarum ambages,
+      <lb/>occupet. Non semel inter nos,
+      <lb/>per sollemnes Iulij mensis Va<lb break="no" rend="hyphen"/>cunas (nam probè recordor) i<lb break="no" rend="hyphen"/>stum CLAVIS indigum, ac pæ<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00019/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>ne Mysticum scribendi Ritum,
+      <lb/>agitabamus. Is ergò nunc de<lb break="no" rend="hyphen"/>mum, ex adytis suis, sed timidè,
+      <lb/>fortasséque non ad votum, proce<lb break="no" rend="hyphen"/>dit. Quantuluscunque tamen
+      <lb/>Labor; ad alium non debuit ab
+      <lb/>Auctore, quàm ad TEIPSVM,
+      <lb/>rectô Dedicationis tramite,
+      <lb/>proficisci: vt primos Styli fru<lb break="no" rend="hyphen"/>ctus ille præcerperet, qui pæne
+      <lb/>radicem illi vitámque, et (si<lb break="no" rend="hyphen"/>quis esset) Succum, dictâsset.</p>
+      <milestone unit="section" n="Ded.10" xml:id="Ded.10"/>
+      <p><lb/>Admittes proinde fronte non
+      <lb/>aversâ, Pudicam, neque sinè
+      <lb/>Verecundo Velo apparere au<lb break="no" rend="hyphen"/>dentem, ICARIAM. Nun<lb break="no" rend="hyphen"/>quam tu, nec ab istis quidem
+      <lb/>Musis, alienum supercilium
+      <lb/>portâsti. et, quid Alienum di<lb break="no" rend="hyphen"/>co? Etiam in Penetralia quon<lb break="no" rend="hyphen"/>dam intrâsti; nec Latiô tan<lb break="no" rend="hyphen"/>tùm, sed etiam Hellade con<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00020/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>spicuus, Maronis Hippocrénen,
+      <lb/>et Tullij fluenta, usque ad Coro<lb break="no" rend="hyphen"/>nam et Laurum, bibisti. Quis
+      <lb/>scit; an non etiamnum, à TRA<lb break="no" rend="hyphen"/>IANO tuo digredientem TE, Se<lb break="no" rend="hyphen"/>cundum et alterum PLINI<lb break="no" rend="hyphen"/>VM, possint subinde Pugillares
+      <lb/>et sylvæ nostræ, redivivâ volu<lb break="no" rend="hyphen"/>ptate vellicare? ut Sanctum
+      <lb/>censeas furtum, aliquid in<lb break="no" rend="hyphen"/>terdum Negotijs ereptum, Bonis
+      <lb/>litteris dare; quod mox fortio<lb break="no" rend="hyphen"/>re nervô Curiæ restituas. Certè
+      <lb/>quidem vel ideo Nomen tuum
+      <lb/>ICARIAE Vestibulo præfixi:
+      <lb/>ut scirent Intrantes; ista ge<lb break="no" rend="hyphen"/>storum breviaria DOCTIS po<lb break="no" rend="hyphen"/>tissimùm, et Occupari suetis
+      <lb/>Lectoribus, id est, TIBI, Tuíque
+      <lb/>similibus, esse scripta: quippe,
+      <lb/>qui nôssent, Intelligere plura,
+      <lb/>quàm, Legere. ILIBESSVM<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10608814_00021/full/1000,/0/default.jpg"/>
+      <lb/>igitur Tuum, si volvere vacabit,
+      <lb/>Cognosce: si non vacabit, saltem
+      <lb/>ne Obliviscere. Satìs Tibi Le<lb break="no" rend="hyphen"/>ctus ero; si, Animô vetere, com<lb break="no" rend="hyphen"/>mendatus ac dilectus. Va<lb break="no" rend="hyphen"/>le. Ingolstadij, Calend.
+      <lb/>Maijs. Anno M. DC.
+      <lb/>XXXVII.</p>
+    </div>
+  </body></text>
+</TEI>

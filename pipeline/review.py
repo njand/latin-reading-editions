@@ -148,7 +148,9 @@ def section_span(xml, sid, column):
         mark = re.search(rf'<div type="section" n="{re.escape(division)}\.{number}"', xml)
     if number == 0:
         head = xml.find("<head")
-        return None if head < 0 else (head, starts[0] if starts else end_of_division)
+        if head < 0 or starts and head > starts[0]:         # none, or only a section's own heading
+            return None
+        return (head, starts[0] if starts else end_of_division)
     if not mark:
         return None
     later = [s for s in starts if s > mark.start()]

@@ -50,6 +50,9 @@ def printed(word):
             info["accent"] = True
             apart += 2
             continue
+        if unicodedata.category(char) == "Mn":          # an accent on a consonant (q́ue)
+            info["accent"] = True
+            continue
         parts = unicodedata.normalize("NFD", char)
         marks = [c for c in parts[1:] if unicodedata.category(c) == "Mn"]
         if marks:
