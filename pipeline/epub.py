@@ -114,11 +114,11 @@ def map_xhtml(found, known):
             link = f'<a href="{known[row["key"]]}">{cited}</a>' if row["key"] in known else cited
             places.append(f'<tr><td>{link}</td><td><i>{escape(row["name"])}</i></td>'
                           f'<td>{escape(row["note"])}</td></tr>')
-    title = escape(f"Tabula: {found['title']}")
+    title = escape(edition.map_label(found))
     insets = "\n".join(f'<div class="map"><img src="{path.name}" alt="Partēs tabulæ amplius dēpictæ"/></div>'
                        for path in found["insets"])
     routes = f'<h2>Itinera adumbrāta</h2>\n<ul class="voyages">\n{chr(10).join(voyages)}\n</ul>\n' if voyages else ""
-    return xhtml(f"Tabula: {found['title']}", f"""<h1>{title.upper()}</h1>
+    return xhtml(edition.map_label(found), f"""<h1>{title.upper()}</h1>
 <div class="map"><img src="{found['map'].name}" alt="{title}"/></div>
 <h2>Partēs amplius dēpictæ</h2>
 {insets}
@@ -153,24 +153,29 @@ def write(name, path, version, stamp):
     known = {s.id: f"{d.id}.xhtml#{s.id}" for d in divisions for s in d.sections}
     uid = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, f"{edition.REPOSITORY}#{name}"))
     body = {"title.xhtml": ("Titulus", title_xhtml(work, divisions, version))}
-    images = {}
+    images, under = {}, {}          # under: each map's page → the division it stands before
     for d in divisions:
         for found in edition.maps(name, d.id):
-            body[f"{found['id']}-map.xhtml"] = (f"Tabula: {found['title']}", map_xhtml(found, known))
+            under[f"{found['id']}-map.xhtml"] = f"{d.id}.xhtml"
+            body[f"{found['id']}-map.xhtml"] = (edition.map_label(found, d), map_xhtml(found, known))
             images |= {path.name: path for path in (found["map"], *found["insets"])}
         body[f"{d.id}.xhtml"] = (d.name, division_xhtml(d, known))
     body["colophon.xhtml"] = ("Dē hāc ēditiōne", colophon_xhtml(work, divisions, bool(images)))
-    items = "\n".join(f'<li><a href="{f}">{escape(label)}</a></li>' for f, (label, _) in body.items())
+    tree = [(f, [m for m in under if under[m] == f]) for f in body if f not in under]    # the contents, in two levels
+    entry = lambda f, inside="": f'<li><a href="{f}">{escape(body[f][0])}</a>{inside}</li>'
+    items = "\n".join(entry(f, f"\n<ol>{''.join(map(entry, maps))}</ol>\n" if maps else "") for f, maps in tree)
     nav = xhtml("Index", f'<nav epub:type="toc" id="toc">\n<h1>Index</h1>\n<ol>\n{items}\n</ol>\n</nav>\n'
                          f'<nav epub:type="landmarks" hidden="hidden"><ol>'
                          f'<li><a epub:type="titlepage" href="title.xhtml">Titulus</a></li>'
                          f'<li><a epub:type="bodymatter" href="{divisions[0].id}.xhtml">{escape(divisions[0].name)}</a></li>'
                          f"</ol></nav>")
-    points = "\n".join(f'<navPoint id="np{k}" playOrder="{k}"><navLabel><text>{escape(label)}</text></navLabel>'
-                       f'<content src="{f}"/></navPoint>' for k, (f, (label, _)) in enumerate(body.items(), 1))
+    order = {f: k for k, f in enumerate(body, 1)}
+    point = lambda f, inside="": (f'<navPoint id="np{order[f]}" playOrder="{order[f]}"><navLabel><text>{escape(body[f][0])}'
+                                  f'</text></navLabel><content src="{f}"/>{inside}</navPoint>')
+    points = "\n".join(point(f, "".join(map(point, maps))) for f, maps in tree)
     ncx = f"""<?xml version="1.0" encoding="utf-8"?>
 <ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
-<head><meta name="dtb:uid" content="{uid}"/><meta name="dtb:depth" content="1"/></head>
+<head><meta name="dtb:uid" content="{uid}"/><meta name="dtb:depth" content="{2 if under else 1}"/></head>
 <docTitle><text>{escape(work.title)}</text></docTitle>
 <navMap>
 {points}

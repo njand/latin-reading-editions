@@ -99,6 +99,13 @@ def maps(name, key):
             for row in tsv.read(folder / "maps.tsv") if row["before"] == key]
 
 
+def map_label(found, division=None):
+    """A map's name for readers: "Tabula geōgraphica: India Occidentālis". In the contents, under its book
+    (`division`), a map that has only the book's name is plain "Tabula geōgraphica"."""
+    alone = division is not None and found["title"] == division.name
+    return "Tabula geōgraphica" + ("" if alone else f": {found['title']}")
+
+
 def cite(section):
     """A section id as readers see it: L1.12 → 1.12, Ded.1 → Ded. 1 (works/maffei/HUMAN.md decided 3)."""
     division, number = section.rsplit(".", 1)
@@ -158,7 +165,7 @@ def colophon(work, divisions, mapped=False):
         ("Textus ex ēditiōne prīmā (Flōrentiæ, apud Philippum Jūnctam, 1588) sūmptus est; orthographia, "
          "interpūnctiō, vōcālium longārum notæ, sectiōnum numerī et adnotātiōnēs ab ēditōre additæ sunt.", None),
         ("Imāginēs ēditiōnis prīmæ præbuit Internet Archive:", f"https://archive.org/details/{work.base.volume}"),
-        *([("Lītora in tabulīs ex Natural Earth sūmpta sunt:", "https://www.naturalearthdata.com/"),
+        *([("Lītora in tabulīs geōgraphicīs ex Natural Earth sūmpta sunt:", "https://www.naturalearthdata.com/"),
            ("Īnsulārum quārundam lītora in tabulā Indiæ Occidentālis: © OpenStreetMap contributors.",
             "https://www.openstreetmap.org/copyright")] if mapped else []),
         ("Hæc ēditiō licentiā CC BY-SA 4.0 permittitur:", LICENCE_URL),
