@@ -63,6 +63,22 @@ HEADINGS = r"""\makeatletter
 """
 
 
+# only in a work with `spacing roomy` (work.tsv): what changes in the preamble, so that lines full of macrons have air
+ROOMY = (
+    (r"\setlrmarginsandblock{18mm}{21mm}{*}", r"\setlrmarginsandblock{19mm}{23mm}{*}"),
+    (r"\setulmarginsandblock{17mm}{11mm}{*}", r"\setulmarginsandblock{18mm}{16mm}{*}"),
+    (r"\checkandfixthelayout[lines]", r"\linespread{1.10}\selectfont\checkandfixthelayout[lines]"),
+    (r"\addvspace{9pt plus 3pt minus 2pt}", r"\addvspace{14pt plus 3pt minus 2pt}"),
+    (r"\nobreak\vspace{3pt}\@afterindentfalse", r"\nobreak\vspace{5pt}\@afterindentfalse"),
+)
+
+
+def roomy(preamble):
+    for close, wide in ROOMY:
+        preamble = preamble.replace(close, wide)
+    return preamble
+
+
 # only in an edition with verse: each line hung from its indent; the paragraph after it that carries on its sentence
 VERSE = r"""\newenvironment{Versus}{\par\addvspace{5pt plus 2pt}\begingroup\raggedright\parindent=0pt
   \leftskip=3.4em \everypar{\hangindent=1.4em \hangafter=1 }}{\par\endgroup\addvspace{5pt plus 2pt}}
@@ -71,7 +87,7 @@ VERSE = r"""\newenvironment{Versus}{\par\addvspace{5pt plus 2pt}\begingroup\ragg
 
 # only in an edition with an index of its sections or a key to its names: a line hung from its number or name
 LISTS = r"""\newcommand{\Indicis}[3]{\par\noindent\hangindent=2.4em \hangafter=1 \makebox[2.4em][l]{#2}%
-  \rightskip=2.8em plus 3em \parfillskip=-2.8em \hyperref[#1]{#3}\nobreak\hfill\pageref*{#1}\par}
+  \rightskip=2.8em plus 3em \parfillskip=-2.8em \hyperref[#1]{#3}\nobreak\hskip 1em plus 1fill\pageref*{#1}\par}
 \newcommand{\Clavis}[2]{\par\noindent\hangindent=1.4em \hangafter=1 #1\quad\textit{#2}\par}
 """
 
@@ -195,8 +211,8 @@ def source(name, version):
     state = edition.state(work, divisions) + (f" · {tex(version)}" if version else "")
     titled = any(s.head for d in divisions for s in d.sections)
     versed = any(edition.is_verse(p) for d in divisions for s in d.sections for p in s.paragraphs)
-    rows = [PREAMBLE + (HEADINGS if titled else "") + (VERSE if versed else "")
-            + (LISTS if work.index or work.key else ""), rf"\newcommand{{\Opus}}{{{tex(edition.title_lines(work)[0])}}}",
+    preamble = PREAMBLE + (HEADINGS if titled else "") + (VERSE if versed else "") + (LISTS if work.index or work.key else "")
+    rows = [roomy(preamble) if work.spacing else preamble, rf"\newcommand{{\Opus}}{{{tex(edition.title_lines(work)[0])}}}",
             rf"\title{{{tex(work.title)}}}\author{{{tex(work.author)}}}", r"\begin{document}",
             r"\frontmatter\pagestyle{empty}\begingroup\centering\vspace*{14mm}",
             stacked(work.byline or [work.author], (19, 14.4)), r"\vspace{11mm}",

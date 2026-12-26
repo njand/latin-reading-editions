@@ -103,6 +103,18 @@ class Build(unittest.TestCase):
             self.assertEqual("\\Titulus{Dē\\Sectio{L1.2}{1.2} " in tex, wanted)
             self.assertEqual(tex.count("\\Sectio{L1.2}"), 1)
 
+    def test_roomy_spacing(self):
+        close = pdf.PREAMBLE + pdf.HEADINGS
+        for old, _ in pdf.ROOMY:
+            self.assertEqual(close.count(old), 1, old)
+        self.assertNotIn(r"\linespread", close)
+        self.assertIn(r"\linespread{1.10}", pdf.roomy(close))
+        base = [{"field": "witness", "value": "a archive v"}, {"field": "base", "value": "a"}]
+        self.assertEqual(works.parse("opus", base).spacing, "")
+        self.assertEqual(works.parse("opus", base + [{"field": "spacing", "value": "roomy"}]).spacing, "roomy")
+        with self.assertRaises(SystemExit):
+            works.parse("opus", base + [{"field": "spacing", "value": "wide"}])
+
     def test_unknown_element_stops_the_build(self):
         with self.assertRaises(SystemExit):
             edition.division(XML.replace("<p>Post dīram.</p>", "<table>Arma</table>"))

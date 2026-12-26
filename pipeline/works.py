@@ -22,6 +22,7 @@ For the published formats (pipeline/edition.py), each a path in the work's folde
   credit                   a line of the colophon on a library whose scans were used; the note is its address; repeats
   preface                  the editor's preface: a title line, then paragraphs with an empty line between
   index                    `<division> <title>`: an index of that division's section titles after it
+  spacing                  `roomy`: the PDF with wider spacing and margins (pdf.ROOMY); without it, the closer page
   key                      `<file> <title>`: a table (name, key) printed at the end, the author's key to his names
 """
 
@@ -31,7 +32,7 @@ from pipeline import paths, tsv
 
 LIBRARIES = ("archive", "mdz")
 FIELDS = ("title", "author", "byline", "short", "witness", "base", "voter", "facing", "head", "division", "titles", "plain",
-          "textus", "credit", "preface", "index", "key")
+          "textus", "credit", "preface", "index", "key", "spacing")
 
 
 @dataclass(frozen=True)
@@ -63,6 +64,7 @@ class Work:
     preface: str = ""
     index: dict = field(default_factory=dict)           # division → the title of the index of its sections
     key: tuple = ()                                     # (file, title)
+    spacing: str = ""                                   # "" or roomy
 
     def division_ids(self):
         return [d for d, _ in self.divisions]
@@ -83,6 +85,10 @@ def parse(name, rows):
             raise SystemExit(f"{where}: unknown field {key!r}")
         if key in ("title", "author", "short", "textus", "preface"):
             setattr(work, key, value)
+        elif key == "spacing":
+            if value != "roomy":
+                raise SystemExit(f"{where}: `spacing` is `roomy` or left out, not {value!r}")
+            work.spacing = value
         elif key == "byline":
             work.byline.append(value)
         elif key == "facing":
