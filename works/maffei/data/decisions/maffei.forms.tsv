@@ -125,10 +125,10 @@ L1.6#1	primis	prīmīs	ctx: in prīmīs
 L1.6#1	permulta	permulta	ctx: nom. pl. n., subject
 L1.6#1	sacris	sacrīs	ctx: abl. pl. with in rēbus
 L1.6#1	facta	facta	ctx: nom. pl. n.
-L1.6#1	nostra	nostra	ctx: nom. with nārrātiō
+L1.6#1	nostra	nostra	ctx: nom. with narrātiō
 L1.6#1	fortasse	fortasse	ctx: adv.
 L1.6#1	sit	sit	ctx: subj. of sum
-L1.6#1	habitura	habitūra	ctx: nom. with nārrātiō
+L1.6#1	habitura	habitūra	ctx: nom. with narrātiō
 L1.6#1	medium	medium	ctx: in medium
 L1.6#1	esse	esse	ctx: inf. (esse adlātūrum)
 L1.6#1	è	ē	ctx: prep.
@@ -6647,7 +6647,7 @@ L3.36#1	filios	fīliōs	ctx
 L3.36#1	praecedere	præcēdere	ctx
 L3.36#1	ea	ea	ctx
 L3.36#1	ictus	ictūs	ctx
-L3.36#1	paterent	paterent	ctx
+L3.36#1	paterent	patērent	vowels-2026-12-27.md
 L3.36#1	mediam	mediam	ctx
 L3.36#1	maris	maris	ctx
 L3.36#1	media	media	ctx
@@ -7103,7 +7103,7 @@ L3.48#1	armuzianae	Armuziānæ	ending and suffix marked; the stem as macrons.tsv
 L3.48#1	inlaturum	inlātūrum	ctx
 L3.48#1	zeifaidinus	Zeifadinus	printer's slip
 L3.48#1	se	sē	ctx
-L3.48#1	suaque	suāque	ctx
+L3.48#1	suaque	suaque	vowels-2026-12-27.md
 L3.48#1	permittere	permittere	ctx
 L3.48#1	paratus	parātus	ctx
 L3.48#1	esset	esset	ctx
@@ -7392,7 +7392,7 @@ L3.55#1	opportuna	opportūna	ctx
 L3.55#1	loca	loca	ctx
 L3.55#1	multa	multa	ctx
 L3.55#1	intercepta	intercepta	ctx
-L3.55#1	manibusque	mānibusque	ctx
+L3.55#1	manibusque	manibusque	vowels-2026-12-27.md
 L3.55#1	expeditis	expedītīs	ctx
 L3.55#1	uiris	virīs	ctx
 L3.55#1	profectus	profectus	ctx
@@ -8633,7 +8633,7 @@ L6.33#3	causa	causā	ctx: abl.
 L6.34#1	de	dē	ctx: prep.
 L6.34#1	coaceruatis	coacervātīs	ctx
 L6.34#1	admiranda	admīranda	ctx
-L6.34#1	narrantur	nārrantur	ctx
+L6.34#1	narrantur	narrantur	ctx
 L6.34#1	annua	annua	ctx
 L6.34#1	centena	centēna	ctx
 L6.34#1	summa	summa	ctx
@@ -10133,7 +10133,7 @@ L4.29#1	perculsus	perculsus	ctx
 L4.29#1	ultra	ultrā	ctx: adv. or prep.
 L4.29#2	est	est	ctx
 L4.29#1	leucas	leucās	ctx
-L4.30#1	andrea	Andrēā	ctx
+L4.30#1	andrea	Andreā	vowels-2026-12-27.md
 L4.30#1	amaralio	Amaraliō	ending and suffix marked; the stem as macrons.tsv or unmarked
 L4.30#1	e	ē	ctx: prep.
 L4.30#1	cilicia	Ciliciā	ctx
@@ -10554,7 +10554,7 @@ L4.42#1	praepropere	præproperē	ctx: adv.
 L4.42#1	consilia	cōnsilia	ctx
 L4.43#1	eadem	eadem	ctx
 L4.43#1	patientia	patientia	ctx
-L4.43#1	furiis	fūriīs	ctx
+L4.43#1	furiis	furiīs	vowels-2026-12-27.md
 L4.43#1	nauta	nauta	ctx
 L4.43#1	e	ē	ctx: prep.
 L4.43#1	gestus	gestūs	ctx
@@ -17158,7 +17158,7 @@ L10.57#1	egregie	ēgregiē	ctx: adv.
 L10.57#1	ternatensem	Ternatēnsem	ending and suffix marked; the stem as macrons.tsv or unmarked
 L10.57#1	adgressus	adgressus	ctx
 L10.57#1	est	est	ctx
-L10.57#1	portusque	portusque	ctx
+L10.57#1	portusque	portūsque	vowels-2026-12-27.md
 L10.57#1	medium	medium	ctx
 L10.57#1	nuptiis	nūptiīs	ctx
 L10.57#1	coementitias	cæmentīciās	Gaffiot cæmentīcius
@@ -23653,7 +23653,7 @@ L11.26#1	prouectus	prōvectus	ctx
 L11.26#1	facta	factā	ctx: abl.
 L11.26#1	eo	eō	ctx
 L11.26#1	audacia	audāciā	ctx: abl.
-L11.26#1	narrauit	nārrāvit	ctx
+L11.26#1	narrauit	narrāvit	ctx
 L11.26#1	nonnio	Nonniō	ending and suffix marked; the stem as macrons.tsv or unmarked
 L11.26#1	deflorata	dēflōrātā	ctx: abl.
 L11.26#1	gratia	grātiā	ctx: abl.
@@ -26028,7 +26028,7 @@ L12.13#1	uita	vītā	ctx: abl.
 L12.13#1	ergo	Ergō	ctx
 L12.13#2	uirtutis	virtūtis	ctx
 L12.13#1	bene	bene	ctx
-L12.13#1	narrandum	nārrandum	ctx
+L12.13#1	narrandum	narrandum	ctx
 L12.13#1	censenda	cēnsenda	ctx
 L12.13#1	facta	facta	ctx
 L12.13#1	pacis	pācis	ctx
@@ -26240,7 +26240,7 @@ L12.20#1	nauis	nāvis	ctx
 L12.20#1	ollam	ōllam	ctx
 L12.20#1	clarissime	clārissime	ctx
 L12.20#1	praecepta	præcepta	ctx
-L12.20#1	narras	nārrās	ctx
+L12.20#1	narras	narrās	ctx
 L12.20#1	ollas	ōllās	ctx
 L12.20#1	populo	populō	ctx
 L12.20#1	solum	sōlum	ctx
@@ -26866,7 +26866,7 @@ L12.40#1	hic	hīc	ctx
 L12.40#1	esses	essēs	ctx
 L12.40#1	de	dē	ctx: prep.
 L12.40#1	fide	fidē	ctx
-L12.40#1	narrasti	nārrāstī	ctx
+L12.40#1	narrasti	narrāstī	ctx
 L12.40#1	ea	ea	ctx
 L12.40#1	penitus	penitus	ctx
 L12.40#1	infixa	īnfīxa	ctx
@@ -30486,7 +30486,7 @@ L13.69#1	circa	Circā	ctx: adv. or prep.
 L13.69#1	e	ē	ctx: prep.
 L13.69#1	qua	quā	ctx: abl. or adv.
 L13.69#1	uexillifer	vexillifer	ctx
-L13.69#1	repetito	repetitō	ctx
+L13.69#1	repetito	repetītō	vowels-2026-12-27.md
 L13.69#1	lusitana	Lūsītāna	ctx
 L13.69#1	signa	signa	ctx
 L13.70#1	mamudianos	Mamudiānōs	ending and suffix marked; the stem as macrons.tsv or unmarked
@@ -31100,7 +31100,7 @@ L14.6#1	licuisse	licuisse	ctx
 L14.6#1	comperimus	comperimus	ctx
 L14.6#3	testis	Testis	ctx
 L14.6#1	aperta	apertā	ctx: abl.
-L14.6#1	ueritas	veritās	ctx
+L14.6#1	ueritas	vēritās	vowels-2026-12-27.md
 L14.6#1	ipsa	ipsa	ctx
 L14.6#1	capitis	capitis	ctx
 L14.6#1	esse	esse	ctx
@@ -31119,7 +31119,7 @@ L14.6#1	uaria	varia	ctx
 L14.6#1	marisque	marisque	ctx
 L14.6#1	mucrones	mucrōnēs	ctx
 L14.7#1	isti	istī	ctx
-L14.7#1	narras	nārrās	ctx
+L14.7#1	narras	narrās	ctx
 L14.7#1	incidunt	incidunt	ctx
 L14.7#1	a	ā	ctx: prep.
 L14.7#1	feris	ferīs	ctx
@@ -32858,7 +32858,7 @@ L14.66#1	insignis	Īnsignis	ctx
 L14.66#1	caciziorum	Caciziōrum	ending and suffix marked; the stem as macrons.tsv or unmarked
 L14.66#1	illa	illa	ctx
 L14.66#1	fuga	fuga	ctx
-L14.66#1	narrabant	nārrābant	ctx
+L14.66#1	narrabant	narrābant	ctx
 L14.66#1	filia	fīlia	ctx
 L14.66#1	fere	ferē	ctx: adv.
 L14.66#1	pompaque	pompāque	ctx
@@ -34517,7 +34517,7 @@ L15.54#1	celeberrima	celeberrima	ctx
 L15.54#1	urbis	urbis	ctx
 L15.54#1	multa	multa	ctx
 L15.54#1	iaponiis	Japoniīs	ending and suffix marked; the stem as macrons.tsv or unmarked
-L15.54#1	narraturus	nārrātūrus	ctx
+L15.54#1	narraturus	narrātūrus	ctx
 L15.54#1	lusitania	Lūsītāniā	ctx: abl.
 L15.54#1	sine	sine	ctx
 L15.55#1	ergo	ergō	ctx
@@ -35815,7 +35815,7 @@ L16.24#1	uirilis	virīlis	ctx
 L16.24#1	femina	fēminā	ctx: abl.
 L16.24#1	liberisque	līberīsque	ctx
 L16.24#1	securis	sēcūrīs	ctx
-L16.24#1	andrea	Andrēā	ctx
+L16.24#1	andrea	Andreā	vowels-2026-12-27.md
 L16.24#1	nauis	nāvis	ctx
 L16.24#1	is	is	ctx
 L16.24#1	crucis	Crucis	ctx
@@ -37739,3 +37739,4 @@ L16.1#1	cottam	Cōttam	names rule (L12-L16-names-notes.md)
 L16.82#1	paschalius	Paschālius	names rule (L12-L16-names-notes.md)
 L16.102#1	soloris	Solōris	names rule (L12-L16-names-notes.md)
 L12.0#1	LIBER	Liber	liber 'book', not līber 'free'
+L7.51#1	sclopetarii	sclopētāriī	vowels-2026-12-27.md

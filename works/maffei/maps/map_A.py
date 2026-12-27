@@ -84,7 +84,7 @@ FIXED = {
              "Cocīnum": (-39, 5, "end", 1), "Colānum": (-7, 10, "end"), "Columbum": (-7, 5, "end"), "Trichinamalum": (0, -10, "start"),
              "Cōrī\nprōmunturium": (-6, 13, "end")},
     "I": {"Cālecūtum": (-7, 5, "end"), "Ciālis": (-7, 5, "end"), "Repelīnum": (-44, 5, "end", 1), "Cocīnum": (-11, 6, "end")},
-    "II": {"Calapor": (-2, 16, "middle"), "Gōa": (1, 14, "start"), "Dīvāre": (62, -14, "start", 1), "Ciorānum": (62, -20, "start", 1), "Benestarīnum": (-3, 17, "start"), "Agacīnum": (42, -2, "start", 1), "Pangīnum": (-14, -36, "middle", 1), "Ponda": (0, 18, "middle"), "Margānum": (7, 5, "start"), "Raciolum": (-7, 5, "end")},
+    "II": {"Gōa": (1, 14, "start"), "Dīvāre": (62, -14, "start", 1), "Ciorānum": (62, -20, "start", 1), "Agacīnum": (42, -2, "start", 1), "Pangīnum": (-14, -36, "middle", 1), "Ponda": (0, 18, "middle"), "Margānum": (7, 5, "start"), "Raciolum": (-7, 5, "end")},
     "III": {"Jafanapatanum": (-8, -26, "middle", 1), "Vaccārum\nīnsula": (-7, -4, "end"), "Calecare": (-7, 3, "end"), "Remanacor": (-7, 1, "end"), "Manār": (-18, 5, "end"),
             "Cōtta": (4, 16, "start"), "Ceitāvaca": (-7, -8, "middle")},
     "IV": {"Gogala": (-6, -4, "end"), "Dīum": (0, 19, "middle"), "Patane": (4, -8, "start"), "Madrafāba": (-26, -8, "middle"), "Betele": (5, 21, "middle")},
@@ -100,7 +100,7 @@ m.NO_DOT = set(); m.BIG_POS = {}
 m.AREA_NAMES = {"Ceilānum"}; m.AREAS = [("CEILĀNUM", 7.3, 81.08, 11, 1, -94, False, None)]
 m.REGIONS = [("INDIA", 20.1, 79.0, 24, 14), ("CAMBAJA", 23.75, 71.5, 14, 4), ("MANDOA", 22.75, 77.0, 13, 4), ("DECANIA", 18.4, 76.7, 15, 5),
              ("NARSINGA", 15.0, 77.4, 15, 5), ("CONCANUM", 16.4, 74.9, 10.5, 1), ("CŌROMANDEL", 12.6, 78.65, 10, 1), ("SANGA", 24.95, 72.3, 13, 4),
-             ("Travancor", 9.3, 77.22, 12.5, 0.2)]
+             ("Travancor", 10.62, 77.45, 12.5, 0.2)]
 m.TROPIC_AT = {"Tropicus Cancrī": 81.2}
 m.A4_REGION_MOVE = {}; m.REGION_ROT_A4 = {}; m.REGION_SIZE = {}
 m.GULFS = {}; m.LAND_FIT = {}; m.SEA_LABELS = (); m.SEA_FIT = {}
