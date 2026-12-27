@@ -1,0 +1,49 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Franciscus de Rougemont, Historia Tartaro-Sinica nova: Epistola dedicatoria (printed text)</title></titleStmt>
+      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <sourceDesc><bibl>Louvain: Martinus Hullegaerde, 1673. Scan: mdz bsb10433743.</bibl></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text><body>
+    <div type="division" n="Ded">
+      <head>EPISTOLA DEDICATORIA<lb/>AD<lb/>Reverendissimum P. N.<lb/>JOANNEM<lb/>PAULUM OLIVA<lb/>GENERALEM<lb/>SOCIETATIS JESU.</head>
+      <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10433743_00011/full/1000,/0/default.jpg"/><milestone unit="section" n="Ded.1" xml:id="Ded.1"/>
+      <p><lb/>Reverendissime in Christo Pater,
+      <lb/>PAX EJUSDEM.</p>
+      <p><lb/>Jussus ea mandare
+      <lb/>Latinis Litteris quæ
+      <lb/>per annos 1659. 60.
+      <lb/>61. 62. gesta fuerant
+      <lb/>in hac Sinensi Vice-Provincia,<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10433743_00012/full/1000,/0/default.jpg"/>
+      <lb/>quæq́ue P. Matthias de Mayâ
+      <lb/>Moderator ejusdem studiosè
+      <lb/>perquisita in Commentaria sua
+      <lb/>retulerat; putavi non injucun<lb break="no" rend="hyphen"/>dum fore Reverendissimæ Paterni<lb break="no" rend="hyphen"/>tati Vestræ et multis aliis Sinica<lb break="no" rend="hyphen"/>rum rerum curiosis, si ante<lb break="no" rend="hyphen"/>quam agerem de re nostrâ, id
+      <lb/>est, Christianâ, politicum gen<lb break="no" rend="hyphen"/>tis statum de more exponerem,
+      <lb/>et quidem paulò copiosiùs,
+      <lb/>quàm fieri consuevit: atque ita
+      <lb/>texerem quodammodò com<lb break="no" rend="hyphen"/>pendiosam narrationem P. Mar<lb break="no" rend="hyphen"/>tini Martinez, finemq́ue per<lb break="no" rend="hyphen"/>scriberem illius belli, quo am<lb break="no" rend="hyphen"/>plissima tandem Monarchia in
+      <lb/>Tartarorum potestatem tota
+      <lb/>devênit. Quâ in narratione si
+      <lb/>fortè nonnulla repeto quæ à<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10433743_00013/full/1000,/0/default.jpg"/>
+      <lb/>Martino commemorantur, aut
+      <lb/>aliter etiam atque ipse scribit,
+      <lb/>commemoro; fiet id vel clari<lb break="no" rend="hyphen"/>tatis gratiâ, vel veritatis, quam
+      <lb/>nos posterioribus hisce annis, ces<lb break="no" rend="hyphen"/>sante armorum strepitu, com<lb break="no" rend="hyphen"/>modiùs, uti fit, percepimus.
+      <lb/>Boni consulat interim Reveren<lb break="no" rend="hyphen"/>dissima Paternitas Vestra hunc
+      <lb/>qualemcunque fructum tristis
+      <lb/>insperatiq́ue otii, quod nobis ii
+      <lb/>fecerunt, qui omne prorsùs ex<lb break="no" rend="hyphen"/>ercitium Christianæ Religionis
+      <lb/>hîc cessare volunt: quorum im<lb break="no" rend="hyphen"/>pios conatus vel eludet, vel et<lb break="no" rend="hyphen"/>iam franget, uti spero, Sapientia
+      <lb/>Dei Omnipotens placata San<lb break="no" rend="hyphen"/>ctissimis Paternitatis Vestræ et
+      <lb/>Societatis Universæ Sacrificiis ac
+      <lb/>Precibus, quibus et ipse me sup<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10433743_00014/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>plex commendo. Ex Custodiâ
+      <lb/>nostrâ in <foreign xml:lang="zh-Latn">Quám chéu fú</foreign> Metro<lb break="no" rend="hyphen"/>poli <foreign xml:lang="zh-Latn">Quám túm</foreign> Provinciæ Sina<lb break="no" rend="hyphen"/>rum 1668. 5. Octob.
+      <lb/>Reverendissimæ P. Vestræ
+      <lb/>Servus in Christo humillimus
+      <lb/>FRANCISCUS ROUGEMONT.</p>
+    </div>
+  </body></text>
+</TEI>

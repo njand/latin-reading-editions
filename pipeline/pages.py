@@ -141,7 +141,7 @@ def tokens(lines):
     """The words of printed lines, run-over words joined, each as (word, stops after it)."""
     out, join = [], False
     for line in lines:
-        line = re.sub(r"\{[a-z-]+:([^{}]*)\}", r"\1", line.replace("§", ""))
+        line = re.sub(r"\{[A-Za-z0-9-]+:([^{}]*)\}", r"\1", line.replace("§", ""))
         line = re.sub(r"\s+([,.;:!?)]+)(?=\s|$)", r"\1", re.sub(r"([(])\s+", r"\1", line)).strip()
         line = re.sub(r"q[;,](?=$|[\s,.:;?!)])", "que", line)      # the OCR's -q;
         words = line.split()

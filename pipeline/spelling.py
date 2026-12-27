@@ -82,6 +82,7 @@ class Rules:
 
     def __init__(self, rows=()):
         self.words, self.stems, self.phrases = {}, [], []
+        self.hyphened = set()                            # the phrases whose rule has hyphens (pro-rex): they match only the printed hyphen
         for row in rows:
             old, new, note = fold(row["old"]), unligature(plain(row["new"])), row.get("note", "")
             if row["scope"] == "word":
@@ -89,7 +90,10 @@ class Rules:
             elif row["scope"] == "stem":
                 self.stems = [s for s in self.stems if s[0] != old] + [(old, new, note)]
             elif row["scope"] == "phrase":
-                self.phrases = [p for p in self.phrases if p[0] != old.split()] + [(old.split(), new, note)]
+                words = old.replace("-", " ").split()
+                if "-" in old:
+                    self.hyphened.add(tuple(words))
+                self.phrases = [p for p in self.phrases if p[0] != words] + [(words, new, note)]
         self.stems.sort(key=lambda s: -len(s[0]))
 
     def word(self, k):

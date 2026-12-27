@@ -93,6 +93,31 @@ class Orig(unittest.TestCase):
         self.assertIn("<head>PHILIPPO REGI<lb/>CATHOLICO.</head>", xml)
         self.assertIn("page/n11_w1200.jpg", xml)
 
+    def test_half_title(self):
+        row = lambda leaf, kind, text, mark="": {"leaf": leaf, "line": "1", "kind": kind, "text": text, "mark": mark}
+        rows = [row("10", "page", ""), row("10", "title", "HISTORIA,"), row("10", "title", "PARS PRIMA."),
+                row("11", "page", "1"), row("11", "title", "HISTORIA."), row("11", "text", "§Primum est.", "par")]
+        xml = orig.build(self.work, "Ded", rows)
+        self.assertEqual(tei.check(xml, "orig", "Ded"), [])
+        self.assertLess(xml.index("<head>HISTORIA,<lb/>PARS PRIMA.</head>"), xml.index('<pb n="1"'))
+        self.assertLess(xml.index('<pb n="1"'), xml.index("<head>HISTORIA.</head>"))
+        from pipeline import propose
+        head, sections, _ = propose.read(xml)
+        self.assertEqual([t[1].printed for t in head if t[0] == "w"], ["HISTORIA"])
+
+    def test_heading_of_a_later_part(self):
+        row = lambda leaf, kind, text, mark="": {"leaf": leaf, "line": "1", "kind": kind, "text": text, "mark": mark}
+        rows = [row("10", "page", "1"), row("10", "title", "HISTORIA."), row("10", "text", "§Primum est.", "par"),
+                row("11", "page", "2"), row("11", "title", "HISTORIA,"), row("11", "title", "PARS SECVNDA."),
+                row("11", "note", "Moritur"), row("11", "text", "§2 Hactenus.", "par")]
+        xml = orig.build(self.work, "Ded", rows)
+        self.assertEqual(tei.check(xml, "orig", "Ded"), [])
+        self.assertIn("<head>HISTORIA,<lb/>PARS SECVNDA.</head>", xml)
+        from pipeline import propose
+        head, sections, _ = propose.read(xml)
+        self.assertEqual([t[1].printed for t in head if t[0] == "w"], ["HISTORIA"])
+        self.assertEqual([t[1].printed for t in sections[1].paras[0] if t[0] == "w"], ["Hactenus"])
+
     def test_foreign(self):
         self.assertEqual(orig.markup("lingua {ar:Mir}, hoc est dux & {und:Ca-}"),
                          'lingua <foreign xml:lang="ar">Mir</foreign>, hoc est dux &amp; '

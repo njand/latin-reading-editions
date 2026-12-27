@@ -103,6 +103,17 @@ class Build(unittest.TestCase):
             self.assertEqual("\\Titulus{Dē\\Sectio{L1.2}{1.2} " in tex, wanted)
             self.assertEqual(tex.count("\\Sectio{L1.2}"), 1)
 
+    def test_the_parts_of_a_division(self):
+        self.division.parts = {"1": "Pars prīma", "2": "Pars secunda"}
+        page = epub.division_xhtml(self.division, KNOWN)
+        self.assertIn('<h2 class="part" id="pars.2">PARS SECUNDA</h2>', page)
+        with mock.patch.object(edition, "load", return_value=(works.Work("opus", title="Opus", author="Auctor"), [self.division])), \
+                mock.patch.object(edition, "maps", return_value=[]), mock.patch.object(edition, "colophon", return_value=[]):
+            tex = pdf.source("opus", "")
+        self.assertIn(r"\clearpage\bookmark[level=1,dest=pars.L1.2]{Pars secunda}\Pars{L1.2}{PARS SECUNDA}", tex)
+        self.assertNotIn(r"\clearpage\bookmark[level=1,dest=pars.L1.1]", tex)
+        self.assertIn(r"\LineaTabulae{pars.L1.1}{Pars prīma}", "\n".join(pdf.contents("opus", works.Work("opus"), [self.division])))
+
     def test_roomy_spacing(self):
         close = pdf.PREAMBLE + pdf.HEADINGS
         for old, _ in pdf.ROOMY:

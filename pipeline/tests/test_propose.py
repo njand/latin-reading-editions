@@ -90,6 +90,13 @@ class Rules(unittest.TestCase):
         self.assertEqual(rules.word("caussaque")[0], "causaque")
         self.assertIsNone(rules.word("causa"))
 
+    def test_phrase_with_a_printed_hyphen(self):
+        rules = spelling.Rules(self.rows + [{"old": "pro-rex", "new": "prorex", "scope": "phrase", "note": ""}])
+        spelled = lambda text: [t[1].spelled for t in propose.phrases(propose.tokens([("t", text)]), rules) if t[0] == "w"]
+        self.assertEqual(spelled("Pro-Rex autem"), ["prorex", ""])
+        self.assertEqual(spelled("pro rex autem"), ["", "", ""])          # a rule with a hyphen leaves two words alone
+        self.assertEqual(spelled("me-cum eo"), ["", "", ""])              # and one without it a printed hyphen
+
     def test_phrase(self):
         rules = spelling.Rules(self.rows)
         para = propose.tokens([("t", "et me cum eo")])

@@ -1,0 +1,26 @@
+label	modern	lat	lon	first	kind	inferred	dx	dy	id	position
+Pēkīnum	Beijing	39.905	116.39	2	town	0	8	4	pekinum	data/review/Hist-places.md
+Chin-cheu	Quanzhou	24.87	118.67	8	town	0	8	4	chincheu	data/review/Hist-places.md (Zheng Zhilong's native prefecture)
+Macāum	Macau	22.19	113.54	8	town	0	8	4	macaum	Maffei's places-E.tsv
+Yamzinkiam	the Yangzi	31.0	112.0	33	river	0	8	4	yamzinkiam	the text: Kiam, §189
+Nankīnum	Nanjing	32.06	118.79	33	town	0	8	4	nankinum	data/review/Hist-places.md
+Chinkiam	Zhenjiang	32.21	119.45	34	town	0	8	4	chinkiam	data/review/Hist-places.md
+Qua-cheu	Guazhou	32.25	119.38	36	town	0	8	4	quacheu	data/review/Hist-places.md
+Cúmmím	Chongming Island	31.63	121.45	40	isles	0	8	4	cummim	data/review/Hist-places.md
+Hám chéu	Hangzhou	30.25	120.16	54	town	0	8	4	hamcheu	data/review/Hist-places.md
+Cán chéu	Ganzhou	25.85	114.93	60	town	0	8	4	cancheu	data/review/Hist-places.md
+Fōrmōsa	Taiwan (also Taí vám, §65)	23.7	121.0	15	isles	0	8	4	formosa	data/review/Hist-places.md
+Hiá múen só	Xiamen (Amoy)	24.48	118.09	20	town	0	8	4	hiamuenso	data/review/Hist-places.md
+Quèi lìn	Guilin	25.27	110.29	117	town	0	8	4	queilin	data/review/Hist-places.md
+Chaó Kím	Zhaoqing	23.05	112.46	118	town	0	8	4	chaokim	data/review/Hist-places.md
+Mièn qué	Burma	22.0	96.1	124	region	0	8	4	mienque	data/review/Hist-places.md
+Sú cheú	Suzhou	31.30	120.60	156	town	0	8	4	sucheu	data/review/Hist-places.md
+Chám xó	Changshu	31.65	120.75	157	town	0	8	4	chamxo	data/review/Hist-places.md
+Hoám hó	the Yellow River, in its course before 1855	34.9	114.0	189	river	0	8	4	hoamho	borders.py
+Táí yvén	Taiyuan	37.87	112.55	191	town	0	8	4	taiyven	data/review/Hist-places.md
+Tái ngán	Tai'an	36.20	117.09	201	town	0	8	4	taingan	data/review/Hist-places.md
+Luí chéu	Laizhou	37.18	119.94	202	town	1	8	4	luicheu	data/review/Hist-places.md
+Ngán kiéu	Anqiu	36.478	119.219	203	town	0	8	4	ngankieu	data/review/Hist-places.md
+Só çién	Suqian	33.96	118.28	206	town	0	8	4	socien	data/review/Hist-places.md
+Hóei chéu	Huizhou (She)	29.87	118.43	208	town	0	8	4	hoeicheu	data/review/Hist-places.md
+Quàm chéu fú	Guangzhou (Canton)	23.13	113.26	209	town	0	8	4	quamcheufu	Maffei's places-E.tsv

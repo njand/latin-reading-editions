@@ -1,0 +1,59 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Franciscus de Rougemont, Historia Tartaro-Sinica nova: Nōmina sacerdōtum (printed text)</title></titleStmt>
+      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <sourceDesc><bibl>Louvain: Martinus Hullegaerde, 1673. Scan: mdz bsb10433743.</bibl></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text><body>
+    <div type="division" n="Sac">
+      <head>NOMINA<lb/>Sacerdotum triginta, qui Sinicæ per<lb break="no" rend="hyphen"/>secutionis tempore stiterunt sese<lb/>Judicibus in Curiâ Pekinensi.</head>
+      <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10433743_00019/full/1000,/0/default.jpg"/><milestone unit="section" n="Sac.1" xml:id="Sac.1"/>
+      <p><lb/>E SOCIETATE JESU
+      <lb/>quinque et viginti.</p>
+      <p><lb/>Pater Joannes Adamus
+      <lb/>Schall. Germanus.</p>
+      <p><lb/>P. Antonius de Gouvea. Lusi<lb break="no" rend="hyphen"/>tanus.</p>
+      <p><lb/>P. Petrus Canevari. Genuensis.</p>
+      <p><lb/>P. Michaël Trigaultius. Belga.</p>
+      <p><lb/>P. Ignatius à Costa. Lusitanus,
+      <lb/>ex Familiâ Faiál.</p>
+      <p><lb/>P. Franciscus Brancatus. Siculus.</p>
+      <p><lb/>P. Ludovicus Buglio. Siculus.</p>
+      <p><lb/>P. Gabriël Magalhani. Lusitanus.</p>
+      <p><lb/>P. Joannes Franciscus de Ferra<lb break="no" rend="hyphen"/>riis. Pedemontanus.<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10433743_00020/full/1000,/0/default.jpg"/></p>
+      <p><lb/>P. Andreas Lubelli. Neopolita<lb break="no" rend="hyphen"/>nus.</p>
+      <p><lb/>P. Jacobus de Faure. Gallus.</p>
+      <p><lb/>P. Stanislaus Torrente. Roma<lb break="no" rend="hyphen"/>nus.</p>
+      <p><lb/>P. Joannes Vallat. Gallus.</p>
+      <p><lb/>P. Felicianus Pachecoi. Lusitanus.</p>
+      <p><lb/>P. Claudius Motel. Gallus.</p>
+      <p><lb/>P. Joannes Dominicus Gabiani.
+      <lb/>Pedemontanus.</p>
+      <p><lb/>P. Humbertus Augeri. Gallus.</p>
+      <p><lb/>P. Emanuël Georgius. Lusita<lb break="no" rend="hyphen"/>nus.</p>
+      <p><lb/>P. Ferdinandus Verbiest. Belga.</p>
+      <p><lb/>P. Philippus Couplet. Belga.</p>
+      <p><lb/>P. Franciscus Rougemont. Bel<lb break="no" rend="hyphen"/>ga.</p>
+      <p><lb/>P. Christianus Herdtrich Ger<lb break="no" rend="hyphen"/>manus.</p>
+      <p><lb/>P. Adrianus Grelon. Gallus.</p>
+      <p><lb/>P. Prosper Intorcetta. Siculus.<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10433743_00021/full/1000,/0/default.jpg"/>
+      <lb/>Qui deindè à Sociis in exilio
+      <lb/>Quantoniensi detentis Procura<lb break="no" rend="hyphen"/>tor Romam missus est.</p>
+      <milestone unit="section" n="Sac.2" xml:id="Sac.2"/>
+      <p><lb/>EX D. DOMINICI FAMILIA
+      <lb/>quatuor</p>
+      <p><lb/>Pater Dominicus Corona<lb break="no" rend="hyphen"/>tus. Hispanus.</p>
+      <p><lb/>P. Dominicus Navarrete. His<lb break="no" rend="hyphen"/>panus.</p>
+      <p><lb/>P. Dominicus Maria Sarpeti.
+      <lb/>Siculus.</p>
+      <p><lb/>P. Philippus Leonardus. Hispa<lb break="no" rend="hyphen"/>nus.</p>
+      <milestone unit="section" n="Sac.3" xml:id="Sac.3"/>
+      <p><lb/>EX D. FRANCISCI FAMILIA
+      <lb/>unus</p>
+      <p><lb/>Pater Antonius de Sancta
+      <lb/>Maria. Hispanus.</p>
+    </div>
+  </body></text>
+</TEI>

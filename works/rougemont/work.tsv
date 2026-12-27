@@ -1,0 +1,22 @@
+field	value	note
+title	Historia Tartaro-Sīnica nova	
+author	Franciscus de Rougemont	François de Rougemont SJ, 1624–1676
+byline	Franciscī de Rougemont	the title page: AUTHORE P. FRANCISCO DE ROUGEMONT SOCIETATIS IESV BELGA (1673, MDZ canvas 9)
+byline	ē Societāte Jēsū	
+short	Hist. Tart.-Sin.	
+witness	lovanii-1673 mdz bsb10433743	Louvain: Martinus Hullegaerde, 1673; the only printing; Bayerische Staatsbibliothek, H.as. 3446; MDZ hOCR
+base	lovanii-1673	the only printing (HUMAN.md R1)
+division	Ded	Epistula dēdicātōria
+division	Hist	Historia Tartaro-Sīnica
+division	Sac	Nōmina sacerdōtum
+head	HISTORIA	the running head, for `lines`
+head	TARTARO-SINICA	
+head	DEDICATORIA	
+titles	Hist data/titles.tsv	the marginal notes of 1673 (HUMAN.md R13)
+plain	Hist	cited by section number (R3)
+parts	Hist data/parts.tsv	the three parts of the history (HUMAN.md R17)
+textus	Textus ex ēditiōne prīmā (Lovāniī, apud Martīnum Hullegaerde, 1673) sūmptus est; orthographia, interpūnctiō, vōcālium longārum notæ et adnotātiōnēs ab ēditōre additæ sunt.	
+credit	Imāginēs ēditiōnis prīmæ præbuit Bibliothēca Pūblica Bavarica Monacēnsis (MDZ):	https://www.digitale-sammlungen.de/details/bsb10433743
+preface	preface.txt	the editor's preface
+index	Hist Index sectiōnum	the titles are the marginal notes (R13)
+spacing	roomy	as Maffei and Icaria

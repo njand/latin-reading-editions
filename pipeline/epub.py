@@ -48,6 +48,10 @@ HEADINGS = """h2.section { font-size: 1em; font-style: italic; text-align: cente
 """
 
 
+PARTS = """h2.part { font-size: 1.15em; font-weight: normal; letter-spacing: .08em; text-align: center; margin: 2.4em 0 1.2em; }
+"""
+
+
 VERSE = """div.verse { margin: .7em 0 .7em 1.8em; }
 div.verse p { text-indent: -1.4em; padding-left: 1.4em; text-align: left; }
 """
@@ -103,6 +107,8 @@ def division_xhtml(division, known):
     rows = [f"<h1>{lines}</h1>"]
     for k, section in enumerate(division.sections):
         mark = f'<span class="at" id="{section.id}">{edition.cite(section.id, division.plain)}</span>'
+        if title := division.parts.get(section.number):
+            rows.append(f'<h2 class="part" id="pars.{section.number}">{escape(title.upper())}</h2>')
         if section.head:
             rows.append(f'<h2 class="section">{mark}{inline(section.head, division, known)}</h2>')
         for j, parts in enumerate(section.paragraphs):
@@ -123,7 +129,7 @@ def division_xhtml(division, known):
     return xhtml(division.name, "\n".join(rows))
 
 
-def map_xhtml(found, known):
+def map_xhtml(found, known, plain=False):
     """A map and its close-ups as images, its voyages and index of places as text."""
     voyages, places = [], []
     for row in found["key"]:
@@ -131,7 +137,7 @@ def map_xhtml(found, known):
             number, colour = row["key"].split()
             voyages.append(f'<li><b style="color:{colour}">{number}</b> <i>{escape(row["name"])}</i> {escape(row["note"])}</li>')
         else:
-            cited = escape(edition.cite(row["key"]))
+            cited = escape(edition.cite(row["key"], plain))
             link = f'<a href="{known[row["key"]]}">{cited}</a>' if row["key"] in known else cited
             places.append(f'<tr><td>{link}</td><td><i>{escape(row["name"])}</i></td>'
                           f'<td>{escape(row["note"])}</td></tr>')
@@ -198,14 +204,17 @@ def write(name, path, version, stamp):
     for d in divisions:
         for found in edition.maps(name, d.id):
             under[f"{found['id']}-map.xhtml"] = f"{d.id}.xhtml"
-            body[f"{found['id']}-map.xhtml"] = (edition.map_label(found, d), map_xhtml(found, known))
+            body[f"{found['id']}-map.xhtml"] = (edition.map_label(found, d), map_xhtml(found, known, d.plain))
             images |= {path.name: path for path in (found["map"], *found["insets"])}
         body[f"{d.id}.xhtml"] = (d.name, division_xhtml(d, known))
     if work.key:
         body["clavis.xhtml"] = (work.key[1], key_xhtml(edition.name_key(work)))
     body["colophon.xhtml"] = ("Dē hāc ēditiōne", colophon_xhtml(work, divisions, drawn))
-    titled = {f"{d.id}.xhtml": [f'<li><a href="{d.id}.xhtml#{s.id}">{s.number}. {escape("".join(p[1] for p in s.head if p[0] == "text"))}</a></li>'
-                                for s in d.sections if s.head] for d in divisions if d.id in work.index}
+    line = lambda d, s: f'<li><a href="{d.id}.xhtml#{s.id}">{s.number}. {escape("".join(p[1] for p in s.head if p[0] == "text"))}</a></li>'
+    part = lambda d, s: f'<li><a href="{d.id}.xhtml#pars.{s.number}">{escape(d.parts[s.number])}</a></li>'
+    titled = {f"{d.id}.xhtml": [row for s in d.sections for row in ([part(d, s)] if s.number in d.parts else [])
+                                + ([line(d, s)] if s.head and d.id in work.index else [])]
+              for d in divisions if d.id in work.index or d.parts}
     tree = [(f, [m for m in under if under[m] == f]) for f in body if f not in under]    # the contents, in two levels
     entry = lambda f, inside="": f'<li><a href="{f}">{escape(body[f][0])}</a>{inside}</li>'
     items = "\n".join(entry(f, f"\n<ol>{''.join([*map(entry, maps), *titled.get(f, [])])}</ol>\n" if maps or f in titled else "") for f, maps in tree)
@@ -259,6 +268,7 @@ def write(name, path, version, stamp):
 </container>
 """,
         "EPUB/content.opf": opf, "EPUB/nav.xhtml": nav, "EPUB/toc.ncx": ncx, "EPUB/style.css": CSS + (HEADINGS if any(s.head for d in divisions for s in d.sections) else "")
+        + (PARTS if any(d.parts for d in divisions) else "")
         + (VERSE if any(edition.is_verse(p) for d in divisions for s in d.sections for p in s.paragraphs) else "")
         + (LISTS if work.preface or work.key or work.index else ""),
         **{f"EPUB/{f}": page for f, (_, page) in body.items()},

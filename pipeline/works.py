@@ -23,6 +23,8 @@ For the published formats (pipeline/edition.py), each a path in the work's folde
   preface                  the editor's preface: a title line, then paragraphs with an empty line between
   index                    `<division> <title>`: an index of that division's section titles after it
   spacing                  `roomy`: the PDF with wider spacing and margins (pdf.ROOMY); without it, the closer page
+  parts                    `<division> <file>`: the parts a division falls into (Rougemont's Pars prīma …), a table of the
+                           section each begins at and its title
   key                      `<file> <title>`: a table (name, key) printed at the end, the author's key to his names
 """
 
@@ -32,7 +34,7 @@ from pipeline import paths, tsv
 
 LIBRARIES = ("archive", "mdz")
 FIELDS = ("title", "author", "byline", "short", "witness", "base", "voter", "facing", "head", "division", "titles", "plain",
-          "textus", "credit", "preface", "index", "key", "spacing")
+          "textus", "credit", "preface", "index", "key", "parts", "spacing")
 
 
 @dataclass(frozen=True)
@@ -63,6 +65,7 @@ class Work:
     credits: list = field(default_factory=list)         # [(text, address)]
     preface: str = ""
     index: dict = field(default_factory=dict)           # division → the title of the index of its sections
+    parts: dict = field(default_factory=dict)           # division → its table of parts (section, title), a path in the work's folder
     key: tuple = ()                                     # (file, title)
     spacing: str = ""                                   # "" or roomy
 
@@ -103,6 +106,8 @@ def parse(name, rows):
             work.index.update([value.split(maxsplit=1)])
         elif key == "key":
             work.key = tuple(value.split(maxsplit=1))
+        elif key == "parts":
+            work.parts.update([value.split(maxsplit=1)])
         elif key == "titles":
             work.titles.update([value.split(maxsplit=1)])
         elif key == "witness":

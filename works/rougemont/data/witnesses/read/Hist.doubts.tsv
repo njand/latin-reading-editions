@@ -1,0 +1,372 @@
+leaf	line	kind	note
+27	3	wording	\"majori\" as printed; the sense wants \"minori\" (the elder was passed over for the younger)
+29	31	typeface	Xun-chi
+31	13	wording	\"solùm\" with the adverb's grave, as printed; the noun solum is meant
+34	6	wording	\"est … pervenerat\" as printed; \"est\" seems superfluous (or \"et\" meant)
+37	4	wording	no stop printed after \"octodecim\", where the sense wants one
+38	27	wording	\"plenos\" as printed; lances is feminine (plenas)
+39	28	unclear	margin beside this line, last letter of \"Taimingæ\" is blotted; æ by the sense, with \"familiæ\"
+44	11	wording	\"iniatus\" as printed, for \"initiatus\"
+45	21	unclear	a small blot over the a of \"conflare\"; taken as a blot, not an accent
+46	30	wording	\"usque tem\" as printed; perhaps \"usque tempus\" or \"autem\" meant
+48	18	wording	\"numerossimos\" as printed, for \"numerosissimos\"
+49	7	unclear	last letter of \"victu\" blotted; \"victus\" (us ligature) may be meant
+49	32	wording	\"Chinechilungus\" as printed; elsewhere \"Chinchilungus\"
+51	9	wording	\"Tartorum\" as printed, for \"Tartarorum\"
+54	11	wording	\"quâdem\" as printed, for \"quâdam\"
+55	9	unclear	a small blot over the a of \"dignitate\"; taken as a blot, not an accent
+61	29	wording	\"conditione\" as printed, for \"conditio\"
+62	13	wording	\"Quesigno\" as printed, for \"Quesingo\"
+66	2	unclear	first letter of \"eandem\" blotted; \"tandem\" is possible
+66	3	wording	\"millesimum sexcentesimum quinquagesimo nono\" as printed
+67	22	wording	\"expeditos\" as printed, for \"expeditas\"
+67	32	wording	\"puguam\" as printed, for \"pugnam\"
+70	3	wording	\"spatioq́ue\" as printed, perhaps for \"spatiosoq́ue\"
+70	25	wording	\"mœniorum\" as printed, for \"mœnium\"
+73	8	typeface	{zh-Latn:Cúmmím}
+74	23	wording	\"piæ\" as printed, for \"pii\"
+75	6	wording	\"Christiani\" as printed, for \"Christianæ\"
+75	7	typeface	Xunchi
+75	9	wording	\"dolescentis\" as printed, for \"adolescentis\"
+76	8	typeface	Kiam
+77	3	typeface	{zh-Latn:Yumlié}
+77	4	typeface	{zh-Latn:Yumlié}
+77	6	typeface	{zh-Latn:Quàm tùm}
+77	8	typeface	{zh-Latn:Yún-nán}
+79	15	typeface	Cummim
+79	27	wording	\"sactum\" (long s, no crossbar) as printed, for \"factum\"
+80	2	wording	\"repentè … repente\" printed twice in one clause
+80	4	unclear	\"fit\" or \"sit\" (long s); no crossbar visible in the ligature, the sense wants \"fit\"
+83	6	wording	\"novem\" as printed, for \"novam\"
+86	22	wording	\"Novarchos\" as printed, for \"Navarchos\"
+87	30	typeface	Him pu
+88	2	wording	\"ferra\" as printed, for \"ferre\" (the catchword on p. 63 has \"fer-\")
+88	21	wording	\"appaaere\" as printed, for \"apparere\"
+88	29	wording	\"eleëmosynaa\" as printed, for \"eleëmosyna\"
+91	4	typeface	{zh-Latn:Ché Kiam}
+91	4	typeface	{zh-Latn:Hám chéu}
+91	4	wording	\"Provin-viæ\" as printed, for \"Provinciæ\"
+91	4	unclear	the mark over the e of \"Ché\" is a dot with a small hook (like ẻ), not the plain acute of \"Hám chéu\"
+93	20	wording	\"aluit\" as printed, perhaps for \"alluit\"
+93	23	typeface	Fokiensis
+95	23	typeface	Quantoniensis
+95	24	typeface	Fokinensi
+95	24	wording	\"Fokinensi\" as printed, for \"Fokiensi\"
+96	26	typeface	Quantoniensis
+98	22	typeface	{zh-Latn:Cán chéu}
+98	23	typeface	{zh-Latn:Kiám sí}
+99	18	typeface	Quantoniensis
+102	3	typeface	Quantoniensis
+102	12	typeface	Quantoniensium
+102	18	wording	\"id Sede\" as printed, for \"in Sede\"
+102	22	typeface	{zh-Latn:Pím pú}
+103	23	wording	marginal note \"competes\" as printed, for \"compotes\"
+106	20	wording	\"ne aliter\" as printed, for \"nec aliter\"
+107	19	typeface	{zh-Latn:Taí vám}
+107	20	typeface	formosæ
+114	6	typeface	{zh-Latn:Fókién}
+114	10	typeface	{zh-Latn:Hiá múen só}
+114	11	wording	\"vulgi\" as printed, perhaps for \"vulgò\"
+114	14	wording	colon after \"suam\" as printed, for a comma or none
+115	17	wording	marginal note \"tu-bet\" as printed, for \"iubet\"
+116	2	wording	marginal note \"fi-gâ\" as printed, for \"fugâ\"
+119	16	wording	no stop printed after \"dissentiebat\"
+123	6	typeface	Philippinas
+123	7	typeface	{zh-Latn:Hiá Muên}
+123	8	typeface	{zh-Latn:só}
+123	9	typeface	Sancti Domini-
+123	10	typeface	ci
+123	10	typeface	Florentinus
+124	10	wording	marginal note \"animum\" as printed, for \"annuum\"
+125	13	wording	\"dabes\" as printed, for \"dapes\"
+126	10	wording	\"crudelæ\" as printed, for \"credulæ\"
+126	19	wording	\"initio\" as printed, perhaps for \"vitio\" (\"Usitato longæ pacis vitio\")
+129	5	wording	\"ex animis\" as printed, for \"exanimis\"
+129	21	wording	marginal note as printed, without the noun (\"stragem\" or \"cladem\") that \"Miseram\" needs
+130	27	wording	\"Causas\" ... \"fuit\" as printed, for \"Causa\"
+131	19	wording	\"notis\" as printed, perhaps for \"votis\"
+133	9	wording	\"noluit\" as printed, for \"voluit\"
+134	9	wording	\"trudui\" as printed, for \"tridui\"
+134	13	wording	\"istar\" as printed, for \"instar\"
+136	31	wording	\"altus\" as printed, for \"actus\"
+138	4	typeface	{zh-Latn:Fó kién}
+138	6	typeface	{zh-Latn:Cín nán vám}
+138	13	typeface	{zh-Latn:Hiá}
+138	14	typeface	{zh-Latn:muén só}
+141	8	wording	\"gesta\" as printed, for \"gestæ\"
+141	24	unclear	\"quod\" with the top of \"od\" worn away; an accent (quòd) could be lost
+142	25	typeface	{zh-Latn:Xún chí}
+143	12	wording	\"gymnasiiis\" as printed, for \"gymnasiis\"
+143	21	wording	\"disceptet\" as printed, perhaps for \"disceptetur\"
+145	9	unclear	the stop after \"fixum\" is a low mark without a clear tail; read as a comma
+146	16	wording	\"cæteris ... Provinciarum\" as printed, perhaps for \"cæteris ... Provinciis\"
+147	6	typeface	{zh-Latn:Má Fá}
+147	6	other	\"Má Fá\" is a Tartar (Manchu) word by the author's own gloss, not Chinese; the language tag needs a decision
+148	6	wording	no stop printed after \"apparatu\", though a wide space and a capital follow
+151	18	wording	no relative printed before \"Principem\" (\"duo tresve dumtaxat Optimates erant ... Principem in ædes nostras secuti sunt\"); perhaps \"qui\" is wanting
+151	24	wording	\"cautica\" as printed, for \"caustica\"
+152	31	typeface	{zh-Latn:Xén Sí}
+154	8	wording	\"hostibus\" as printed, for \"hospitibus\"
+154	16	typeface	de veritate Numinis
+156	8	typeface	{zh-Latn:Lá}
+156	9	typeface	{zh-Latn:mà sém}
+156	25	typeface	Cham
+157	8	typeface	Chamum
+157	24	typeface	{zh-Latn:Xún chí}
+158	21	wording	full stop after \"dixisset\" as printed, where the sense wants a comma
+164	16	wording	\"Quam\" as printed, for \"Quem\"
+168	27	wording	\"in gravescente\" printed as two words, for \"ingravescente\"
+169	9	wording	\"arpit\" as printed, for \"arripit\"
+171	15	wording	\"rari spatii\" as printed, for \"rari pretii\"
+171	17	wording	\"conjecêre\" as printed after passive-looking subjects (\"magna vis\", \"vestes\"); perhaps for \"conjectæ\" or \"conjecta\"
+171	22	wording	\"interludantes\" as printed, for \"interludentes\"
+180	5	unclear	a faint mark over the o of \"quod\" (quód?), taken as print showing through
+186	30	typeface	{zh-Latn:Xún chí}
+187	8	typeface	Taiminga
+189	13	typeface	Yumlous
+189	18	typeface	Nankinensi
+189	21	typeface	Pekinum
+189	23	wording	\"vise-/sebatur\" as printed, for \"visebatur\"
+192	21	wording	\"Quatrumvirûm\" as printed, for \"Quatuorvirûm\"
+192	26	typeface	Terra machinis mota
+194	25	abbrev	noq́; = noq́ue
+194	30	abbrev	cõcitarint = concitarint
+195	10	typeface	{zh-Latn:Cám Hí}
+195	18	typeface	Taimingam
+195	21	typeface	{zh-Latn:Xún chì}
+195	24	typeface	{zh-Latn:Yún}
+195	25	typeface	{zh-Latn:nán}
+195	25	typeface	{zh-Latn:Yúm lié}
+195	25	typeface	di-
+195	26	typeface	ctus. Nepos hic erat magni illius Imperatoris,
+195	27	typeface	cui
+195	27	typeface	{zh-Latn:Vám lié}
+196	2	typeface	{zh-Latn:Yúm lié}
+196	3	typeface	{zh-Latn:Quàm sì}
+196	3	typeface	{zh-Latn:Quèi lìn}
+196	9	typeface	{zh-Latn:Quàm túm}
+196	10	typeface	{zh-Latn:Yúm}
+196	11	typeface	{zh-Latn:lié}
+196	17	wording	marginal note: \"Imperatorem\" as printed, for \"Imperatoris\"
+196	21	typeface	Quantoniensis
+196	21	typeface	{zh-Latn:Chaó Kím}
+197	16	typeface	{zh-Latn:Quám}
+197	17	typeface	{zh-Latn:túm}
+197	17	typeface	{zh-Latn:Quéi chéu}
+197	17	typeface	{zh-Latn:Quám sí}
+197	17	typeface	{zh-Latn:Yún nán}
+197	20	typeface	Quantoniensem
+197	21	typeface	{zh-Latn:Yúm lié}
+197	21	wording	\"subjugas-/sen\" as printed, for \"subjugassent\"
+197	22	wording	\"Proviciam\" as printed, for \"Provinciam\"
+197	23	typeface	{zh-Latn:Quám sí}
+197	25	typeface	{zh-Latn:Yún nán}
+197	31	typeface	{zh-Latn:Yún nàn}
+198	2	typeface	{zh-Latn:Sún çó vám}
+198	10	typeface	Constantini
+198	12	typeface	Suncovamo
+198	29	typeface	Suncovamus
+199	10	typeface	{zh-Latn:Lí tím qué}
+199	11	typeface	Sun-
+199	12	typeface	covamo
+199	14	typeface	{zh-Latn:Sú}
+199	15	typeface	{zh-Latn:chúen}
+199	15	typeface	{zh-Latn:Chám hién chúm}
+199	21	typeface	{zh-Latn:Quám}
+199	22	typeface	{zh-Latn:sí}
+200	12	typeface	Suncovamo
+200	27	typeface	Sucovami
+200	27	wording	\"Sucovami\" as printed, elsewhere \"Suncovam-\"
+200	28	typeface	{zh-Latn:Lí tím qué}
+200	31	wording	\"sit\" as printed (long s, no crossbar), for \"fit\"
+201	4	typeface	Sucovamum
+201	4	wording	\"Sucovamum\" as printed, elsewhere \"Suncovam-\"
+201	6	typeface	Litimquei
+201	19	typeface	Taimingá
+203	12	wording	\"prœmio\" as printed, for \"præmio\"
+203	24	typeface	Taimingæ
+204	13	typeface	{zh-Latn:Yúm lié}
+204	19	typeface	{zh-Latn:Mièn qué}
+204	21	typeface	Pegúano
+205	3	typeface	Taimingæ
+205	4	typeface	Peguanum
+206	16	typeface	{zh-Latn:Yún nán}
+206	17	typeface	{zh-Latn:Pé Kím}
+206	20	typeface	{zh-Latn:Yúm}
+206	21	typeface	{zh-Latn:lié}
+207	12	typeface	Litimquei
+207	16	typeface	Peguani
+207	20	typeface	Litimqueio
+208	8	unclear	no stop to be seen after \"spectat\"; a gap is left where one would stand
+208	28	typeface	{zh-Latn:Yum lié}
+208	30	typeface	Constantinum
+209	9	typeface	Taimin-
+209	10	typeface	ga
+209	15	wording	\"non desinit in China Maxentii\" as printed; perhaps \"desunt\" meant
+209	17	typeface	Constantini
+210	29	typeface	Taimingæ
+212	17	typeface	{zh-Latn:Quám túm}
+215	5	wording	\"eaq́ue,\" as printed, apparently for \"ea quæ\"
+217	14	wording	\"adebant\" as printed, for \"edebant\"
+221	4	unclear	\"nono\" may have an acute (nóno); it looks like print showing through
+221	11	typeface	{zh-Latn:Xén sí}
+223	22	typeface	{zh-Latn:Xán sì}
+224	7	typeface	{zh-Latn:Hó nân}
+224	9	typeface	{zh-Latn:Xán chí}
+224	15	wording	\"Regionem\" as printed, perhaps for \"Religionem\"
+225	6	wording	\"Athenis\" as printed, probably for \"Atheis\"
+225	12	typeface	{zh-Latn:Xún chí}
+226	13	wording	\"Incentiores\" as printed, for \"Incentores\" (so the margin)
+226	26	wording	\"datas\" as printed, for \"datos\" (uniones)
+227	24	wording	\"probè ignarus\" as printed, though the sense wants \"gnarus\"
+227	28	typeface	Taimingâ
+229	5	typeface	{zh-Latn:Fé}
+229	14	wording	\"quam\" as printed, for \"quem\" (librum)
+231	18	wording	\"pecuniariam\" as printed, perhaps for \"pecuniarum\"
+232	29	wording	\"Phœnomenorum\" as printed, for \"Phænomenorum\"
+233	18	wording	\"Tartaris\" as printed, for \"Tartarus\"
+233	24	wording	marginal note: \"exanimatur\" as printed, for \"examinatur\"
+234	29	wording	\"diés\" with an acute, as printed
+237	19	typeface	discipulos hominis illius qui olim
+237	20	typeface	Judææ Regnum affectans
+238	12	wording	\"tertioq́ur\" as printed, for \"tertioq́ue\"
+239	26	wording	\"munitissimorum\" as printed, for \"minutissimorum\"
+241	2	unclear	a blot under the foot of \"&\", which might hide a comma (\"&,\")
+243	14	typeface	Rebellionis
+243	16	typeface	Astronomiam
+243	19	typeface	Christiano:
+243	23	wording	no stop printed after \"Christus\"
+243	28	wording	\"canis\" as printed, probably for \"catenis\"
+243	30	typeface	Cometes
+244	17	wording	\"de Christianâ præclarè meritus\" as printed; \"re\" seems to be missing
+244	19	typeface	{zh-Latn:Hó nán}
+247	15	wording	\"confirmabat\" as printed, for \"confirmabant\"
+247	22	typeface	Confucius
+248	10	wording	\"quàm\" as printed, for \"quam\" (veritatem)
+248	20	unclear	a faint mark over the last e of \"obmutescerent\"; taken as show-through, not an accent
+251	3	typeface	Tartaricæ genti extinguendæ.
+255	7	wording	\"nisi\" as printed, where the sense wants \"nec nisi\" or \"non nisi\"
+256	20	wording	\"sanciavit\" as printed, for \"sauciavit\"
+256	26	wording	\"Obstupefacti\" as printed, for \"Obstupefactis\" (Ethnicis)
+258	20	typeface	Nanki-
+258	21	typeface	nensis
+258	21	typeface	Suchevanus
+258	23	typeface	{zh-Latn:Sú cheú}
+258	30	typeface	{zh-Latn:Hú quám}
+258	31	typeface	Nankinensis
+259	14	typeface	Suchevano
+259	23	wording	\"spectaretq́ue\" as printed, perhaps for \"speraretq́ue\"
+259	26	wording	\"auxerint\" as printed, perhaps for \"auxerunt\"
+260	4	typeface	Suchevanâ:
+260	13	typeface	{zh-Latn:Chám Xó}
+263	5	wording	\"materias\" as printed, for \"materies\" (or \"materia\")
+263	16	typeface	{zh-Latn:Fókién}
+263	16	typeface	{zh-Latn:Quám túm}
+264	2	typeface	Religionis
+264	14	typeface	{zh-Latn:Tá tám}
+265	20	wording	\"contenderet. tum Buglius, tum Magathanius.\" as printed: full stop before the lower-case \"tum\"
+272	13	wording	\"Manderinus\" as printed, for \"Mandarinus\"
+274	18	wording	\"mutì\" with a grave as printed, for \"muti\" (genitive)
+274	22	typeface	{zh-Latn:Sán fá sú}
+281	10	typeface	{zh-Latn:Xán túm}
+281	10	typeface	{zh-Latn:Xán sí}
+283	30	wording	\"oppropriaq́ue\" as printed, for \"opprobriaq́ue\"
+284	8	abbrev	superstitiosèq́; = superstitiosèq́ue
+285	7	wording	\"ad fuisse\" as printed in two words, for \"adfuisse\"
+286	7	wording	\"ptoculdubio\" as printed, for \"proculdubio\"
+287	4	wording	\"motns\" as printed (turned u), for \"motus\"
+291	7	typeface	{zh-Latn:Colái}
+291	7	wording	\"quimùm\" as printed, for \"primum\" (sc. ordinem)
+291	10	typeface	{zh-Latn:Cú}
+291	11	typeface	{zh-Latn:xán}
+291	24	abbrev	sumq́; = sumq́ue
+294	11	wording	\"propugnare\" as printed, for \"propugnaret\"
+296	8	typeface	{zh-Latn:Yám}
+296	9	typeface	{zh-Latn:quám sién}
+297	6	typeface	{zh-Latn:Yám quám}
+297	7	typeface	{zh-Latn:sièn}
+297	8	wording	\"inter nostrûm\" as printed, for \"uter nostrûm\"
+298	2	typeface	{zh-Latn:Hím pú}
+298	6	typeface	{zh-Latn:Sán fá sú}
+298	13	typeface	{zh-Latn:Lí}
+298	14	typeface	{zh-Latn:Hím}
+298	28	wording	marginal note: \"Desperatores\" as printed, perhaps for \"Desperatæ res\"
+305	27	typeface	{zh-Latn:Hó nán}
+305	27	typeface	{zh-Latn:Xán túm}
+307	4	typeface	{zh-Latn:Ché kíam}, {zh-Latn:Nán kím}, {zh-Latn:Pé kìm} {zh-Latn:Xán túm}
+307	4	wording	no comma printed between \"Pé kìm\" and \"Xán túm\", two provinces in a list
+308	7	typeface	Legis
+308	8	typeface	veræ, Legis rectæ, & quotquot
+308	9	typeface	eamdem Legem traderemus.
+308	11	typeface	Vox populi vox Dei.
+309	5	typeface	{zh-Latn:Síe}
+310	5	wording	\"terra motus\" as printed; \"terræ motus\" seems meant
+315	6	wording	\"cætûs\" as printed, for \"cœtûs\"
+316	9	wording	\"quos\" as printed; \"quas\" (fores) seems meant
+316	25	abbrev	deniq; = denique
+316	25	wording	no stop printed after \"remissis\", where a sentence ends
+317	10	wording	no stop printed after \"quinque\", where the list wants one
+319	11	abbrev	eòq́; = eòq́ue
+319	17	typeface	{zh-Latn:Quám}
+319	18	typeface	{zh-Latn:túm}
+320	15	typeface	{zh-Latn:Lúm y chúen}
+321	5	typeface	{zh-Latn:Hoám hó}
+321	5	typeface	Luteum
+321	10	typeface	{zh-Latn:Kiám}
+323	21	typeface	{zh-Latn:Xán túm}
+324	26	typeface	{zh-Latn:Táí yvén}
+324	27	typeface	{zh-Latn:Xán sí}
+325	15	typeface	{zh-Latn:Yám quám sién}
+327	15	typeface	{zh-Latn:Nán kím}
+327	21	typeface	Kiamsinensi
+329	5	wording	\"annosè\" as printed; \"annosæ\" seems meant
+329	9	wording	\"Trigualtius\" as printed, for \"Trigaultius\"
+329	16	typeface	Fayál
+332	17	typeface	{zh-Latn:Sò ní}
+332	26	wording	\"lætitiâq́ue. Omnium,\" as printed; the sense wants no stop before \"omnium\"
+332	30	typeface	{zh-Latn:Sú ca}
+332	31	typeface	{zh-Latn:mà}
+333	27	typeface	{zh-Latn:Xún chí}
+334	22	typeface	{zh-Latn:Sucámæ}
+335	27	typeface	{zh-Latn:Sucámæ}
+337	5	wording	\"vitæq́ne\" as printed, for \"vitæq́ue\"
+337	10	typeface	Suca-
+337	11	typeface	ma
+338	20	typeface	{zh-Latn:Cám hí}
+340	20	typeface	{zh-Latn:Xán túm}
+340	32	typeface	{zh-Latn:Tái ngán}
+341	11	typeface	{zh-Latn:Ló ngán}
+341	19	typeface	{zh-Latn:Luí chéu}
+342	3	typeface	{zh-Latn:Ngán kiéu}
+342	8	typeface	{zh-Latn:Múm yn}
+342	10	typeface	{zh-Latn:Cào yvén}, {zh-Latn:Nhí xuí}, {zh-Latn:Gécháo}
+342	11	typeface	{zh-Latn:Ngàn ló}
+342	15	typeface	{zh-Latn:Luí chéu}
+342	15	typeface	{zh-Latn:Chàm yé}
+343	24	typeface	{zh-Latn:Lìu hién}
+344	2	unclear	four large characters, one below another; the first (the author says nobody could read it) and the third not identified
+344	8	typeface	{zh-Latn:Xán}
+344	9	typeface	{zh-Latn:túm}
+344	13	typeface	{zh-Latn:Yxàn}
+345	11	typeface	{zh-Latn:Ngàn kién}
+345	11	typeface	{zh-Latn:Só}
+345	12	typeface	{zh-Latn:çién}
+345	12	typeface	{zh-Latn:Nàn kím}
+345	13	typeface	{zh-Latn:Xàn túm}
+345	13	wording	\"an Xàn túm\", for \"ad\"
+346	3	other	the right-hand column, characters numbered 11-15 from the top, each with its sound beside it; the verses run 1-20 from the right of p. 323
+346	4	other	the left-hand column, characters numbered 16-20
+347	2	other	the right-hand column, characters numbered 1-5
+347	3	other	the left-hand column, characters numbered 6-10
+348	3	typeface	{zh-Latn:Lú kéu kiaó}
+348	26	typeface	{zh-Latn:Hóei chéu}
+348	28	typeface	{zh-Latn:Yàm quàm sién}
+349	2	typeface	{zh-Latn:Ché kiàm}
+350	16	abbrev	fiduciæq́; = fiduciæq́ue
+351	15	wording	\"opulentâ\" as printed, for \"opulentiâ\"
+351	22	wording	\"satis esse perspicuum\" as printed; \"satis est\" seems meant
+351	24	typeface	{zh-Latn:Quàm chéu fú}
+351	25	typeface	{zh-Latn:Quàm túm}
+351	27	abbrev	R.æ = Reverentiæ
+351	27	abbrev	V.æ = Vestræ
+351	28	typeface	Servus in Christo

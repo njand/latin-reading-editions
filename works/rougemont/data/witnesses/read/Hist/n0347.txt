@@ -1,0 +1,5 @@
+# page 323
+/{zh:七輛筐車過} {zh-Latn:çié lèam quám kiú quó}
+? other: the right-hand column, characters numbered 1-5
+/{zh:壓倒蘆溝橋} {zh-Latn:yá taò lû keú kiáo}
+? other: the left-hand column, characters numbered 6-10

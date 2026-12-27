@@ -33,6 +33,7 @@ class Division:
     head: str                   # the heading as the master has it
     sections: list = field(default_factory=list)
     plain: bool = False         # its sections are cited by their number alone
+    parts: dict = field(default_factory=dict)           # section number → the title of the part that begins there
 
 
 def parts(el):
@@ -100,6 +101,10 @@ def load(name):
                 raise SystemExit(f"{path}: {problems[0]}")
             out.append(division(xml, label))
             out[-1].plain = key in work.plain
+            if key in work.parts:
+                out[-1].parts = {row["section"]: row["title"] for row in tsv.read(paths.work(name) / work.parts[key])}
+                if lost := set(out[-1].parts) - {s.number for s in out[-1].sections}:
+                    raise SystemExit(f"{work.parts[key]}: {key} has no section {', '.join(sorted(lost))}")
     if not out:
         raise SystemExit(f"{name}: no settled division in {paths.text(name)}")
     return work, out
@@ -224,8 +229,8 @@ def colophon(work, divisions, mapped=False):
         *(work.credits or
           [("Imāginēs ēditiōnis prīmæ præbuit Internet Archive:", f"https://archive.org/details/{work.base.volume}")]),
         *([("Lītora in tabulīs geōgraphicīs ex Natural Earth sūmpta sunt:", "https://www.naturalearthdata.com/"),
-           ("Īnsulārum quārundam lītora in tabulā Indiæ Occidentālis: © OpenStreetMap contributors.",
-            "https://www.openstreetmap.org/copyright")] if mapped else []),
+           *([] if work.credits else [("Īnsulārum quārundam lītora in tabulā Indiæ Occidentālis: © OpenStreetMap contributors.",
+            "https://www.openstreetmap.org/copyright")])] if mapped else []),    # Maffei's map D
         ("Hæc ēditiō licentiā CC BY-SA 4.0 permittitur:", LICENCE_URL),
         ("Hæc ēditiō adhūc corrigitur. Exemplar novissimum:" if complete(work, divisions) else
          "Hæc ēditiō nōndum perfecta est: librī cēterī, cum ēditī erunt, addentur. Exemplar novissimum:",

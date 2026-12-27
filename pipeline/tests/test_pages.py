@@ -56,3 +56,6 @@ class Compare(unittest.TestCase):
         found = pages.compare(["que tincturâ didi-", "cimus, nos fuit."], ["que tinctura didi-", "cimus nos suit ."])
         self.assertEqual(found, [("accents", "tincturâ", "tinctura"), ("stops", "didicimus,", "didicimus")])
         self.assertEqual(pages.compare(["in villa"], ["in vllla"]), [("letters", "villa", "vllla")])
+
+    def test_language_code_with_capitals(self):
+        self.assertEqual(pages.compare(["ex {zh-Latn:Quám túm}"], ["ex Quám túm"]), [])

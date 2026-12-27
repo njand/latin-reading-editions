@@ -1,0 +1,52 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Nōmina sacerdōtum trīgintā, quī Sīnicæ persecūtiōnis tempore stitērunt sēsē jūdicibus in cūriā Pēkīnēnsī (reading text, draft)</title></titleStmt>
+      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <sourceDesc><bibl>Louvain: Martinus Hullegaerde, 1673.</bibl></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text><body>
+    <div type="division" n="Sac">
+      <head>Nōmina sacerdōtum trīgintā, quī Sīnicæ persecūtiōnis tempore stitērunt sēsē jūdicibus in cūriā Pēkīnēnsī</head>
+      <div type="section" n="Sac.1" xml:id="Sac.1">
+        <p>Ē Societāte Jēsū quīnque<note place="foot" n="1">Vīgintī quattuor tantum nōminantur: deest Jacques Motel, Gallus, 1619–1692.</note> et vīgintī</p>
+        <p>Pater Jōannēs Ādāmus Schall, Germānus</p>
+        <p>P. Antōnius de Gouvea, Lūsītānus</p>
+        <p>P. Petrus Canevari, Genuēnsis</p>
+        <p>P. Michaēl Trigaultius, Belga</p>
+        <p>P. Ignātius ā Costā, Lūsītānus, ex familiā Faial</p>
+        <p>P. Franciscus Brancatus, Siculus</p>
+        <p>P. Lūdovīcus Buglio, Siculus</p>
+        <p>P. Gabriēl Magalhani, Lūsītānus</p>
+        <p>P. Jōannēs Franciscus dē Ferrāriīs, Pedemontānus</p>
+        <p>P. Andreās Lubelli, Neāpolītānus</p>
+        <p>P. Jācōbus le Faure, Gallus</p>
+        <p>P. Stanislaus Torrente, Rōmānus</p>
+        <p>P. Jōannēs Vallat, Gallus</p>
+        <p>P. Fēlīciānus Pacheco, Lūsītānus</p>
+        <p>P. Claudius Motel, Gallus</p>
+        <p>P. Jōannēs Dominicus Gabiani, Pedemontānus</p>
+        <p>P. Humbertus Augeri, Gallus</p>
+        <p>P. Emanuēl Geōrgius, Lūsītānus</p>
+        <p>P. Ferdinandus Verbiest, Belga</p>
+        <p>P. Philippus Couplet, Belga</p>
+        <p>P. Franciscus Rougemont, Belga</p>
+        <p>P. Chrīstiānus Herdtrich, Germānus</p>
+        <p>P. Adriānus Grelon, Gallus</p>
+        <p>P. Prosper Intorcetta<note place="foot" n="2">1625–1696, ūnus ex interpretibus Cōnfūciī (1687).</note>, Siculus, quī deinde ā sociīs in exsiliō Quantōniēnsī dētentīs prōcūrātor Rōmam missus est</p>
+      </div>
+      <div type="section" n="Sac.2" xml:id="Sac.2">
+        <p>Ex D. Dominicī familiā quattuor</p>
+        <p>Pater Dominicus Corōnātus, Hispānus</p>
+        <p>P. Dominicus Navarrete<note place="foot" n="3">Domingo Fernández Navarrete, obiit 1689.</note>, Hispānus</p>
+        <p>P. Dominicus Maria Sarpeti, Siculus</p>
+        <p>P. Philippus Leōnardus, Hispānus</p>
+      </div>
+      <div type="section" n="Sac.3" xml:id="Sac.3">
+        <p>Ex D. Franciscī familiā ūnus</p>
+        <p>Pater Antōnius dē Sānctā Mariā, Hispānus</p>
+      </div>
+    </div>
+  </body></text>
+</TEI>

@@ -5,7 +5,8 @@ works/<work>/data/witnesses/read/<division>.read.tsv with the columns leaf, line
 
   kind    text     a line of the text, as read on the page (brief.md, The printed text: s for ſ,
                    abbreviations written out, the rest exactly as printed)
-          title    a line of the division's heading (several title rows make one head, broken by lb)
+          title    a line of the division's heading (several title rows make one head, broken by lb); after the text
+                   has begun, the heading of a later part (Rougemont's PARS SECVNDA), a head of its own there
           page     the printed page number of the leaf (text; empty if the page has none); first row of a leaf
           letter   the printer's margin letter (text: A, B, C …), beside the next text line
           note     the author's marginal note, beside the next text line
@@ -96,6 +97,8 @@ def build(work, division, rows):
     out = [header(work, note, used), f'  <text><body>\n    <div type="division" n="{division}">\n']
     head, body, section = [], [], 0
     in_p, pending, last_leaf, join, head_join = False, [], None, None, False
+    later = False                                   # inside a later part's head
+    half, title_leaf = [], None                     # a half-title's lines; the leaf of the last title line
     for row in rows:
         kind, text, leaf = row["kind"], row.get("text", ""), int(row["leaf"])
         marks = set(row.get("mark", "").split())
@@ -108,7 +111,22 @@ def build(work, division, rows):
                 continue
         if kind == "page":
             raise ValueError(f"leaf {leaf}: a page row must be the leaf's first")
+        if later and kind != "title":
+            body.append("</head>\n      ")
+            later = False
+        if kind == "title" and section:
+            if text.endswith("-"):
+                raise ValueError(f"leaf {leaf}: a word broken over the lines of a later heading")
+            if in_p:
+                body.append("</p>\n      ")
+                in_p = False
+            body.append(("<lb/>" if later else "<head>") + markup(text, f"leaf {leaf}"))
+            later = True
+            continue
         if kind == "title":
+            if title_leaf not in (None, leaf) and not head_join and all(b.startswith("<pb") for b in body):
+                half, head = head, []
+            title_leaf = leaf
             broken = head_join and '<lb break="no" rend="hyphen"/>'         # AU- / STRIÆ: a word run over the line
             head_join = text.endswith("-")
             head.append((broken or ("<lb/>" if head and not head[-1].startswith("<pb") else ""))
@@ -159,11 +177,18 @@ def build(work, division, rows):
         pending = []
     if join:
         raise ValueError(f"{division}: the last line runs on (ends in {join!r})")
+    if later:
+        raise ValueError(f"{division}: ends in a heading")
     if in_p:
         body.append("</p>")
+    if half:                                        # a title on a page of its own (PARS PRIMA) is a head of its own, after its page break
+        first = body.pop(0)
+        out.append(f"      {first}\n      <head>{''.join(half)}</head>\n")
     if head:
         pb = [h for h in head if h.startswith("<pb")]
         words = [h for h in head if not h.startswith("<pb")]
+        if half:
+            pb.append(body.pop(0))
         out.append("      " + "".join(pb) + ("\n      " if pb else "") + "<head>" + "".join(words) + "</head>\n")
     out.append("      " + "".join(body) + "\n    </div>\n  </body></text>\n</TEI>\n")
     return "".join(out)

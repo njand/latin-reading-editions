@@ -129,7 +129,9 @@ def read(xml):
     head, sections, notes = [], [], 0
     for child in div:
         if tei.local(child.tag) == "head":
-            for event in _events(child):
+            if not sections:                              # a half-title before the heading is not read (Rougemont's PARS PRIMA)
+                head = []
+            for event in _events(child) if not sections else ():      # a later part's heading comes from `titles`
                 _add(head, event)
             continue
         for event in list(_events(child)) + ([("text", child.tail)] if child.tail else []):
@@ -156,7 +158,7 @@ def unnumbered(section):
     """Drop the section's own number where the page prints it at the section's start (Icaria: `2. Quærentibus`, and
     `I.` for 1): the reading text's sections are numbered by their ids."""
     first = section.paras[0] if section.paras else []
-    if first and first[0][0] == "s" and (m := re.match(rf"{section.number}\.\s*", first[0][1])):
+    if first and first[0][0] == "s" and (m := re.match(rf"{section.number}(?!\d)\.?\s*", first[0][1])):
         rest = first[0][1][m.end():]
         first[:1] = [("s", rest)] if rest else []
     elif len(first) > 1 and section.number == 1 and first[0][0] == "w" and first[0][1].printed == "I" \
@@ -241,7 +243,7 @@ def phrases(paragraph, rules):
                 n = len(old_words)
                 span = paragraph[k:k + 2 * n - 1]
                 if len(span) == 2 * n - 1 and all(x[0] == "w" for x in span[::2]) and \
-                        all(x[0] == "s" and x[1] == " " for x in span[1::2]) and \
+                        all(x[0] == "s" and x[1] == ("-" if tuple(old_words) in rules.hyphened else " ") for x in span[1::2]) and \
                         [spelling.fold(spelling.printed(x[1].printed)[0]) for x in span[::2]] == old_words:
                     word = Word("".join(x[1].printed if x[0] == "w" else x[1] for x in span))
                     word.spelled, word.note = new, note

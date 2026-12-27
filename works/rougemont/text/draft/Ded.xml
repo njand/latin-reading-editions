@@ -1,0 +1,20 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Epistula dēdicātōria ad reverendissimum P. N. Jōannem Paulum Olīva, generālem Societātis Jēsū (reading text, draft)</title></titleStmt>
+      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <sourceDesc><bibl>Louvain: Martinus Hullegaerde, 1673.</bibl></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text><body>
+    <div type="division" n="Ded">
+      <head>Epistula dēdicātōria ad reverendissimum P. N. Jōannem Paulum Olīva, generālem Societātis Jēsū</head>
+      <div type="section" n="Ded.1" xml:id="Ded.1">
+        <p>Reverendissime in Chrīstō Pater, pāx ejusdem.</p>
+        <p>Jussus ea mandāre Latīnīs litterīs, quæ per annōs 1659, 60, 61, 62 gesta fuerant in hāc Sīnēnsī vice-prōvinciā, quæque P. Matthīās de Maya, moderātor ejusdem, studiōsē perquīsīta in commentāria sua retulerat, putāvī nōn injūcundum fore reverendissimæ Paternitātī vestræ et multīs aliīs Sīnicārum rērum cūriōsīs, sī, antequam agerem dē rē nostrā, id est Chrīstiānā, polīticum gentis statum dē mōre expōnerem, et quidem paulō cōpiōsius, quam fierī cōnsuēvit, atque ita texerem quōdammodo compendiōsam narrātiōnem P. Mārtīnī Martinez<note place="foot" n="1">Vulgō Martino Martini, Tridentīnus, 1614–1661, quī Dē bellō Tartaricō historiam (1654) scrīpsit.</note>, fīnemque perscrīberem illīus bellī, quō amplissima tandem monarchia in Tartarōrum potestātem tōta dēvēnit. Quā in narrātiōne sī forte nōnnūlla repetō, quæ ā Mārtīnō commemorantur, aut aliter etiam, atque ipse scrībit, commemorō, fīet id vel clāritātis grātiā vel vēritātis, quam nōs posteriōribus hīsce annīs, cessante armōrum strepitū, commodius, utī fit, percēpimus. Bonī cōnsulat interim reverendissima Paternitās vestra hunc quālemcumque frūctum trīstis īnspērātīque ōtiī, quod nōbīs iī fēcērunt, quī omne prōrsus exercitium Chrīstiānæ religiōnis hīc cessāre volunt; quōrum impiōs cōnātūs vel ēlūdet vel etiam franget, utī spērō, sapientia Deī omnipotēns, plācāta sānctissimīs Paternitātis vestræ et Societātis ūniversæ sacrificiīs ac precibus, quibus et ipse mē supplex commendō.</p>
+        <p>Ex custōdiā nostrā in <foreign xml:lang="zh-Latn">Quám chéu fú</foreign>, mētropolī<note place="foot" n="2">Hodiē Guangzhou (Canton).</note> <foreign xml:lang="zh-Latn">Quám túm</foreign> prōvinciæ<note place="foot" n="3">Hodiē Guangdong.</note> Sīnārum, 1668, 5. Octob.</p>
+        <p>Reverendissimæ P. vestræ servus in Chrīstō humillimus Franciscus Rougemont.</p>
+      </div>
+    </div>
+  </body></text>
+</TEI>
