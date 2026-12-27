@@ -115,6 +115,19 @@ class Build(unittest.TestCase):
         with self.assertRaises(SystemExit):
             works.parse("opus", base + [{"field": "spacing", "value": "wide"}])
 
+    def test_section_numbers_leave_the_notes_alone(self):
+        r"""\\marginpar would carry waiting notes on to the next page."""
+        self.assertNotIn(r"\marginpar[", pdf.PREAMBLE)
+
+    def test_roomy_front(self):
+        """On a roomy page a long contents list keeps the closer lines; a short one and a closer page do not change."""
+        division = edition.division(XML, "Liber Prīmus")
+        for spacing, count, close in (("roomy", 30, True), ("roomy", 5, False), ("", 30, False)):
+            work = mock.Mock(spacing=spacing, index={}, key=None)
+            with mock.patch.object(edition, "maps", return_value=[]):
+                rows = pdf.contents("opus", work, [division] * count)
+            self.assertEqual(r"\linespread{1}" in rows[0], close)
+
     def test_unknown_element_stops_the_build(self):
         with self.assertRaises(SystemExit):
             edition.division(XML.replace("<p>Post dīram.</p>", "<table>Arma</table>"))
