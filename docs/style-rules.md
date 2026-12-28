@@ -36,7 +36,9 @@ punctuation.
 ## 2.2 Colon
 
 Kept where it announces what follows:
-- direct speech or a quotation;
+- direct speech or a quotation: always the colon, whether or not *inquit* follows inside it (*ad sociōs conversus:
+  “Adeste animīs,” inquit, “virī”*); commas stand only round *inquit*, and where a quotation reopens. Not where the
+  quoted words are part of the narrator's own sentence;
 - an explanation, reason or result that the clause before leads up to (not a reason given by *nam* or *enim*: there
   a semicolon, or a full stop when the reason is long);
 - a list, or a title or inscription.

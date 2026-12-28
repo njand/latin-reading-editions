@@ -418,12 +418,12 @@ def analyse(head, sections, rules, forms, look, used=None, stems=()):
 
 
 def load_stems(work):
-    """The approved rows of works/<work>/data/rules/macrons.tsv as [(folded stem, marked stem)]: a stem's
-    quantities, set in every word that begins with it (macron-stems.md)."""
-    path = paths.data(work) / "rules" / "macrons.tsv"
-    if not path.exists():
-        return []
-    return [(lexicon.key(r["stem"]), r["form"]) for r in tsv.read(path) if r.get("status") == "approved"]
+    """The approved macron stem rows as [(folded stem, marked stem)]: the work's own (works/<work>/data/rules/macrons.tsv),
+    then the series' (rules/macrons.tsv), so that a work's row goes before the shared one. A stem's quantities are set in
+    every word that begins with it (macron-stems.md)."""
+    found = [paths.data(work) / "rules" / "macrons.tsv", paths.RULES / "macrons.tsv"]
+    return [(lexicon.key(r["stem"]), r["form"]) for path in found if path.exists() for r in tsv.read(path)
+            if r.get("status") == "approved"]
 
 
 def apply_stems(word, stems, decided=False):
@@ -772,7 +772,7 @@ def item(work, number, sid, words, lines, unknown_first):
         out.append("   - stem marked from Gaffiot against Wiktionary/Macronizer: " + _list(stems, lambda w: w.new))
     ruled = [w for w in words if "stem" in w.kinds]
     if ruled:
-        out.append("   - stem marked by a work rule (data/rules/macrons.tsv): " + _list(ruled, lambda w: w.new))
+        out.append("   - stem marked by a rule (rules/macrons.tsv, data/rules/macrons.tsv): " + _list(ruled, lambda w: w.new))
     if unknown:
         out.append("   - no source marks (listed once, here): " + _list(unknown, lambda w: f"{w.printed} → {w.new}"))
     out += [f"   **Apply:** `{work}:{sid}` text: `{old}` → `{new}`" for old, new in lines]
@@ -967,7 +967,7 @@ def summary_text(work, division, every, report, digest, today):
                      ("respelled to the only known form one alternation away (check)", kinds["variant"]),
                      ("taken as names (printed spelling kept but u/v, i/j, æ/œ)", kinds["name"]),
                      ("accents dropped", kinds["accent"]),
-                     ("stem marked by a work rule (data/rules/macrons.tsv)", kinds["stem"]),
+                     ("stem marked by a rule (rules/macrons.tsv, data/rules/macrons.tsv)", kinds["stem"]),
                      ("small capitals lowered", kinds["caps"])):
         lines.append(f"| {label} | {n} |")
     if report["notes"]:

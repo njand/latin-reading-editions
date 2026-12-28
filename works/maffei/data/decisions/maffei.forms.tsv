@@ -3235,7 +3235,7 @@ L1.47#1	quotamnis	quotannīs	printer's slip for quotannis (L1-misprints.md 8)
 L1.51#1	luoctuosa	lūctuōsa	printer's slip for luctuosa (L1-misprints.md 9)
 L1.63#1	parno	parvō	printer's slip for paruo; abl. with filio (L1-misprints.md 11)
 L1.6#1	subterfugi	subterfūgī	perf. (non subterfugi quominus …); Gaffiot subterfŭgĭō, fūgī (L1-proofread.md 1)
-L1.16#1	vendentium	vendentium	Gaffiot vendō, no long e (L1-proofread.md 2)
+L1.16#1	vendentium	vēndentium	Gaffiot vendō, no long e (L1-proofread.md 2)
 L1.30#1	aspernandæ	aspernandæ	Gaffiot aspernor, a unmarked; as aspernātus L1.36 (L1-proofread.md 4)
 L1.49#1	prænobilem	prænōbilem	nōbilis; as prænōbilēs L1.41, L1.46 (L1-proofread.md 5)
 L1.68#1	sclopi	sclopī	the author's sclopus 'hand-gun', kept (L1-proofread.md 8)
@@ -25577,7 +25577,7 @@ L4.38#1	orientis	Orientis	L4-L11-questions.md 5e (Nathan, 2026-12-24)
 L5.44#1	orientis	Orientis	L4-L11-questions.md 5e (Nathan, 2026-12-24)
 L5.59#1	uexilla	vexilla	L4-L11-questions.md 5e (Nathan, 2026-12-24)
 L5.62#1	leucarum	leucārum	L4-L11-questions.md 5e (Nathan, 2026-12-24)
-L6.3#1	uendentibus	vendentibus	L4-L11-questions.md 5e (Nathan, 2026-12-24)
+L6.3#1	uendentibus	vēndentibus	L4-L11-questions.md 5e (Nathan, 2026-12-24)
 L6.21#1	ascriptis	ascrīptīs	L4-L11-questions.md 5e (Nathan, 2026-12-24)
 L6.30#1	ascripti	ascrīptī	L4-L11-questions.md 5e (Nathan, 2026-12-24)
 L7.33#1	stipendii	stīpendiī	L4-L11-questions.md 5e (Nathan, 2026-12-24)
@@ -28304,7 +28304,7 @@ L12.91#1	pondera	Pondera	ctx
 L12.91#1	pretia	pretia	ctx
 L12.91#1	thomaeis	Thōmæīs	Thōmās; as books 11, 13
 L12.91#1	cocinensi	Cocīnēnsī	ending and suffix marked; the stem as macrons.tsv or unmarked
-L12.91#1	diuendunt	dīvendunt	Gaffiot dīvendō
+L12.91#1	diuendunt	dīvēndunt	Gaffiot dīvendō
 L12.91#1	piper	piper	ctx
 L12.91#2	a	ā	ctx: prep.
 L12.91#1	corollaria	corōllāria	ctx
@@ -28322,7 +28322,7 @@ L12.92#1	uti	utī	ctx
 L12.92#1	ritus	rītūs	ctx
 L12.92#1	ipsius	ipsīus	ctx
 L12.92#1	piperis	piperis	ctx
-L12.92#1	uenditione	venditiōne	Gaffiot venditiō
+L12.92#1	uenditione	vēnditiōne	Gaffiot venditiō
 L12.92#2	ipsius	ipsīus	ctx
 L12.92#1	ea	ea	ctx
 L12.92#1	e	ē	ctx: prep.
@@ -28358,9 +28358,9 @@ L12.93#1	meis	meīs	ctx
 L12.93#1	uero	vērō	ctx
 L12.93#1	ea	ea	ctx
 L12.93#1	iniqua	inīquā	ctx: abl.
-L12.93#1	uendenda	vendenda	ctx
+L12.93#1	uendenda	vēndenda	ctx
 L12.93#1	populis	populīs	ctx
-L12.93#1	uendendi	vendendī	Gaffiot vendō
+L12.93#1	uendendi	vēndendī	Gaffiot vendō
 L12.93#1	ducesque	ducēsque	ctx
 L12.93#1	mei	meī	ctx
 L12.93#1	quoque	quoque	ctx
@@ -28431,7 +28431,7 @@ L12.95#1	est	est	ctx
 L12.95#1	ergo	ergō	ctx
 L12.95#1	minis	minīs	ctx
 L12.95#1	pingere	pingere	ctx
-L12.95#1	uendere	vendere	ctx
+L12.95#1	uendere	vēndere	ctx
 L12.95#1	paroeciale	Parœciāle	ending and suffix marked; the stem as macrons.tsv or unmarked
 L12.95#1	cocini	Cocīnī	ending and suffix marked; the stem as macrons.tsv or unmarked
 L12.95#1	colani	Colānī	ending and suffix marked; the stem as macrons.tsv or unmarked
@@ -28952,7 +28952,7 @@ L13.11#1	sale	sale	ctx
 L13.11#1	alia	alia	ctx
 L13.11#1	genus	genus	ctx
 L13.11#1	alimenta	alimenta	ctx
-L13.11#1	uendenda	vendenda	Gaffiot vendō
+L13.11#1	uendenda	vēndenda	Gaffiot vendō
 L13.11#1	arcis	arcis	ctx
 L13.11#2	uti	utī	ctx
 L13.11#1	tanta	tantā	ctx: abl.
@@ -33999,7 +33999,7 @@ L15.34#1	nitebantur	nītēbantur	ctx
 L15.35#1	praecipua	præcipuā	ctx: abl.
 L15.35#1	astutia	āstūtiā	ctx: abl.
 L15.35#1	aesculapio	Æsculāpiō	ctx
-L15.35#1	uenditabat	venditābat	Gaffiot venditō
+L15.35#1	uenditabat	vēnditābat	Gaffiot venditō
 L15.35#1	data	datā	ctx: abl.
 L15.35#1	opera	operā	ctx: abl.
 L15.35#1	adgressus	adgressus	ctx
@@ -37692,7 +37692,7 @@ L16.1#1	parea	Parēa	nominative with nōmine
 L16.28#1	æthiopas	Æthiopas	Greek accusative; as elsewhere
 L16.28#1	iamdiu	jamdiū	as elsewhere
 L16.29#1	operiri	opperīrī	opperior, "await"; print operiri
-L16.67#1	deest	deest	Gaffiot; decision 49
+L16.67#1	deest	dēest	Gaffiot; decision 49
 L7.1#2	gidda	Giddā	ablative absolute
 L5.40#1	sicuti	sīcutī	as utī, velutī
 L10.26#1	sicuti	sīcutī	as utī, velutī

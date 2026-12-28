@@ -184,6 +184,12 @@ class Choose(unittest.TestCase):
         new = propose.mark_word(w, "baiularet", False, None, lambda f: lex[lexicon.key(f)], lex)
         self.assertEqual((new, w.how, w.options), ("bajulāret", "lexicon", []))
 
+    def test_the_series_stems_after_the_works_own(self):
+        stems = propose.load_stems("maffei")
+        self.assertIn(("lusitan", "lūsītān"), stems)
+        self.assertIn(("narr", "narr"), stems)                     # rules/macrons.tsv
+        self.assertLess(stems.index(("lusitan", "lūsītān")), stems.index(("narr", "narr")))
+
     def test_stem_rule(self):
         stems = [("lusitan", "lūsītān")]
         self.assertEqual(propose.apply_stems("Lūsitānīs", stems), "Lūsītānīs")       # the tool's short ī

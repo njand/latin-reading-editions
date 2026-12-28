@@ -47,7 +47,7 @@ Doubtful and left as printed: *in quārum sententiā … scrībat* (85), *explea
 
 ### 2. The marginal notes as headings
 
-As you asked. 208 of the 209 sections have one (1 has none). Where a section has several notes they are joined; where a note runs across sections each keeps its own piece. Three are incomplete as printed and were left so: 73 (no object), 75 (no verb), 77 (no noun).
+As you asked. 208 of the 209 sections have one (1 has none). Where a section has several notes they are joined; where a note runs across sections each keeps its own piece. Three are incomplete as printed and were left so: 73 (no object), 75 (no verb), 77 (no noun). Read again on pp. 98, 101 and 105, 2026-12-27: printed so, and clear. Nathan: "Just leave them as they are. No need for a note."
 
 **Decision:** Nathan, 2026-12-27 (R13).
 

@@ -111,6 +111,9 @@ C61, C67, C75, C76).
 - **Every long vowel, including hidden quantities; not vowels long only by position.**
 - **Gaffiot decides stems and hidden quantities; Wiktionary and Macronizer decide endings.** Where the sources
   disagree, flag it.
+  *Check:* extended (Nathan, 2026-12-27). An unmarked vowel in Gaffiot before a vowel or a single consonant is not "short":
+  the other sources, verse and the word's formation decide it. Common words whose stem needs a rule are in
+  `rules/macrons.tsv`, for every work, with the evidence in `docs/vowel-evidence.md`; a work's own file holds its names.
 - **Final -i** short in *mihi, tibi, sibi, ubi, ibi* (and *mihique, tibique, sibique, mihimet, sibimet*), *nisi, quasi,
   cui*, *sīcuti*, *utinam, utique, ubinam, ubivīs, ubicumque, alicubi, sīcubi, nēcubi*; long in *utī* (the
   conjunction), *velutī*, *ibīdem, ibīque, ubīque* (C141).
@@ -121,6 +124,7 @@ C61, C67, C75, C76).
   of their own (C146).
   *Check:* changed. Castellio took the Hebrew or Greek tense or case as evidence; a work with no original behind it
   has the syntax and, as evidence of the sense only, a translation where one exists.
+- ***Maria*** (the name) has a short *i* (Castellio decision 161; Nathan, 2026-12-27).
 - **Names** (C52, C82, C83): Gaffiot's marks first; then the Greek's long letters (η, ω, ει) for a name from Greek; then
   another dictionary that marks the word. A name no source marks takes its quantities, in this order (Nathan,
   2026-12-22, root `HUMAN.md` decided 18): (1) the vowel length of the language it comes from, if that language
@@ -155,6 +159,7 @@ Written in the master copy (its format, `HUMAN.md` S1); every output renders the
 - **Quotation marks** (C4, C25, C39, C65): “…” for direct speech; ‘…’ only for quotes within direct speech; reported
   discourse unmarked (indirect statements, questions and commands); words named rather than used in quotation marks
   (*“etiam”*); *inquit* set off by commas, never parentheses, the quotation closed and reopened around it.
+  Before direct speech always a colon, whether or not *inquit* follows inside it (Castellio decision 161; Nathan, 2026-12-27).
   *Check:* holds. A letter is the author's own speech and is not itself quoted; a document, letter or speech
   quoted inside it is set in a paragraph of its own after its frame (C134, C150).
 - **Quotations of other authors** (a classical poet, Scripture) in italics, as Castellio set quoted Scripture (C, brief
