@@ -237,7 +237,7 @@ def colophon(work, divisions, mapped=False):
         (f"Ēdidit {EDITOR}.", None),
         (work.textus or
          "Textus ex ēditiōne prīmā (Flōrentiæ, apud Philippum Jūnctam, 1588) sūmptus est; orthographia, "
-         "interpūnctiō, vōcālium longārum notæ, sectiōnum numerī et adnotātiōnēs ab ēditōre additæ sunt.", None),
+         "interpūnctiō, vōcālium longārum notæ, sectiōnum numerī et annotātiōnēs ab ēditōre additæ sunt.", None),
         *(work.credits or
           [("Imāginēs ēditiōnis prīmæ præbuit Internet Archive:", f"https://archive.org/details/{work.base.volume}")]),
         *([("Lītora in tabulīs geōgraphicīs ex Natural Earth sūmpta sunt:", "https://www.naturalearthdata.com/"),

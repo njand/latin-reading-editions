@@ -1,5 +1,7 @@
 # Prefix spellings: Gaffiot's headword for near ties, on corrected counts
 
+**Superseded** 2026-12-29 by `prefix-familiar.md`: familiar spellings throughout (Nathan).
+
 *2026-12-29, on Nathan's "Draft them", after the Castellio Bible's decision 163 (2026-12-28: "If it's a near tie, I maybe want to prefer Gaffiot's head word"; "Accept all four"). Accepted and applied 2026-12-29 (Nathan: "Accept all"; `HUMAN.md` decided 26).*
 
 **Decision (the rule and the rule rows):** accepted (Nathan, 2026-12-29: "Accept all")

@@ -1,7 +1,7 @@
 old	new	scope	status	note
 exequi	exsequi	stem	approved	the settled works have exs- throughout; called by Claude
 incoept	incept	stem	approved	the settled works have incept- throughout; called by Claude
-illumin	inlumin	stem	approved	as inlus-, inlux- in rules/orthography.tsv; called by Claude
+illumin	inlumin	stem	rejected	as inlus-, inlux- in rules/orthography.tsv; called by Claude; rejected 2026-12-29: familiar spelling (HUMAN.md decided 27; docs/prefix-familiar.md; Nathan, 2026-12-29)
 foeno	feno	word	approved	as fenus in rules/orthography.tsv; Gaffiot fēnum; called by Claude
 lethal	letal	stem	approved	the settled works have letal- throughout; called by Claude
 letho	leto	word	approved	as letal-; called by Claude

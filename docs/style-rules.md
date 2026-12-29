@@ -69,7 +69,7 @@ subordinate clause becomes a comma (L1.1 *gubernantur;* → *gubernantur,*).
 
 **No comma:**
 - between a subject and its verb, a verb and its object or complement (L1.1 *Nihil est enim cælestī rērum omnium
-  dispēnsātiōne … inlūstrius*), or a phrase and the word it modifies;
+  dispēnsātiōne … illūstrius*), or a phrase and the word it modifies;
 - before an infinitive or an accusative and infinitive that is the verb's object;
 - before *et*, *-que*, *ac*, *atque*, *aut*, *vel* joining two words or phrases that share one verb (L1.1 *nūmen
   atque cōnsilium*, *per occultās causās et incrēmenta latentia*);
@@ -78,7 +78,7 @@ subordinate clause becomes a comma (L1.1 *gubernantur;* → *gubernantur,*).
 - after a conjunction that a nested phrase or clause follows: the nested piece is closed by a comma, not opened by
   one;
 - in *et … et*, *nec … nec*, *vel … vel*, *tum … tum* lists of single words or short phrases. Long members keep their
-  commas (L1.1 *vel propter ipsīus vim … inlūstrius, vel propter hūmānī lūminis imbēcillitātem obscūrius*).
+  commas (L1.1 *vel propter ipsīus vim … illūstrius, vel propter hūmānī lūminis imbēcillitātem obscūrius*).
 
 Two finite verbs with one subject (*jaciat eaque … perdūcat*) are not settled by the rules: use a comma or none by
 the length, and mark the call **edge**. A sentence that would chain five or six commas may take a semicolon at its

@@ -122,7 +122,7 @@ def division_xhtml(division, known):
             rows.append(f"<p{opening}>{at}{inline(parts, division, known)}</p>")
     notes = edition.notes(division)
     if notes:
-        rows.append(f'<section epub:type="footnotes" role="doc-endnotes">\n<h2>Adnotātiōnēs</h2>')
+        rows.append(f'<section epub:type="footnotes" role="doc-endnotes">\n<h2>Annotātiōnēs</h2>')
         rows += [f'<aside epub:type="footnote" role="doc-footnote" id="n{n}"><p><a href="#r{n}">{n}</a>. '
                  f"{inline(parts, division, known)}</p></aside>" for n, parts in notes]
         rows.append("</section>")
