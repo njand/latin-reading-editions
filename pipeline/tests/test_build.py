@@ -73,6 +73,14 @@ class Build(unittest.TestCase):
     def test_a_numeral_stays_with_its_title(self):
         self.assertEqual(edition.head_lines(edition.Division("II2", "Virtūs cēlāta", "II. Virtūs cēlāta")), ["II. Virtūs cēlāta"])
 
+    def test_a_long_title_breaks_before_its_et(self):
+        work = works.Work("x", title="Exempla virtūtum et vitiōrum")
+        self.assertEqual(edition.title_lines(work), ["Exempla virtūtum", "et vitiōrum"])
+        self.assertEqual(edition.running_title(work), "Exempla virtūtum et vitiōrum")
+        work = works.Work("x", title="Historiārum Indicārum librī XVI")
+        self.assertEqual(edition.title_lines(work), ["Historiārum Indicārum", "librī XVI"])
+        self.assertEqual(edition.running_title(work), "Historiārum Indicārum")
+
     def test_the_number_is_not_set_inside_a_note(self):
         self.assertEqual(pdf.marked(r"Bertulfī\Nota{1}{Ed. 1642.} dēsīderium", "#"), r"Bertulfī#\Nota{1}{Ed. 1642.} dēsīderium")
         self.assertEqual(pdf.marked(r"Jam ē\Nota{1}{Ed. 1642.} perductæ", "#"), r"Jam# ē\Nota{1}{Ed. 1642.} perductæ")

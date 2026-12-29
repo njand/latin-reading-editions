@@ -1,0 +1,24 @@
+field	value	note
+title	Exempla virtūtum et vitiōrum	the title page of 1644
+author	Jānus Nīcius Erythræus	Gian Vittorio Rossi, 1577–1647
+byline	Jānī Nīciī Erythræī	the heading of p. 1: IANI NICII ERYTHRÆI EXEMPLA
+short	Exempla	
+witness	colonia-1644 mdz bsb11271464	Cologne: Kinckius, 1644; the first edition; Bayerische Staatsbibliothek; MDZ hOCR
+witness	colonia-1644b mdz bsb10596905	the same printing, a second copy; MDZ hOCR
+witness	colonia-1645 archive bub_gb_yMCmETrftQkC	Cologne: Kalcovius, 1645, "editio secunda"; archive.org
+base	colonia-1644	provisional (HUMAN.md E1)
+voter	colonia-1645	provisional
+division	Ded	Epistula dēdicātōria
+division	Ex	Exempla
+head	EXEMPLA	the running head, for `lines`
+head	VIRTVTVM	
+head	VITIORVM	
+headed	Ex	each story has its printed number and title (HUMAN.md E5)
+titles	Ex data/titles.tsv	the printed headings of 1644 (HUMAN.md E5)
+plain	Ex	cited by the printed number (HUMAN.md E3)
+textus	Textus ex ēditiōne prīmā (Colōniæ, apud Jōannem Kinckium, 1644) sūmptus est; orthographia, interpūnctiō, vōcālium longārum notæ et adnotātiōnēs ab ēditōre additæ sunt.	
+credit	Imāginēs ēditiōnis prīmæ præbuit Bibliothēca Pūblica Bavarica Monacēnsis (MDZ):	https://www.digitale-sammlungen.de/details/bsb11271464
+credit	Imāginēs ēditiōnis secundæ præbuit Internet Archive:	https://archive.org/details/bub_gb_yMCmETrftQkC
+preface	preface.txt	the editor's preface
+index	Ex Index exemplōrum	the printed titles (E5)
+spacing	roomy	as the other works

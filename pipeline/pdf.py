@@ -92,6 +92,7 @@ ROOMY = (
 
 LONG = 22        # entries in the contents: beyond this a roomy page sets them at the closer line spacing
 SALUTATION = 90  # characters of a first paragraph that fills one line only: a two-line initial would run into the next
+WIDE = 48        # characters: a heading whose first two lines are both longer (Rossi's dedication) is set smaller and higher, or each fills two
 SHORT = 2400     # characters: a division this short starts higher on a roomy page, so that all of it stands there
 
 
@@ -241,11 +242,11 @@ def source(name, version):
     versed = any(edition.is_verse(p) for d in divisions for s in d.sections for p in s.paragraphs)
     preamble = PREAMBLE + (HEADINGS if titled else "") + (PARTS if any(d.parts for d in divisions) else "") + \
         (SINICE if any(HAN.search(str(p)) for d in divisions for s in d.sections for p in s.paragraphs) else "") + (VERSE if versed else "") + (LISTS if work.index or work.key else "")
-    rows = [roomy(preamble) if work.spacing else preamble, rf"\newcommand{{\Opus}}{{{tex(edition.title_lines(work)[0])}}}",
+    rows = [roomy(preamble) if work.spacing else preamble, rf"\newcommand{{\Opus}}{{{tex(edition.running_title(work))}}}",
             rf"\title{{{tex(work.title)}}}\author{{{tex(work.author)}}}", r"\begin{document}",
             r"\frontmatter\pagestyle{empty}\begingroup\centering\vspace*{14mm}",
             stacked(work.byline or [work.author], (19, 14.4)), r"\vspace{11mm}",
-            stacked(edition.title_lines(work), (20, 15)), r"\vspace{13mm}",
+            stacked(edition.title_lines(work), (20, 15) if " librī " in work.title else (20,)), r"\vspace{13mm}",
             rf"{{\large\itshape {tex(edition.contents_line(work, divisions))}\par}}\vfill",
             rf"{{Ēdidit {tex(edition.EDITOR)}\par}}\vspace{{2mm}}{{\small {state}\par}}",
             r"\clearpage\endgroup"]
@@ -257,8 +258,10 @@ def source(name, version):
     rows.append(r"\cleartorecto\mainmatter\pagestyle{historia}")
     for division in divisions:
         rows += map_pages(name, division) if division is not divisions[0] else []
-        rows.append(rf"\Divisio{{{division.id}}}{{{tex(division.name)}}}{{{stacked(lines := edition.head_lines(division), (15, 15, 11)[3 - max(2, len(lines)):])}}}")
-        if work.spacing and sum(len(str(p)) for s in division.sections for p in s.paragraphs) < SHORT:
+        lines = edition.head_lines(division)
+        sizes = (12.5, 12.5, 11) if (wide := len(lines) > 2 and min(map(len, lines[:2])) > WIDE) else (15, 15, 11)[3 - max(2, len(lines)):]
+        rows.append(rf"\Divisio{{{division.id}}}{{{tex(division.name)}}}{{{stacked(lines, sizes)}}}")
+        if work.spacing and (wide or sum(len(str(p)) for s in division.sections for p in s.paragraphs) < SHORT):
             rows[-1] = r"\renewcommand{\Summa}{5mm}" + rows[-1] + r"\renewcommand{\Summa}{16mm}"
         rows += [rf"\bookmark[level=1,dest=tabula.{found['id']}]{{{tex(edition.map_label(found, division))}}}"
                  for found in edition.maps(name, division.id)]

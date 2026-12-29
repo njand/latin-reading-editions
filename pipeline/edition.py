@@ -162,9 +162,18 @@ def notes(division):
 
 
 def title_lines(work):
-    """The title as the title page breaks it: ["Historiārum Indicārum", "librī XVI"]."""
+    """The title as the title page breaks it: ["Historiārum Indicārum", "librī XVI"]; a long one before its *et*:
+    ["Exempla virtūtum", "et vitiōrum"]."""
     before, found, after = work.title.partition(" librī ")
-    return [before, f"librī {after}"] if found else [work.title]
+    if found:
+        return [before, f"librī {after}"]
+    before, found, after = work.title.partition(" et ")
+    return [before, f"et {after}"] if found and len(work.title) > 24 else [work.title]
+
+
+def running_title(work):
+    """The title in the running heads, without its number of books."""
+    return work.title.partition(" librī ")[0]
 
 
 def head_lines(division):

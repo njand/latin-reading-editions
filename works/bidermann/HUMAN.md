@@ -55,3 +55,5 @@ None. B1–B8 are decided (decided 2–5, 9), each as recommended; they are kept
 | 8 | 2026-12-28 | **The five tales and the preface settled, approved for now** (gate 2; Nathan: "Accept all three"; `data/review/tales-edition.md`): the notes, a note giving Prov. 14, 13 for the title of III.7, and the text. |
 | 9 | 2026-12-28 | **The volume's title, *Acroāmata quīnque sēlēcta*, and the editor's preface accepted** (B7, B8; Nathan: "Accept both"). |
 | 10 | 2026-12-28 | **Trial release `bidermann-v0.1`**, the five tales and the preface (Nathan: "Commit and release"). |
+| 11 | 2026-12-29 | **The note at I.50 corrected**: Verg. *Æn.* 2, 154 → 154–155 (Nathan: "Apply it"; `data/review/notes-references.md`, every reference in the notes checked). Not yet in a release. |
+| 12 | 2026-12-29 | **Three vowel marks corrected** (*impūne* twice, *sēque*; II.26, II.27, II.41; `data/review/tales-vowels.md`; Nathan: "Accept all five", with Rossi's gate 2). Not yet in a release. |

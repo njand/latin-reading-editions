@@ -1,0 +1,98 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Janus Nicius Erythræus, Exempla virtūtum et vitiōrum: Epistula dēdicātōria (printed text)</title></titleStmt>
+      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <sourceDesc><bibl>Cologne: Kinckius, 1644. Scan: mdz bsb11271464.</bibl></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text><body>
+    <div type="division" n="Ded">
+      <head>Illustrissimo ac Reverendissimo<lb/>DOMINO<lb/>FABIO CHISIO,<lb/>Episcopo Neritonensi, et Sedis Apo<lb break="no" rend="hyphen"/>stolicæ apud Vbios Nuncio,<lb/>IANVS NICIVS ERYTHRÆVS<lb/>S. P. D.</head>
+      <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb11271464_00009/full/1000,/0/default.jpg"/><milestone unit="section" n="Ded.1" xml:id="Ded.1"/>
+      <p><lb/>Quod majorem, Fabi, Præsul
+      <lb/>optime, vim, ad revocandos
+      <lb/>à vitiis homines, et ad virtu<lb break="no" rend="hyphen"/>tem traducendos, habeant
+      <lb/>exempla, quam docta diser<lb break="no" rend="hyphen"/>ti cujuspiam vox et oratio,
+      <lb/>Diogenis pallium ac dolium
+      <lb/>ostendunt; quæ duo, ut veteres tradiderunt,
+      <lb/>acrius vehementiusque divitum luxuriem
+      <lb/>verberabant, quam aliorum, omnibus in<lb break="no" rend="hyphen"/>structa ornamentis eloquentiæ, disciplina.
+      <lb/>sed quid ad vetera et externa revolvimur?
+      <lb/>ecquis non magis se commoveri, et ab ina<lb break="no" rend="hyphen"/>nibus rerum humanarum cupiditatibus re<lb break="no" rend="hyphen"/>vocari ad solida virtutis studia sentiat pœ<lb break="no" rend="hyphen"/>nis, quas à Deo in improbos edi, ac præ<lb break="no" rend="hyphen"/>miis, quæ persolvi proborum recte factis<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb11271464_00010/full/1000,/0/default.jpg"/>
+      <lb/>animadvertit, quam sapientissimis senten<lb break="no" rend="hyphen"/>tiis, gravissimisque verbis, ornato sermone
+      <lb/>et perpolito? neque obscura neque recon<lb break="no" rend="hyphen"/>dita ejus rei ratio est, sed aperta atque per<lb break="no" rend="hyphen"/>spicua, quod argumenta, quibus vitiorum
+      <lb/>turpitudo, pœna supplicioque constringi,
+      <lb/>ac virtutis pulcritudo mercede ac præmio
+      <lb/>decorari probatur, ad sensus aurium admo<lb break="no" rend="hyphen"/>ventur, at quæ Deus, sive bona sive mala,
+      <lb/>probis vel improbis reddit, in cernendi sen<lb break="no" rend="hyphen"/>sum cadunt; qui sensus, cum sit longe cete<lb break="no" rend="hyphen"/>rorum acerrimus, necesse est, ut majorem
+      <lb/>animorum permotionem afferant ea quæ
+      <lb/>cernuntur, quam quæ leguntur vel audiun<lb break="no" rend="hyphen"/>tur. Magna illa ac prope innumerabilis
+      <lb/>multitudo hominum, quæ Parisiis ad cele<lb break="no" rend="hyphen"/>bris illius Doctoris exequias accurrit, qui,
+      <lb/>falsa virtutis opinione ac specie, omnium
+      <lb/>ad se oculos animosque attraxerat, sæpe,
+      <lb/>sine dubio, suis auribus inculcari senserat,
+      <lb/>peccatis hominum atque sceleribus pœnam
+      <lb/>damnationis æternæ deberi; eandemque
+      <lb/>rem etiam in concionibus agitari sæpenu<lb break="no" rend="hyphen"/>mero audierat: at quotus eorum quisque
+      <lb/>ex illis sermonibus concionibusque induxe<lb break="no" rend="hyphen"/>rat animum, ad frugem redire, ac nova vi<lb break="no" rend="hyphen"/>tæ consilia suscipere? neminem arbitror;
+      <lb/>at ubi ille mortuus, ter in vitam revocatus,
+      <lb/>se demum justa Dei judicis sententia damna<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb11271464_00011/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>tum esse, omnibus audientibus dixit, ab eo
+      <lb/>aspectu vehementer commoti sunt omnium
+      <lb/>animi, adeo ut multi perpetuam sibi legem
+      <lb/>indixerint innocentiæ, continentiæ, virtu<lb break="no" rend="hyphen"/>tumque omnium; aliquot etiam progressi
+      <lb/>eatenus sunt, ut duce Brunone, re fami<lb break="no" rend="hyphen"/>liari contempta, amicis, cognatis, affini<lb break="no" rend="hyphen"/>busque relictis, opibus et honoribus vale<lb break="no" rend="hyphen"/>re jussis, in loca sola, horrida, deserta, ac
+      <lb/>perpetuis fere nivibus obsita, ubi ne feræ
+      <lb/>quidem cujusquam vestigium appareret, se<lb break="no" rend="hyphen"/>se contulerint, ibique abditi, silentio to<lb break="no" rend="hyphen"/>tum vitæ suæ tempus sibi transigendum esse,
+      <lb/>statuerint, multosque deinceps, suo exem<lb break="no" rend="hyphen"/>plo, ad illud tam asperum tamque horri<lb break="no" rend="hyphen"/>dum vitæ genus suscipiendum attraxerint.
+      <lb/>Etenim exempli ea vis est, ut non modo
+      <lb/>cum res fit, verum etiam cum narratur vel
+      <lb/>legitur, perinde quasi sub aspectum veniat,
+      <lb/>magno cum pondere in animum irruit,
+      <lb/>eumque ut suæ sibi saluti consulat adigit.
+      <lb/>atque ipsemet Christus tantam in exemplis
+      <lb/>esse vim statuit, ut, cum vellet luxuriæ et
+      <lb/>incontinentiæ vitia ex animis nostris evel<lb break="no" rend="hyphen"/>lere, non alia usus sit ratione, nisi sumptu<lb break="no" rend="hyphen"/>osi illius divitis exemplo, cujus profusa,
+      <lb/>dum vixit, luxuries, omnium apud in<lb break="no" rend="hyphen"/>feros rerum inopia, coërcetur atque con<lb break="no" rend="hyphen"/>stringitur, adeo ut ne unam quidem aquæ<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb11271464_00012/full/1000,/0/default.jpg"/>
+      <lb/>guttam, quam linguæ aspergat, obtineat.
+      <lb/>Quæ cum ita sint, statui, quæ, nostra ac
+      <lb/>paulo superiore memoria, notatione dig<lb break="no" rend="hyphen"/>na extiterint, et ad formandos hominum
+      <lb/>mores utilia, breviter huic libro manda<lb break="no" rend="hyphen"/>re. quem ideo, tuo inscriptum nomini, ad
+      <lb/>te mitto, ut, cum populum, tuæ à Deo fi<lb break="no" rend="hyphen"/>dei commissum ac creditum, ad veterem
+      <lb/>disciplinam, ad optimos sanctissimosque
+      <lb/>mores, erudies, eidem aliquod ex iis, quæ
+      <lb/>in hoc libro continentur, aptum ad id de
+      <lb/>quo sit sermo, si tibi videatur, exponas;
+      <lb/>ut periculum ex aliis faciat, ipsi quod ex
+      <lb/>usu sit. Atqui, ne librum hunc contem<lb break="no" rend="hyphen"/>nas, nihil in eum intuli, nisi quod ipse<lb break="no" rend="hyphen"/>met vidi, vel ab iis, qui ipsi vidissent, ac<lb break="no" rend="hyphen"/>cepi. sed non, quod quisque dixisset, con<lb break="no" rend="hyphen"/>tinuo illud fide ac memoria dignum duxi,
+      <lb/>sed habui rerum delectum, ac personarum
+      <lb/>in primis rationem. etenim iis tantum fi<lb break="no" rend="hyphen"/>dem esse habendam censui, qui auctorita<lb break="no" rend="hyphen"/>te aliqua, vel morum ac vitæ dignitate,
+      <lb/>præstarent. neque ab hoc numero mulieres
+      <lb/>excludendas existimavi, in quibus probi<lb break="no" rend="hyphen"/>tas ac virtus eluceret. cur enim spectatæ
+      <lb/>probitatis pudicitiæque mulieribus fidem
+      <lb/>abrogarem, non aliam ob causam, nisi
+      <lb/>quia mulieres essent, præsertim si nulla
+      <lb/>esset in eis causa cur mentirentur? genus<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb11271464_00013/full/1000,/0/default.jpg"/>
+      <lb/>autem orationis illud sum secutus, quod ti<lb break="no" rend="hyphen"/>bi vehementer probari video, quodque,
+      <lb/>ad ejusmodi res explicandas, mihi in pri<lb break="no" rend="hyphen"/>mis aptum videtur; nimirum liquidum, pu<lb break="no" rend="hyphen"/>rum, profluens, atque à cincinnulis fuco<lb break="no" rend="hyphen"/>que puerili, hoc est à vanitate sententi<lb break="no" rend="hyphen"/>arum, abhorrens. ejusmodi enim deliciæ,
+      <lb/>vel potius ineptiæ, in ædes tantum, ut ita
+      <lb/>dicam, aurium influunt, neque in cordis
+      <lb/>penetralia se inferunt: at contra, oratio
+      <lb/>gravis, et à puerilibus ornamentis nuda,
+      <lb/>in sensus commeat, in animum penetrat,
+      <lb/>eumque, quo causa poscit, impellit. neque
+      <lb/>eo minus data est opera à me (si tamen as<lb break="no" rend="hyphen"/>sequi potui) ut nulla verborum barbarie
+      <lb/>infuscata, ad delicatas nostrorum hominum
+      <lb/>aures, mea perveniret oratio, sed pura ac
+      <lb/>Latina prodiret. non enim Latini sermonis
+      <lb/>nitor ac puritas, rerum gravitati contra<lb break="no" rend="hyphen"/>ria est, sed cum ea maxime convenit; quod
+      <lb/>dilucidiores res faciat, quod eas pene ante
+      <lb/>oculos statuat, quod in mentibus altius in<lb break="no" rend="hyphen"/>figat. Sed, his omissis, illud in primis op<lb break="no" rend="hyphen"/>tandum est, ut nostros hos qualescunque
+      <lb/>labores fructus aliquis consequatur, sa<lb break="no" rend="hyphen"/>lus nimirum animarum, neque illi, in de<lb break="no" rend="hyphen"/>speratas ac derelictas animas incidentes,
+      <lb/>tanquam fruges in segetem deteriorem da<lb break="no" rend="hyphen"/>tæ, prorsus intereant. quod minime eve<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb11271464_00014/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>niet, si in concionibus, quas Episcopus, eo
+      <lb/>loco ac nomine dignus, ad tuos habeas, mea
+      <lb/>hæc interdum, ut dixi, si veniat usus, acci<lb break="no" rend="hyphen"/>pias, eaque tuis istis oratoriis lacertis ac vi<lb break="no" rend="hyphen"/>ribus torqueas. Vale. Romæ, Kalend. Maji.
+      <lb/>MDCLXIII.</p>
+    </div>
+  </body></text>
+</TEI>
