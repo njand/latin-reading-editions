@@ -1,0 +1,36 @@
+section	action	old	new	scope	reason
+A	reject	colloq	conloq	stem	near tie, Gaffiot's headword
+A	reject	collat	conlat	stem	near tie, Gaffiot's headword
+A	reject	collid	conlid	stem	near tie, Gaffiot's headword
+A	reject	irrig	inrig	stem	near tie, Gaffiot's headword
+A	reject	submer	summer	stem	near tie, Gaffiot's headword
+A	reject	colluvi	conluvi	stem	near tie, Gaffiot's headword
+A	reject	conloquut	conlocut	stem	near tie, Gaffiot's headword
+A	reject	illaqueant	inlaqueant	word	near tie, Gaffiot's headword
+A	add	arrog	adrog	stem	near tie, Gaffiot's headword
+A	add	attrect	adtrect	stem	near tie, Gaffiot's headword
+A	add	summerg	submerg	stem	near tie, Gaffiot's headword
+A	add	summers	submers	stem	near tie, Gaffiot's headword
+A	add	conloquut	collocut	stem	near tie, Gaffiot's headword; -quut- → -cut-
+A	add	collocut	collocut	stem	keeps collocut- (colloquor) from the stem rule colloc → conloc
+A	add	collusi	collusi	stem	keeps collūsiō from the stem rule collus → conlus (conlūstrō)
+A	add	colluso	colluso	stem	keeps collūsor from the stem rule collus → conlus (conlūstrō)
+B	reject	allig	adlig	stem	corrected counts
+B	reject	adnex	annex	stem	corrected counts
+B	add	adlig	allig	stem	classical 265 : 44
+B	add	annex	adnex	stem	classical 28 : 2
+B	add	irrui	inrui	stem	classical 50 : 10 (the whole verb)
+B	add	irrequiet	inrequiet	stem	14 : 2, pattern
+B	add	irror	inror	stem	19 : 0, pattern
+B	add	illacrim	inlacrim	stem	classical 35 : 4
+B	add	illacrym	inlacrim	stem	classical 35 : 4; y as the approved collacrym
+C	add	adspir	aspir	stem	near tie 35 : 39; Gaffiot aspīrō
+C	add	illiberal	inliberal	stem	Cicero 8 : 4
+C	add	illexi	inlexi	stem	inliciō, classical 48 : 10
+C	add	illexe	inlexe	stem	inliciō, classical 48 : 10
+C	add	collabent	conlabent	stem	conlābor, classical 76 : 19
+C	add	collabeb	conlabeb	stem	conlābor, classical 76 : 19
+D	reject	irrem	inrem	stem	no evidence, Gaffiot's headword
+D	reject	submoneo	summoneo	word	no evidence, Gaffiot's headword
+D	add	summon	submon	stem	no evidence, Gaffiot's headword
+D	add	allegori	allegori	stem	Greek, not an ad- compound: kept from alleg → adleg

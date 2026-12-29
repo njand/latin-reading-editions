@@ -29,3 +29,5 @@ change spellings Maffei uses often: *cæremoniæ → cærimoniæ*, *vigesimo →
 section is still shown in that section's review item before the section is settled.
 
 **Decision:** 2026-12-21, Nathan: "Approve the rows". All 989 set to `approved` the same day (`HUMAN.md` decided 9).
+
+**Amended** 2026-12-29: the prefix rows on corrected counts, near ties to Gaffiot's headword (`docs/prefix-evidence.md`; `HUMAN.md` decided 26).

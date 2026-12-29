@@ -57,3 +57,4 @@ None. B1–B8 are decided (decided 2–5, 9), each as recommended; they are kept
 | 10 | 2026-12-28 | **Trial release `bidermann-v0.1`**, the five tales and the preface (Nathan: "Commit and release"). |
 | 11 | 2026-12-29 | **The note at I.50 corrected**: Verg. *Æn.* 2, 154 → 154–155 (Nathan: "Apply it"; `data/review/notes-references.md`, every reference in the notes checked). Released as `bidermann-v0.1.1`. |
 | 12 | 2026-12-29 | **Three vowel marks corrected** (*impūne* twice, *sēque*; II.26, II.27, II.41; `data/review/tales-vowels.md`; Nathan: "Accept all five", with Rossi's gate 2). Released as `bidermann-v0.1.1`, 2026-12-29 (Nathan: "Release both"). |
+| 13 | 2026-12-29 | **Prefix spellings on corrected counts** (Nathan: "Accept all"; `data/review/prefixes-2026-12-29.md`; root `HUMAN.md` decided 26): 12 words, among them *colloquium* (three titles) and *aspīrō*. Released as `bidermann-v0.1.2` (Nathan: "Commit and release"). |

@@ -82,9 +82,12 @@ C61, C67, C75, C76).
 - **Verb forms by republican prose, form by form**: the *-īv-* perfects (3rd singular *-īvit*, short forms elsewhere,
   the 3rd plural by verb) (C19); the perfects of *eō* and its compounds (*-iī*, *-iit*, *-iērunt*, contracted *-īstī*,
   *-īsse*) (C26, C51); *-āstis* (C26).
-- **Prefixes by the classical evidence** (C89, replacing C37's *ad-* and widening C81, C86, C87): each compound of
-  *ad-*, *con-*, *in-*, *ob-*, *sub-* as the classical authors mostly spell it, else as Cicero does, else by the
-  pattern (*ad-* kept before *f, g, l, n, q, s* + vowel, *st*, assimilated before *c, p, r, sp, sc, t*; *con-* kept
+- **Prefixes by the classical evidence** (C89, replacing C37's *ad-* and widening C81, C86, C87; amended by C163 and
+  `HUMAN.md` decided 26): each compound of *ad-*, *con-*, *in-*, *ob-*, *sub-* as the classical authors mostly spell
+  it, else as Cicero does; else, where both spellings are really attested, under two to one, as Gaffiot heads it
+  (*colloquium*, *collātus*, *adrogāns*, *submergō*); else, where the evidence is sparse but one-sided, by the
+  pattern, and with no real evidence as Gaffiot heads it again. A verb is judged with all its forms together
+  (`docs/prefix-evidence.md`). The pattern: (*ad-* kept before *f, g, l, n, q, s* + vowel, *st*, assimilated before *c, p, r, sp, sc, t*; *con-* kept
   before *l*, assimilated before *m, p, b, r*; *in-* kept before *l, r*, assimilated before *m, p, b*; *ob-*
   assimilated; *sub-* assimilated but before *r*). A new word follows its stem's row.
 - **Classical number forms** in the reading text (*ūndēvīgintī*, not *novemdecim*); the printed text keeps the
