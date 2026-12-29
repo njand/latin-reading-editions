@@ -6,7 +6,9 @@ works/<work>/data/witnesses/read/<division>.read.tsv with the columns leaf, line
   kind    text     a line of the text, as read on the page (brief.md, The printed text: s for ſ,
                    abbreviations written out, the rest exactly as printed)
           title    a line of the division's heading (several title rows make one head, broken by lb); after the text
-                   has begun, the heading of a later part (Rougemont's PARS SECVNDA), a head of its own there
+                   has begun, the heading of a later part (Rougemont's PARS SECVNDA), a head of its own there. In a
+                   `headed` division (work.tsv) a title line that begins with the next section's roman number
+                   (Rossi's `XXXI. Monitis …`) starts that section, and the number and title are its head
           page     the printed page number of the leaf (text; empty if the page has none); first row of a leaf
           letter   the printer's margin letter (text: A, B, C …), beside the next text line
           note     the author's marginal note, beside the next text line
@@ -23,7 +25,8 @@ A page missing from the base scan is read from another copy of the same edition,
 more that is no image of the base scan. Its row in works/<work>/data/witnesses/copies.tsv (leaf, page, copy, link)
 gives the page break its link and the header the copy's name.
 
-Sections are numbered 1, 2, 3 … in order of their `§`; section 0 is the heading. The file is written once, at
+Sections are numbered 1, 2, 3 … in order of their `§` (or on from the division's `first` in work.tsv); section 0 is the
+heading. The file is written once, at
 the phase 1 gate; after that it is changed only by accepted review items (CLAUDE.md)."""
 
 import re
@@ -88,6 +91,16 @@ def markup(text, where=""):
     return "".join(out)
 
 
+def roman(number):
+    """31 → XXXI."""
+    out = ""
+    for value, sign in ((1000, "M"), (900, "CM"), (500, "D"), (400, "CD"), (100, "C"), (90, "XC"), (50, "L"), (40, "XL"),
+                        (10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")):
+        out += sign * (number // value)
+        number %= value
+    return out
+
+
 def build(work, division, rows):
     """The printed text's TEI for one division, from its read-line rows. Raises ValueError on rows that cannot
     make a valid file (a § before the heading ends, a run-on at the division's end, an unknown kind)."""
@@ -97,7 +110,8 @@ def build(work, division, rows):
     out = [header(work, note, used), f'  <text><body>\n    <div type="division" n="{division}">\n']
     head, body, section = [], [], 0
     in_p, pending, last_leaf, join, head_join = False, [], None, None, False
-    later = False                                   # inside a later part's head
+    later = False                                   # inside a later part's head, or a section's own
+    headed, broken_title = division in work.headed, False
     half, title_leaf = [], None                     # a half-title's lines; the leaf of the last title line
     for row in rows:
         kind, text, leaf = row["kind"], row.get("text", ""), int(row["leaf"])
@@ -114,6 +128,25 @@ def build(work, division, rows):
         if later and kind != "title":
             body.append("</head>\n      ")
             later = False
+        if headed and kind == "title" and re.match(r"[IVXLCDM]+\.", text):      # a section with its own heading
+            number = work.first.get(division, 1) + section
+            if not text.startswith(roman(number) + "."):
+                raise ValueError(f"leaf {leaf}: section {roman(number)} expected, not {text!r}")
+            if later or join:
+                raise ValueError(f"leaf {leaf}: {text!r} starts inside a heading or a broken word")
+            if in_p:
+                body.append("</p>\n      ")
+                in_p = False
+            section += 1
+            body.append(f'<milestone unit="section" n="{division}.{number}" xml:id="{division}.{number}"/>\n      <head>'
+                        + markup(text.removesuffix("-"), f"leaf {leaf}"))
+            later, broken_title = True, text.endswith("-")
+            continue
+        if headed and kind == "title" and later:
+            body.append(('<lb break="no" rend="hyphen"/>' if broken_title else "<lb/>")
+                        + markup(text.removesuffix("-"), f"leaf {leaf}"))
+            broken_title = text.endswith("-")
+            continue
         if kind == "title" and section:
             if text.endswith("-"):
                 raise ValueError(f"leaf {leaf}: a word broken over the lines of a later heading")
@@ -153,11 +186,13 @@ def build(work, division, rows):
         if join:
             line = line[:-1]
         where = f"leaf {leaf} line {row['line']}"
+        if headed and (not section or "§" in line):
+            raise ValueError(f"{where}: in a headed division each section starts with its heading")
         pieces = line.split("§")
         parts = [markup(pieces[0], where)]
         for piece in pieces[1:]:
             section += 1
-            sid = f"{division}.{section}"
+            sid = f"{division}.{work.first.get(division, 1) + section - 1}"
             parts.append(f'<milestone unit="section" n="{sid}" xml:id="{sid}"/>' + markup(piece.lstrip(), where))
         content = "".join(parts)
         if "par" in marks or not in_p:
@@ -200,7 +235,7 @@ def write(work, division):
     if target.exists():
         raise SystemExit(f"{target} exists: the printed text is approved and changes only through review items")
     xml = build(work, division, tsv.read(read_path(work.name, division)))
-    problems = tei.check(xml, layer="orig", division=division)
+    problems = tei.check(xml, layer="orig", division=division, first=work.first.get(division, 1))
     if problems:
         raise SystemExit("orig: the printed text fails the TEI check:\n  " + "\n  ".join(problems))
     target.parent.mkdir(parents=True, exist_ok=True)

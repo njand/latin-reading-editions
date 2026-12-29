@@ -1,0 +1,514 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Jacobus Bidermannus, Acroāmata: Virtūs cēlāta clārior (printed text)</title></titleStmt>
+      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <sourceDesc><bibl>Lucerne: Haut, 1642. Scan: mdz bsb10260251.</bibl></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text><body>
+    <div type="division" n="II2">
+      <head>II.<lb/>VIRTVS CELATA<lb/>CLARIOR.</head>
+      <pb n="209" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00213/full/1000,/0/default.jpg"/><milestone unit="section" n="II2.19" xml:id="II2.19"/>
+      <p><lb/>19. [Bertholdi desiderium.]</p>
+      <p><lb/>QVOD patrum nuper, aut auorum
+      <lb/>certè memoriâ, lego dignum annali<lb break="no" rend="hyphen"/>bus accidisse: id ego, quanquam ali<lb break="no" rend="hyphen"/>bi non modò peruulgatum iam est,
+      <lb/>sed et populi sermonibus, et poëta<lb break="no" rend="hyphen"/>tarum versibus, valde celebratur;
+      <lb/>tamen, quando non æquè id etiam
+      <lb/>hîc percrebuisse arbitror, abutar pa<lb break="no" rend="hyphen"/>tientiâ vestrâ tantisper, dum à capite
+      <lb/>ad calcem vsq́ue, non fabellam Mi<lb break="no" rend="hyphen"/>lesiam, sed (nisi fide publicâ falli<lb break="no" rend="hyphen"/>mur) germanam vobis historiam fa<lb break="no" rend="hyphen"/>miliariter expono. Quo tempore no<lb break="no" rend="hyphen"/>bilitas gloriosum adhuc, et ad poste<lb break="no" rend="hyphen"/>ros magnificum ducebat, Maria trans<lb break="no" rend="hyphen"/>mittere, exterasque Regiones aut belli
+      <lb/>studio petere, aut visendi desiderio<pb n="210" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00214/full/1000,/0/default.jpg"/>
+      <lb/>peragrare; Bertulfus quidam, in Ger<lb break="no" rend="hyphen"/>maniæ proceribus eminebat; vir, vt
+      <lb/>armorum vsu, et generis gloriâ et fa<lb break="no" rend="hyphen"/>cultatum copiâ præpollens; sic fun<lb break="no" rend="hyphen"/>dorum plurium, et oppidi locupletis
+      <lb/>regulus. Eum, annis et iuuentâ ve<lb break="no" rend="hyphen"/>getum, cupido incesserat, (vt animo
+      <lb/>erat apprimè pio,) in Palæstinam tra<lb break="no" rend="hyphen"/>iiciendi: vbi præsens cum alia Regio<lb break="no" rend="hyphen"/>nis longinquæ miracula cognosce<lb break="no" rend="hyphen"/>ret; tum verò prima Salutis incuna<lb break="no" rend="hyphen"/>bula religiosè veneratus; indidem
+      <lb/>melior in patriam sanctiorq́ue reuer<lb break="no" rend="hyphen"/>teretur. Audierat enim legeratq́ue
+      <lb/>sæpe, quas maiores nostri, cùm olim
+      <lb/>osculum loci illius vestigijs tulissent,
+      <lb/>lacrimas ibi profuderint: quantisq́ue
+      <lb/>rerum cælestium desiderijs illic in<lb break="no" rend="hyphen"/>censi, reliquum vitæ, domi suæ, ve<lb break="no" rend="hyphen"/>lut Olympionicæ, transegerint. Hos
+      <lb/>ille tales, non magis legendos sibi,
+      <lb/>quàm re etiam ipsâ imitandos pro<lb break="no" rend="hyphen"/>ponebat.</p>
+      <milestone unit="section" n="II2.20" xml:id="II2.20"/>
+      <p><lb/>20. [Vxoris querelæ.]</p>
+      <p><lb/>IAM eò perductæ res fuerant, vt
+      <lb/>necessarijs ad iter præparatis, adsci<lb break="no" rend="hyphen"/>tisque consilij sociis, dies vna, quam
+      <lb/>edixerant, exspectaretur; cum inter<lb break="no" rend="hyphen"/>cessit, magna remora, vxor; lectissi<pb n="211" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00215/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>ma matrona; quam pari sanguinis cla<lb break="no" rend="hyphen"/>ritudine, paucis ante annis Bertulfus
+      <lb/>sibi junxerat. Ea namque, cum, quid
+      <lb/>molirentur, ex marito rescisset, vali<lb break="no" rend="hyphen"/>dis momentis, ne iter iuxta longin<lb break="no" rend="hyphen"/>quum, ac periculosum, susciperet,
+      <lb/>dissuadebat. Rem mille casibus sub<lb break="no" rend="hyphen"/>iectam esse. Neque mari, tot olim
+      <lb/>naufragijs infami, fidendum; vbi, vt
+      <lb/>venti vndæq́ue, clementius, præter
+      <lb/>ingenium, adspirent, in portu timeri
+      <lb/>perniciem posse. Barbaros ibi porti<lb break="no" rend="hyphen"/>tores esse; ibi publicanos, cuncti et
+      <lb/>juris et fidei expertes: ibi Turcos,
+      <lb/>fæcem generis humani; quos non ra<lb break="no" rend="hyphen"/>tio, sed effrenata libido moderetur.
+      <lb/>Multos ibidem, cum de viâ paullulum
+      <lb/>decessissent, insidijs exceptos, in er<lb break="no" rend="hyphen"/>gastulo consenuisse: multos in car<lb break="no" rend="hyphen"/>ceris pædore vænalem animam tra<lb break="no" rend="hyphen"/>xisse, donec ære, auarissimè exacto,
+      <lb/>redimerentur. Et, tametsi nolim, in<lb break="no" rend="hyphen"/>quit, in verbis omen esse, tamen audiui
+      <lb/>sæpe, QVOD EVENIRE CVIQVAM
+      <lb/>POTVIT, cuiuis posse. Tum autem, à qui<lb break="no" rend="hyphen"/>bus tu tandem, atque vnde discedes? Patria,
+      <lb/>et natalis hæc aula est: circumstant a<lb break="no" rend="hyphen"/>mici; amant, coluntq́ue Ciues: otij tran<lb break="no" rend="hyphen"/>quilli, et voluptatis habes abunde; re<pb n="212" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00216/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>rum verò opumq́ue, quantum hîc alius
+      <lb/>nemo. Nisi me te vnius pertæsum est, vt
+      <lb/>hac caussa fugam tibi putes esse capes<lb break="no" rend="hyphen"/>sendam? Quod ego quia non vereor;
+      <lb/>missum, quæso te, fac intempestiuum
+      <lb/>hoc iter; et vel apud tuos hîc libens re<lb break="no" rend="hyphen"/>siste; vel si certum est abire, ME RA<lb break="no" rend="hyphen"/>PE IN OMNIA TECVM.</p>
+      <milestone unit="section" n="II2.21" xml:id="II2.21"/>
+      <p><lb/>21. [Bertulfi responsio.]</p>
+      <p><lb/>DESIIT in lacrimas oratio; Sed
+      <lb/>nullis tamen ille mouetur Fletibus, aut
+      <lb/>voces vllas mutabilis audit. Negat pri<lb break="no" rend="hyphen"/>mùm temere aliquid decresse. Nec
+      <lb/>adeò rudem æquoris sese, vt indo<lb break="no" rend="hyphen"/>lem feram, et intractabilem ignoret.
+      <lb/>Porro in suis amandis colendisq́ue
+      <lb/>nemini concessum velle. voluptatem
+      <lb/>verò in postremis se habere; Nec eam
+      <lb/>profectioni susceptæ obtentui esse:
+      <lb/>sed animum Religionis studio ferri:
+      <lb/>à quo si auocare pergeret vxor, non
+      <lb/>eam marito, sed cælo pugnaturam.
+      <lb/>Aperit deinde, quos curandæ rei do<lb break="no" rend="hyphen"/>mesticæ, quos ciuibus suis, quos gy<lb break="no" rend="hyphen"/>næceo tutores præfecerit. Ita prospe<lb break="no" rend="hyphen"/>ctum ab omni parte per suam indu<lb break="no" rend="hyphen"/>striam videri, vt patrem familias ab<lb break="no" rend="hyphen"/>esse, nemo sit facilè sensurus. Adhæc,
+      <lb/>absentiam spondet opinione breuio<pb n="213" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00217/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>rem fore; nec annum vltrà, si votis
+      <lb/>respondeat, excessuram. Sin huma<lb break="no" rend="hyphen"/>ni quid accidat, non proinde spes o<lb break="no" rend="hyphen"/>pesq́ue Germaniæ passum ituras. De<lb break="no" rend="hyphen"/>bere quemque etiam domi calamita<lb break="no" rend="hyphen"/>tem exspectare: et, scire se aliquos, qui
+      <lb/>nauigare, mortis horrore noluerint,
+      <lb/>in lectuli plumis mortem oppetiisse:
+      <lb/>multis è contrario propitium numen
+      <lb/>etiam in pelagi fluctibus fuisse. Quibus
+      <lb/>dictis cum opponi Bertulfus, præter la<lb break="no" rend="hyphen"/>crimas, nil videret; et has tamen ipsas
+      <lb/>obstinatè reiiceret, in paucis diebus,
+      <lb/>cum lecto comitatu iter ingreditur.</p>
+      <milestone unit="section" n="II2.22" xml:id="II2.22"/>
+      <p><lb/>22. [Bertulfi protectio.]</p>
+      <p><lb/>MAGNVM erat omnium deside<lb break="no" rend="hyphen"/>rium; eáque caussâ festinabant. Sed
+      <lb/>eos Adriaticum mare, quòd venti ad<lb break="no" rend="hyphen"/>huc dubii, nondum addicerent, dies
+      <lb/>plusculos, quodam quasi sufflamine,
+      <lb/>distinebat. Post autem vt aura cæ<lb break="no" rend="hyphen"/>lumq́ue addixêre, mirum visu, quan<lb break="no" rend="hyphen"/>tus omnium ardor in præcipienda
+      <lb/>naui tenuerit. non tam nauigare se,
+      <lb/>quam volare credebant. Sed vt vt ele<lb break="no" rend="hyphen"/>menta properarent, vectores moram
+      <lb/>remigum, marisq́ue segnitiem accu<lb break="no" rend="hyphen"/>sabant; argonautas habere se, pro
+      <lb/>nautis, opinati. Verùm ex Adriæ<pb n="214" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00218/full/1000,/0/default.jpg"/>
+      <lb/>faucibus auspicato in magnum Io<lb break="no" rend="hyphen"/>nium delati, insulas ex alijs alias præ<lb break="no" rend="hyphen"/>teruehuntur: Cretam, Labyrintho
+      <lb/>Minoq́ue tauro infamem; inde Rho<lb break="no" rend="hyphen"/>don Colosso insignem; atque inde
+      <lb/>Cyprum, fabulis et ære notam: dum
+      <lb/>postremò in portum inuecti, Palæsti<lb break="no" rend="hyphen"/>nâ potiuntur. Huius aspectu quam
+      <lb/>voluptatem Bertulfus ceperit, super<lb break="no" rend="hyphen"/>uacuum sit, narrare. Illum, neque
+      <lb/>caulæ Bethlemiæ spelæa, neque am<lb break="no" rend="hyphen"/>nis Iordanii fluenta, quamuis annus
+      <lb/>spectaculo saturassent. Quid illud de<lb break="no" rend="hyphen"/>inde saxum, funeris diuini condito<lb break="no" rend="hyphen"/>rium, quas illi lacrimas concierunt?
+      <lb/>et illa numinis in cælum abeuntis ve<lb break="no" rend="hyphen"/>stigia, quos in animo motus; quos
+      <lb/>in pectore sensus non excitarunt?</p>
+      <milestone unit="section" n="II2.23" xml:id="II2.23"/>
+      <p><lb/>23. [Vxoris solitudo.]</p>
+      <p><lb/>INTEREA temporis Ansberta (id
+      <lb/>nobili matronæ nomen erat) absen<lb break="no" rend="hyphen"/>tem maritum, non aliter, quàm si
+      <lb/>extulisset, quotidie lugebat. Inde
+      <lb/>publico abstinere, et inclusa gynæ<lb break="no" rend="hyphen"/>ceo, mundum muliebrem abiicere;
+      <lb/>et cum ancillis, tanquam in solitudi<lb break="no" rend="hyphen"/>ne, vitam degere obstinabat. Erat ea<lb break="no" rend="hyphen"/>dem artis musicæ cum primis, et su<lb break="no" rend="hyphen"/>pra fæminam, perita; vt pauci tum<pb n="215" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00219/full/1000,/0/default.jpg"/>
+      <lb/>fuerint, qui canere fidibus, tractare<lb break="no" rend="hyphen"/>q́ue testudinem æque, ac illa, calle<lb break="no" rend="hyphen"/>rent. Sed ea tamen nec ante facilè,
+      <lb/>nisi præsente coniuge, eoq́ue inuitan<lb break="no" rend="hyphen"/>te, specimen huius dederat: tum au<lb break="no" rend="hyphen"/>tem marito peregrinante, quasi om<lb break="no" rend="hyphen"/>nem vitæ lætitiam eiurasset, quic<lb break="no" rend="hyphen"/>quid oblectare sensus, aut afficere a<lb break="no" rend="hyphen"/>nimum posset, longè ab oculis auri<lb break="no" rend="hyphen"/>busq́ue, fastidiens remouebat. Nam
+      <lb/>in luctu cum alia multa sunt homini
+      <lb/>odiosa, tum præsertim molesta et
+      <lb/>et importuna est musica. Sic enim il<lb break="no" rend="hyphen"/>la, nec absurdè quidem statuebat.
+      <lb/>Abest longè, iactaturq́ue familiæ pa<lb break="no" rend="hyphen"/>ter, et iam, vel cum æquorum pro<lb break="no" rend="hyphen"/>cellis, vel cum barbaris gentibus con<lb break="no" rend="hyphen"/>flictatur; deplorari dignior, quàm
+      <lb/>cantari: et ego delicatula testudines
+      <lb/>hic meas, chelesq́ue somniarem? Non
+      <lb/>ea domûs fortuna est, vt psalteriam
+      <lb/>fidicinamq́ue poscat: Reduci merito
+      <lb/>sospitique hos plausus reseruet. Interea
+      <lb/>matronam, si honesta est, squallentem
+      <lb/>videat domus, non audiat psallentem.</p>
+      <milestone unit="section" n="II2.24" xml:id="II2.24"/>
+      <p><lb/>24. [Nuntius Bertolfo.]</p>
+      <p><lb/>IN hunc ferè modum, cum vitam
+      <lb/>fæmina instituisset, labebantur non
+      <lb/>dies tantummodo multi, sed plusculi<pb n="216" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00220/full/1000,/0/default.jpg"/>
+      <lb/>etiam menses: Nec longè iam aberat,
+      <lb/>quin anno circumuoluto, Bertulfi re<lb break="no" rend="hyphen"/>ditus exspectaretur: cùm adest, ecce,
+      <lb/>nuntius, et litteræ. Bonum factum!
+      <lb/>agnoscit manum, signumq́ue: Ans<lb break="no" rend="hyphen"/>berta: et exsiliens, à meo sunt, in<lb break="no" rend="hyphen"/>quit; à Bertulfo meo sunt certè. Si<lb break="no" rend="hyphen"/>mul resignat legitq́ue. At in legendo
+      <lb/>paullum progressa, mutat colorem;
+      <lb/>pallidaq́ue et mox in lacrimas effu<lb break="no" rend="hyphen"/>sa, miseram se, afflictamq́ue cæpit
+      <lb/>clamare: inde pectus plangere, ge<lb break="no" rend="hyphen"/>nasque cædere, et crines vellere: quo<lb break="no" rend="hyphen"/>ad accurrente gynecæo coërcita ma<lb break="no" rend="hyphen"/>nus est; et mens, quam dolor impro<lb break="no" rend="hyphen"/>uisus concusserat, ad officium reuer<lb break="no" rend="hyphen"/>sa, sensibus vociq́ue imperauit. Per<lb break="no" rend="hyphen"/>seuerat tamen, vatem se dicere, quæ<lb break="no" rend="hyphen"/>que Coniugi iam acciderint, ea et
+      <lb/>præuidisse dudum omnia, et verò et<lb break="no" rend="hyphen"/>jam monuisse: Sed surdis auribus ex<lb break="no" rend="hyphen"/>ceptæ, hac ręcidisse denique, vt, quid
+      <lb/>facto iam opus sit, ægre dispiciatur.
+      <lb/>Tum litteras jubet palam recitari:
+      <lb/>quæ quidem hæc ferè, ne singulis nos
+      <lb/>immoremur, summatim contine<lb break="no" rend="hyphen"/>bant.</p>
+      <milestone unit="section" n="II2.25" xml:id="II2.25"/>
+      <p><lb/>25. [Litteræ Bertulfi.]</p>
+      <p><lb/>BERTVLFVM, lustrata diebus plu<pb n="217" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00221/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>ribus Palæstinâ, cum socijs Aegy<lb break="no" rend="hyphen"/>ptum petiisse: vt Nili seu restagnan<lb break="no" rend="hyphen"/>tis diluuia, seu ex alto præcipitati Ca<lb break="no" rend="hyphen"/>tadupa, viseret: vtque maris Eryth<lb break="no" rend="hyphen"/>ræi littora, et Mosy quondam popu<lb break="no" rend="hyphen"/>loque peruia vada, rem memorabi<lb break="no" rend="hyphen"/>lem; præcipuè verò illas insanæ mo<lb break="no" rend="hyphen"/>lis pyramides (barbari fastûs sum<lb break="no" rend="hyphen"/>ptûsque ludibria; et iam olim in
+      <lb/>mundi miraculis famosa) contem<lb break="no" rend="hyphen"/>plaretur. In eo loco, quod ab aliis alii
+      <lb/>incautius diuertissent, per insidias
+      <lb/>Arabum circumuentos, omnesq́ue
+      <lb/>in vincula abstractos esse: jamq́ue
+      <lb/>alios alibi, vt quemque Nacti em<lb break="no" rend="hyphen"/>ptorem sint, seruitutem seruire. Ber<lb break="no" rend="hyphen"/>tulfum præ ceteris, in barbari sæuiq́ue
+      <lb/>principis potestatem venisse. Ibi, no<lb break="no" rend="hyphen"/>ctu seuerè duriterq́ue in ergastulo
+      <lb/>haberi: interdiu aut aratro trahen<lb break="no" rend="hyphen"/>do, aut fossis ducendis, seruilem in
+      <lb/>modum, occupari; flagrisq́ue, si quà
+      <lb/>cesset, identidem moneri. Vitam re<lb break="no" rend="hyphen"/>liquam ægre, nec aliter, quàm atro
+      <lb/>mucidoque pane, et haustu palustris
+      <lb/>aquæ tolerari. Spem libertatis, aut
+      <lb/>nullam prorsus, aut hanc vnam appa<lb break="no" rend="hyphen"/>rere, si coràm vxor ipsa lacrimis po<lb break="no" rend="hyphen"/>tius, quam auro, ferocem Principis<pb n="218" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00222/full/1000,/0/default.jpg"/>
+      <lb/>animum tentaret. Quod vt facere
+      <lb/>illa ne grauetur, Bertulfum, per
+      <lb/>quicquid jucundum vtrique in vita
+      <lb/>fuisset, orare atque obtestari: Me<lb break="no" rend="hyphen"/>morem eius beneficij, quoad vlla
+      <lb/>hominum memoria exstaret.</p>
+      <milestone unit="section" n="II2.26" xml:id="II2.26"/>
+      <p><lb/>26. [Ansbertæ deliberatio.]</p>
+      <p><lb/>LECTA cum gemitu epistolâ, a<lb break="no" rend="hyphen"/>mici proceresq́ue sententias rogan<lb break="no" rend="hyphen"/>tur. Nemo omnium fuit, qui expe<lb break="no" rend="hyphen"/>ditionem suaderet. Terram oppidò
+      <lb/>longinquam, ac prope in alio orbe
+      <lb/>sitam esse: quam adiisse, cùm ne vi<lb break="no" rend="hyphen"/>ro quidem impunè fuerit; quid tuti
+      <lb/>sibi fæmina polliceretur? Et viro<lb break="no" rend="hyphen"/>rum, si in barbaros incidant, liberta<lb break="no" rend="hyphen"/>tem vitamque periclitari; at fæminas
+      <lb/>aliquid vtraque charius circumferre,
+      <lb/>pudorem; cui tuendo, maximum a<lb break="no" rend="hyphen"/>sylum sit, solitudo: peregre, Vestales,
+      <lb/>non vbique sacrosanctas vagari, nec
+      <lb/>barbarorum injuriis immunes. Fin<lb break="no" rend="hyphen"/>geret tamen, aliquem ab jis pudicitiæ
+      <lb/>commeatum dari; saluamq́ue ipsam,
+      <lb/>quò tenderet, deferri: quid hoc ad
+      <lb/>summam rei esse profecturum? An
+      <lb/>mutuo duorum conspectu, vincula
+      <lb/>nexusq́ue dissoluentur? aut aratri
+      <lb/>pondus, plumâ confestim leuius red<pb n="219" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00223/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>detur? Crescet imò vtrinque dolor;
+      <lb/>dum neque dominum suæ compedes
+      <lb/>absoluent; et dominam, visa viri ca<lb break="no" rend="hyphen"/>lamitas, æquè ac ipsum compedes,
+      <lb/>grauabit. At lacrimis certè suis tyran<lb break="no" rend="hyphen"/>num inflectet? Quid lacrimis ty<lb break="no" rend="hyphen"/>rannos? Gaudere his illi pasciq́ue
+      <lb/>spectaculis solent. Neque enim tyran<lb break="no" rend="hyphen"/>ni forent, nî miserorum lacrimas a<lb break="no" rend="hyphen"/>marent. Denique caussas, eur domi
+      <lb/>remaneat Matrona; apparere graues
+      <lb/>ac multas; instituendæ profectionis,
+      <lb/>vix vllas.</p>
+      <milestone unit="section" n="II2.27" xml:id="II2.27"/>
+      <p><lb/>27. [Litteræ Ansbertæ.]</p>
+      <p><lb/>ANSBERTA, quanquam non le<lb break="no" rend="hyphen"/>uibus momentis impelli se sentiebat,
+      <lb/>vt amicos crederet, salubria suadere;
+      <lb/>tamen inducere animum non po<lb break="no" rend="hyphen"/>tuit, vt consilium de coniuge libe<lb break="no" rend="hyphen"/>rando mutaret. Ceterùm ne aduer<lb break="no" rend="hyphen"/>sari pergerent, sapienter simulat, in
+      <lb/>amicorum potestate futuram. Litte<lb break="no" rend="hyphen"/>ras deinde dictat, tempori congruen<lb break="no" rend="hyphen"/>tes, vt veri doloris plenas. Mortem
+      <lb/>accidere tam acerbam non potuisse,
+      <lb/>quàm calamitas sibi fuerit mariti:
+      <lb/>eaq́ue propter nihil intentatum reli<lb break="no" rend="hyphen"/>cturam, dum ex vinculis in liberta<lb break="no" rend="hyphen"/>tem asseratur. In eo tamen, quod po<pb n="220" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00224/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>stuletur, vt itineri se committat, si
+      <lb/>geri mos illi non posset, daret veni<lb break="no" rend="hyphen"/>am imbelli sexui, daret pudicitiæ pe<lb break="no" rend="hyphen"/>riclitanti; daret postremò amicis,
+      <lb/>qui cuncti profectionem dissuasis<lb break="no" rend="hyphen"/>sent. Ipse interea fortunam anima
+      <lb/>magno patientiq́ue ferret. Suppetias
+      <lb/>in tempore et loco non defuturas.
+      <lb/>Cum his mandatis, Nuntium, vnde
+      <lb/>venerat, remittit: seq́ue iterum, pro<lb break="no" rend="hyphen"/>bantibus amicis, intra gynæceum, vti
+      <lb/>fecerat, includit; lugenti similior,
+      <lb/>quam alia consilia machinanti.</p>
+      <milestone unit="section" n="II2.28" xml:id="II2.28"/>
+      <p><lb/>28. [Bertulfi querelæ.]</p>
+      <p><lb/>Eo tempore Bertulfum non erga<lb break="no" rend="hyphen"/>stuli magis ærumna discruciabat,
+      <lb/>quàm vxoris in horas exspectatæ de<lb break="no" rend="hyphen"/>siderium suspenderat. Menses illi,
+      <lb/>diesq́ue numerati; quibus nuntii,
+      <lb/>tam euntis illuc, quam illinc re<lb break="no" rend="hyphen"/>uertentis tempora distinguebat. Et
+      <lb/>hos calculos, miser, siue cum ara<lb break="no" rend="hyphen"/>tri molem traheret, seu cum alio
+      <lb/>in opere fessus anhelaret, assiduè
+      <lb/>subducebat; spe magnâ erectus;
+      <lb/>quam illi tamen, præter ipsum, ne<lb break="no" rend="hyphen"/>mo faciebat. Perlatæ demum, acce<lb break="no" rend="hyphen"/>ptæq́ue sunt litteræ. Quibus auidè
+      <lb/>perlectis, vbi de Conjugis aduentu<pb n="221" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00225/full/1000,/0/default.jpg"/>
+      <lb/>iussus est desperare, in vltimum mæ<lb break="no" rend="hyphen"/>rorem delapsus, hîc tandem me to<lb break="no" rend="hyphen"/>tum, inquit, fortuna triumphasti.
+      <lb/>Quod enim summum in humanis præ<lb break="no" rend="hyphen"/>sidium exspectâram, id inopinanti iam
+      <lb/>immerentiq́ue eripuisti. Prô hominum
+      <lb/>cælitumq́ue fidem! Vxor, quod ne<lb break="no" rend="hyphen"/>mo quondam crederet, vxor fefellit.
+      <lb/>Et quæ tamen qualisq́ue vxor? Nem<lb break="no" rend="hyphen"/>pe ea, quæ cuncta mihi sua referre in
+      <lb/>acceptis solebat: quæ me sibi super<lb break="no" rend="hyphen"/>stitem optare; quæ de suis annis ad
+      <lb/>meos addere se velle, jactabat: ea
+      <lb/>nunc ipsa (ô spes hominum falla<lb break="no" rend="hyphen"/>ces!) vt è carcere tyranni me huius
+      <lb/>educat; vt aratri jugum à ceruicibus
+      <lb/>meis remoueat; vt compedes has, et
+      <lb/>hos manuum nexus exsoluat; vt imò
+      <lb/>lenti supplicij mortem, ab implo<lb break="no" rend="hyphen"/>rante marito depellat; vnum moue<lb break="no" rend="hyphen"/>re pedem, domoq́ue prodire fasti<lb break="no" rend="hyphen"/>diosa detrectat. Audiant hoc ciues
+      <lb/>mei, audiant amici: et crimine ab
+      <lb/>vno discant, nec suorum promissis,
+      <lb/>nec lacrimis, nec phaleratis dictis,
+      <lb/>nî falli miserè, prodiq́ue velint, con<lb break="no" rend="hyphen"/>fidere.</p>
+      <milestone unit="section" n="II2.29" xml:id="II2.29"/>
+      <p><lb/>29. [Fidicen comparet.]</p>
+      <p><lb/>IN his querelis triduum Bertulfus,<pb n="222" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00226/full/1000,/0/default.jpg"/>
+      <lb/>non sine stomacho duxerat; cum in
+      <lb/>Regiæ vestibulo iuuenis peregrinus
+      <lb/>ex improuisò visitur. Êndromis ei
+      <lb/>villosa suras infra defluebat, hume<lb break="no" rend="hyphen"/>ros penula scortea, et flauam cæsa<lb break="no" rend="hyphen"/>riem causia, seu galerus, tegebant:
+      <lb/>pedes cothurnis inclusi, viatorem,
+      <lb/>testudo de baltheo suspensa, fidici<lb break="no" rend="hyphen"/>nem monstrabant: Grata in oculis
+      <lb/>vultuq́ue modestia: quà tamen ipsâ,
+      <lb/>mæror animi, qui suberat, ægre con<lb break="no" rend="hyphen"/>deretur. Hic talis, vt opportunum
+      <lb/>credidit, exorsus est, auream testudi<lb break="no" rend="hyphen"/>nem mouere; scitàque manu, chordas
+      <lb/>animare: mox plenis fidibus, quàm
+      <lb/>potuit suauissimè concinere. Reso<lb break="no" rend="hyphen"/>nabat nobili cantu vestibulum, et
+      <lb/>aures, etiam barbaras, musica trahe<lb break="no" rend="hyphen"/>bat. Properat excita Principis aula;
+      <lb/>concurrit familia; circumstat vicinia:
+      <lb/>stupidiq́ue omnes, vt in miraculo, au<lb break="no" rend="hyphen"/>scultant. Et alij testudinis formam
+      <lb/>fabricamq́ue commendant; alij arti<lb break="no" rend="hyphen"/>ficis manum, agilesq́ue digitos lau<lb break="no" rend="hyphen"/>dant; ceteri tinnulas fides, et sonantes
+      <lb/>multifariam neruos mirantur.</p>
+      <milestone unit="section" n="II2.30" xml:id="II2.30"/>
+      <p><lb/>30. [Fidicen ad principem ductus.]</p>
+      <p><lb/>AEQVVM erat vt suauitas, quam
+      <lb/>plebes captabat, etiam Principi se<pb n="223" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00227/full/1000,/0/default.jpg"/>
+      <lb/>impertiret. Igitur fuêre, qui ad ipsum
+      <lb/>referrent; Stare in palatij vestibulo
+      <lb/>juuenem; in quo præter formam
+      <lb/>vestemque mortale nihil appareret.
+      <lb/>Vocem artemque supra hominis con<lb break="no" rend="hyphen"/>ditionem esse: et si talaria ferret, vti<lb break="no" rend="hyphen"/>que Mercurium; aut si arcum tende<lb break="no" rend="hyphen"/>ret, Apollinem: Nunc, quia cithara
+      <lb/>peritè luderet, suspicari se Orpheum
+      <lb/>esse. Vellet, juberet, acciri; eumq́ue
+      <lb/>in principis cænatione, sui specimen
+      <lb/>dare. Inuasit hîc, etiam ferum pe<lb break="no" rend="hyphen"/>ctus cupido, artificis audiendi: jubet
+      <lb/>adduci. Et hoc futurum præuiderat
+      <lb/>fidicen: Adducitur. Ingressus au<lb break="no" rend="hyphen"/>lam, videt omnem auro veteri, luxu<lb break="no" rend="hyphen"/>q́ue barbarico renitere. Videt in so<lb break="no" rend="hyphen"/>lio tyrannum, gemmantibus pyropis
+      <lb/>ardere; toruoq́ue supercilio, quid ho<lb break="no" rend="hyphen"/>minis veniret, opperiri. Eum ritu
+      <lb/>patrio fidicen, haud inscitè venera<lb break="no" rend="hyphen"/>tus, cum sonare testudine paullatim
+      <lb/>incepisset, sensit illico vultum ho<lb break="no" rend="hyphen"/>minis frontemq́ue serenari; et fastum
+      <lb/>oculorum cadere, et animum deni<lb break="no" rend="hyphen"/>que, quamuis immitem, mutato in<lb break="no" rend="hyphen"/>genio mitescere. Id juueni omen e<lb break="no" rend="hyphen"/>rat, non irriti successûs. Quare insti<lb break="no" rend="hyphen"/>tit operi, vt, quicquid artis industriæ<pb n="224" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00228/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>q́ue poterat, id eo certè in loco, si
+      <lb/>nusquam alibi, expromeret. Quo
+      <lb/>factum est, vt cùm numeros identi<lb break="no" rend="hyphen"/>dem modosq́ue doctè variaret, bre<lb break="no" rend="hyphen"/>ui hominem totum fecerit suæ po<lb break="no" rend="hyphen"/>testatis.</p>
+      <milestone unit="section" n="II2.31" xml:id="II2.31"/>
+      <p><lb/>31. [Ludit, in cæna.]</p>
+      <p><lb/>HORAM circiter, aut amplius
+      <lb/>hæc nectaris huius promulsis tenue<lb break="no" rend="hyphen"/>rat; cùm inde principem cænâ,
+      <lb/>quæ regium in morem parata nun<lb break="no" rend="hyphen"/>tiabatur, auocat. Is haud perinde e<lb break="no" rend="hyphen"/>pulis intentus, quàm testudinis aui<lb break="no" rend="hyphen"/>dus, comitari juuenem, dapesq́ue sibi
+      <lb/>condire acroamate musico jubet. Er<lb break="no" rend="hyphen"/>go, dum discumbitur, adstantq́ue
+      <lb/>proceres aut ministrant, citharâ crini<lb break="no" rend="hyphen"/>tus Iopas Personat auratâ, vocemq́ue
+      <lb/>fidibus, plectroq́ue manum, suprà
+      <lb/>quàm barbarus caperet, eleganter
+      <lb/>periteq́ue attemperat: et quicquid ti<lb break="no" rend="hyphen"/>bia quondam vel querulum in Ly<lb break="no" rend="hyphen"/>dio, vel lætum in Phrygio, vel sono<lb break="no" rend="hyphen"/>rum in Dorio luserat; id huius testu<lb break="no" rend="hyphen"/>dinis suauitas non æquat solùm, sed
+      <lb/>etiam transit et superat. Permulctus
+      <lb/>abunde hac voluptate princeps, ne<lb break="no" rend="hyphen"/>gotium dat familiæ, vt suum sibi Or<lb break="no" rend="hyphen"/>pheum lautè opipareq́ue habeant; et<pb n="225" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00229/full/1000,/0/default.jpg"/>
+      <lb/>curato corpore, hospitium ei, in pa<lb break="no" rend="hyphen"/>latio, non illiberale adornent: eius<lb break="no" rend="hyphen"/>dem operâ se rursus, cum illuxisset,
+      <lb/>vsurum. Ita digressum, in conclaue
+      <lb/>deducunt, rebus necessariis copiosè
+      <lb/>instructum: et puerum ei, qui tan<lb break="no" rend="hyphen"/>tisper inseruiat, relinquunt.</p>
+      <milestone unit="section" n="II2.32" xml:id="II2.32"/>
+      <p><lb/>32. [Colloquium cùm puero.]</p>
+      <p><lb/>PER commodè euenit, vt is ipse
+      <lb/>puer, Christianis esset sacris inaugura<lb break="no" rend="hyphen"/>tus; nec multo antè per infortunium
+      <lb/>captus. Ex isto cùm alia multa fidi<lb break="no" rend="hyphen"/>cen opportunè, tum istud præsertim
+      <lb/>studuit callidè percontari: ecqui alij
+      <lb/>Christiani, atque vbi, et quâ condi<lb break="no" rend="hyphen"/>tione seruirent? Puer cum cetera,
+      <lb/>quæ norat, edixisset; Nomina tamen,
+      <lb/>inquit, captiuorum non teneo: Sed cras
+      <lb/>ego te, si voles ducam; vbi de fenestra o<lb break="no" rend="hyphen"/>mnem eorum catastam prospicies. Nam
+      <lb/>ex ergastulis, ad opus faciendum longo
+      <lb/>agmine producentur: et alios aratro,
+      <lb/>alios paludibus siccandis, aut cædendis
+      <lb/>saxis auctoratos, non videbis tu magis,
+      <lb/>quàm deflebis. Viuunt enim miseri,
+      <lb/>non vt laborent, sed laborant, vt lentè
+      <lb/>miseréque moriantur. Videbo, inquit,
+      <lb/>eos libenter: tu cras in tempore me
+      <lb/>commonefacias, vide. Secundum<pb n="226" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00230/full/1000,/0/default.jpg"/>
+      <lb/>hæc obserat conclaue puer, atque a<lb break="no" rend="hyphen"/>bit. Sequitur Nox; quæ hospiti men<lb break="no" rend="hyphen"/>se longior visa, dum percupidè lucem
+      <lb/>opperitur, quâ ad promissæ tragœdiæ
+      <lb/>theatrum euocetur.</p>
+      <milestone unit="section" n="II2.33" xml:id="II2.33"/>
+      <p><lb/>33. [Prodeunt captiui.]</p>
+      <p><lb/>SVB galli cantum, primo auroræ
+      <lb/>diluculo, adest puer, januamq́ue cu<lb break="no" rend="hyphen"/>biculi cædit; et hospitem jam ante
+      <lb/>vigilantem, quò conuenerat, educit.
+      <lb/>Fenestra erat, in palatij ambulacro
+      <lb/>quà in subiectam planitiem latè pro<lb break="no" rend="hyphen"/>spectus patebat. Hîc, inquit, ad læ<lb break="no" rend="hyphen"/>uam ergastula sunt, vbi vincti, quos
+      <lb/>dixi, custodiuntur. Paulisper exspe<lb break="no" rend="hyphen"/>ctemus. Nam verberum crepitus,
+      <lb/>quibus ij suscitantur, jam hinc, putò,
+      <lb/>audimus. Nec diu erit, et prodeun<lb break="no" rend="hyphen"/>tem pompam videbis. Igitur dum
+      <lb/>otiosi campos lociq́ue situm consi<lb break="no" rend="hyphen"/>derant, et quædam vltro citroq́ue fa<lb break="no" rend="hyphen"/>bulantur, crebrescit fragor, dehiscit
+      <lb/>barathrum; prodeunt, velut ex Cyclo<lb break="no" rend="hyphen"/>pis antro, non homines magis, quàm
+      <lb/>hominum vmbræ; plerique macie et
+      <lb/>squallore consumpti; horrenti capil<lb break="no" rend="hyphen"/>lo deformes: Cruribus iniectæ com<lb break="no" rend="hyphen"/>pedes, manibus catenæ. Ima corpo<lb break="no" rend="hyphen"/>rum, lacero centone intecta; tergum<pb n="227" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00231/full/1000,/0/default.jpg"/>
+      <lb/>pectusq́ue nuda, et vibicibus liuida.
+      <lb/>Sequuntur custodes, et pendente scu<lb break="no" rend="hyphen"/>ticâ minantur: atque vt quisque vici<lb break="no" rend="hyphen"/>nior est, eum promiscuè loris conci<lb break="no" rend="hyphen"/>dunt. Expalluit eo spectaculo ho<lb break="no" rend="hyphen"/>spes; et collacrimans altùm inge<lb break="no" rend="hyphen"/>muit. Pòst verò quàm jugum appa<lb break="no" rend="hyphen"/>rari, hominemq́ue conspexit aratro
+      <lb/>jungi; eum esse planissimè Bertulfum
+      <lb/>agnouit. Inde consternationem præ<lb break="no" rend="hyphen"/>ceps, humi collabitur.</p>
+      <milestone unit="section" n="II2.34" xml:id="II2.34"/>
+      <p><lb/>34. [Fidicinis consternatio.]</p>
+      <p><lb/>NON prætermisit puer, quæ tem<lb break="no" rend="hyphen"/>pus monebat, agere; donec frigidâ
+      <lb/>perfusum in pedes erigeret. Atquî
+      <lb/>ille vt vires recepit, detersis lacrimis,
+      <lb/>simulat, tragico ergastuli aspectu ex<lb break="no" rend="hyphen"/>animatum fuisse; Neque eas ærum<lb break="no" rend="hyphen"/>nas videre patienter quiisse, quas illi
+      <lb/>constanter tolerarent. Nam quot,
+      <lb/>inquit, istorum sunt, quos claris natali<lb break="no" rend="hyphen"/>bus editos, antrum carceris huius obscu<lb break="no" rend="hyphen"/>rat? Quot ulios opibus quondam præ<lb break="no" rend="hyphen"/>ditos, paupertas hîc egestásque nuda<lb break="no" rend="hyphen"/>uit? Vide sis istum, atque istum! an
+      <lb/>ipsa illorum facies non monstrat, deli<lb break="no" rend="hyphen"/>cijs dapibúsque assuetos, et in lauta for<lb break="no" rend="hyphen"/>tuna eductos esse? Nunc pædor illis, et<pb n="228" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00232/full/1000,/0/default.jpg"/>
+      <lb/>illuuies absumit: Nunc fames et ali<lb break="no" rend="hyphen"/>quid fame peius extinguit. Hunc alium
+      <lb/>pater, securus, vt reducem exspectat;
+      <lb/>alium, anxius, vt amissum vestigat; a<lb break="no" rend="hyphen"/>lium, ignarus, vt mortuum plorat. Et
+      <lb/>hunc forsitan impubes domi filius; hunc
+      <lb/>alibi frater, hunc soror, aut amicus, op<lb break="no" rend="hyphen"/>peritur. Quid si et Conjugem suum
+      <lb/>hîc aliqua conjux intueretur? quo<lb break="no" rend="hyphen"/>tu animi sensu laturam hoc putas?
+      <lb/>Sub hæc, redeuntibus lacrimis linteo<lb break="no" rend="hyphen"/>lum implebat; conspectoq́ue rursus
+      <lb/>aratore, prope aberat, vt rursus exani<lb break="no" rend="hyphen"/>maretur; nî fenestram in tempore
+      <lb/>puer occlusisset, vt hospitem inde,
+      <lb/>aliud caussatus, ad conclaue suum
+      <lb/>reduceret.</p>
+      <milestone unit="section" n="II2.35" xml:id="II2.35"/>
+      <p><lb/>35. [Fidicini offeruntur dona.]</p>
+      <p><lb/>DIES interea processerat, et prin<lb break="no" rend="hyphen"/>ceps negotijs caussisque publicis, vt
+      <lb/>quæque exigebant, peractis, pran<lb break="no" rend="hyphen"/>dium spectârat. Ibi memor, quid
+      <lb/>pridie condimenti habuerit, acciri
+      <lb/>suum sibi hospitem iussit. Qui qui<lb break="no" rend="hyphen"/>dem ore ad hilaritatem coacto, ite<lb break="no" rend="hyphen"/>ratis obsequijs aures cæpit animos<lb break="no" rend="hyphen"/>q́ue mulcere; et sonoris fidibus cun<lb break="no" rend="hyphen"/>ctum principis triclinium animare.
+      <lb/>Quod ipsum ille, cum nihilo par<pb n="229" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00233/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>cius etiam posterâ luce; idq́ue ipsum
+      <lb/>deinceps diebus pluribus assiduè fa<lb break="no" rend="hyphen"/>ctitasset, non dubium sibi fauorem
+      <lb/>in aulâ collegit: vsque adeo, vt ei
+      <lb/>tyrannus decimo post die, quiduis
+      <lb/>petendi audaciam vltro fecerit. Se
+      <lb/>enim seu remanendi animus foret;
+      <lb/>siue aurum sibi argentumq́ue deside<lb break="no" rend="hyphen"/>raret, non passurum, vt conqueri de
+      <lb/>vlla repulsa possent. Arripuit occa<lb break="no" rend="hyphen"/>sionem fidicen; actisq́ue modestè
+      <lb/>gratijs, negauit, auri se aut opum
+      <lb/>magnarum curâ tangi: Sed Christia<lb break="no" rend="hyphen"/>næ legis studiosum, aliam aliquam
+      <lb/>operæ suæ, si optio permitteretur,
+      <lb/>remunerationem petere. Iussus illi<lb break="no" rend="hyphen"/>co, quicquid id esset, prodere, ve<lb break="no" rend="hyphen"/>niæ securus: petiit, vt è captiuis ille,
+      <lb/>quem vnum arantem, de fenestrâ
+      <lb/>prospexisset, libertati confirmatus,
+      <lb/>abire secum sineretur. Satis id sibi
+      <lb/>superq́ue præmii fore. Nam præter
+      <lb/>ceteros, eius vnius commiseratione
+      <lb/>se tactum. Neque eo munere, si im<lb break="no" rend="hyphen"/>petrasset, charius aliud pensiusq́ue
+      <lb/>habiturum.</p>
+      <milestone unit="section" n="II2.36" xml:id="II2.36"/>
+      <p><lb/>36. [Donatur fidicini Bertulfus.]</p>
+      <p><lb/>PRINCIPEM negassetis barba<lb break="no" rend="hyphen"/>rum esse, adeò clementer et facilè<pb n="230" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00234/full/1000,/0/default.jpg"/>
+      <lb/>hæc juuenis postulata concessit. Ex<lb break="no" rend="hyphen"/>templo properant; et Bertulfum, rei
+      <lb/>ignarum, ab aratro abjungunt; se<lb break="no" rend="hyphen"/>cumq́ue in aulam propè renitentem
+      <lb/>pertrahunt. Ibi adstantem reperit fi<lb break="no" rend="hyphen"/>dicinem; auditque numeris musicis,
+      <lb/>et fidibus adhuc canentem, metuens
+      <lb/>quid porro se fieret. Tum oculis ty<lb break="no" rend="hyphen"/>rannus in Bertulfum conjectis, Sine
+      <lb/>hoc hospite fuisset, de salute tuâ iam,
+      <lb/>inquit, conclamatum erat. Sed, quan<lb break="no" rend="hyphen"/>do vinculis meis te iste eximere, quàm
+      <lb/>quiduis auferre præmij mauult, ei te,
+      <lb/>eiusq́ue testudini, quam audis, eman<lb break="no" rend="hyphen"/>cipo. Patronum agnosce; et cum eo<lb break="no" rend="hyphen"/>dem liber discede. Quæ verba cum
+      <lb/>Bertulfo insperanri accidissent, ho<lb break="no" rend="hyphen"/>mo quid ageret, quid responderet,
+      <lb/>vbi esset, præ gaudio nesciebat. Post,
+      <lb/>vbi ad se rediit, obortis lacrimis,
+      <lb/>principis clementiam, quoad vita vi<lb break="no" rend="hyphen"/>resq́ue suppeterent, apud omnes præ<lb break="no" rend="hyphen"/>dicaturum promisit. Iuuenem verò,
+      <lb/>quisquis is esset, eo in loco semper
+      <lb/>habiturum, quo meliori nemo suos
+      <lb/>parentes habuisset. Gratiis inde vter<lb break="no" rend="hyphen"/>que actis, ex aula et vrbe, cum patro<lb break="no" rend="hyphen"/>no suo assertus cliens discessit.<pb n="231" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00235/full/1000,/0/default.jpg"/></p>
+      <milestone unit="section" n="II2.37" xml:id="II2.37"/>
+      <p><lb/>37. [Reditus in patriam.]</p>
+      <p><lb/>NON exigetis hic, opinor, vt quæ
+      <lb/>duorum colloquia fuerint, quidque
+      <lb/>toto itinere, dum patriam repete<lb break="no" rend="hyphen"/>bant, actitarint, prolixè persequa<lb break="no" rend="hyphen"/>mur. Suffecerit, quæ domi dehinc
+      <lb/>euenerint, cursim attigisse. Nam
+      <lb/>eodem vterque nauigio reuecti, cùm
+      <lb/>mare sospites traiecissent; in portu
+      <lb/>alter ab altero sic discessêre; vt fidi<lb break="no" rend="hyphen"/>cen, nescio quam, vrbem ex negotio
+      <lb/>petiturum se diceret: sed rebus ibi
+      <lb/>confectis, in arce Bertulfi paullo post
+      <lb/>compariturum: vbi demum et no<lb break="no" rend="hyphen"/>men illi suum, et conditionem (quam
+      <lb/>ad id loci celasset) patefaceret: pol<lb break="no" rend="hyphen"/>licitus, si se dein’, pro eo ac meritus
+      <lb/>videretur, retinere secum vellet,
+      <lb/>ab ipso, quoad viueret, non recessu<lb break="no" rend="hyphen"/>rum. Excussit Bertulfo lacrimas ea di<lb break="no" rend="hyphen"/>gressio: quas tamen sperato amici
+      <lb/>reditu, vtcumque temperabat. Tri<lb break="no" rend="hyphen"/>dui iter ab arce sua tum aberat: in
+      <lb/>quo toto itinere, nunc ergastuli sui
+      <lb/>miseriam, nunc amicorum et vxoris
+      <lb/>desidiam; sed peregrini præsertim fi<lb break="no" rend="hyphen"/>dicinis charitatem, animo versabat.
+      <lb/>Sibi nimirum à quibus non exspe<lb break="no" rend="hyphen"/>ctârit, opem venisse; et exterum igno<pb n="232" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00236/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>tumq́ue viatorem vltro præstitisse,
+      <lb/>quod ab ingrata vxore nequicquam
+      <lb/>postulârit. Cum his querelis ad vi<lb break="no" rend="hyphen"/>rum nobilem, paternum amicum, de
+      <lb/>via fessus, diuertit: ibique triduum
+      <lb/>alterum, quoad veste et commeatu
+      <lb/>juuaretur, substitit. Inde præmissis,
+      <lb/>qui aduentum nuntiarent, iter, pau<lb break="no" rend="hyphen"/>cis comitantibus, in patriam in<lb break="no" rend="hyphen"/>tendit.</p>
+      <milestone unit="section" n="II2.38" xml:id="II2.38"/>
+      <p><lb/>38. [Ciuium lætitia.]</p>
+      <p><lb/>AT familia ciuesq́ue per nuntios
+      <lb/>edocti, portis omnibus turmatim e<lb break="no" rend="hyphen"/>rumpunt, vt redeunti domino suo
+      <lb/>longissimè occurrant. Quo quidem
+      <lb/>primum conspecto, nemo se tenuit,
+      <lb/>quin lacrimis suis gaudium testare<lb break="no" rend="hyphen"/>tur: et alij aliter, vt cuiusque ætas
+      <lb/>aut conditio ferebat, gratulati, hi in
+      <lb/>amplexus tendere, hi osculum fer<lb break="no" rend="hyphen"/>re, hi manus contingere, hi latus te<lb break="no" rend="hyphen"/>gere, omnes officiis obsequiisque
+      <lb/>certare. Sed ex omnibus ANS<lb break="no" rend="hyphen"/>BERTA præsertim digna specta<lb break="no" rend="hyphen"/>culo erat: quæ cum gynæceo vesti<lb break="no" rend="hyphen"/>bulum palatij occupabat, dum in<lb break="no" rend="hyphen"/>gressum conjugem, modo, quo par
+      <lb/>erat, salutaret. Ibi tamen haud æquè
+      <lb/>læta Bertulfi frons: sed è vultu mæ<pb n="233" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00237/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>stum quid, inter ipsos etiam ample<lb break="no" rend="hyphen"/>xus eminebat: quanquam, caussâ
+      <lb/>tum dissimulatâ, pressit alto corde
+      <lb/>dolorem; vt eum die postero coram
+      <lb/>amicis opportunius proderet.</p>
+      <milestone unit="section" n="II2.39" xml:id="II2.39"/>
+      <p><lb/>39. [Accusatio Ansbertæ]</p>
+      <p><lb/>POST igitur quàm die condicto
+      <lb/>ad epulum frequentes conuenêre,
+      <lb/>multis, quod solet, in medium alla<lb break="no" rend="hyphen"/>tis; Bertulfus paullatim, quid itinere
+      <lb/>toto, quid in carcere sibi, quid in re<lb break="no" rend="hyphen"/>ditu euenerit, ingressus narrare, ma<lb break="no" rend="hyphen"/>gnam apud omnes commiseratio<lb break="no" rend="hyphen"/>nem exciuit. Et in hoc tamen, in<lb break="no" rend="hyphen"/>quit, rerum mearum naufragio, cùm
+      <lb/>tabulam mihi quærerem, in quâ e<lb break="no" rend="hyphen"/>natarem; tunc alij quidem plures, sed
+      <lb/>in primis vxor hæc mea, clamantem
+      <lb/>orantemq́ue, destituêre. Simul lit<lb break="no" rend="hyphen"/>teras, quas illam sibi misisse aiebat,
+      <lb/>expromit; quidq́ue ij de illis senti<lb break="no" rend="hyphen"/>ant, exquirit. Diu nemo ciuium se
+      <lb/>mouit; quòd tristia, silentio magis
+      <lb/>tegenda, quàm in hilari conuiuio ac<lb break="no" rend="hyphen"/>cusanda, judicarent. Nouissimè re<lb break="no" rend="hyphen"/>pertus est, qui linguæ intemperan<lb break="no" rend="hyphen"/>tior, vt à vino incaluerat, matronam
+      <lb/>honestissimam auderet criminari.<pb n="234" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00238/full/1000,/0/default.jpg"/>
+      <lb/>Eam, quoad maritus abfuerit, in de<lb break="no" rend="hyphen"/>liciis vitam voluptariam duxisse: at<lb break="no" rend="hyphen"/>que vt hæc eius viuendi ratio celari
+      <lb/>familiam posset, vsam ingenio, et
+      <lb/>hac illac euagatam, inter exteros i<lb break="no" rend="hyphen"/>gnotos præ quàm licenter discursas<lb break="no" rend="hyphen"/>se. Certè enim, ex quo tempore in
+      <lb/>seruitutem ipse venerit, illam, nemi<lb break="no" rend="hyphen"/>ne conscio, plus sex septémue menses
+      <lb/>domo abfuisse; et nuper admo<lb break="no" rend="hyphen"/>dum, vix triduò, quàm ipse reuerte<lb break="no" rend="hyphen"/>retur, reuersam esse. Quid interea
+      <lb/>foris, quasque res egerit, nolle se di<lb break="no" rend="hyphen"/>uinare: sed in fæminâ tamen, nihil
+      <lb/>non posse suspectum esse.</p>
+      <milestone unit="section" n="II2.40" xml:id="II2.40"/>
+      <p><lb/>40. [Condemnatio Ansbertæ.]</p>
+      <p><lb/>PERTVRBAVIT maritum im<lb break="no" rend="hyphen"/>prouisa hæc coniugis absentia. Ideò
+      <lb/>acribus oculis illam intuitus; ecquid
+      <lb/>ruborem duceret, aut rea defensio<lb break="no" rend="hyphen"/>nem pararet, exspectabat. At illa
+      <lb/>cum rectè se sibi consciam esse; nec
+      <lb/>vsquam, nisi vel cum suis fuisse, vel ad
+      <lb/>suos iisse, modestissimè respondisset;
+      <lb/>precata veniam, in cubiculum seces<lb break="no" rend="hyphen"/>sit. Quâ digressâ, sententiæ rogan<lb break="no" rend="hyphen"/>tur; quid eâ, si absentia non purge<lb break="no" rend="hyphen"/>tur, faciendum putent? Plerique cen<pb n="235" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00239/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>suerunt, castigandam pro merito vi<lb break="no" rend="hyphen"/>deri: solus ille, qui actoris partes
+      <lb/>sumpserat, esse repudiandam. Dum
+      <lb/>inter hos judices vltro citroq́ue diu
+      <lb/>litigatur; inopinatò Musicam, præ i<lb break="no" rend="hyphen"/>psis triclinij foribus audiunt: Simul
+      <lb/>Atriensem vident ingredientem. Is
+      <lb/>nuntiat, hospitem quendam cum te<lb break="no" rend="hyphen"/>studine venisse, qui cupiat intrò ad<lb break="no" rend="hyphen"/>mitti. Necdum finierat iste, cùm se<lb break="no" rend="hyphen"/>cutus è vestigio fidicen, per se ipse in<lb break="no" rend="hyphen"/>greditur: citharaq́ue lusitans Bertulfo
+      <lb/>sistitur. Hîc iste omnibus reiectis,
+      <lb/>velut amens de sigmate prosilire: et
+      <lb/>ceterorum oblitus vni occurrere: ho<lb break="no" rend="hyphen"/>spitemq́ue complexu arctissimo strin<lb break="no" rend="hyphen"/>gere: et mille sexcentis titulis, pa<lb break="no" rend="hyphen"/>tronum, parentem, soterem appella<lb break="no" rend="hyphen"/>re: denique genua prehensans, ei se,
+      <lb/>quantus quantus esset, mancupi tra<lb break="no" rend="hyphen"/>dere, suaq́ue omnia permittere.</p>
+      <milestone unit="section" n="II2.41" xml:id="II2.41"/>
+      <p><lb/>41. [Merita fidicinis.]</p>
+      <p><lb/>QVI tum aderant, rerum ignari
+      <lb/>stupebant, vndenam hæc Bertulfi ad<lb break="no" rend="hyphen"/>uersus hominem plebeium existeret
+      <lb/>voluntas? et rati, indecens, si fidi<lb break="no" rend="hyphen"/>cini vir illustris se submitteret: cer<lb break="no" rend="hyphen"/>tabant, à genibus diuulsum, in pedes
+      <lb/>attollere, atque ad Conuiuij signa<pb n="236" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00240/full/1000,/0/default.jpg"/>
+      <lb/>reducere. Sed Bertulfus pertinax, Si<lb break="no" rend="hyphen"/>nite me, inquit, vitium, quod in vxore
+      <lb/>damnastis, euitare: Neque ingratum
+      <lb/>esse patrono libertum, æquè ac illa ma<lb break="no" rend="hyphen"/>rito fuit, compellite. Hic enim est ille,
+      <lb/>ne nesciatis, qui manus has vinculis
+      <lb/>exemit: hic à pedibus meis catenas
+      <lb/>discussit: hic vnus ergastulo, hic serui<lb break="no" rend="hyphen"/>tio, hic aratro, hic longo supplicio absol<lb break="no" rend="hyphen"/>uit. Quas ei grates idcirco debeam, vos,
+      <lb/>qui nunquam apud barbaros seruistis,
+      <lb/>impunè ignoratis. Ego, qui iugum in
+      <lb/>his ceruicibus tuli: qui aratrum his hu<lb break="no" rend="hyphen"/>meris traxi, qui arua his genibus perre<lb break="no" rend="hyphen"/>ptaui, ignorare vt maximè velim, sine
+      <lb/>scelere non possum. Sinite ergo me fa<lb break="no" rend="hyphen"/>cere officium meum, vt æternus cliens
+      <lb/>patrono huîc meo æternam seruiam ser<lb break="no" rend="hyphen"/>uitutem. Et vos porro BERTVLFVM
+      <lb/>non odistis, hunc BERTVLFI Soterem
+      <lb/>æquè mecum amate posthac, et officijs,
+      <lb/>vt meritum auditis, colite.</p>
+      <milestone unit="section" n="II2.42" xml:id="II2.42"/>
+      <p><lb/>42. [Fidicen personatus agnoscitur.]</p>
+      <p><lb/>ITERVM deinde juuenem com<lb break="no" rend="hyphen"/>plexus, instat obsecratq́ue, vt nomen
+      <lb/>genusq́ue suum, quod in digressu
+      <lb/>promiserit, aliquando tandem ape<lb break="no" rend="hyphen"/>riat. Qui modestè renidens, factu<pb n="237" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00241/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>rum se spondet, si conjugem prius,
+      <lb/>quam ingratam toties infidamq́ue si<lb break="no" rend="hyphen"/>bi accusasset, coram sisteret. Ea con<lb break="no" rend="hyphen"/>tinuò quæritur. Sed perdiu quæsita,
+      <lb/>neque in cubiculo, quò secesserat, nec
+      <lb/>reliquâ in domo vxor vlla, aut vxo<lb break="no" rend="hyphen"/>ris vmbra reperitur. Id ansam con<lb break="no" rend="hyphen"/>uiuis præbuit, rursus insimulandi.
+      <lb/>Non vtique recedere ab ingenio fœ<lb break="no" rend="hyphen"/>minam: sed eam, quod absente vi<lb break="no" rend="hyphen"/>ro fecerit, facere etiam præsente. Ex<lb break="no" rend="hyphen"/>cipit opportunè fidicen: Eam e<lb break="no" rend="hyphen"/>nimuero, quod fecerit absente, id et<lb break="no" rend="hyphen"/>iam præsente marito factitare: id est,
+      <lb/>Marito, ringentibus licet aliis et ad<lb break="no" rend="hyphen"/>uersantibus, morem gerere semper, et
+      <lb/>semper gessisse. Simul galericulum,
+      <lb/>quod capiti adaptatum fuerat, reiice<lb break="no" rend="hyphen"/>re: cinnosq́ue propendulos, qui fron<lb break="no" rend="hyphen"/>tem obumbrabant, remouere: et co<lb break="no" rend="hyphen"/>lorem, quo personam sibi fecerat, su<lb break="no" rend="hyphen"/>dario detergere: vnoq́ue momen<lb break="no" rend="hyphen"/>to, ex peregrino fidicine, Ansberta
+      <lb/>prodire.</p>
+      <milestone unit="section" n="II2.43" xml:id="II2.43"/>
+      <p><lb/>43. [Ansberta absoluitur.]</p>
+      <p><lb/>NON passus hîc illam Bertulfus
+      <lb/>verbum dicere: sed ipse plenus stu<lb break="no" rend="hyphen"/>poris, occupat prior genua; fidasq́ue
+      <lb/>manus osculatus, jam planè se carce<pb n="238" facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00242/full/1000,/0/default.jpg"/><lb break="no" rend="hyphen"/>re ergastuloq́ue dignum vociferatur,
+      <lb/>qui seruatricem et stolidus non a<lb break="no" rend="hyphen"/>gnôrit suam, et ingratus perperam
+      <lb/>traduxerit. Perdidisti operam vxor,
+      <lb/>quæ talem tibi maritum redemisti.
+      <lb/>Redde aratro me meo, redde vinculis et
+      <lb/>catenis, quibus ingratum exuisti. Sine
+      <lb/>me pænas ibi, quas mereor, expendere!
+      <lb/>sine ruborem hunc tegere, quo toties ego
+      <lb/>perfundar, quoties me terra mariq́ue
+      <lb/>quæsitum audiam, quem terra mariq́ue
+      <lb/>effugere tu debuisses. Sed non latebit
+      <lb/>hæc Virtus tua, quæ famæ præconio per
+      <lb/>orbem vtrumque audietur. Et postquam
+      <lb/>omnia tibi, quæ personato fidicini pro<lb break="no" rend="hyphen"/>miseram, largissimè præstitero tu po<lb break="no" rend="hyphen"/>steris adhuc omnibus exemplum mane<lb break="no" rend="hyphen"/>bis, MAGNI MERITI, SED PES<lb break="no" rend="hyphen"/>SIME COMPENSATI.</p>
+    </div>
+  </body></text>
+</TEI>

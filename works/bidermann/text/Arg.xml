@@ -1,0 +1,19 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Operis tōtīus argūmentum (reading text, draft)</title></titleStmt>
+      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <sourceDesc><bibl>Lucerne: Haut, 1642.</bibl></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text><body>
+    <div type="division" n="Arg">
+      <head>Operis tōtīus argūmentum</head>
+      <div type="section" n="Arg.1" xml:id="Arg.1">
+        <p>Nōlō<note place="foot" n="1">Hoc initium, usque ad verba nōn aliud ferē sonet ἀκρόαμα, quam, ex ed. 1654 sūmptum est; nam in exemplārī annī 1642 folium dēest.</note> meīs lēctōribus librī titulus impōnat, ut iī, cum frontem Acroāmate īnscrīptam vīderint, exīstiment nōn nisi lætās hīc fēstāsque narrātiōnēs prōmittī. Vulgī hic error sit, ut vōcem acroāmatis tam angustīs fīnibus circumscrībat. Nec enim, sī Tullius eō vocābulō in hanc partem semel est ūsus, ut Themistoclem in suīs laudibus audiendīs <foreign xml:lang="el">ἥδιστον</foreign> <foreign xml:lang="el">ἀκρόαμα</foreign>, quasi aliquid mulsō melleque dēlibūtum, agnōscere dīceret<note place="foot" n="2">Cic. Arch. 20; Græcē jūcundissimum acroāma.</note>, continuō effēcit, ut aliōrsum flectī vōx eadem nōn posset. Certē enim et Xenophontī <foreign xml:lang="el">τὴν λοιδορίαν</foreign> legimus <foreign xml:lang="el">ἀκρόαμα</foreign> <foreign xml:lang="el">χαλεπώτατον</foreign> vocārī<note place="foot" n="3">Xen. Hier. 1, 14; Græcē convīcium molestissimum acroāma.</note>; et Æschinēs ipse, cum nesciō quid injūcundum recēnsēret, id <foreign xml:lang="el">βαρύτερον ἀκρόαμα</foreign> appellābat<note place="foot" n="4">Æsch. In Ctēs. 241; Græcē gravius acroāma.</note>, ut proinde virī sint doctī, quibus hodiēque nōn aliud ferē sonet <foreign xml:lang="el">ἀκρόαμα</foreign>, quam quod sonāret<note place="foot" n="5">Græcē quidquid audītur.</note> <foreign xml:lang="el">ἄκουσμα</foreign> generātim.</p>
+        <p>Quōs ego secūtus, cum et hās narrātiōnēs, quamquam nōn omnēs perinde lætās, Acroāmata nuncupārem, nēminem arbitrābar fore, quī librī epigraphēn porrō damnāret.</p>
+        <p>Valē tū interim, amīce lēctor, et brevem hunc Acroāmatum meōrum indicem habē.</p>
+      </div>
+    </div>
+  </body></text>
+</TEI>

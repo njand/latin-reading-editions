@@ -135,7 +135,7 @@ def cmd_check(args):
                             ("orig", paths.text(work.name) / "orig" / f"{division}.xml")):
             if not path.exists():
                 continue
-            problems = tei.check(path.read_text(encoding="utf-8"), layer, division)
+            problems = tei.check(path.read_text(encoding="utf-8"), layer, division, work.first.get(division, 1))
             print(f"{path.relative_to(paths.ROOT)}: " + ("ok" if not problems else f"{len(problems)} problems"))
             for problem in problems:
                 print(f"  {problem}")

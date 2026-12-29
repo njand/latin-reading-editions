@@ -236,15 +236,15 @@ PREFIXES = {"ab", "ad", "con", "dis", "in", "ob", "sub", "per", "e", "ex", "coad
 JICIO_PREFIXES = {"ab", "ad", "con", "dis", "in", "ob", "sub", "e", "de", "re", "pro", "tra", "trans", "circum",
                   "inter", "super", "prae", "superin"}
 # Compounds of jaciō whose prefix is long by nature: ējiciō, dējiciō, prōjiciō, trājiciō; dījūdicō.
-LONG_BEFORE_J = re.compile(r"(e|de|pro|tra)j(?:ic|ec|ac)|(di)jud|(de)jer|(e)jur")
+LONG_BEFORE_J = re.compile(r"(e|de|pro|tra)j(?:ic|ec|ac)|(di)jud|(de)j(?:er|ur)|(e)jur")
 OBEX = {"obicem", "obice", "obices", "obicibus", "obicum"}
 # Greek initial i before a vowel (a fixed list).
-GREEK_INITIAL = ("iamb", "ion", "iasp", "iacch")
+GREEK_INITIAL = ("iamb", "ion", "iasp", "iacch", "iopas")
 # i before a vowel that stays a vowel: forms of eō and its compounds (iērunt, redierant), and Greek ι between
 # vowels (Achaia); Latin words the Greek pattern would catch, whose i is a consonant (major, pejor, plēbējus).
 EO = re.compile(r"^(ab|ad|amb|co|ex|in|intro|ob|per|prae|prod|red|sub|trans|inter|circum|uen|ven)?ie(r|b|n|ram|ndu)")
 GREEK_I = re.compile(r"[ae]i[ao]")
-VOCALIC_I = re.compile(r"tenui|uior")                  # tenuiōre, adsiduior: the i begins the ending
+VOCALIC_I = re.compile(r"tenui|uior|^troiu[sm]$")                  # tenuiōre, adsiduior: the i begins the ending; Trōius (Trōja keeps its j)
 LATIN_J = re.compile(r"^(maio|peio|plebei|petrei|eiac|aio|traian)")
 MAY = {"maias": "majas", "maii": "maji", "maiis": "majis"}                # the month, as majo: Gaffiot's Maius, i between vowels
 
@@ -274,7 +274,7 @@ def jv(letters):
             out[i] = "j"
         elif letters[:i] in JICIO_PREFIXES and re.match(r"i(ic|ec|ac)", letters[i:]):
             out[i] = "j"
-        elif letters[:i] in JICIO_PREFIXES and re.match(r"ic[ie]", letters[i:]) and letters not in OBEX:
+        elif letters[:i] in JICIO_PREFIXES and re.match(r"ic[ie]", letters[i:]) and letters.removesuffix("que") not in OBEX:
             out[i] = "ji"                                 # ab|iciō → abjiciō: the j is pronounced (C17)
     return "".join(out).replace("jurisiur", "jurisjur").replace("jusiur", "jusjur")   # jūris|jūrandum, jūs|jūrandum
 

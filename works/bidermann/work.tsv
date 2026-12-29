@@ -1,0 +1,32 @@
+field	value	note
+title	Acroāmata quīnque sēlēcta	five of the 21 tales (decided 9)
+author	Jācōbus Bidermanus	Jakob Bidermann SJ, 1578–1639
+byline	Jācōbī Bidermanī	the title pages: IACOBI BIDERMANI, è SOC. IESV (1642, MDZ canvases 7 and 9)
+byline	ē Societāte Jēsū	
+short	Acroāmata	
+witness	lucerna-1642 mdz bsb10260251	Lucerne: Haut, 1642; the earliest printing found; MDZ hOCR
+witness	monachium-1654 mdz bsb10575741	Munich: Wagner, 1654; MDZ hOCR
+base	lucerna-1642	decided 2
+voter	monachium-1654	provisional
+division	Arg	Operis tōtīus argūmentum	the author's preface (decided 5)
+division	II2	Virtūs cēlāta clārior	in the order of the volume (decided 3)
+division	I6	Superbiæ corrēctiō	
+division	I3	Ingrāta remūnerātiō	
+division	III7	Extrēma gaudiī lūctus	
+division	I7	Majestās prīncipis	
+first	II2 19	the sections are numbered through each book (decided 4)
+first	I6 94	
+first	I3 35	
+first	III7 78	
+first	I7 122	
+titles	II2 data/titles-II2.tsv	the printed section titles
+titles	I6 data/titles-I6.tsv	the printed section titles
+titles	III7 data/titles-III7.tsv	the printed section titles
+titles	I3 data/titles-I3.tsv	the printed section titles
+titles	I7 data/titles-I7.tsv	the printed section titles
+head	ACROAMA	the running head, for `lines`
+textus	Textus ex ēditiōne Lucernēnsī (apud Dāvīdem Hautt, 1642) sūmptus est, initium argūmentī ex Monacēnsī annī 1654; orthographia, interpūnctiō, vōcālium longārum notæ et adnotātiōnēs ab ēditōre additæ sunt.	
+credit	Imāginēs ēditiōnis Lucernēnsis præbuit Bibliothēca Pūblica Bavarica Monacēnsis (MDZ):	https://www.digitale-sammlungen.de/details/bsb10260251
+credit	Imāginēs ēditiōnis Monacēnsis præbuit eadem Bibliothēca:	https://www.digitale-sammlungen.de/details/bsb10575741
+preface	preface.txt	the editor's preface
+spacing	roomy	as the other works

@@ -1,0 +1,35 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Jacobus Bidermannus, Acroāmata: Operis tōtīus argūmentum (printed text)</title></titleStmt>
+      <publicationStmt><p>Not yet published.</p></publicationStmt>
+      <sourceDesc><bibl>Lucerne: Haut, 1642. Scan: mdz bsb10260251; p. A 2 recto from the edition of Munich 1654, https://www.digitale-sammlungen.de/view/bsb10575741?page=7; p. A 2 verso from the edition of Munich 1654, https://www.digitale-sammlungen.de/view/bsb10575741?page=8.</bibl></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text><body>
+    <div type="division" n="Arg">
+      <head>OPERIS TOTIVS<lb/>ARGVMEN<lb break="no" rend="hyphen"/>TVM.</head>
+      <pb facs="https://www.digitale-sammlungen.de/view/bsb10575741?page=7"/><milestone unit="section" n="Arg.1" xml:id="Arg.1"/>
+      <p><lb/>Nolo, meis lectoribus, libri
+      <lb/>titulus imponat; vt ij,
+      <lb/>cùm frontem ACROAMA<lb break="no" rend="hyphen"/>TE inscriptam viderint,
+      <lb/>existiment, non nisi lætas
+      <lb/>hîc festásque narrationes promitti. Vul<lb break="no" rend="hyphen"/>gi hic error sit, vt vocem Acroamatis
+      <lb/>tam angustis finibus circumscribat. Nec
+      <lb/>enim, si Tullius eo vocabulo in hanc
+      <lb/>partem semel est vsus; vt Themisto<lb break="no" rend="hyphen"/>clem, in suis laudibus audiendis, <foreign xml:lang="el">ἥδιστον</foreign>
+      <lb/><foreign xml:lang="el">ἀκρόαμα</foreign>, quasi aliquid mulso melléque
+      <lb/>delibutum, agnoscere diceret: conti<lb break="no" rend="hyphen"/>nuò effecit, vt aliorsum flecti vox ea<lb break="no" rend="hyphen"/>dem non posset. Certè enim et Xeno<lb break="no" rend="hyphen"/>phonti <foreign xml:lang="el">τὴν λοιδορίαν</foreign>, legimus, <foreign xml:lang="el">ἀκρόαμα</foreign>
+      <lb/><foreign xml:lang="el">χαλεπώτατον</foreign> vocari: et Æschynes
+      <lb/>ipse, cùm, nescio quid iniucundum re<pb facs="https://www.digitale-sammlungen.de/view/bsb10575741?page=8"/><lb break="no" rend="hyphen"/>censeret, id <foreign xml:lang="el">βαρύτερον ἀκρόαμα</foreign> appel<lb break="no" rend="hyphen"/>labat. Vt proinde viri sint docti, quibus
+      <lb/>hodiéque, non aliud ferè sonet <foreign xml:lang="el">ἀκρόα</foreign><lb break="no" rend="hyphen"/><foreign xml:lang="el">μα</foreign>; quàm<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10260251_00021/full/1000,/0/default.jpg"/>
+      <lb/>quod sonaret, <foreign xml:lang="el">ἄκουσμα</foreign>
+      <lb/>generatim. Quos ego se<lb break="no" rend="hyphen"/>quutus, cùm et has nar<lb break="no" rend="hyphen"/>rationes, quanquam non
+      <lb/>omnes perinde lætas, A<lb break="no" rend="hyphen"/>croamata nuncuparem;
+      <lb/>neminem arbitrabar fo<lb break="no" rend="hyphen"/>re, qui libri Epigraphen
+      <lb/>porro damnaret. Vale tu
+      <lb/>interim amice Lector; et
+      <lb/>breuem hunc Acroama<lb break="no" rend="hyphen"/>tum meorum indi<lb break="no" rend="hyphen"/>cem habe.</p>
+    </div>
+  </body></text>
+</TEI>

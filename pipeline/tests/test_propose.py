@@ -146,7 +146,7 @@ class JV(unittest.TestCase):
             self.assertEqual(macrons.jv(plain), want, plain)
 
     def test_vocalic_i(self):
-        for plain in ("iambus", "ionia", "ierunt", "redierunt", "achaia", "primordiis", "indi"):
+        for plain in ("iambus", "ionia", "ierunt", "redierunt", "achaia", "primordiis", "indi", "troius", "iopas", "obicemque"):
             self.assertEqual(macrons.jv(plain), plain)
 
 
@@ -254,6 +254,7 @@ class Choose(unittest.TestCase):
         self.assertEqual(macrons.finish("aer", {0, 1}), "āēr")
         self.assertEqual(macrons.finish("poeta", set(), hiatus=True), "poeta")
         self.assertEqual(macrons.finish("eicio", {0}), "ējicio")
+        self.assertEqual(macrons.finish("deiurio", {1, 3, 6}), "dējūriō")
         self.assertEqual(macrons.finish("adiutore", {3, 5}), "adjūtōre")
         self.assertEqual(macrons.finish("tenuiore", {5}), "tenuiōre")
 
@@ -430,6 +431,16 @@ class Propose(unittest.TestCase):
         self.run_propose()
         self.assertIn("hoc est. VIII <foreign", self.draft())
 
+    def test_forms_correct_a_misprinted_numeral(self):
+        decisions = self.tmp / "maffei" / "data" / "decisions"
+        decisions.mkdir(parents=True)
+        source = propose.orig.path("maffei", "L1")
+        source.write_text(source.read_text(encoding="utf-8").replace("Roma", "MDCLXIII", 1), encoding="utf-8")
+        (decisions / "maffei.forms.tsv").write_text("id\tword\tform\tnote\nL1.1#1\tMDCLXIII\tMDCXLIII\t\n", encoding="utf-8")
+        self.run_propose()
+        self.assertIn("MDCXLIII", self.draft())
+        self.assertNotIn("MDCLXIII", self.draft())
+
     def test_forms_keep_their_own_j(self):
         self.assertEqual(propose.keep_decided_j("Majānum", "Maiānum"), "Majānum")
         self.assertEqual(propose.keep_decided_j("jentāculō", "ientāculō"), "jentāculō")
@@ -522,6 +533,23 @@ class Propose(unittest.TestCase):
     def test_status_without_ledger(self):
         self.assertEqual(status.load("maffei"), {})
         self.assertIsNone(status.settled("maffei", "L1"))
+
+
+class PrintedTitles(unittest.TestCase):
+    def section(self, *paras):
+        return propose.Section(58, "I3.58", [propose.tokens([("t", p)]) for p in paras])
+
+    def test_a_bracketed_title_is_dropped(self):
+        for title in ("[Vulpis aduentus.]", "57. [Vulpis aduentus.]"):          # the number right (dropped before) or misprinted
+            s = self.section(title, "Venit vulpes.")
+            propose.untitled(s)
+            self.assertEqual(len(s.paras), 1)
+
+    def test_other_brackets_stay(self):
+        for paras in (("[Vulpis aduentus.]",), ("Venit [vulpes]", "noctu."), ("[Venit] vulpes.", "Noctu.")):
+            s = self.section(*paras)
+            propose.untitled(s)
+            self.assertEqual(len(s.paras), len(paras))
 
 
 if __name__ == "__main__":

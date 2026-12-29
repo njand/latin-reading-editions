@@ -29,7 +29,7 @@ counts as already applied and is skipped. Ported from the Castellio pipeline's r
 import re
 from dataclasses import dataclass, field
 
-from pipeline import paths, tei, tsv
+from pipeline import paths, tei, tsv, works
 
 APPLY = re.compile(r"\*\*Apply(?::\*\*|\*\*\s*\([^)]*\):)\s*`([^`]+)`\s*(\w+):\s*`(.*?)`\s*→\s*`(.*?)`(?:\s+\(.*\))?\s*$")
 DECISION = re.compile(r"^(\s*)(?:\d+\.\s+)?\*\*Decision:\*\*\s*(.*)$")
@@ -209,7 +209,7 @@ def apply(items, texts=None):
             outcomes.append(Outcome(r, item, path, status, len(hits)))
     for path, xml in texts.items():
         layer = "orig" if path.parent.name == "orig" else "text"
-        for problem in tei.check(xml, layer, path.stem):
+        for problem in tei.check(xml, layer, path.stem, works.first_section(path)):
             outcomes.append(Outcome(None, None, path, "invalid", note=problem))
     return outcomes, texts
 

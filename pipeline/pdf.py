@@ -162,7 +162,10 @@ def stacked(lines, sizes):
 
 
 def marked(text, mark):
-    """The section's number after the first word, so that it falls beside the paragraph's first line."""
+    """The section's number after the first word, so that it falls beside the paragraph's first line; before that
+    word's note, never inside it."""
+    if 0 <= (at := text.find(r"\Nota{")) < text.find(" "):
+        return text[:at] + mark + text[at:]
     return text.replace(" ", mark + " ", 1) if " " in text else text + mark
 
 

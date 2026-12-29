@@ -22,7 +22,7 @@ class Build(unittest.TestCase):
         self.assertEqual(edition.notes(self.division), [("1", [("text", "Vidē L1.2 et L9.4.")])])
 
     def test_citations_as_readers_see_them(self):
-        self.assertEqual([edition.cite(s) for s in ("L1.12", "Ded.1")], ["1.12", "Ded. 1"])
+        self.assertEqual([edition.cite(s) for s in ("L1.12", "Ded.1", "II2.21")], ["1.12", "Ded. 1", "II.21"])
 
     def test_epub(self):
         page = epub.division_xhtml(self.division, KNOWN)
@@ -69,6 +69,13 @@ class Build(unittest.TestCase):
         head = "Nōbilī dominō, dominō Jōachīmō, dē et in Kirperg, Windhang, Pragtall, cōnsiliāriō, Jōannēs s. d."
         self.assertEqual(edition.head_lines(edition.Division("Ded", "Dēdicātiō", head)),
                          ["Nōbilī dominō,", "dominō Jōachīmō,", "dē et in Kirperg, Windhang, Pragtall,", "cōnsiliāriō, Jōannēs s. d."])
+
+    def test_a_numeral_stays_with_its_title(self):
+        self.assertEqual(edition.head_lines(edition.Division("II2", "Virtūs cēlāta", "II. Virtūs cēlāta")), ["II. Virtūs cēlāta"])
+
+    def test_the_number_is_not_set_inside_a_note(self):
+        self.assertEqual(pdf.marked(r"Bertulfī\Nota{1}{Ed. 1642.} dēsīderium", "#"), r"Bertulfī#\Nota{1}{Ed. 1642.} dēsīderium")
+        self.assertEqual(pdf.marked(r"Jam ē\Nota{1}{Ed. 1642.} perductæ", "#"), r"Jam# ē\Nota{1}{Ed. 1642.} perductæ")
 
     def test_a_plate(self):
         found = {"id": "T", "title": "Īcaria", "plate": True, "map": Path("T-map.png"), "caption": "Īcariam in pelagō / inter stāgna",

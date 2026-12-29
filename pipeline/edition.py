@@ -96,7 +96,7 @@ def load(name):
         path = paths.text(name) / f"{key}.xml"
         if path.exists():
             xml = path.read_text(encoding="utf-8")
-            problems = tei.check(xml, "text", key)
+            problems = tei.check(xml, "text", key, work.first.get(key, 1))
             if problems:
                 raise SystemExit(f"{path}: {problems[0]}")
             out.append(division(xml, label))
@@ -134,10 +134,13 @@ def map_label(found, division=None):
 
 def cite(section, plain=False):
     """A section id as readers see it: L1.12 → 1.12, Ded.1 → Ded. 1 (works/maffei/HUMAN.md decided 3); the number
-    alone in a `plain` division, Ic.82 → 82 (works/icaria/HUMAN.md decided 3)."""
+    alone in a `plain` division, Ic.82 → 82 (works/icaria/HUMAN.md decided 3); the book and the number where the
+    sections run through a book of several divisions, II2.21 → II.21 (works/bidermann/HUMAN.md decided 4)."""
     division, number = section.rsplit(".", 1)
     if plain:
         return number
+    if book := re.fullmatch(r"([IVX]+)\d+", division):
+        return f"{book[1]}.{number}"
     return f"{division[1:]}.{number}" if re.fullmatch(r"L\d+", division) else f"{division}. {number}"
 
 
@@ -165,10 +168,10 @@ def title_lines(work):
 
 
 def head_lines(division):
-    """A heading broken for display after its comma and before the division's name, its words unchanged; the full
-    stop at its end is left out."""
+    """A heading broken for display after its comma and before the division's name (but a bare numeral stays with the name), its
+    words unchanged; the full stop at its end is left out."""
     head = division.head if re.search(r"\b\w\.$", division.head) else division.head.removesuffix(".")    # s. d. keeps its stop
-    if head.endswith(" " + division.name):
+    if head.endswith(" " + division.name) and not re.fullmatch(r"[IVX]+\.", head.removesuffix(division.name).strip()):
         head = head.removesuffix(division.name).rstrip() + "\n" + division.name
     lines = head.replace(", ", ",\n").split("\n")
     if len(lines) > 5:                              # a long dedication: its short pieces share lines

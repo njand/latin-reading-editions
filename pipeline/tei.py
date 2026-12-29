@@ -27,8 +27,9 @@ def local(tag):
     return tag[len(NS):] if tag.startswith(NS) else tag
 
 
-def check(xml, layer, division=None):
-    """Problems with one file's TEI ([] if none). layer: "orig" (text/orig/) or "text" (the reading text)."""
+def check(xml, layer, division=None, first=1):
+    """Problems with one file's TEI ([] if none). layer: "orig" (text/orig/) or "text" (the reading text); first: the
+    number its first section should have (work.tsv's `first`)."""
     try:
         root = ET.fromstring(xml)
     except ET.ParseError as error:
@@ -71,14 +72,14 @@ def check(xml, layer, division=None):
             problems.append(f'{parent.get("n")}: a section has at most one <head>, before its paragraphs')
     if layer == "orig":
         marks = [m for m in div.iter(NS + "milestone") if m.get("unit") == "section"]
-        problems += _numbers(marks, division or div.get("n"))                                     # rule 2
+        problems += _numbers(marks, division or div.get("n"), first)                                     # rule 2
         problems += _orig_order(div)                                                                # rule 3
     else:
         sections = [c for c in div if c.tag == NS + "div"]
         if any(c.get("type") != "section" for c in sections) or any(d.get("type") == "section"
                                                                      for s in sections for d in s.iter(NS + "div") if d is not s):
             problems.append("sections must be <div type=\"section\"> directly in the division")
-        problems += _numbers(sections, division or div.get("n"))                                  # rule 2
+        problems += _numbers(sections, division or div.get("n"), first)                                  # rule 2
         for child in div:                                                                            # rule 4
             if local(child.tag) not in ("head", "div"):
                 problems.append(f"<{local(child.tag)}> directly in the division (it belongs in a section)")
@@ -87,10 +88,10 @@ def check(xml, layer, division=None):
     return problems
 
 
-def _numbers(elements, division):
+def _numbers(elements, division, first=1):
     problems, seen = [], set()
     for k, el in enumerate(elements, 1):
-        expected = f"{division}.{k}"
+        expected = f"{division}.{first + k - 1}"
         if el.get("n") != expected or el.get(XML_ID) != expected:
             problems.append(f'section {k} is n="{el.get("n")}" xml:id="{el.get(XML_ID)}", expected {expected}')
             break

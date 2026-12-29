@@ -166,6 +166,14 @@ def unnumbered(section):
         del first[:2]
 
 
+def untitled(section):
+    """Drop a title the page prints in the text, a paragraph in square brackets at the section's start (Bidermann:
+    `[Bertulfi responsio.]`, or `57. [Vulpis …]` under a misprinted number): the reading text has it as the section's heading, from the table of titles."""
+    first = section.paras[0] if section.paras else []
+    if len(section.paras) > 1 and first and first[0][0] == "s" and re.fullmatch(r"(\d+\.\s*)?\[", first[0][1]) and first[-1][0] == "s" and first[-1][1].rstrip().endswith("]"):
+        del section.paras[0]
+
+
 def load_titles(work, division):
     """{section number: title} where work.tsv has `titles <division> <file>` (Icaria decided 10): the author's titles
     as printed, from a table with the columns section and title. In the forms, layout and notes files a title's id is
@@ -386,6 +394,12 @@ def analyse(head, sections, rules, forms, look, used=None, stems=()):
     for sid, previous, w in all_words:
         if w.info["numeral"]:
             w.new, w.how = w.printed, "numeral"
+            k = lexicon.key(w.printed)                    # a misprinted numeral, corrected (Rossi: MDCLXIII for MDCXLIII)
+            copies[("numeral", sid, k)] += 1
+            d = (sid, k, copies[("numeral", sid, k)])
+            if d in forms and d not in used and spelling.ROMAN.match(forms[d][0]):
+                used.add(d)
+                w.new, w.how, w.reason = forms[d][0], "decided", forms[d][1] or "data/decisions"
             continue
         capital = w.base[:1].isupper()
         out = []
@@ -824,6 +838,8 @@ def run(work, division, look=None, force=False, today=None):
         raise SystemExit(f"propose: {work.titles[division]} does not have one title for each section")
     for s in sections:
         s.title = tokens([("t", titles[s.number])]) if titles else []
+        if titles:
+            untitled(s)
     rules = spelling.load(name)
     forms = load_forms(name)
     used = set()
@@ -856,7 +872,7 @@ def run(work, division, look=None, force=False, today=None):
         raise SystemExit("propose: notes that match no word (the draft's word, the n-th copy in its section):\n  "
                          + "\n  ".join(stray))
     xml = draft(work, division, head, sections)
-    problems = tei.check(xml, "text", division)
+    problems = tei.check(xml, "text", division, work.first.get(division, 1))
     if problems:
         raise SystemExit("propose: the draft fails the TEI check:\n  " + "\n  ".join(problems))
 

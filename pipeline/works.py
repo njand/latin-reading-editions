@@ -13,6 +13,8 @@ Columns `field`, `value`, `note`; a field may repeat where it lists things, in o
   head                     a running head of the work's printings (`ICARIA`), so that `lines` keeps it out of the text;
                            repeats; without one, Maffei's heads and LIBER … are looked for
   division                 a division id (`Ded`, `L1` … `L16`), in reading order; the note names it
+  first                    `<division> <number>`: the number its first section has, where the book numbers its sections on
+                           from one division to the next (Bidermann's tales, numbered through each book); without it, 1
   titles                   `<division> <file>`: the table of its sections' titles, a path in the work's folder
   plain                    a division whose sections are cited by their number alone (Icaria 82); repeats
 
@@ -23,6 +25,8 @@ For the published formats (pipeline/edition.py), each a path in the work's folde
   preface                  the editor's preface: a title line, then paragraphs with an empty line between
   index                    `<division> <title>`: an index of that division's section titles after it
   spacing                  `roomy`: the PDF with wider spacing and margins (pdf.ROOMY); without it, the closer page
+  headed                   a division whose every section opens with its own printed number and title (Rossi's `XXXI. Monitis
+                           Patrum …`): a title line that begins with the next roman number starts that section (orig.py)
   parts                    `<division> <file>`: the parts a division falls into (Rougemont's Pars prīma …), a table of the
                            section each begins at and its title
   key                      `<file> <title>`: a table (name, key) printed at the end, the author's key to his names
@@ -34,7 +38,7 @@ from pipeline import paths, tsv
 
 LIBRARIES = ("archive", "mdz")
 FIELDS = ("title", "author", "byline", "short", "witness", "base", "voter", "facing", "head", "division", "titles", "plain",
-          "textus", "credit", "preface", "index", "key", "parts", "spacing")
+          "textus", "credit", "preface", "index", "key", "parts", "spacing", "first", "headed")
 
 
 @dataclass(frozen=True)
@@ -68,6 +72,8 @@ class Work:
     parts: dict = field(default_factory=dict)           # division → its table of parts (section, title), a path in the work's folder
     key: tuple = ()                                     # (file, title)
     spacing: str = ""                                   # "" or roomy
+    headed: list = field(default_factory=list)          # divisions whose sections each have a printed, numbered heading
+    first: dict = field(default_factory=dict)           # division → the number of its first section, where it is not 1
 
     def division_ids(self):
         return [d for d, _ in self.divisions]
@@ -98,6 +104,8 @@ def parse(name, rows):
             work.facing.append(value)
         elif key == "head":
             work.heads.append(value)
+        elif key == "headed":
+            work.headed.append(value)
         elif key == "plain":
             work.plain.append(value)
         elif key == "credit":
@@ -106,6 +114,11 @@ def parse(name, rows):
             work.index.update([value.split(maxsplit=1)])
         elif key == "key":
             work.key = tuple(value.split(maxsplit=1))
+        elif key == "first":
+            parts = value.split()
+            if len(parts) != 2 or not parts[1].isdecimal() or int(parts[1]) < 1:
+                raise SystemExit(f"{where}: `first` is `<division> <number>`, not {value!r}")
+            work.first[parts[0]] = int(parts[1])
         elif key == "parts":
             work.parts.update([value.split(maxsplit=1)])
         elif key == "titles":
@@ -134,6 +147,10 @@ def parse(name, rows):
     for key in work.facing:
         if key not in voters or work.witness(key).library != "mdz":
             raise SystemExit(f"works/{name}/work.tsv: `facing` takes an MDZ voter, not {key!r}")
+    if lost := set(work.first) - set(work.division_ids()):
+        raise SystemExit(f"works/{name}/work.tsv: `first` names no division: {', '.join(sorted(lost))}")
+    if lost := set(work.headed) - set(work.division_ids()):
+        raise SystemExit(f"works/{name}/work.tsv: `headed` names no division: {', '.join(sorted(lost))}")
     if work.base in work.voters:
         raise SystemExit(f"works/{name}/work.tsv: the base cannot also vote")
     return work
@@ -144,3 +161,10 @@ def load(name):
     if not path.exists():
         raise SystemExit(f"no work {name!r}: {path} not found")
     return parse(name, tsv.read(path))
+
+
+def first_section(path):
+    """The number of the first section of a division's file, works/<work>/text/[orig/ or draft/]<division>.xml."""
+    folder = path.parent if path.parent.name == "text" else path.parent.parent
+    config = folder.parent / "work.tsv"
+    return parse(folder.parent.name, tsv.read(config)).first.get(path.stem, 1) if config.exists() else 1

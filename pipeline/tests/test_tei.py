@@ -93,6 +93,22 @@ class Orig(unittest.TestCase):
         self.assertIn("<head>PHILIPPO REGI<lb/>CATHOLICO.</head>", xml)
         self.assertIn("page/n11_w1200.jpg", xml)
 
+    def test_numbered_on_from_another_division(self):
+        self.work.first["Ded"] = 19
+        xml = orig.build(self.work, "Ded", DEDICATION)
+        self.assertEqual(tei.sections(xml, "orig"), ["Ded.19", "Ded.20"])
+        self.assertEqual(tei.check(xml, "orig", "Ded", 19), [])
+        self.assertIn("expected Ded.1", tei.check(xml, "orig", "Ded")[0])
+        self.assertIn("<head>PHILIPPO REGI<lb/>CATHOLICO.</head>", xml)
+
+    def test_first_must_name_a_division(self):
+        rows_ = [{"field": f, "value": v} for f, v in
+                 (("witness", "a mdz bsb1"), ("base", "a"), ("division", "L1"), ("first", "L1 5"))]
+        self.assertEqual(works.parse("x", rows_).first, {"L1": 5})
+        for bad in ("L2 5", "L1 no", "L1 0"):
+            with self.assertRaises(SystemExit):
+                works.parse("x", rows_[:-1] + [{"field": "first", "value": bad}])
+
     def test_half_title(self):
         row = lambda leaf, kind, text, mark="": {"leaf": leaf, "line": "1", "kind": kind, "text": text, "mark": mark}
         rows = [row("10", "page", ""), row("10", "title", "HISTORIA,"), row("10", "title", "PARS PRIMA."),
@@ -117,6 +133,30 @@ class Orig(unittest.TestCase):
         head, sections, _ = propose.read(xml)
         self.assertEqual([t[1].printed for t in head if t[0] == "w"], ["HISTORIA"])
         self.assertEqual([t[1].printed for t in sections[1].paras[0] if t[0] == "w"], ["Hactenus"])
+
+    def test_sections_with_their_own_headings(self):
+        row = lambda leaf, kind, text, mark="": {"leaf": leaf, "line": "1", "kind": kind, "text": text, "mark": mark}
+        rows = [row("15", "page", "1"), row("15", "title", "EXEMPLA."), row("15", "title", "I. Sacerdotes sanctos inter-"),
+                row("15", "title", "dum esse."), row("15", "text", "Mulier quædam", "par"), row("15", "text", "abiit.", ""),
+                row("16", "page", "2"), row("16", "title", "II. Eleemosynarum usum"), row("16", "title", "servandum."),
+                row("16", "text", "Antistes quidam.", "par"), row("16", "text", "Sed satis.", "par")]
+        config = [{"field": f, "value": v} for f, v in
+                  (("witness", "a mdz bsb1"), ("base", "a"), ("division", "Ex"), ("headed", "Ex"))]
+        work = works.parse("x", config)
+        xml = orig.build(work, "Ex", rows)
+        self.assertEqual(tei.check(xml, "orig", "Ex"), [])
+        self.assertEqual(tei.sections(xml, "orig"), ["Ex.1", "Ex.2"])
+        self.assertIn('xml:id="Ex.1"/>\n      <head>I. Sacerdotes sanctos inter<lb break="no" rend="hyphen"/>dum esse.</head>', xml)
+        self.assertIn("<head>II. Eleemosynarum usum<lb/>servandum.</head>", xml)
+        from pipeline import propose
+        head, sections, _ = propose.read(xml)
+        self.assertEqual([t[1].printed for t in head if t[0] == "w"], ["EXEMPLA"])
+        self.assertEqual([len(s.paras) for s in sections], [1, 2])
+        rows[7]["text"] = "III. Eleemosynarum usum"                       # a number skipped
+        with self.assertRaises(ValueError):
+            orig.build(work, "Ex", rows)
+        with self.assertRaises(SystemExit):
+            works.parse("x", config[:-1] + [{"field": "headed", "value": "L2"}])
 
     def test_foreign(self):
         self.assertEqual(orig.markup("lingua {ar:Mir}, hoc est dux & {und:Ca-}"),
