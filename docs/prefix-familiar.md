@@ -11,6 +11,7 @@ Each compound is spelled as in the traditional school dictionaries, the prefix a
 ## Changed by hand
 
 - the prefaces: *Icaria* *inrūpissent*, Rougemont *inlūstrāvimus*, Rossi *inlūstrium*
+- *adnotātiō* and *adnotātur* → *annot-*, seven times in the prefaces
 - the file titles in the TEI headers of `works/bidermann/text/I7.xml` (*inluviē*) and `works/rossi/text/Ded.xml` (*Inlūstrissimō*)
 - Bidermann's own phrase rule `ab latrari → adlatrari`, to *allatrari*
 
