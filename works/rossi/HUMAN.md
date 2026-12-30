@@ -25,7 +25,7 @@ Every call below marked *Claude* is open to change.
 | E11 | 2026-12-29 | Shared code (`pipeline/edition.py`, `pdf.py`): a long title breaks before its *et*; a heading whose first two lines are both over 48 characters is set smaller and higher | The PDF source of Maffei, *Icaria*, Rougemont and Bidermann came out identical; a test added |
 | E12 | 2026-12-29 | **Trial release `rossi-v0.1`**, the whole work, with the preface as drafted (Nathan: "Commit and release") | |
 | E13 | 2026-12-29 | **Prefix spellings on corrected counts** (Nathan: "Accept all"; `data/review/prefixes-2026-12-29.md`; root `HUMAN.md` decided 26): 48 words, among them *colloquium, adrogāns, alligō, adnexus*. Released as `rossi-v0.1.1` (Nathan: "Commit and release"). | |
-| E14 | 2026-12-29 | **Familiar prefix spellings** (Nathan: "Accept all"; `data/review/familiar-prefixes-2026-12-29.md`; root `HUMAN.md` decided 27): 310 words and one in the preface. Not yet released. | |
+| E14 | 2026-12-29 | **Familiar prefix spellings** (Nathan: "Accept all"; `data/review/familiar-prefixes-2026-12-29.md`; root `HUMAN.md` decided 27): 310 words and one in the preface. Released as `rossi-v0.1.2`. | |
 
 ## Open, for Nathan
 
